@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="van-der-waerden-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Berichtigung zu der Arbeit von Bartel L. van der Waerden, <q>Eine Verallgemeinerung des Bézoutschen Theorems</q>, Math. Annalen 99 (1928), S. 497<ndash/>541</title>
+    <!-- The page prints no byline; the author is the one the survey names (the article corrected is his own). -->
     <author>B. L. van der Waerden</author>
+    <!-- page 752 (PDF 758) -->
     <p>
-        Not yet transcribed (printed pages 752).
+        Fräulein Emmy Noether machte mich in liebenswürdiger Weise auf folgenden
+        Fehler im Schlußparagraphen (§ 12<!-- XREF: Math. Annalen 99, van der Waerden, Eine Verallgemeinerung des Bézoutschen Theorems, § 12; not in this book -->) der oben genannten Arbeit aufmerksam. Nachdem
+        der Hauptsatz bewiesen war, sollte im Fall <m>r = 1</m> die in § 10<!-- XREF: Math. Annalen 99, van der Waerden, Eine Verallgemeinerung des Bézoutschen Theorems, § 10; not in this book --> bewiesene Ungleichung
+        <m>\chi \geqq m</m> (<m>\chi =</m> charakteristische Funktion des Ideals <m>(\mathfrak{p}, \mathfrak{p}')_Y</m>; <m>m =</m> Multiplizität des
+        Schnittpunktes <m>Y</m>) zu <m>\chi = m</m> verschärft werden. Die Ungleichung wird zu dem Zweck
+        fälschlich als <m>\chi \leqq m</m> zitiert und dann wird richtig <m>\sum \chi \geqq \sum m</m> bewiesen, was natürlich
+        ungenügend ist. Um den Beweis zu vervollständigen, hat man <m>\sum \chi = \sum m</m> zu beweisen.
+        Verfolgt man den Beweisgang in § 12<!-- XREF: Math. Annalen 99, van der Waerden, Eine Verallgemeinerung des Bézoutschen Theorems, § 12; not in this book -->, so sieht man, daß an zwei Stellen nur gezeigt
+        wird, daß gewisse Summanden positiv sind, während für den vollständigen Beweis erforderlich
+        ist, daß diese Summanden <m>= 1</m> sind, und zwar handelt es sich beide Male
+        um Summanden der Gestalt <m>\chi(\mathfrak{p}, \mathfrak{p}')_Y</m>, wo das eine Mal <m>\mathfrak{p}</m> das zu einem allgemeinen
+        linearen <m>(n-1)</m>-Raum gehörige und <m>\mathfrak{p}'</m> das zu einer eindimensionalen Mannigfaltigkeit <m>M'</m>
+        gehörige Primideal ist, während das andere Mal umgekehrt <m>\mathfrak{p}'</m> zu einem allgemeinen
+        linearen eindimensionalen Raum und <m>\mathfrak{p}</m> zu einer <m>(n-1)</m>-dimensionalen Mannigfaltigkeit
+        <m>M</m> gehört. Also ist alles zurückzuführen auf die folgende Behauptung: Wenn <m>\mathfrak{p}</m>
+        das zu einer <m>r</m>-dimensionalen Mannigfaltigkeit gehörige homogene Primideal und
+        <m>\mathfrak{p}' = (l_1, \dots, l_r)</m> das zu einem allgemeinen linearen <m>(n-r)</m>-Raum gehörige homogene
+        Primideal ist (<m>l_1, \dots, l_r</m> allgemeine Linearformen), so hat das Ideal <m>(\mathfrak{p}, \mathfrak{p}')</m> als Primärkomponenten
+        lauter Primideale, die zu je einem Schnittpunkt <m>Y</m> gehören. Diese Behauptung
+        nun folgt unmittelbar aus Satz 27, 3<!-- XREF: Math. Annalen 99, van der Waerden, Eine Verallgemeinerung des Bézoutschen Theorems, Satz 27, 3; not in this book --> (§ 6<!-- XREF: Math. Annalen 99, van der Waerden, Eine Verallgemeinerung des Bézoutschen Theorems, § 6; not in this book -->).
     </p>
 </chapter>
