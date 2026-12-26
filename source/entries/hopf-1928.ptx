@@ -1,8 +1,1048 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hopf-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Title printed in three lines: "Zur Topologie der Abbildungen von Mannigfaltigkeiten." / "Erster Teil." / "Neue Darstellung der Theorie des Abbildungsgrades für topologische Mannigfaltigkeiten." -->
     <title>Zur Topologie der Abbildungen von Mannigfaltigkeiten. Erster Teil. Neue Darstellung der Theorie des Abbildungsgrades für topologische Mannigfaltigkeiten</title>
+    <!-- Byline as printed: "Von Heinz Hopf in Berlin." -->
     <author>Heinz Hopf</author>
+
+    <introduction>
+    <!-- page 579 (PDF 585) -->
     <p>
-        Not yet transcribed (printed pages 579-608).
+        Diese Arbeit bildet den ersten und einleitenden Teil einer größeren Abhandlung, in der die eindeutigen und stetigen Abbildungen einer <m>n</m>-dimensionalen Mannigfaltigkeit auf eine zweite <m>n</m>-dimensionale Mannigfaltigkeit näher untersucht werden. Im Vordergrund steht dabei der von Brouwer eingeführte Begriff der <q><em>Abbildungsklasse</em></q>, d. h. der Menge aller Abbildungen, die sich aus einer gegebenen Abbildung durch stetige Modifikation herstellen lassen. In der vorliegenden Arbeit wird die von Brouwer bewiesene Tatsache, daß alle Abbildungen einer Klasse denselben <q><em>Grad</em></q> besitzen, als Grundlage für den Aufbau der Theorie des Abbildungsgrades in einer erweiterten Gestalt benutzt<!-- Original: footnote 1 --><fn xml:id="hopf-1928-fn-1">Es werden fortgesetzt Begriffe und Sätze aus den folgenden Arbeiten von Brouwer benutzt: <!-- Each of a), b), c) is a paragraph of its own in the original; a footnote holds no paragraphs. --> a) <articletitle>Über Abbildung von Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71 (1911). b) <articletitle>Über Jordansche Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71 (1911). c) <articletitle>Beweis der Invarianz der Dimensionenzahl</articletitle>, <pubtitle>Math. Annalen</pubtitle> 70 (1911); (hier wird zwar nicht der Name, aber der Begriff des Abbildungsgrades zuerst eingeführt, und zwar für Abbildungen eines <m>n</m>-dimensionalen Elements, nicht einer geschlossenen Mannigfaltigkeit).</fn>.
     </p>
+    <p>
+        Dieser Aufbau wird in zwei Schritten durchgeführt. Der erste besteht in der Begründung der Lehre von dem Grade der Abbildungen eines <m>n</m>-dimensionalen <em>Elements</em> auf Punktmengen eines <m>n</m>-dimensionalen euklidischen Raumes (<xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>). Diese Dinge werden jedoch nicht ab ovo dargestellt, vielmehr wird die Theorie des Grades für die <m>(n-1)</m>-dimensionalen Kugeln
+        <!-- page 580 (PDF 586) -->
+        als bekannt vorausgesetzt, und mit ihrer Hilfe werden durch Vermittlung des Begriffs der <q>Ordnung</q><!-- Original: footnote 2 --><fn xml:id="hopf-1928-fn-2">Siehe <xref ref="hopf-1928-fn-1" text="custom">1)</xref> b), sowie Hadamard, <articletitle>Note sur quelques applications de l'indice de Kronecker</articletitle> (Tannery. <pubtitle>Introduction à la théorie des fonctions</pubtitle> II, 2. éd., 1911).</fn> die Beweise der in Brouwerschen Arbeiten enthaltenen Sätze über das <m>n</m>-dimensionale Element erbracht. Es wäre übrigens leicht, diese Beweisführung zu einem Induktionsschluß von <m>n-1</m> auf <m>n</m> Dimensionen zu vervollständigen<!-- Original: footnote 3 --><fn xml:id="hopf-1928-fn-3">Vgl. die unter <xref ref="hopf-1928-fn-2" text="custom">2)</xref> zitierte Darstellung von Hadamard.</fn>; jedoch wird hierauf in dieser Arbeit kein Wert gelegt.
+    </p>
+    <p>
+        Neu dürften in diesem ersten Paragraphen zwei Tatsachen sein: erstens wird für die eineindeutigen Abbildungen, die die Orientierung erhalten, und diejenigen, die die Orientierung umkehren, ein Unterscheidungsmerkmal angegeben, das frei von Vorzeichenbetrachtungen ist und nur auf Stetigkeitsbegriffen beruht. Zweitens wird der Grad durch eine Minimaleigenschaft charakterisiert: Sein absoluter Betrag in einem Punkte <m>\xi</m> des Bildraumes ist die Minimalzahl der eineindeutigen Bedeckungen einer Umgebung von <m>\xi</m>, welche sich erreichen läßt, wenn man die gegebene Abbildung im Innern, jedoch nicht am Rande, des abgebildeten Elements stetig abändert. Die Übertragung dieses Satzes auf die Abbildungen beliebiger Mannigfaltigkeiten wird einen wesentlichen Punkt des zweiten Teils<!-- Original: footnote 4 --><fn xml:id="hopf-1928-fn-4"><articletitle><q>Klasseninvarianten von Abbildungen</q></articletitle>.</fn> dieser Abhandlung bilden.
+    </p>
+    <p>
+        Der zweite Schritt beim Aufbau der Theorie des Grades ist der folgende: In jeder Klasse von Abbildungen einer <m>n</m>-dimensionalen Mannigfaltigkeit auf eine andere gibt es derart reguläre Abbildungen, daß für sie die Definition des Grades bei Kenntnis der im <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> hergeleiteten Sätze keinerlei Schwierigkeit macht. Es wird nun gezeigt, daß diese regulären Abbildungen innerhalb der Klasse eine <q>überall dichte</q> und in gewissem Sinne <q>zusammenhängende</q> Menge bilden. Aus der zweiten Eigenschaft folgt leicht, daß sie alle den gleichen Grad besitzen und daß dieser somit eine Invariante der ganzen Klasse ist, womit das angestrebte Ziel im wesentlichen erreicht ist. Es sei noch bemerkt, daß die Eigenschaft, innerhalb der Klasse überall dicht zu liegen, insbesondere auch der Menge derjenigen Abbildungen zukommt, die in einem festen Punkt der Bildmannigfaltigkeit <q>glatt</q> sind, d. h. bei denen die Bildmenge eine Umgebung des betrachteten Punktes endlich oft eineindeutig bedeckt.
+    </p>
+    <p>
+        Die genannten <q>regulären</q> Abbildungen <mdash/> im Text werden sie in <q>halbglatte</q>, <q>fastglatte</q>, <q>glatte</q> abgestuft <mdash/>, die man durch stetige Abänderung der gegebenen Abänderung erhält, leisten also etwa dasselbe, wie die von Brouwer herangezogenen simplizialen Approximationen.
+        <!-- page 581 (PDF 587) -->
+        Diese, sowie überhaupt simpliziale Zerlegungen, werden in der neuen Darstellung völlig vermieden; infolgedessen kann man auf die Voraussetzung der <q>Triangulierbarkeit</q> der betrachteten Mannigfaltigkeiten verzichten: diese brauchen nur als <q>topologische</q> Mannigfaltigkeiten erklärt zu sein, d. h. als zusammenhängende topologische Räume, die abzählbare vollständige Systeme von <m>n</m>-dimensionalen euklidischen Umgebungen besitzen, während ihre Zerlegbarkeit in Simplexe offen gelassen werden kann. Ob dies eine tatsächliche Erweiterung des Bereichs der triangulierbaren Mannigfaltigkeiten bedeutet, ist allerdings nicht bekannt und zum mindesten fraglich.
+    </p>
+    <p>
+        Daß sich der Abbildungsgrad für <q>topologische</q> Mannigfaltigkeiten definieren läßt, ist bereits von W. Wilson<!-- Original: footnote 5 --><fn xml:id="hopf-1928-fn-5">W. Wilson, <articletitle>Representation of a simplicial manifold on a locally simplicial manifold</articletitle>; <pubtitle>Proceedings Amsterdam</pubtitle> 29 (1926), S. 1129ff. <mdash/> <articletitle>Representation of Manifolds</articletitle>; <pubtitle>Math. Annalen</pubtitle> 100 (1928), <xref ref="wilson-1928" text="custom">S. 552</xref>.</fn> <mdash/> mit prinzipiell anderen Methoden, als den hier benutzten <mdash/> gezeigt worden; erst die Kenntnis dieser Untersuchungen und Ergebnisse veranlaßte mich zur Verschärfung und Verallgemeinerung meiner Methoden zwecks neuer Herleitung des Wilsonschen Resultats.
+    </p>
+    <p>
+        In einer Richtung wird übrigens über die Sätze von Brouwer und Wilson hinausgegangen: der Grad wird auch für offene Mannigfaltigkeiten definiert; dies ist ohne große Komplikationen zu erreichen; man hat sich nur auf gewisse Teilgebiete der Bildmannigfaltigkeit zu beschränken, in deren jedem der Grad konstant ist.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. (footnote 6 is attached to the heading; it hangs on the first words of the section here) -->
+    <section xml:id="hopf-1928-sec-1">
+    <title>Vorbemerkungen über Abbildungen eines <m>n</m>-dimensionalen Elements auf Punktmengen des <m>n</m>-dimensionalen euklidischen Raumes</title>
+    <p>
+        Im<!-- Original: footnote 6, on the section heading --><fn xml:id="hopf-1928-fn-6">Der Inhalt dieses Paragraphen ist zum Teil nur eine Zusammenstellung und für das folgende zweckmäßige Formulierung bekannter Tatsachen.</fn> <m>n</m>-dimensionalen euklidischen <m>(x^1, x^2, \ldots, x^n)</m>-Raum <m>R^n</m> bezeichne <m>p_0</m> den Koordinatenanfangspunkt, <m>p_\nu</m> den Einheitspunkt auf der <m>x^\nu</m>-Achse, <m>T_0^n</m> das durch die Punkte <m>p_\nu</m> <m>(\nu = 0, 1, \ldots, n)</m> bestimmte Simplex. Eine Reihenfolge <m>p_{i_0} p_{i_1} \ldots p_{i_n}</m> der Ecken nennen wir eine positive oder eine negative Orientierung von <m>T_0^n</m>, je nachdem <m>[i_0 i_1 \ldots i_n]</m> eine gerade oder eine ungerade Permutation von <m>[0\, 1 \ldots n]</m> ist oder, was dasselbe bedeutet, je nachdem die durch <m>p_{i_\nu} = A(p_\nu)</m> <m>(\nu = 0, 1, \ldots, n)</m> eindeutig festgelegte affine Transformation <m>A(R^n)</m> eine positive oder negative Determinante besitzt. Entsprechend legt eine Eckenreihenfolge <m>q_0 q_1 \cdots q_n</m> eines beliebigen Simplexes <m>T^n</m> die positive oder negative Orientierung von <m>T^n</m> je nach dem Vorzeichen der Determinante derjenigen affinen
+        <!-- page 582 (PDF 588) -->
+        Transformationen <m>B</m> fest, die durch <m>q_\nu = B(p_\nu)</m> <m>(\nu = 0, 1, \ldots, n)</m> bestimmt ist. Als positive bzw. negative Randorientierung eines <m>(n-1)</m>-dimensionalen Randsimplexes <m>T^{n-1}</m> von <m>T^n</m> bezeichnen wir diejenigen Reihenfolgen seiner Ecken, die zusammen mit der nicht zu <m>T^{n-1}</m> gehörigen Ecke von <m>T^n</m> als letztem Punkt die positive bzw. negative Orientierung von <m>T^n</m> definieren. Ist <m>S^{n-1}</m> eine im <m>R^n</m> gelegene <m>(n-1)</m>-dimensionale Kugel, <m>t^{n-1}</m> ein sphärisches Simplex von <m>S^{n-1}</m>, d. h. ein System von <m>n</m> Punkten <m>q_1, q_2, \ldots, q_n</m> auf <m>S^{n-1}</m>, die mit dem Kugelmittelpunkt nicht in einer <m>(n-1)</m>-dimensionalen Ebene liegen, so sei die positive Orientierung von <m>t^{n-1}</m> identisch mit der positiven Randorientierung des durch <m>q_1, q_2, \ldots, q_n</m> aufgespannten ebenen Simplexes <m>T^{n-1}</m>, wenn man es als Randsimplex des von ihm und dem Kugelmittelpunkt aufgespannten <m>T^n</m> ansieht.
+    </p>
+    <p>
+        Auf diese Weise werden vermöge der Orientierung des <m>R^n</m> die in diesem liegenden <m>(n-1)</m>-dimensionalen Kugeln zu orientierten Mannigfaltigkeiten.
+    </p>
+    <p>
+        Sei nun <m>\mathsf{P}^n</m> ein zweiter euklidischer <m>n</m>-dimensionaler Raum mit einem <m>(\xi^1, \xi^2, \ldots, \xi^n)</m>-Koordinatensystem und seien in ihm die analogen Orientierungsfestsetzungen wie in <m>R^n</m> getroffen. Sind dann <m>S^{n-1}</m> und <m>\Sigma^{n-1}</m> Kugeln in <m>R^n</m> bzw. <m>\mathsf{P}^n</m>, und ist <m>S^{n-1}</m> eindeutig und stetig auf <m>\Sigma^{n-1}</m> abgebildet, so besitzt diese Abbildung <m>\varphi</m> einen auch bezüglich des Vorzeichens wohlbestimmten Grad <m>\gamma(\varphi)</m>; ist insbesondere <m>\varphi</m> durch <m>\xi^\nu = x^\nu</m> <m>(\nu = 1, 2, \ldots, n)</m> gegeben, so ist <m>\gamma(\varphi) = +1</m>.
+    </p>
+    <p>
+        Ist <m>f</m> eine Abbildung der Kugel <m>S^{n-1}</m> auf eine Punktmenge <m>f(S^{n-1})</m> von <m>\mathsf{P}^n</m>, <m>\xi</m> ein nicht zu <m>f(S^{n-1})</m> gehöriger Punkt von <m>\mathsf{P}^n</m>, <m>\Sigma^{n-1}</m> eine <m>\xi</m> im Inneren enthaltende Kugel, <m>\pi</m> die <mdash/> in allen von <m>\xi</m> verschiedenen Punkten in <m>\mathsf{P}^n</m> definierte <mdash/> Zentralprojektion vom Punkt <m>\xi</m> aus auf <m>\Sigma^{n-1}</m>, so ist der Grad <m>\gamma(\pi f)</m> der Abbildung <m>\pi f(S^{n-1})</m> unabhängig von der speziellen Wahl von <m>\Sigma^{n-1}</m>.
+    </p>
+    <p>
+        Wir schreiben:
+        <md>
+            <mrow>\gamma(\pi f) = u_\xi(f(S^{n-1}))</mrow>
+        </md>
+        und nennen diese Zahl die <q><em>Ordnung</em> des Punktes <m>\xi</m> in bezug auf das Kugelbild <m>f(S^{n-1})</m></q>. Da der Grad bei stetiger Änderung der Abbildung konstant bleibt, gilt
+    </p>
+    <!-- Original: Satz I. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Ändert man <m>S^{n-1}</m>, <m>f</m>, <m>\xi</m> stetig ab, d. h. definiert man für <m>0 \leqq t \leqq 1</m> stetige Scharen <m>S_t^{n-1}</m>, <m>f_t</m>, <m>\xi_t</m> von Kugeln bzw. Abbildungen und Punkten, so bleibt die Ordnung <m>u_{\xi_t}(f_t(S_t^{n-1}))</m> ungeändert, falls niemals <m>\xi_t</m> auf <m>f_t(S_t^{n-1})</m> liegt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es sei jetzt <m>f</m> nicht nur auf <m>S^{n-1}</m>, sondern in der ganzen von <m>S^{n-1}</m> begrenzten Vollkugel <m>V^n</m> definiert. Dann gilt
+    </p>
+    <!-- page 583 (PDF 589) -->
+    <!-- Original: Satz II. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Ist <m>\xi \not\subset f(V^n)</m>, so ist <m>u_\xi(f(S^{n-1})) = 0</m>.<!-- Original: footnote 7 --><fn xml:id="hopf-1928-fn-7">Das Zeichen <m>\not\subset</m> bedeutet: <q>nicht enthalten in</q>.</fn>
+            </p>
+        </statement>
+    </theorem>
+    <!-- The sign for "nicht enthalten in" is printed as ⊂ with a vertical stroke through it; written \not\subset throughout. -->
+    <p>
+        Denn hat <m>S^{n-1}</m> den Radius <m>r</m> und bezeichnet <m>S_t^{n-1}</m> die Kugel vom Radius <m>t</m> um den Mittelpunkt <m>m</m> von <m>S^{n-1}</m>, <m>S_0^{n-1}</m> also den Punkt <m>m</m> selbst, so ist <m>\xi \not\subset f(S_t^{n-1})</m> für <m>0 \leqq t \leqq r</m>, da <m>f(S_t^{n-1}) \subset f(V^n)</m> ist; nach Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref> ist daher <m>u_\xi(f(S^{n-1})) = u_\xi(f(S_t^{n-1}))</m>; für hinreichend kleine <m>t</m> ist diese Zahl aber gewiß <m>0</m>, da die Bildmenge <m>\pi f(S_t^{n-1})</m> auf <m>\Sigma^{n-1}</m> nur eine Umgebung des Punktes <m>\pi f(m)</m> bedeckt.
+    </p>
+    <p>
+        Satz <xref ref="hopf-1928-s1-satz-II" text="custom">II</xref> läßt sich verschärfen zu
+    </p>
+    <!-- Original: Satz IIa. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-IIa">
+        <title>IIa</title>
+        <statement>
+            <p>
+                Ist <m>\xi \not\subset f(S^{n-1})</m>, <m>u_\xi(f(S^{n-1})) \neq 0</m>, so gibt es eine <m>\xi</m> enthaltende Vollkugel <m>\omega^n</m>, die ganz zu <m>f(V^n)</m> gehört.
+            </p>
+        </statement>
+    </theorem>
+    <!-- The sign ≠ is printed in the old form, = with a vertical stroke; written \neq throughout. -->
+    <p>
+        Denn nimmt man <m>\omega^n</m> so klein an, daß man jeden ihrer Punkte <m>\alpha</m> unter Vermeidung von <m>f(S^{n-1})</m> in <m>\xi</m> überführen kann, so ist nach Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref>: <m>u_\alpha(f(S^{n-1})) \neq 0</m>, also nach Satz <xref ref="hopf-1928-s1-satz-II" text="custom">II</xref>: <m>\alpha \subset f(V^n)</m>.
+    </p>
+    <p>
+        Hieraus folgt weiter:
+    </p>
+    <!-- Original: Satz IIb. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-IIb">
+        <title>IIb</title>
+        <statement>
+            <p>
+                Ist <m>f(V^n) \subset R^n</m> (also <m>\mathsf{P}^n \equiv R^n</m>), und ist für jeden Punkt <m>x</m> von <m>V^n</m> die Entfernung <m>\varrho(x, f(x))</m> kleiner als der Radius <m>r</m> von <m>S^{n-1}</m>, so gibt es eine den Mittelpunkt <m>m</m> enthaltende Vollkugel <m>v^n</m>, die ganz zu <m>f(V^n)</m> gehört<!-- Original: footnote 8 --><fn xml:id="hopf-1928-fn-8">Vgl. <xref ref="hopf-1928-fn-1" text="custom">1)</xref> c), S. 164, Hilfssatz.</fn>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Denn die Abbildung <m>f(V^n)</m> läßt sich aus der identischen, d. h. jeden Punkt sich selbst zuordnenden, Abbildung durch stetige Abänderung erzeugen, indem man jeden Punkt <m>x</m> geradlinig mit der Geschwindigkeit <m>1</m> nach <m>f(x)</m> laufen läßt; dabei wird wegen <m>\varrho(x, f(x)) \lt r</m> der Mittelpunkt <m>m</m> niemals von dem Bild eines Randpunktes bedeckt, nach Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref> ist also <m>u_m(f(S^{n-1})) = u_m(S^{n-1}) = 1</m>. Hieraus ergibt sich auf Grund von Satz <xref ref="hopf-1928-s1-satz-IIa" text="custom">IIa</xref> die Richtigkeit der Behauptung <xref ref="hopf-1928-s1-satz-IIb" text="custom">IIb</xref>.
+    </p>
+    <p>
+        Wir betrachten jetzt neben <m>R^n</m> und <m>\mathsf{P}^n</m> noch einen dritten Raum <m>\mathfrak{R}^n</m>, der auch in der anfangs geschilderten Weise orientiert ist; dann gilt
+    </p>
+    <!-- Original: Satz III. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                <m>v^n</m> und <m>\Omega^n</m> seien Vollkugeln in <m>R^n</m> bzw. <m>\mathsf{P}^n</m> mit den Rändern <m>s^{n-1}</m> bzw. <m>\Sigma^{n-1}</m>, <m>f</m> sei eine eindeutige Abbildung von <m>v^n</m>, <m>\Phi</m> eine <em>eineindeutige</em> Abbildung von <m>\Omega^n</m>, und es sei <m>f(v^n) \subset \Omega^n</m>, <m>\Phi(\Omega^n) \subset \mathfrak{R}^n</m>; ferner sei <m>x</m> ein Punkt von <m>v^n</m>, dessen Bild <m>f(x) = \xi</m> weder zu <m>f(s^{n-1})</m> noch zu <m>\Sigma^{n-1}</m> gehöre; ist weiter <m>\Phi(\xi) = \mathfrak{x}</m>, so gilt die Gleichung
+                <md>
+                    <mrow>u_\xi(f(s^{n-1})) \cdot u_{\mathfrak{x}}(\Phi(\Sigma^{n-1})) = u_{\mathfrak{x}}(\Phi f(s^{n-1})).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        (Die Zahlen <m>u_{\mathfrak{x}}(\Phi(\Sigma^{n-1}))</m> und <m>u_{\mathfrak{x}}(\Phi f(s^{n-1}))</m> sind definiert, da infolge der Voraussetzungen über <m>\xi</m> und der Eineindeutigkeit von <m>\Phi</m> weder <m>\mathfrak{x} \subset \Phi(\Sigma^{n-1})</m> noch <m>\mathfrak{x} \subset \Phi f(s^{n-1})</m> ist.)
+    </p>
+    <!-- page 584 (PDF 590) -->
+    <proof>
+        <p>
+            <m>\pi</m> bezeichne, wie früher, die Zentralprojektion von <m>\xi</m> aus auf <m>\Sigma^{n-1}</m>, analog <m>\mathfrak{p}</m> die Zentralprojektion von <m>\mathfrak{x}</m> aus auf eine Kugel <m>\mathfrak{S}^{n-1}</m> um <m>\mathfrak{x}</m>; <m>\pi</m> ist in allen von <m>\xi</m> verschiedenen Punkten von <m>\mathsf{P}^n</m>, <m>\mathfrak{p}</m> in allen von <m>\mathfrak{x}</m> verschiedenen Punkten von <m>\mathfrak{R}^n</m> definiert; <m>\pi f</m> ist also eine Abbildung von <m>s^{n-1}</m> auf <m>\Sigma^{n-1}</m>, <m>\mathfrak{p}\Phi</m> eine Abbildung von <m>\Sigma^{n-1}</m> auf <m>\mathfrak{S}^{n-1}</m>, <m>\mathfrak{p}\Phi\pi f</m> die resultierende Abbildung von <m>s^{n-1}</m> auf <m>\mathfrak{S}^{n-1}</m>; die Gradzahlen bezeichnen wir wieder mit <m>\gamma</m>. Dann ist
+            <md>
+                <mrow>u_\xi(f(s^{n-1})) \amp = \gamma(\pi f),</mrow>
+                <mrow>u_{\mathfrak{x}}(\Phi(\Sigma^{n-1})) \amp = \gamma(\mathfrak{p}\Phi),</mrow>
+            </md>
+            also nach der <q>Produktregel</q><!-- Original: footnote 9 --><fn xml:id="hopf-1928-fn-9">Brouwer, <xref ref="hopf-1928-fn-1" text="custom">1)</xref> c), S. 326.</fn>
+            <md>
+                <mrow>u_\xi(f(s^{n-1})) \cdot u_{\mathfrak{x}}(\Phi(\Sigma^{n-1})) = \gamma(\mathfrak{p}\Phi\pi f).</mrow>
+            </md>
+            Es sei nun weiter für jeden von <m>\xi</m> verschiedenen Punkt <m>\alpha</m> von <m>\Omega^n</m> derjenige Punkt, der die von <m>\alpha</m> nach <m>\pi(\alpha)</m> gezogene Strecke im Verhältnis <m>(1-t):t</m> teilt, mit <m>\pi_t(\alpha)</m> bezeichnet, so daß also <m>\pi_0(\alpha) = \pi(\alpha)</m>, <m>\pi_1(\alpha) = \alpha</m> ist. Dann ist für <m>0 \leqq t \leqq 1</m> niemals <m>\xi \subset \pi_t f(s^{n-1})</m>, also wegen der Eineindeutigkeit von <m>\Phi</m> auch niemals <m>\mathfrak{x} \subset \Phi\pi_t f(s^{n-1})</m>, die Abbildung <m>\mathfrak{p}\Phi\pi_t f(s^{n-1})</m> ist daher für <m>0 \leqq t \leqq 1</m> definiert und hängt stetig von <m>t</m> ab. Mithin ist
+            <md>
+                <mrow>\gamma(\mathfrak{p}\Phi\pi f) = \gamma(\mathfrak{p}\Phi\pi_1 f) = \gamma(\mathfrak{p} \cdot \Phi f).</mrow>
+            </md>
+            Andrerseits ist
+            <md>
+                <mrow>u_{\mathfrak{x}}(\Phi f(s^{n-1})) = \gamma(\mathfrak{p} \cdot \Phi f);</mrow>
+            </md>
+            damit ist Satz <xref ref="hopf-1928-s1-satz-III" text="custom">III</xref> bewiesen.
+        </p>
+    </proof>
+    <p>
+        Nunmehr sind wir in der Lage, den folgenden wichtigen Satz herzuleiten:
+    </p>
+    <!-- Original: Satz IV. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Ist die Abbildung <m>F(V^n)</m> eineindeutig <m>[F(V^n) \subset \mathsf{P}^n]</m>, so ist entweder für alle nicht auf <m>S^{n-1}</m> gelegenen Punkte <m>a</m> von <m>V^n</m>
+                <md>
+                    <mrow>u_{F(a)}(F(S^{n-1})) = +1,</mrow>
+                </md>
+                oder es ist für alle diese Punkte
+                <md>
+                    <mrow>u_{F(a)}(F(S^{n-1})) = -1.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Die Bildmenge <m>F(V^n) = M \subset \mathsf{P}^n</m> enthält einen inneren Punkt<!-- Original: footnote 10 --><fn xml:id="hopf-1928-fn-10">Vgl. <xref ref="hopf-1928-fn-1" text="custom">1)</xref> c), Satz 1.</fn>; denn andernfalls würde die durch eine beliebige simpliziale Approximation <m>\varphi_1</m> der eindeutigen Abbildung <m>F^{-1}</m> gelieferte Bildmenge <m>\varphi_1(M) = \varphi_1 F(V^n) \subset R^n</m> keinen inneren Punkt besitzen; dies stände aber in Widerspruch zu Satz <xref ref="hopf-1928-s1-satz-IIb" text="custom">IIb</xref>, da man <m>\varphi_1</m> so wählen kann, daß <m>\varrho(F^{-1}(\xi), \varphi_1(\xi)) \lt r</m> für jeden Punkt <m>\xi \subset M</m>, also <m>\varrho(x, \varphi_1 F(x)) \lt r</m> für jeden Punkt <m>x \subset V^n</m> ist.
+        </p>
+        <!-- page 585 (PDF 591) -->
+        <p>
+            In <m>F(V^n)</m> ist also eine Vollkugel <m>\Omega^n</m> enthalten; ihr Rand sei <m>\Sigma^{n-1}</m>. Ist <m>\Omega_1^n</m> eine kleinere konzentrische Vollkugel, so ist analog in <m>F^{-1}(\Omega_1^n)</m> eine Vollkugel <m>v^n</m> enthalten. Ist <m>x</m> der Mittelpunkt, <m>s^{n-1}</m> der Rand von <m>v^n</m>, so ist <m>F(x) \not\subset F(s^{n-1})</m> wegen der Eineindeutigkeit von <m>F</m>, <m>F(x) \not\subset \Sigma^{n-1}</m> wegen <m>F(x) \subset \Omega_1^n</m>. Daher sind, wenn wir <m>F(x) = \xi</m>, <m>\mathfrak{R}^n \equiv R^n</m> setzen, die Voraussetzungen von Satz <xref ref="hopf-1928-s1-satz-III" text="custom">III</xref> erfüllt; es ist also
+            <md>
+                <mrow>u_\xi(F(s^{n-1})) \cdot u_x(F^{-1}(\Sigma^{n-1})) = u_x(s^{n-1}) = 1,</mrow>
+            </md>
+            mithin <m>u_\xi(F(s^{n-1})) = \pm 1</m>. Nun kann man <m>s^{n-1}</m> stetig in <m>S^{n-1}</m> überführen, ohne <m>x</m> zu überschreiten; diesem Vorgang entspricht vermöge der eineindeutigen Abbildung <m>F</m> eine Überführung von <m>F(s^{n-1})</m> in <m>F(S^{n-1})</m> unter Vermeidung des Punktes <m>\xi</m>. Nach Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref> ist daher auch <m>u_\xi(F(S^{n-1})) = \pm 1</m>.
+        </p>
+        <p>
+            Da man ferner einen beliebigen Punkt <m>a</m> des Inneren von <m>V^n</m> unter Vermeidung von <m>S^{n-1}</m> in den Punkt <m>x</m> hineinbewegen kann, so folgt ebenso, daß auch <m>u_{F(a)}(F(S^{n-1})) = u_{F(x)}(F(S^{n-1})) = \pm 1</m> ist, womit Satz <xref ref="hopf-1928-s1-satz-IV" text="custom">IV</xref> bewiesen ist.
+        </p>
+    </proof>
+    <p>
+        Aus diesem Satz folgt unter Berücksichtigung von Satz <xref ref="hopf-1928-s1-satz-IIa" text="custom">IIa</xref> unmittelbar der Satz von der <q><em>Gebietsinvarianz</em></q><!-- Original: footnote 11 --><fn xml:id="hopf-1928-fn-11">Dies ist im wesentlichen der zweite Brouwersche Beweis. (<articletitle>Zur Invarianz des <m>n</m>-dimensionalen Gebietes</articletitle>, <pubtitle>Math. Annalen</pubtitle> 72 (1912)).</fn>.
+    </p>
+    <p>
+        <m>E^n</m> sei ein <q>Element</q>, d. h. das eineindeutige stetige Bild einer Vollkugel <m>V^n</m> in <m>R^n</m>; infolge der Gebietsinvarianz ist der Rand von <m>E^n</m> mit dem Bild des Randes von <m>V^n</m> identisch.
+    </p>
+    <p>
+        <m>E^n</m> sei nun der eineindeutigen Abbildung <m>F</m> unterworfen <m>[F(E^n) \subset \mathsf{P}^n]</m>. Sind <m>v_1^n</m>, <m>v_2^n</m> zwei in <m>E^n</m> gelegene Vollkugeln mit den Rändern <m>s_1^{n-1}</m>, <m>s_2^{n-1}</m>, <m>x_1</m>, <m>x_2</m> Punkte im Innern von <m>v_1^n</m> bzw. <m>v_2^n</m>, so kann man <m>v_1^n</m> in <m>v_2^n</m> innerhalb <m>E^n</m> stetig und eineindeutig überführen; nach Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref> ist daher <m>u_{F(x_1)}(F(s_1^{n-1})) = u_{F(x_2)}(F(s_2^{n-1}))</m>, und diese Zahl ist nach Satz <xref ref="hopf-1928-s1-satz-IV" text="custom">IV</xref> entweder <m>+1</m> oder <m>-1</m>; sie hängt nicht von der Wahl der Vollkugeln <m>v_i^n</m> und der Punkte <m>x_i^n</m><!-- As printed: "x_i^n" (with the superscript n), where the points were named x_1, x_2 just above (PDF 591). --> ab, sondern ist eine Invariante von <m>F</m>; sie heiße der <q><em>Grad</em></q> von <m>F</m>, und werde mit <m>\gamma(F)</m> bezeichnet. Je nach dem Vorzeichen von <m>\gamma(F)</m> sagen wir, daß die Bilder der inneren Punkte von <m>E^n</m> <q>positiv</q> oder <q>negativ</q> bedeckt werden.
+    </p>
+    <p>
+        Aus Satz <xref ref="hopf-1928-s1-satz-III" text="custom">III</xref> folgt die <q><em>Produktregel</em></q><!-- The o of "Produktregel" is printed open, like a c (PDF 591). -->: <m>\gamma(F) \cdot \gamma(\Phi) = \gamma(\Phi F)</m>, wenn <m>\Phi</m> eine in <m>F(E^n)</m> definierte eineindeutige Abbildung ist.
+    </p>
+    <p>
+        Wir wollen nun ein rein topologisches, d. h. von der Verwendung von Koordinatensystemen <mdash/> wie sie bei der Definition der <q>Ordnung</q> benutzt werden <mdash/> unabhängiges, Merkmal dafür angeben, wann <m>F</m> den Grad <m>+1</m>, wann den Grad <m>-1</m> hat. Zu diesem Zweck definieren wir: unter einer
+        <!-- page 586 (PDF 592) -->
+        <q><em>Indikatrix</em></q> verstehen wir den Rand irgendeines Elementes <m>e^n</m> zusammen mit einem inneren Punkt von <m>e^n</m>, dem <q>Zentrum</q> der Indikatrix; eine eindeutige <mdash/> nicht notwendig eineindeutige <mdash/> und stetige Abänderung einer Indikatrix in <m>R^n</m> nennen wir eine <q><em>Indikatrixdeformation</em></q>, falls bei ihr das Bild des Zentrums niemals im Bilde des Randes enthalten ist.
+    </p>
+    <p>
+        Wir stellen das gesuchte Kriterium nun zunächst für einen Spezialfall her, indem wir den Satz beweisen:
+    </p>
+    <!-- Original: Satz V. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Die eineindeutige Abbildung <m>F</m> des im <m>R^n</m> gelegenen Elements <m>E^n</m> auf eine Punktmenge desselben Raumes <m>R^n</m> hat dann und nur dann den Grad <m>+1</m>, wenn sich eine in <m>E^n</m> liegende Indikatrix <m>i</m> durch eine Indikatrixdeformation in ihr Bild <m>F(i)</m> überführen läßt.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Ein Teilelement <m>e^n</m> von <m>E^n</m> läßt sich als das eineindeutige Bild <m>e^n = G(v^n)</m> einer Vollkugel <m>v^n</m> des <m>R^n</m> auffassen, deren Rand <m>s^{n-1}</m> heiße. Ist nun <m>i</m> eine Indikatrix, die von <m>G(s^{n-1})</m> und dem Bild <m>G(x)</m> eines inneren Punktes <m>x</m> von <m>v^n</m> gebildet wird, und läßt sich <m>i</m> in <m>F(i)</m> vermöge einer Indikatrixdeformation <m>F_t</m> <m>(0 \leqq t \leqq 1)</m> überführen, so ist <m>u_{F_t G(x)}(F_t G(s^{n-1}))</m> unabhängig von <m>t</m>, es ist also <m>u_{FG(x)}(FG(s^{n-1})) = u_{g(x)}(G(s^{n-1}))</m><!-- As printed: the subscript is "g(x)", with a small g, where G(x) is meant (PDF 592). -->, d. h. <m>\gamma(FG) = \gamma(G)</m>; aus der Produktregel folgt daher <m>\gamma(F) = +1</m>.
+        </p>
+        <p>
+            Sei andrerseits <m>\gamma(F) = +1</m>. Man verschiebe zunächst <m>i</m> so, daß ihr Zentrum in den Mittelpunkt <m>m</m> von <m>v^n</m> fällt; dann halte man das Zentrum fest und lasse die Randpunkte auf den von <m>m</m> ausgehenden Radien auf die Kugel <m>s^{n-1}</m> laufen. Dieser ganze Abänderungsvorgang ist eine Indikatrixdeformation und heiße <m>h_t</m> <m>(0 \leqq t \leqq 1)</m>; dabei ist <m>\gamma(G(v^n)) = u_{G(m)}(G(s^{n-1})) = u_{h_1 G(m)}(h_1 G(s^{n-1})) = u_m(h_1 G(s^{n-1}))</m>, wenn man <m>h_1 G</m> als Abbildung von <m>s^{n-1}</m> auf sich auffaßt. Analog definiere man eine Indikatrixdeformation <m>h_t</m> <m>(3 \geqq t \geqq 2)</m> von <m>i' = F(i)</m> so, daß <m>h_3(i') = i'</m> ist und das durch <m>h_2</m> vermittelte Bild des Zentrums in <m>m</m>, das des Randes auf <m>s^{n-1}</m> liegt; dabei ist, analog dem obigen, <m>\gamma(FG(v^n)) = \gamma(h_2 FG(s^{n-1}))</m>, <m>h_2 FG</m> als Abbildung von <m>s^{n-1}</m> auf sich aufgefaßt. Infolge der Voraussetzung <m>\gamma(F) = +1</m> ist nun <m>\gamma(G) = \gamma(FG)</m>, also <m>\gamma(h_1 G) = \gamma(h_2 FG)</m>. Daher gehören <m>h_1 G(s^{n-1})</m> und <m>h_2 FG(s^{n-1})</m> zu derselben <q>Klasse</q>, d. h. das Bild <m>h_1 G(s^{n-1})</m> läßt sich auf <m>s^{n-1}</m> stetig in das Bild <m>h_2 FG(s^{n-1})</m> überführen<!-- Original: footnote 12 --><fn xml:id="hopf-1928-fn-12">H. Hopf, <articletitle>Abbildungsklassen <m>n</m>-dimensionaler Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 96 (1926).</fn>; dieser Prozeß ist, unter Festhaltung des Zentrums <m>m</m>, eine Indikatrixdeformation von <m>h_1(i)</m> in <m>h_2(i')</m> und heiße <m>h_t</m> <m>(1 \leqq t \leqq 2)</m>. <m>h_t</m> stellt also für <m>0 \leqq t \leqq 3</m> eine Indikatrixdeformation von <m>i</m> in <m>i'</m> dar.
+        </p>
+    </proof>
+    <p>
+        Will man nun den allgemeinen Fall <m>\mathsf{P}^n \not\equiv R^n</m> behandeln, so bemerkt man, daß ohne irgendein Koordinatensystem und ohne jegliche willkür-
+        <!-- page 587 (PDF 593) -->
+        liche Festsetzung das Vorzeichen von <m>\gamma(F)</m> offenbar unbestimmt ist. Man muß die <q>Orientierungen</q> der beiden Räume dadurch in Verbindung miteinander bringen, daß man einer ausgezeichneten eineindeutigen Abbildung <m>H(e^n)</m> eines bestimmten Elements <m>e^n \subset R^n</m> auf ein Element <m>H(e^n) = \varepsilon^n \subset \mathsf{P}^n</m> den Grad <m>+1</m> beilegt; dadurch werden die beiden Räume <q>relativ orientiert</q>. Im Fall <m>R^n \equiv \mathsf{P}^n</m> muß die <q>Eichabbildung</q> <m>H</m> die Identität sein; bei den am Anfang des Paragraphen gemachten Festsetzungen ist sie die Abbildung <m>\xi_\nu = x_\nu</m> <m>(\nu = 1, 2, \ldots, n)</m>; demnach sind <m>R^n</m> und <m>\mathsf{P}^n</m> relativ orientiert, falls jeder der beiden Räume orientiert ist.
+    </p>
+    <p>
+        Wir setzen nun stets <m>R^n</m> und <m>\mathsf{P}^n</m> als relativ orientiert voraus; dann ergibt sich das gewünschte Kriterium für den Wert von <m>\gamma(F(E^n))</m> durch Anwendung der Produktregel: man bilde das Bildelement <m>F(E^n)</m> durch eine eineindeutige Abbildung <m>\Delta</m> auf <m>\varepsilon^n</m> oder einen Teil von <m>\varepsilon^n</m> ab und betrachte außerdem die Abbildung <m>D(E^n) = H^{-1}\Delta F(E^n)</m>; dann ist <m>\gamma(D) = \gamma(\Delta) \cdot \gamma(F)</m>. Da <m>\gamma(D)</m> und <m>\gamma(\Delta)</m> nach Satz <xref ref="hopf-1928-s1-satz-V" text="custom">V</xref> zu bestimmen sind, ist somit <m>\gamma(F)</m> eineindeutig und topologisch invariant festgelegt. Somit können wir sagen:
+    </p>
+    <!-- Original: Satz Va. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-Va">
+        <title>Va</title>
+        <statement>
+            <p>
+                Sind <m>R^n</m> und <m>\mathsf{P}^n</m> relativ orientiert, so kann man unter den eineindeutigen Abbildungen von Gebieten des <m>R^n</m> auf Gebiete des <m>\mathsf{P}^n</m> eine topologisch invariante Unterscheidung machen zwischen solchen, die <q>positive</q> und solchen, die <q>negative</q> Bedeckungen<!-- The letters "de" of "Bedeckungen" are damaged in the print (PDF 593). --> liefern.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wir betrachten nun beliebige eindeutige, nicht notwendig eindeutig umkehrbare Abbildungen <m>f</m> des Elements <m>E^n</m> mit <m>f(E^n) \subset \mathsf{P}^n</m>; <m>s^*</m> sei der Rand von <m>E^n</m>. Zwei Abbildungen <m>f_1(E^n)</m> und <m>f_2(E^n)</m> sollen als zur selben <q><em>Klasse</em></q> gehörig gelten, wenn sie am Rande übereinstimmen, wenn also <m>f_1(x) = f_2(x)</m> für jeden Punkt <m>x \subset s^*</m> ist. Zwei Abbildungen <m>f_1</m>, <m>f_2</m> derselben Klasse lassen sich innerhalb der Klasse, d. h. ohne Änderung auf <m>s^*</m>, stetig ineinander überführen; man braucht etwa nur alle Punkte <m>f_2(x)</m> geradlinig und gleichförmig in einem festen Zeitintervall in die entsprechenden Punkte <m>f_1(x)</m> laufen zu lassen.
+    </p>
+    <p>
+        Eine Abbildung <m>f(E^n)</m> heiße im Punkt <m>\xi \subset \mathsf{P}^n</m> <q><em>glatt</em></q>, wenn es im Innern von <m>E^n</m> endlich viel Gebiete <m>G_\kappa</m> <m>(\kappa = 1, \ldots, k)</m> gibt, so daß <m>f</m> in jedem von ihnen eineindeutig und daß <m>\xi \not\subset f(E^n - \sum_{\kappa=1}^{k} G_\kappa)</m> ist; die Definition habe auch für <m>k = 0</m> Sinn; d. h. <m>f</m> heiße in jedem nicht zu <m>f(E^n)</m> gehörigen Punkt glatt.
+    </p>
+    <!-- Original: Satz VIa. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-VIa">
+        <title>VIa</title>
+        <statement>
+            <p>
+                <m>f^*</m> sei eine Abbildung des Randes <m>s^*</m> von <m>E^n</m>, <m>\xi</m> ein nicht zu <m>f^*(s^*)</m> gehöriger Punkt von <m>\mathsf{P}^n</m>. Dann gibt es in der durch <m>f^*</m> bestimmten Klasse <m>\mathfrak{F}</m> Abbildungen, die in <m>\xi</m> glatt sind.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 588 (PDF 594) -->
+    <proof>
+        <p>
+            <m>V^n</m> sei eine Vollkugel des <m>R^n</m> mit dem Rand <m>S^{n-1}</m> und durch eine eineindeutige Abbildung <m>G(V^n) = E^n</m> auf <m>E^n</m> bezogen; dann ist <m>G(S^{n-1}) = s^*</m>, also <m>\xi \not\subset f^* G(S^{n-1})</m>. Es sei <m>u_\xi(f^* G(S^{n-1})) = c</m>, <m>p</m> und <m>q</m> seien zwei nicht negative ganze Zahlen mit <m>p - q = c</m>; <m>v_1^n, v_2^n, \ldots, v_p^n, v_{p+1}^n, \ldots, v_{p+q}^n</m> seien zueinander fremde Vollkugeln im Innern von <m>V^n</m> mit den Rändern <m>s_1^{n-1}, s_2^{n-1}, \ldots, s_{p+q}^{n-1}</m>. Man bilde die <m>v_i^n</m> <m>(i = 1, 2, \ldots, p+q)</m> durch eineindeutige Abbildungen <m>F_i</m> <mdash/> (z. B. Ähnlichkeitsabbildungen) <mdash/> so auf Umgebungen von <m>\xi</m> ab, daß <m>\gamma(F_i) = +1</m> für <m>i \leqq p</m>, <m>\gamma(F_i) = -1</m> für <m>i \gt p</m> ist. Jedem Punkt <m>x</m> von <m>S^{n-1}, s_1^{n-1}, s_2^{n-1}, \ldots, s_{p+q}^{n-1}</m> ordne man denjenigen Vektor <m>\mathfrak{v}(x)</m> zu, der in <m>\xi</m> beginnt und in <m>f^* G(x)</m> bzw. <m>F_i(x)</m> endet. Diese Vektorfelder besitzen keine Nullstelle. Ordnet man dann dem Punkt <m>x</m> den Schnittpunkt von <m>\mathfrak{v}(x)</m> mit einer Kugel <m>\Sigma^{n-1}</m> um <m>\xi</m> zu, so entstehen Abbildungen <m>\Phi, \varphi_1, \varphi_2, \ldots, \varphi_{p+q}</m> von <m>S^{n-1}, s_1^{n-1}, \ldots, s_{p+q}^{n-1}</m> auf <m>\Sigma^{n-1}</m>; dabei ist <m>\gamma(\Phi) = c</m>, <m>\gamma(\varphi_i) = +1</m> <m>(i \leqq p)</m>, <m>\gamma(\varphi_i) = -1</m> <m>(i \gt p)</m>, also, da <m>c = p - q</m> ist, <m>\sum_{i=1}^{p+q} \gamma(\varphi_i) = \gamma(\Phi)</m>. Infolge dieser Gleichheit ist die <q>Randwertaufgabe</q> lösbar, welche verlangt, in dem durch Herausnahme der Innengebiete der <m>v_i^n</m> aus <m>V^n</m> entstandenen Körper <m>\overline{V}^n</m> eine stetige Zuordnung nirgends verschwindender Vektoren zu definieren, die die bereits vorhandenen Randwerte besitzt<!-- Original: footnote 13 --><fn xml:id="hopf-1928-fn-13">Siehe <xref ref="hopf-1928-fn-12" text="custom">12)</xref>, § 5<!-- XREF: H. Hopf, Math. Annalen 96 (1926), § 5; not in this book -->. (Die Lösbarkeit der Randwertaufgabe für <m>\overline{V}^n</m> ist einer Aussage über Abbildungen einer <m>S^{n-1}</m> äquivalent.)</fn>. Durch eine derartige Vektorverteilung ist eine Abbildung <m>F(\overline{V}^n)</m> bestimmt, die <m>\xi</m> nicht bedeckt: ist <m>\mathfrak{v}(x)</m> der dem Punkt <m>x</m> zugeordnete Vektor, so sei <m>F(x)</m> der Endpunkt des in <m>\xi</m> angetragenen Vektors <m>\mathfrak{v}(x)</m>. <m>F</m> schließt sich stetig an <m>f^* G</m> und die <m>F_i</m> an. Der so in <m>V^n</m> definierten Abbildung entspricht vermöge <m>G</m> eine zur Klasse <m>\mathfrak{F}</m> gehörige Abbildung von <m>E^n</m>, die in <m>\xi</m> glatt ist.
+        </p>
+    </proof>
+    <!-- Original: Satz VIb. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-VIb">
+        <title>VIb</title>
+        <statement>
+            <p>
+                Ist <m>f</m> eine in <m>\xi</m> glatte Abbildung der Klasse <m>\mathfrak{F}</m>, und bezeichnen <m>p</m> und <m>q</m> die Anzahlen der durch <m>f</m> gelieferten positiven bzw. negativen Bedeckungen des Punktes <m>\xi</m>, so ist die Differenz <m>p - q</m> eine Konstante von <m>\mathfrak{F}</m> und <m>\xi</m>, d. h. lediglich von der Lage des Punktes <m>\xi</m> und von der Randabbildung <m>f^*</m>, aber nicht von der speziellen Wahl von <m>f</m> abhängig.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Da es eineindeutige Abbildungen der Vollkugel <m>V^n</m> auf sich vom Grade <m>-1</m> gibt, z. B. Spiegelungen, gibt es nach der Produktregel unter den eineindeutigen<!-- One or two letters of "eineindeutigen" are damaged in the print (PDF 594). --> Beziehungen zwischen <m>V^n</m> und <m>E^n</m> gewiß solche des Grades <m>+1</m>. <m>G</m> sei eine solche: <m>E^n = G(V^n)</m>. <m>F(V^n) = fG(V^n)</m> ist in <m>\xi</m> glatt und liefert, da <m>\gamma(G) = +1</m> ist, ebenso wie <m>f(E^n)</m>, <m>p</m> positive, <m>q</m> negative Bedeckungen von <m>\xi</m>. <m>F</m> erzeugt in der beim Beweis von Satz <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref> geschilderten Weise ein Vektorfeld in <m>V^n</m>, das nur in den <m>p+q</m>
+            <!-- page 589 (PDF 595) -->
+            Originalpunkten von <m>\xi</m> Nullstellen besitzt. Ist <m>x_i</m> eine solche Nullstelle und <m>s_i^{n-1}</m> eine <m>x_i</m>, aber keine weitere Nullstelle einschließenden Kugel, so heißt <m>u_\xi(F(s_i^{n-1}))</m> in der üblichen Bezeichnung der <q>Index</q> der Nullstelle, und die Summe aller Indizes ist gleich dem Grade der durch die Vektoren vermittelten Abbildung des Randes <m>S^{n-1}</m> auf eine <q>Richtungskugel</q> von <m>\mathsf{P}^n</m>, also gleich <m>u_\xi(F(S^{n-1}))</m><!-- Original: footnote 14 --><fn xml:id="hopf-1928-fn-14">Bezüglich dieser Addition der Indizes siehe z. B. Feigl, <articletitle>Fixpunktsätze für spezielle <m>n</m>-dimensionale Mannigfaltigkeiten</articletitle>, § 2; <pubtitle>Math. Annalen</pubtitle> 98 (1927).</fn>. Da andrerseits nach Satz <xref ref="hopf-1928-s1-satz-IV" text="custom">IV</xref> <m>u_\xi(F(s_i^{n-1})) = +1</m> oder <m>-1</m> ist, je nachdem <m>x_i</m> zu einer positiven oder negativen Bedeckung von <m>\xi</m> gehört, ist die Summe der Indizes gleich <m>p - q</m>; also ist <m>p - q = u_\xi(F(S^{n-1}))</m>; da diese Zahl nur von <m>\xi</m> und der Randabbildung <m>f^*(s^*)</m> abhängt, ist Satz <xref ref="hopf-1928-s1-satz-VIb" text="custom">VIb</xref> bewiesen.
+        </p>
+    </proof>
+    <p>
+        Die auf Grund der Sätze <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref>, <xref ref="hopf-1928-s1-satz-VIb" text="custom">VIb</xref> eindeutig und topologisch invariant der Klasse <m>\mathfrak{F}</m> und dem Punkt <m>\xi</m> zugeordnete Zahl <m>p - q</m> nennen wir den <q><em>Grad der zu <m>\mathfrak{F}</m> gehörigen Abbildungen <m>f(E^n)</m> im Punkte <m>\xi</m></em></q> und bezeichnen sie durch <m>\gamma_\xi(f(E^n))</m>. Der früher für eineindeutige Abbildungen <m>F</m> definierte <q>Grad</q> <m>\gamma(F)</m> ist demnach zu präzisieren als <q>Grad <m>\gamma_{F(x)}(\mathfrak{F}(E^n))</m><!-- As printed: a Fraktur 𝔉 before (E^n), where the map F seems meant (PDF 595). --> in den Bildern der inneren Punkte <m>x</m> von <m>E^n</m></q>.
+    </p>
+    <p>
+        <m>\gamma_\xi(f(E^n))</m> bleibt nicht nur ungeändert, solange <m>f</m> der Klasse <m>\mathfrak{F}</m> angehört, sondern aus Satz <xref ref="hopf-1928-s1-satz-I" text="custom">I</xref> und der Rolle, die die Zahl <m>u_\xi(F(S^{n-1}))</m> beim Beweis von Satz <xref ref="hopf-1928-s1-satz-VIb" text="custom">VIb</xref> spielt, folgt der allgemeinere
+    </p>
+    <!-- Original: Satz VIIa. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-VIIa">
+        <title>VIIa</title>
+        <statement>
+            <p>
+                Der Grad <m>\gamma_\xi(f(E^n))</m> bleibt bei stetiger Abänderung von <m>f</m> konstant, wenn nur bei ihr niemals <m>\xi</m> zu der jeweiligen Bildmenge des Randes <m>s^*</m> gehört,
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        und ebenso ergibt sich
+    </p>
+    <!-- Original: Satz VIIb. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-VIIb">
+        <title>VIIb</title>
+        <statement>
+            <p>
+                Für zwei Punkte <m>\xi_1</m>, <m>\xi_2</m>, die man ineinander überführen kann, ohne das Bild des Randes zu treffen, ist der Grad derselbe; insbesondere ist er also in einer Umgebung von <m>\xi</m>, die das Bild des Randes ausschließt, konstant.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Aus den Sätzen <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref> und <xref ref="hopf-1928-s1-satz-VIb" text="custom">VIb</xref> folgt die <q>Summenregel</q>.
+    </p>
+    <!-- Original: Satz VIII. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-VIII">
+        <title>VIII</title>
+        <statement>
+            <p>
+                Läßt sich die Menge <m>M</m> derjenigen Punkte von <m>E^n</m>, die durch <m>f</m> auf den Punkt <m>\xi</m> abgebildet werden, in endlich viele, zueinander fremde Teilelemente <m>e_1^n, e_2^n, \ldots, e_k^n</m> von <m>E^n</m> einschließen, so ist
+                <md>
+                    <mrow>\gamma_\xi(f(E^n)) = \sum_\kappa \gamma_\xi(f(e_\kappa^n)).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Der Beweis ergibt sich, indem man <m>f</m> in den <m>e_\kappa^n</m> glättet und dann die positiven und negativen Bedeckungen von <m>\xi</m> abzählt.
+    </p>
+    <p>
+        Aus der Willkür, mit der man <m>p</m> und <m>q</m> im Beweise von Satz <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref> wählen kann, und aus <m>p + q \geqq p - q = \gamma_\xi(f(E^n))</m> ist ersichtlich:
+    </p>
+    <!-- page 590 (PDF 596) -->
+    <!-- Original: Satz IX. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-IX">
+        <title>IX</title>
+        <statement>
+            <p>
+                Der Grad <m>\gamma_\xi(f(E^n))</m> läßt sich seinem Betrage nach als die Mindestzahl der eineindeutigen Bedeckungen einer Umgebung von <m>\xi</m> charakterisieren, die durch <mdash/> in <m>\xi</m> glatte <mdash/> Abbildungen der Klasse <m>\mathfrak{F}</m> erreicht wird. Wenn die Mindestzahl von Bedeckungen vorliegt, so sind diese sämtlich gleichsinnig, und zwar positiv oder negativ je nach dem Vorzeichen von <m>\gamma_\xi(f)</m>. <m>p</m> und <m>q</m> unterliegen nur den Beschränkungen:
+                <md>
+                    <mrow>p \geqq 0, \quad q \geqq 0, \quad p - q = \gamma_\xi(f).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Hierbei darf <m>\gamma_\xi(f) = 0</m> sein; d. h.
+    </p>
+    <!-- Original: Satz IXa. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-IXa">
+        <title>IXa</title>
+        <statement>
+            <p>
+                Ist <m>\gamma_\xi(f) = 0</m>, so gibt es in der Klasse <m>\mathfrak{F}</m> Abbildungen, für die <m>\xi</m> nicht zur Bildmenge von <m>E^n</m> gehört.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es sei besonders darauf hingewiesen, daß es sich bei Satz <xref ref="hopf-1928-s1-satz-IX" text="custom">IX</xref> um eineindeutige Bedeckungen einer Umgebung von <m>\xi</m>, nicht um solche des Punktes <m>\xi</m> allein handelt. Bezüglich der letzteren gilt im Gegenteil
+    </p>
+    <!-- Original: Satz X. (§ 1) -->
+    <theorem xml:id="hopf-1928-s1-satz-X">
+        <title>X</title>
+        <statement>
+            <p>
+                Unter den Abbildungen der Klasse <m>\mathfrak{F}</m> gibt es solche, die einen und nur einen Punkt auf <m>\xi</m> abbilden.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Um eine solche Abbildung herzustellen, betrachten wir, wie beim Beweise von Satz <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref>, die Vollkugel <m>V^n</m>, die durch <m>G</m> eineindeutig auf <m>E^n</m> bezogen ist. Wir bilden einen inneren Punkt <m>x</m> von <m>V^n</m> auf <m>\xi</m>, und wenn <m>x^*</m> Randpunkt von <m>V^n</m> ist, die Strecke <m>xx^*</m> proportional auf die Strecke von <m>\xi</m> nach <m>f^* G(x^*)</m> ab. Diese in <m>V^n</m> erklärte Abbildung übertragen wir mittels <m>G</m> auf <m>E^n</m>.
+    </p>
+    <p>
+        Der Gegenstand unserer weiteren Untersuchung wird <mdash/> nach Erledigung einiger Hilfssätze <mdash/> die Beantwortung der Frage sein, ob es bei Abbildungen beliebiger <m>n</m>-dimensionaler <em>Mannigfaltigkeiten</em> eine, als <q>Grad</q> zu bezeichnende Zahl gibt, die durch Eigenschaften gekennzeichnet ist, wie sie in den Sätzen <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref>, <xref ref="hopf-1928-s1-satz-VIb" text="custom">VIb</xref>, <xref ref="hopf-1928-s1-satz-VIIa" text="custom">VIIa</xref>, <xref ref="hopf-1928-s1-satz-VIIb" text="custom">VIIb</xref>, <xref ref="hopf-1928-s1-satz-VIII" text="custom">VIII</xref> ausgesprochen sind. Diese Frage wird bejaht werden.
+    </p>
+    <p>
+        Im zweiten Teil dieser Abhandlung<!-- The footnote mark "4)" is printed again here, referring back to footnote 4 (PDF 596). --><xref ref="hopf-1928-fn-4" text="custom">4)</xref> werden wir feststellen, ob bzw. mit welchen Abänderungen sich die Sätze <xref ref="hopf-1928-s1-satz-IX" text="custom">IX</xref>, <xref ref="hopf-1928-s1-satz-IXa" text="custom">IXa</xref>, <xref ref="hopf-1928-s1-satz-X" text="custom">X</xref> auf diesen <q>Grad</q> übertragen lassen.
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="hopf-1928-sec-2">
+    <title>Hilfssätze über die Erweiterung der Definitionsbereiche von Abbildungen</title>
+    <p>
+        In diesem Paragraphen bedeutet stets <m>k^l</m> einen <m>l</m>-dimensionalen Kubus, der z. B. in einem euklidischen <m>(x^1, x^2, \ldots, x^l)</m>-Raum durch <m>0 \leqq x^\lambda \leqq 1</m> <m>(\lambda = 1, 2, \ldots, l)</m> definiert sei, und <m>\mathfrak{R} k^l</m> den Rand von <m>k^l</m>; ferner ist <m>\xi</m> ein fester Punkt in dem mit einem rechtwinkligen <m>(\xi^1, \xi^2, \ldots, \xi^n)</m>-Koordinatensystem versehenen Raum <m>\mathsf{P}^n</m>. Mit <m>f</m> und <m>F</m> werden stets ein-
+        <!-- page 591 (PDF 597) -->
+        deutige und stetige Abbildungen von Kuben <m>k^l</m> oder von Teilen solcher Kuben auf Punktmengen des <m>\mathsf{P}^n</m> bezeichnet.
+    </p>
+    <!-- Original: Hilfssatz I. -->
+    <lemma xml:id="hopf-1928-hilfssatz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Es sei <m>l \lt n</m>; auf <m>\mathfrak{R} k^l</m> sei eine Abbildung <m>f</m> so definiert, daß <m>\xi \not\subset f(\mathfrak{R} k^l)</m> ist.
+            </p>
+            <p>
+                Dann gibt es eine auf <m>\mathfrak{R} k^l</m> mit <m>f</m> identische Abbildung <m>F</m> von <m>k^l</m><!-- The superscript l of this k^l is printed as a short stroke, like a prime (PDF 597). -->, so daß <m>\xi \not\subset F(k^l)</m> ist.
+            </p>
+        </statement>
+    </lemma>
+    <!-- The proof is headed "Beweis¹⁵)." on the page; footnote 15 hangs on the first words of the proof here. -->
+    <proof>
+        <p>
+            <m>k_1^l</m><!-- Original: footnote 15, on the heading "Beweis" --><fn xml:id="hopf-1928-fn-15">Dieser Beweis ist eine Spezialisierung des, mir aus einer unveröffentlichten Bemerkung von Brouwer bekannten, Beweises der Tatsache, daß im <m>R^n</m> eine <m>p</m>-dimensionale und eine <m>q</m>-dimensionale Mannigfaltigkeit nicht <q>verschlungen</q> sein können, wenn <m>p + q \lt n - 1</m> ist.</fn> sei der zu <m>k^l</m> konzentrische seitenparallele Kubus mit der halben Seitenlänge, <m>x_0</m> der Mittelpunkt der beiden Kuben. Ist <m>x \subset \mathfrak{R} k^l</m>, so bezeichne <m>p(x)</m> den Punkt auf <m>\mathfrak{R} k_1^l</m>, in den <m>x</m> von <m>x_0</m> aus projiziert wird.
+        </p>
+        <p>
+            Man konstruiere eine so feine simpliziale Approximationsabbildung <m>f_1(\mathfrak{R} k^l)</m> von <m>f(\mathfrak{R} k^l)</m>, daß für jeden Punkt <m>x \subset \mathfrak{R} k^l</m> der Fehler <m>\varrho(f(x), f_1(x))</m> kleiner als die Entfernung <m>\varrho(\xi, f(\mathfrak{R} k^l))</m> ist; dann liegt <m>\xi</m> auf keiner der Strecken <m>\overline{f(x) f_1(x)}</m>. Wir definieren jetzt: 1) <m>F(x) = f(x)</m>, <m>F(p(x)) = f_1(x)</m> für <m>x \subset \mathfrak{R} k^l</m>. 2) <m>F</m> ist auf jeder Strecke <m>\overline{x\, p(x)}</m> linear. Damit ist <m>F</m> in <m>k^l - k_1^l + \mathfrak{R} k_1^l</m> in der gewünschten Weise erklärt.
+        </p>
+        <p>
+            Die Bildmenge <m>F(\mathfrak{R} k_1^l) = f_1(\mathfrak{R} k^l)</m> besteht aus einer endlichen Anzahl <m>(l-1)</m>-dimensionalen Simplexe; der von ihr und dem Punkt <m>\xi</m> aufgespannte Kegel ist daher <m>l</m>-dimensional, und, da <m>l \lt n</m> ist, gibt es Geraden durch <m>\xi</m>, die diesem Kegel nicht angehören und mithin keinen Punkt von <m>F(\mathfrak{R} k_1^l)</m> enthalten. <m>\alpha</m> sei eine solche Gerade, <m>\mu</m> ein von <m>\xi</m> verschiedener Punkt auf <m>\alpha</m>; ist <m>y \subset \mathfrak{R} k_1^l</m>, so liegt also <m>\xi</m> nicht auf der Geraden <m>\overline{\mu F(y)}</m>. Wir erklären daher <m>F(k_1^l)</m> in der geforderten Weise, wenn wir festsetzen: 1) <m>F(x_0) = \mu</m>; 2) ist <m>y \subset \mathfrak{R} k_1^l</m>, so ist <m>F</m> auf der Strecke <m>\overline{\mu F(y)}</m> linear.
+        </p>
+    </proof>
+    <!-- Original: Zusatz (to Hilfssatz I) -->
+    <corollary xml:id="hopf-1928-hilfssatz-I-zusatz">
+        <statement>
+            <p>
+                Sind statt des einen Punktes <m>\xi</m> endlich viele nicht in <m>f(\mathfrak{R} k^l)</m> enthaltene Punkte <m>\xi_1, \xi_2, \ldots, \xi_r</m> gegeben, so läßt sich <m>F</m> so konstruieren, daß <m>\xi_\varrho \not\subset F(k^l)</m> <m>(\varrho = 1, 2, \ldots, r)</m> ist. Man hat im Beweis von Hilfssatz <xref ref="hopf-1928-hilfssatz-I" text="custom">I</xref> nämlich nur die Gerade <m>\alpha</m> so zu wählen, daß sie auf keinem der <m>r</m> von den <m>\xi_\varrho</m> und der simplizialen Menge <m>f_1(\mathfrak{R} k^l)</m> aufgespannten Kegel liegt.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Hilfssatz II. -->
+    <lemma xml:id="hopf-1928-hilfssatz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Es sei jetzt <m>l = n</m>; auf <m>\mathfrak{R} k^n</m> sei <m>f</m> so definiert, daß <m>\xi \not\subset f(\mathfrak{R} k^n)</m> ist. <m>x_0</m> sei ein willkürlicher Punkt im Innern von <m>k^n</m>.
+            </p>
+            <p>
+                Dann läßt sich <m>F(k^n)</m> so definieren, daß <m>F(\mathfrak{R} k^n) = f(\mathfrak{R} k^n)</m>, <m>F(x_0) = \xi</m>, <m>F(x) \neq \xi</m> für <m>x \neq x_0</m> ist<!-- Original: footnote 16 --><fn xml:id="hopf-1928-fn-16">Enthalten in Satz <xref ref="hopf-1928-s1-satz-X" text="custom">X</xref>, <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>.</fn>.
+            </p>
+        </statement>
+    </lemma>
+    <!-- page 592 (PDF 598) -->
+    <proof>
+        <p>
+            Man definiere <m>F</m> als lineare Abbildung aller <m>x_0</m> mit den Punkten von <m>\mathfrak{R}(k^n)</m> verbindenden Strecken.
+        </p>
+    </proof>
+    <!-- Original: Hilfssatz III. -->
+    <lemma xml:id="hopf-1928-hilfssatz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Es sei <m>l = n + 1</m>; <m>k^{n+1}</m> sei durch <m>0 \leqq x^\nu \leqq 1</m> im <m>R^{n+1}</m> gegeben. <m>f(\mathfrak{R} k^{n+1})</m> sei so definiert, daß es auf <m>\mathfrak{R}(k^{n+1})</m> höchstens endlich viele <m>\xi</m>-Stellen gibt, d. h. Punkte <m>x</m>, für die <m>f(x) = \xi</m> ist.
+            </p>
+            <p>
+                Dann läßt sich <m>F(k^{n+1})</m> so definieren, daß <m>F(\mathfrak{R} k^{n+1}) = f(\mathfrak{R} k^{n+1})</m> ist und daß es auf jeder <m>n</m>-dimensionalen Ebene <m>x^\nu = \text{konst.}</m> <m>(\nu = 1, 2, \ldots, n+1)</m> höchstens endlich viele <m>\xi</m>-Stellen gibt.
+            </p>
+        </statement>
+    </lemma>
+    <proof>
+        <p>
+            <m>x_0</m> sei ein innerer Punkt von <m>k^{n+1}</m>, der mit keiner der <m>\xi</m>-Stellen auf <m>\mathfrak{R}(k^{n+1})</m> in einer zu einer Koordinatenebene parallelen <m>n</m>-dimensionalen Ebene liegt. Man setze <m>F(x_0) = \xi</m> und definiere <m>F</m> als lineare Abbildung der Strecken, die <m>x_0</m> mit den Punkten von <m>\mathfrak{R} k^{n+1}</m> verbinden. Dann besteht die Menge der <m>\xi</m>-Stellen von <m>F k^{n+1}</m> aus den Verbindungsstrecken von <m>x_0</m> mit den <m>\xi</m>-Stellen auf <m>\mathfrak{R} k^{n+1}</m>. Da auf keiner dieser Strecken eine <m>x^\nu</m>-Koordinate konstant ist, besitzt <m>F</m> die gewünschte Eigenschaft.
+        </p>
+    </proof>
+    <!-- Original: Hilfssatz IIa. -->
+    <lemma xml:id="hopf-1928-hilfssatz-IIa">
+        <title>IIa</title>
+        <statement>
+            <p>
+                <m>Q</m> sei eine abgeschlossene Teilmenge von <m>k^n</m>, <m>q</m> die Menge der gemeinsamen Grenzpunkte von <m>Q</m> und <m>k^n - Q</m>. In <m>Q</m> sei <m>f</m> so definiert, daß <m>\xi \not\subset f(q)</m> ist.
+            </p>
+            <p>
+                Dann gibt es eine in <m>Q</m> mit <m>f</m> identische Abbildung <m>F(k^n)</m>, die in <m>k^n - Q</m> höchstens endlich viele <m>\xi</m>-Stellen besitzt.
+            </p>
+        </statement>
+    </lemma>
+    <proof>
+        <p>
+            Die Koordinaten <m>\xi^1, \xi^2, \ldots, \xi^n</m> der durch <m>f</m> vermittelten Bildpunkte sind stetige Funktionen in <m>Q</m>. Nach einem bekannten Satz<!-- Original: footnote 17 --><fn xml:id="hopf-1928-fn-17">Bewiesen von Bohr, Brouwer, Hahn, Hausdorff, Lebesgue, Riesz, Tietze, Urysohn, de la Vallée Poussin; genauere Literaturangabe bei Urysohn, <articletitle>Über die Mächtigkeit der zusammenhängenden Mengen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 94 (1926), S. 293, und von Kerékjártó, <pubtitle>Vorlesungen über Topologie</pubtitle> (Berlin 1923), S. 75.</fn> läßt sich der Definitionsbereich dieser Funktionen auf ganz <m>k^n</m> erweitern; dadurch wird eine in <m>Q</m> mit <m>f</m> identische Abbildung <m>F^*(k^n)</m> erklärt.
+        </p>
+        <p>
+            Die Menge <m>N</m> der in der abgeschlossenen Menge <m>k^n - Q + q</m> gelegenen <m>\xi</m>-Stellen von <m>F^*</m> ist abgeschlossen und zu <m>q</m> punktfremd; sie besitzt also eine positive Entfernung <m>a</m> von <m>q</m>. Wir zerlegen <m>k^n</m> in seitenparallele, kongruente Teilkuben, deren Durchmesser kleiner als <m>a</m> sind. Ist dann <m>L</m> die Menge derjenigen Teilkuben, die Punkte von <m>N</m> enthalten, so ist <m>L \subset k^n - Q</m>.
+        </p>
+        <p>
+            In <m>k^n - L</m>, also insbesondere in <m>Q</m>, sowie in den gemeinsamen Grenzpunkten von <m>k^n - L</m> und <m>L</m> setzen wir <m>F = F^*</m>; dann ist dort <m>F(x) \neq \xi</m> für <m>x \not\subset Q</m>.
+        </p>
+        <!-- page 593 (PDF 599) -->
+        <p>
+            Wir haben <m>F</m> noch in <m>L</m> so zu erklären, daß nur endlich viele <m>\xi</m>-Stellen auftreten. Mit <m>k_i^l</m> <m>(i = 1, 2, \ldots, r_l;\ 0 \leqq l \leqq n-1)</m> bezeichnen wir die im Innern von <m>L</m> gelegenen <m>l</m>-dimensionalen Randkuben der Teilkuben <m>k_i^n</m> <m>(i = 1, 2, \ldots, r_n)</m> von <m>L</m>. Wir erklären nun <m>F</m> zunächst auf allen <m>k_i^0</m> (d. h. in den Eckpunkten) willkürlich mit der einzigen Einschränkung <m>\xi \neq F(k_i^0)</m>; sodann erklären wir <m>F</m> auf Grund von Hilfssatz <xref ref="hopf-1928-hilfssatz-I" text="custom">I</xref> für alle <m>k_i^1</m>, darauf für alle <m>k_i^2</m>, usw. bis <m>F</m> auf allen <m>k_i^{n-1}</m>, also auf den Rändern aller <m>k_i^n</m>, <m>\xi</m>-stellenfrei definiert ist. Schließlich bestimmen wir auf Grund von Hilfssatz <xref ref="hopf-1928-hilfssatz-II" text="custom">II</xref> <m>F</m> in den <m>k_i^n</m> so, daß in jedem genau eine <m>\xi</m>-Stelle <m>x_i</m> liegt.
+        </p>
+    </proof>
+    <!-- Original: Zusatz 1 (to Hilfssatz IIa) -->
+    <corollary xml:id="hopf-1928-hilfssatz-IIa-zusatz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Da sich die Punkte <m>x_i</m> in den <m>k_i^n</m> willkürlich wählen lassen, kann man eine vorgeschriebene, in <m>k^n - Q</m> nirgends dichte Menge frei von <m>\xi</m>-Stellen halten.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Zusatz 2 (to Hilfssatz IIa) -->
+    <corollary xml:id="hopf-1928-hilfssatz-IIa-zusatz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Liegt die Menge <m>f(Q)</m> ganz in einer <m>\xi</m> enthaltenden Vollkugel <m>\Omega^n</m>, so läßt sich <m>F</m> so bestimmen, daß auch <m>F(k^n) \subset \Omega^n</m> ist. Denn man braucht, um das zu erreichen, nur jeden etwa außerhalb <m>\Omega^n</m> gelegenen Punkt <m>F(x)</m> durch denjenigen Punkt des Randes von <m>\Omega^n</m> zu ersetzen, in welchen <m>F(x)</m> von <m>\xi</m> aus projiziert wird.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Hilfssatz IIIa. -->
+    <lemma xml:id="hopf-1928-hilfssatz-IIIa">
+        <title>IIIa</title>
+        <statement>
+            <p>
+                <m>k^{n+1}</m> sei durch <m>0 \leqq x^\nu \leqq 1</m> im <m>R^{n+1}</m> gegeben; <m>Q</m> sei eine abgeschlossene Teilmenge von <m>k^{n+1}</m>, <m>q</m> die Menge der gemeinsamen Grenzpunkte von <m>Q</m> und <m>k^{n+1} - Q</m>, <m>\mathfrak{R} k^{n+1}</m> der Rand von <m>k^{n+1}</m> (der auch Punkte von <m>Q</m> enthalten darf). In <m>Q + \mathfrak{R} k^{n+1}</m> sei die Abbildung <m>f</m> definiert; sie habe in <m>q</m> keine, in dem nicht zu <m>Q</m> gehörigen Teil von <m>\mathfrak{R} k^{n+1}</m> höchstens endlich viele <m>\xi</m>-Stellen.
+            </p>
+            <p>
+                Dann gibt es eine in <m>Q + \mathfrak{R} k^{n+1}</m> mit <m>f</m> identische Abbildung <m>F(k^{n+1})</m>, die in jeder Ebene <m>x^\nu = \text{konst.}</m> <m>(\nu = 1, 2, \ldots, n+1)</m> höchstens endlich viele nicht zu <m>Q</m> gehörige <m>\xi</m>-Stellen besitzt.
+            </p>
+        </statement>
+    </lemma>
+    <proof>
+        <p>
+            Der Beweis ist dem von Satz <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> völlig analog: <m>F^*</m> und <m>L</m> haben dieselbe Bedeutung wie früher. Man setzt <m>F = F^*</m> im Äußern von <m>L</m>, auf<!-- A stray vertical mark follows "auf" on the page (PDF 599). --> der gemeinsamen Grenze von <m>L</m> und <m>k^{n+1} - L</m>, sowie auf <m>\mathfrak{R} k^{n+1}</m>. Man hat <m>F</m> noch im Innern von <m>L</m> zu erklären. Dies geschieht ebenso wie früher; nur hat man jetzt auch noch <m>(n+1)</m>-dimensionale Teilkuben zu behandeln, und man tut dies mit Hilfe von Hilfssatz <xref ref="hopf-1928-hilfssatz-III" text="custom">III</xref>.
+        </p>
+    </proof>
+    <!-- Original: Zusatz (to Hilfssatz IIIa) -->
+    <corollary xml:id="hopf-1928-hilfssatz-IIIa-zusatz">
+        <statement>
+            <p>
+                Der zu Hilfssatz <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> bezüglich <m>F(k^n)</m> gemachte <q><xref ref="hopf-1928-hilfssatz-IIa-zusatz-2" text="custom">Zusatz 2</xref></q> gilt auch jetzt bezüglich <m>F(k^{n+1})</m>.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Hilfssatz IIIb. -->
+    <lemma xml:id="hopf-1928-hilfssatz-IIIb">
+        <title>IIIb</title>
+        <statement>
+            <p>
+                <m>k^{n+1}</m>, <m>Q</m>, <m>q</m> haben dieselbe Bedeutung wie in Hilfssatz <xref ref="hopf-1928-hilfssatz-IIIa" text="custom">IIIa</xref>. <m>f(Q)</m> habe aber jetzt in <m>q</m> endlich viele <m>\xi</m>-Stellen <m>x_1, x_2, \ldots, x_a</m>.
+            </p>
+            <p>
+                Dann gibt es eine in <m>Q</m> mit <m>f</m> identische Abbildung <m>F(k^{n+1})</m> mit folgender Eigenschaft: die Menge der nicht zu <m>Q</m> gehörigen, in irgendeiner Ebene <m>x^\nu = \text{konst}</m> liegenden <m>\xi</m>-Stellen besitzt höchstens endlich viele Häufungspunkte.
+            </p>
+        </statement>
+    </lemma>
+    <!-- page 594 (PDF 600) -->
+    <proof>
+        <p>
+            Man nehme mit <m>k^{n+1}</m> eine solche Unterteilung in Teilkuben <m>k_1^{n+1}, k_2^{n+1}, \ldots, k_l^{n+1}</m> vor, daß jeder von diesen höchstens einen der Punkte <m>x_a</m> enthält und daß kein Punkt <m>x_a</m> auf der gemeinsamen Grenze zweier <m>k_\beta^{n+1}</m> liegt. Nun definiere man <m>F</m> zunächst mittels Hilfssatz <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> auf den <m>n</m>-dimensionalen Randkuben <m>k_\gamma^n</m> der <m>k_\beta^{n+1}</m> so, daß auf jedem <m>k_\gamma^n</m> höchstens endlich viele <m>\xi</m>-Stellen entstehen. Darauf erkläre man auf Grund von Hilfssatz <xref ref="hopf-1928-hilfssatz-IIIa" text="custom">IIIa</xref> <m>F</m> in denjenigen <m>k_\beta^{n+1}</m>, welche keinen Punkt <m>x_a</m> enthalten derart, daß auf jeder Ebene <m>x^\nu = \text{konst.}</m> höchstens endlich viele neue <m>\xi</m>-Stellen hinzukommen. Schließlich betrachte man die Kuben <m>k_1^{n+1}, k_2^{n+1}, \ldots, k_a^{n+1}</m>, in welchen die Punkte <m>x_1, x_2, \ldots, x_a</m> liegen, einzeln:
+        </p>
+        <p>
+            In <m>k_a^{n+1}</m> konstruiere man eine Folge seitenparalleler, gegen <m>x_a</m> konvergierender Kuben <m>k_a^{n+1} = k_{a,0}^{n+1} \supset k_{a,1}^{n+1} \supset k_{a,2}^{n+1} \supset \ldots</m>; <m>g_i</m> sei der von <m>k_{a,i-1}^{n+1}</m> und <m>k_{a,i}^{n+1}</m> begrenzte abgeschlossene Bereich, <m>\varphi_i</m> sei das Maximum der Entfernung <m>\varrho(\xi, f(x))</m> für <m>x \subset q \cdot g_i</m>. Dann definieren wir <m>F</m> zunächst in <m>g_1</m>, indem wir genau wie oben vorgehen: wir zerlegen <m>g_1</m> in Teilwürfel und erklären <m>F</m> zunächst auf deren Rändern, darauf in ihrem Innern, so daß auf jeder Ebene <m>x_\nu = \text{konst.}</m> nur endlich viele <m>\xi</m>-Stellen auftreten. Dabei sorgen wir dafür, daß <m>\varrho(\xi, F(x)) \lt \varphi_2</m> für <m>x \subset \mathfrak{R} k_{a,1}^{n+1}</m> und <m>\varrho(\xi, F(x)) \lt \varphi_1</m> für <m>x \subset g_1</m> wird; mit Rücksicht auf die zu Satz <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> und <xref ref="hopf-1928-hilfssatz-IIIa" text="custom">IIIa</xref> gemachten Zusätze können wir dies erreichen. So definieren wir der Reihe nach <m>F</m> in <m>g_2, g_3, \ldots</m> derart, daß immer <m>\varrho(\xi, f(x)) \lt \varphi_i</m> für <m>x \subset g_i</m> ist. Dann folgt aus <m>\lim_{x \to x_a} \varrho(\xi, F(x)) = 0</m> und <m>F(x_a) = \xi</m>, daß <m>F</m> auch in <m>x_a</m> stetig ist. Da die Abbildung <m>F</m> überdies in keiner Ebene einen von den <m>x_a</m> verschiedenen Häufungspunkt nicht in <m>Q</m> gelegener <m>\xi</m>-Stellen besitzt, erfüllt sie alle Forderungen.
+        </p>
+    </proof>
+    <p>
+        Aus Hilfssatz <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> und <xref ref="hopf-1928-hilfssatz-IIIb" text="custom">IIIb</xref> ergeben sich unmittelbar die folgenden Sätze:
+    </p>
+    <!-- Original: Hilfssatz IIa*. -->
+    <lemma xml:id="hopf-1928-hilfssatz-IIa-star">
+        <title>IIa*</title>
+        <statement>
+            <p>
+                <m>Q_0</m> sei eine abgeschlossene Teilmenge von <m>k_0^{n-1}</m>, <m>q_0</m> die Menge der gemeinsamen Grenzpunkte von <m>Q_0</m> und <m>k^{n-1} - M_0</m><!-- As printed: "k^{n-1} - M_0", where k_0^{n-1} - Q_0 seems meant (PDF 600). -->. In <m>Q_0</m> sei für <m>0 \leqq t \leqq 1</m> eine von <m>t</m> stetig abhängende Schar von Abbildungen <m>f_t</m> erklärt, die <em>während des ganzen Intervalls</em> <m>0 \leqq t \leqq 1</m> in <m>q_0</m> keine, in <m>Q_0</m> höchstens endlich viele <m>\xi</m>-Stellen besitzt. <m>f_0</m> und <m>f_1</m> seien überdies in dem ganzen <m>k_0^{n-1}</m> definiert und zwar <m>\xi</m>-stellenfrei.
+            </p>
+            <p>
+                Dann gibt es eine in <m>Q_0</m> mit <m>f_t</m> identische Schar von Abbildungen <m>F_t(k_0^{n-1})</m> <m>[F_0 \equiv f_0, F_1 \equiv f_1]</m>, für die <em>während des ganzen Intervalls</em> <m>0 \leqq t \leqq 1</m> nur endlich viele <m>\xi</m>-Stellen auftreten.
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz IIIb*. -->
+    <lemma xml:id="hopf-1928-hilfssatz-IIIb-star">
+        <title>IIIb*</title>
+        <statement>
+            <p>
+                <m>Q_0</m> sei eine abgeschlossene Teilmenge von <m>k_0^n</m>, <m>q_0</m> die Menge der gemeinsamen Grenzpunkte von <m>Q_0</m> und <m>k_0^n - Q_0</m>. In <m>Q_0 + \mathfrak{R} k_0^n</m> sei für <m>0 \leqq t \leqq 1</m> eine von <m>t</m> stetig abhängende Schar von
+                <!-- page 595 (PDF 601) -->
+                Abbildungen <m>f_t</m> mit folgenden Eigenschaften gegeben: 1) <em>während des ganzen Intervalls</em> <m>0 \leqq t \leqq 1</m> treten in <m>q_0 + \mathfrak{R} k_0^n</m> nur endlich viele <m>\xi</m>-Stellen auf; 2) <em>für jeden einzelnen Wert von <m>t</m></em> hat die Menge der <m>\xi</m>-Stellen in <m>Q_0</m> höchstens endlich viele Häufungspunkte. <m>f_0</m> und <m>f_1</m> seien überdies in dem ganzen <m>k_0^n</m> definiert, und zwar mit höchstens endlich vielen <m>\xi</m>-Stellen.
+            </p>
+            <p>
+                Dann gibt es eine in <m>Q_0 + \mathfrak{R} k_0^n</m> mit <m>f_t</m> identische, derartige Schar von Abbildungen <m>F_t(k_0^n)</m> <m>[F_0 \equiv f_0, F_1 \equiv f_1]</m>, daß <em>für jede einzelne Abbildung <m>F_t(k_0^n)</m></em> die Menge der <m>\xi</m>-Stellen höchstens endlich viele Häufungspunkte besitzt.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Die <em>Beweise</em><!-- "Beweise" is letter-spaced, as the word "Beweis" is everywhere in the article. --> von <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref> und <xref ref="hopf-1928-hilfssatz-IIIb-star" text="custom">IIIb*</xref> sind in <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> und <xref ref="hopf-1928-hilfssatz-IIIb" text="custom">IIIb</xref> enthalten: man deute in diesen Sätzen die <m>x^n</m>- bzw. <m>x^{n+1}</m>-Achse als <m>t</m>-Achse, den durch <m>t = 0</m> bestimmten Randkubus von <m>k^n</m> bzw. <m>k^{n+1}</m> als <m>k_0^{n-1}</m> bzw. <m>k_0^n</m>; <m>Q</m> besteht dann aus denjenigen Punkten von <m>k^n</m> bzw. <m>k^{n+1}</m>, deren senkrechte Projektionen auf <m>k_0^{n-1}</m> bzw. <m>k_0^n</m> zu <m>Q_0</m> gehören, und im Fall des Satzes <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> außerdem aus den beiden durch <m>t = 0</m> und <m>t = 1</m> ausgezeichneten <m>(n-1)</m>-dimensionalen Randkubus. [In Hilfssatz <xref ref="hopf-1928-hilfssatz-IIIb" text="custom">IIIb</xref> sind die Randkuben bereits in der Formulierung des Satzes berücksichtigt.]
+    </p>
+    <!-- Original: Zusatz 1 (to Hilfssätze IIa*, IIIb*) -->
+    <corollary xml:id="hopf-1928-hilfssatz-star-zusatz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Aus <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> <xref ref="hopf-1928-hilfssatz-IIa-zusatz-1" text="custom">Zusatz 1</xref> folgt, daß man in <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref> eine in <m>k_0^{n-1}</m> nirgends dichte Menge frei von <m>\xi</m>-Stellen halten kann.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Zusatz 2 (to Hilfssätze IIa*, IIIb*) -->
+    <corollary xml:id="hopf-1928-hilfssatz-star-zusatz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Die in <q><xref ref="hopf-1928-hilfssatz-IIa-zusatz-2" text="custom">Zusatz 2</xref></q> zu <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> gemachte Bemerkung gilt analog auch für <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref> und <xref ref="hopf-1928-hilfssatz-IIIb-star" text="custom">IIIb*</xref>.
+            </p>
+        </statement>
+    </corollary>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="hopf-1928-sec-3">
+    <title>Topologische Mannigfaltigkeiten</title>
+    <p>
+        Unter einer <m>n</m>-dimensionalen <q><em>topologischen Mannigfaltigkeit</em></q>, oder kurz <em>Mannigfaltigkeit</em> <m>M^n</m>, verstehen wir einen zusammenhängenden topologischen Raum, in dem es ein abzählbares vollständiges System von Umgebungen <mdash/> im Sinne von Hausdorff <mdash/> gibt, von welchen eine jede sich eineindeutig und stetig auf das Innere einer <m>n</m>-dimensionalen Vollkugel oder, was dasselbe ist, auf den ganzen euklidischen <m>R^n</m> abbilden läßt. Statt von <q>kompakten</q> und <q>nichtkompakten</q> sprechen wir von <q>geschlossenen</q> und <q>offenen</q> Mannigfaltigkeiten. Aus der Definition folgt, daß jeder zusammenhängende offene Teil einer <m>M^n</m>, also z. B. jedes Gebiet im <m>R^n</m>, selbst eine offene, <m>n</m>-dimensionale Mannigfaltigkeit ist.
+    </p>
+    <p>
+        Eine Punktmenge von <m>M^n</m>, die das eineindeutige und stetige Bild einer abgeschlossenen, <m>n</m>-dimensionalen Vollkugel <m>V^n</m> ist, heißt ein <q><em>Element</em></q> <m>E^n</m> von <m>M^n</m>; nach dem Satz von der Gebietsvarianz<!-- As printed: "Gebietsvarianz", for Gebietsinvarianz (PDF 601). --> entsprechen die im Sinne des Umgebungsbegriffs von <m>M^n</m> definierten <q>inneren Punkte</q> und <q>Randpunkte</q> von <m>E^n</m> den inneren bzw. den Randpunkten von <m>V^n</m>. Ist <m>x</m> ein Punkt von <m>M^n</m>, so gibt es auf Grund der euklidischen Struktur einer Um-
+        <!-- page 596 (PDF 602) -->
+        gebung von <m>x</m> Elemente, die <m>x</m> im Innern enthalten. Aus den bekannten Überdeckungssätzen, auf die Innengebiete dieser Elemente angewandt, folgt:
+    </p>
+    <!-- Original: unnumbered statement set in italic, with no heading (PDF 602) -->
+    <theorem xml:id="hopf-1928-s3-ueberdeckung">
+        <statement>
+            <p>
+                Jeder (echte oder unechte) Teil <m>m</m> von <m>M^n</m> läßt sich derart mit einer abzählbaren Menge von Elementen <m>E_1^n, E_2^n, \ldots</m> bedecken, daß jeder Punkt von <m>m</m> im Innern mindestens eines <m>E_i^n</m> enthalten ist; ist <m>m</m> kompakt, so leistet bereits eine endliche Menge von Elementen eine derartige Überdeckung.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wir wollen nun im Fall einer geschlossenen <m>M^n</m> ein endliches, im Fall einer offenen <m>M^n</m> ein abzählbar endliches System <m>E_1^n, E_2^n, \ldots</m> von Elementen, das <m>M^n</m> derart überdeckt, eine <q>Basis</q> nennen. Die Elemente einer Basis denken wir uns durch euklidische Vollkugeln <m>V_1^n, V_2^n, \ldots</m> dargestelltt<!-- As printed: "dargestelltt" (PDF 602). -->. Zwischen Teilen verschiedener <m>V_i^n</m> sind vermöge der Koinzidenz der entsprechenden Punkte in <m>M^n</m> eineindeutige und stetige Abbildungen definiert.
+    </p>
+    <p>
+        <m>V_1^n, V_2^n, \ldots</m> sei eine Darstellung einer Basis von <m>M^n</m>. <m>x_0', x_1, x_1', x_2, x_2', \ldots, x_{k-1}, x_{k-1}', x_k</m>, seien innere Punkte der <m>V_i^n</m>, derart, daß <m>x_{i-1}'</m> mit <m>x_i</m> stets in derselben <m>V_i^n</m> liegt, während <m>x_i</m> und <m>x_i'</m> entweder identisch oder wenigstens Repräsentanten desselben Punktes in <m>M^n</m> sind. Der Gesamtheit der Strecken <m>x_{i-1}' x_i</m> <m>(i = 1, 2, \ldots, k)</m> entspricht in <m>M^n</m> ein <q>Weg</q> zwischen den durch <m>x_0'</m> und <m>x_k</m> dargestellten Punkten <m>a</m> und <m>b</m> von <m>M^n</m>. Man kann je zwei Punkte von <m>M^n</m> durch einen derartigen Weg verbinden; ist nämlich <m>v</m> die Menge der mit <m>a</m> verbindbaren Punkte, so ist <m>v</m> einerseits offen, da, wenn <m>b</m> mit <m>a</m> verbindbar und <m>c</m> ein Punkt einer euklidischen Umgebung von <m>b</m> ist, <m>c</m> mit <m>b</m>, also auch mit <m>a</m> verbunden werden kann; andererseits ist <m>v</m> abgeschlossen, da ein Häufungspunkt <m>c</m> von mit <m>a</m> verbindbaren Punkten <m>b_i</m> in einer seiner Umgebungen mit gewissen <m>b_i</m>, also auch mit <m>a</m> verbunden werden kann. Mithin ist <m>v = M^n</m>, da <m>M^n</m> nach Definition zusammenhängend ist.
+    </p>
+    <p>
+        Eine Mannigfaltigkeit <m>M^n</m> ist <q>im kleinen kompakt</q> und es gilt das <q>2. Abzählbarkeitsaxiom</q>; sie ist daher <q>metrisierbar</q><!-- Original: footnote 18 --><fn xml:id="hopf-1928-fn-18">Alexandroff, <articletitle>Über die Metrisation der im Kleinen kompakten topologischen Räume</articletitle>, <pubtitle>Math. Annalen</pubtitle> 92 (1924).</fn>, d. h. je zwei Punkten <m>x</m>, <m>y</m> läßt sich eine nicht-negative <q>Entfernung</q> <m>\varrho(xy) = \varrho(yx)</m> zuordnen, die die Bedingung <m>\varrho(xy) + \varrho(yz) \geqq \varrho(xz)</m> erfüllt, die nur dann verschwindet, wenn <m>x = y</m> ist, und für die dann und nur dann <m>\lim_{i \to \infty} \varrho(x_i x) = 0</m> ist, wenn die Punktfolge <m>x_i</m> gegen <m>x</m> konvergiert; die letzte Bedingung besagt, daß der durch die Metrik neu eingeführte Umgebungsbegriff dem ursprünglichen äquivalent ist.
+    </p>
+    <p>
+        Ein Element <m>E^n</m> von <m>M^n</m> (das kein Element unserer Basis zu sein braucht) heißt <q><em>orientiert</em></q>, sobald in einer bestimmten, <m>E^n</m> repräsentierenden Vollkugel <m>V^n</m> eine positive Orientierung (s. <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>, Anfang) aus-
+        <!-- page 597 (PDF 603) -->
+        gezeichnet ist. Ist <m>e^n</m> ein in <m>E^n</m> enthaltenes Element, <m>v^n</m> eine <m>e^n</m> repräsentierende Vollkugel, so wird, sobald <m>E^n</m> orientiert ist, in <m>e^n</m> eine Orientierung durch die Forderung <q>induziert</q>, daß die durch die Koinzidenz in <m>M^n</m> vermittelte Abbildung von <m>v^n</m> auf einen Teil von <m>V^n</m> den Grad <m>+1</m> habe (vgl. <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>). Umgekehrt induziert eine Orientierung von <m>e^n</m> eine solche von <m>E^n</m>.
+    </p>
+    <!-- Original: unnumbered definition set in italic, with no heading (PDF 603) -->
+    <definition xml:id="hopf-1928-s3-def-orientiert">
+        <statement>
+            <p>
+                Wir nennen nun die Mannigfaltigkeit <m>M^n</m> orientiert, wenn <em>alle</em> ihre Elemente so orientiert sind, daß die Orientierungen je zweier Elemente, von denen das eine das andere enthält, sich gegenseitig induzieren.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        Wenn <m>M^n</m> <q><em>orientierbar</em></q> ist, d. h. wenn <m>M^n</m> sich auf wenigstens eine Weise orientieren läßt, so gibt es genau zwei verschiedene Orientierungen. Daß es wenigstens zwei Orientierungen gibt, sobald es eine gibt, ist trivial, da man nur die Orientierungen aller Elemente umzukehren braucht, um (im Hinblick auf die Produktregel des <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>) eine neue Orientierung zu erhalten. Hat man andererseits in einem einzigen Elemente <m>E^n</m> eine der beiden möglichen Orientierungen ausgezeichnet, so wird dadurch zunächst in jedem in <m>E^n</m> enthaltenen Element <m>e^n</m> eine Orientierung induziert; diese überträgt sich wieder durch Induktion auf jedes <m>e^n</m> enthaltende Element <m>E_1^n</m>. Somit läßt sich, sobald <m>E^n</m> orientiert ist, jedes <m>E_1^n</m>, das mit <m>E^n</m> ein Gebiet gemeinsam hat, auf höchstens eine Weise vorschriftsmäßig orientieren. Da man nun je zwei Punkte durch einen <q>Weg</q> (s. o.) verbinden kann, lassen sich je zwei Elemente durch eine Kette von Elementen verbinden, in der jedes Element in das folgende übergreift. Mithin ist in <em>jedem</em> Element höchstens eine Orientierung möglich, wenn <em>ein</em> Element <m>E^n</m> orientiert ist.
+    </p>
+    <p>
+        Ist <m>M^n</m> orientierbar, so lassen sich insbesondere die Elemente <m>E_1^n, E_2^n, \ldots</m> einer Basis so orientieren, daß jede zwischen Teilen der repräsentierenden <m>V_i^n</m> durch Vermittlung von <m>M^n</m> auftretende eineindeutige Abbildung den Grad <m>+1</m> hat; denn ist z. B. <m>e^n</m> ein im Durchschnitt von <m>E_1^n</m> und <m>E_2^n</m> enthaltenes Element und sind <m>V_1^n</m>, <m>V_2^n</m>, <m>v^n</m> repräsentierende, orientierte Vollkugeln dieser Elemente, so haben die beiden Abbildungen von <m>v^n</m> auf <m>V_1^n</m> bzw. <m>V_2^n</m> den Grad <m>+1</m>, also ist dies nach der Produktregel auch der Grad der durch <m>e^n</m> vermittelten Abbildung zwischen einem Teil von <m>V_1^n</m> und einem Teil von <m>V_2^n</m>. Umgekehrt genügt es für die Orientierung von <m>M^n</m> bereits, daß die Elemente <m>E_i^n</m> einer bestimmten Basis derart orientiert seien, daß alle zwischen Teilen der repräsentierenden <m>V_i^n</m> vorkommenden Abbildungen den Grad <m>+1</m> haben. Denn wenn wir mit <m>\varepsilon^n</m> diejenigen Elemente bezeichnen, die in mindestens einem <m>E_i^n</m> enthalten sind, so wird die Orientierung in jedem Element <m>\varepsilon^n</m> auf Grund der Produktregel <em>eindeutig</em> induziert; greifen <m>\varepsilon_1^n</m>, <m>\varepsilon_2^n</m> übereinander, so induzieren sie in einem sie enthaltenden <m>E_i^n</m> <em>dieselbe</em> Orientierung, nämlich diejenige eines in ihrem Durchschnitt enthaltenen <m>\varepsilon_3^n</m>; sind <m>\varepsilon_1^n</m>, <m>\varepsilon_2^n</m> zwei beliebige in einem <m>E_i^n</m> enthaltene <m>\varepsilon^n</m>, so kann man
+        <!-- page 598 (PDF 604) -->
+        sie durch eine Kette von <m>\varepsilon^n</m> verbinden, in der jedes Element in das folgende hinübergreift; mithin induzieren alle diese <m>\varepsilon_i^n</m>, insbesondere <m>\varepsilon_1^n</m> und <m>\varepsilon_2^n</m> dieselbe Orientierung in <m>E_i^n</m>. Ein beliebiges Element läßt sich also <em>eindeutig</em> vermittels Induktion durch die <m>\varepsilon^n</m> orientieren. Somit ist gezeigt, daß die Orientierbarkeit von <m>M^n</m> sich unter Zugrundelegung der Darstellung <m>V_1^n, V_2^n, \ldots</m> einer Basis folgendermaßen charakterisieren läßt: <m>M^n</m> ist dann und nur dann orientierbar, wenn sich jede <m>V_i^n</m> im elementaren Sinn derart orientieren läßt, daß alle durch <m>M^n</m> vermittelten Abbildungen zwischen Teilen der verschiedenen <m>V_i^n</m> den Grad <m>+1</m> haben. Dieser Satz liefert eine Möglichkeit, für eine vorgelegte <m>M^n</m> die Frage nach der Orientierbarkeit zu untersuchen; ferner ist aus ihm leicht ersichtlich, daß die hier gegebene Definition der Orientierbarkeit im Falle triangulierbarer Mannigfaltigkeiten mit der Brouwerschen Definition <xref ref="hopf-1928-fn-1" text="custom">1)</xref> a) übereinstimmt.
+    </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="hopf-1928-sec-4">
+    <title>Abbildungen und Abbildungsklassen von Mannigfaltigkeiten</title>
+    <p>
+        Wir betrachten eindeutige und stetige Abbildungen einer <m>M^n</m> auf eine zweite <m>n</m>-dimensionale Mannigfaltigkeit <m>\mu^n</m>, und zwar insbesondere solche Eigenschaften der Abbildungen, die bei deren stetigen Änderungen erhalten bleiben. Dabei verstehen wir unter einer für <m>0 \leqq t \leqq 1</m> definierten stetigen Abänderung <m>a_t</m> einer Abbildung <m>a_0</m> eine Schar von Abbildungen mit folgenden zwei Eigenschaften: 1) Für jeden Punkt <m>x \subset M^n</m> hängt <m>a_t(x)</m> stetig von <m>t</m> ab; 2) diese Stetigkeit ist gleichmäßig in ganz <m>M^n</m>; d. h. zu jedem <m>\delta \gt 0</m> läßt sich ein <m>\tau \gt 0</m> so angeben, daß aus <m>|t' - t| \lt \tau</m> <em>für alle Punkte</em> <m>x \subset M^n</m> die Beziehung <m>\varrho(a_{t'}(x), a_t(x)) \lt \delta</m> folgt, wobei <m>\varrho</m> die Entfernungsfunktion einer in <m>\mu^n</m> fest eingeführten Metrik ist (vgl. <xref ref="hopf-1928-sec-3" text="custom">§ 3</xref>).
+    </p>
+    <p>
+        (Wenn <m>M^n</m> geschlossen ist, so ist, wie leicht zu sehen, 2) eine Folge von 1). Dasselbe gilt z. B. auch, wenn <m>M^n</m> ein beschränktes Gebiet im <m>R^n</m> ist und die Abbildungen <m>g_t</m><!-- As printed: "g_t", where the family was called a_t just above (PDF 604). --> in der abgeschlossenen Hülle von <m>M^n</m> definiert und stetig sind und 1) erfüllen, also insbesondere in dem in <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> behandelten Fall der Abbildungen eines Elements.)
+    </p>
+    <p>
+        Wir werden die Abbildungen zunächst in den Umgebungen einzelner Punkte von <m>\mu^n</m> untersuchen und beschränken uns dabei auf solche Punkte, in denen die Abbildungen <q><em>kompakt</em></q> sind. Hierunter verstehen wir folgendes:
+    </p>
+    <!-- Original: unnumbered definition set in italic, with no heading, inside the paragraph (PDF 604) -->
+    <definition xml:id="hopf-1928-s4-def-kompakt">
+        <statement>
+            <p>
+                <m>a</m> heißt kompakt in dem Punkte <m>\xi</m>, wenn es eine Umgebung von <m>\xi</m> gibt, deren durch <m>a</m> auf sie abgebildete Originalmenge in <m>M^n</m> kompakt ist.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        Für eine geschlossene <m>M^n</m> bedeutet dies keine Einschränkung.
+    </p>
+    <p>
+        (Die im <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> behandelten Abbildungen eines Elements sind, als Abbildungen des offenen Innengebiets aufgefaßt, nicht kompakt in den Bildpunkten des Randes, die wir ja auch von der Betrachtung ausschlossen.)
+    </p>
+    <!-- page 599 (PDF 605) -->
+    <p>
+        Unter einer <q><em>Abbildungsklasse</em></q> <m>\mathfrak{K}</m> verstehen wir eine Menge von Abbildungen mit folgenden Eigenschaften: 1) Je zwei Abbildungen aus <m>\mathfrak{K}</m> lassen sich (in dem oben präzisierten Sinn) stetig ineinander überführen; 2) die Abbildungen aus <m>\mathfrak{K}</m> sind sämtlich in den gleichen Punkten von <m>\mu^n</m> kompakt bzw. nicht kompakt. 3) Es gibt keine Menge <m>\overline{\mathfrak{K}}</m>, die <m>\mathfrak{K}</m> als echten Teil enthält und auch 1) und 2) erfüllt. <mdash/> <m>\mu^n</m> wird also durch die Punkte, in denen <m>\mathfrak{K}</m> nicht kompakt ist, in eine (endliche oder abzählbar unendliche) Anzahl von Gebieten zerlegt.
+    </p>
+    <p>
+        (Diese Definition der <q><em>Klasse</em></q>, angewandt auf den im <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> behandelten Spezialfall, ist etwas allgemeiner als die dort aufgestellte.)
+    </p>
+    <p>
+        <m>\mathfrak{K}</m> sei nunmehr eine bestimmte Klasse, <m>\xi</m> ein fester Punkt, in dem <m>\mathfrak{K}</m> kompakt ist. Wir stufen innerhalb <m>\mathfrak{K}</m> die Abbildungen nach der Regularität ihres Verhaltens im Punkte <m>\xi</m> ab:
+        <ol marker="1.">
+            <li>
+                <p>
+                    Eine Abbildung <m>h \subset \mathfrak{K}</m> heißt <q><em>halbglatt</em></q> in <m>\xi</m>, wenn die Originalmenge von <m>\xi</m> sich in die Innengebiete von endlich vielen, zueinander fremden Elementen einschließen läßt, deren Bilder einer euklidischen Umgebung von <m>\xi</m> angehören.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Eine Abbildung <m>f \subset \mathfrak{K}</m> heißt <q><em>fastglatt</em></q> in <m>\xi</m>, wenn die Originalmenge von <m>\xi</m> endlich ist.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Eine Abbildung <m>g \subset \mathfrak{K}</m> heißt <q><em>glatt</em></q> in <m>\xi</m>, wenn es <m>l</m> zueinander fremde Gebiete <m>(l \geqq 0)</m> von <m>M^n</m> gibt, so daß <m>g</m> in jedem von ihnen eineindeutig ist und daß <m>\xi</m> nicht zu dem Bild der Komplementärmenge dieser Gebiete gehört (vgl. die Definition der <q>glatten</q> Abbildungen in <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>).
+                </p>
+            </li>
+        </ol>
+    </p>
+    <p>
+        Bezeichnen wir die Mengen der in <m>\xi</m> halbglatten, fastglatten und glatten Abbildungen mit <m>\mathfrak{H}_\xi</m>, <m>\mathfrak{F}_\xi</m> bzw. <m>\mathfrak{G}_\xi</m>, so ist <m>\mathfrak{G}_\xi \subset \mathfrak{F}_\xi \subset \mathfrak{H}_\xi \subset \mathfrak{K}</m>. Das Ziel dieses Paragraphen ist eine genauere Kenntnis der Verteilung von <m>\mathfrak{G}_\xi</m>, <m>\mathfrak{F}_\xi</m> und <m>\mathfrak{H}_\xi</m> innerhalb <m>\mathfrak{K}</m>.
+    </p>
+    <p>
+        Zunächst zeigen wir, daß <m>\mathfrak{F}_\xi</m> <em>überall dicht</em> in <m>\mathfrak{K}</m> ist, d. h. wir beweisen
+    </p>
+    <!-- Original: Satz I. (§ 4) -->
+    <theorem xml:id="hopf-1928-s4-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Ist <m>a</m> eine Abbildung aus <m>\mathfrak{K}</m> und <m>\delta</m> irgendeine positive Zahl, so gibt es eine Abbildung <m>f \subset \mathfrak{F}_\xi</m> derart, daß <m>\varrho(a(x), f(x)) \lt \delta</m> für alle Punkte <m>x \subset M^n</m> ist.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            <m>\Phi_\xi</m> sei eine mit einem euklidischen Koordinatensystem versehene so kleine Umgebung von <m>\xi</m>, daß die Entfernung je zweier ihrer Punkte kleiner als <m>\delta</m> ist. <m>\varphi_\xi</m> sei eine in <m>\Phi_\xi</m> enthaltene Umgebung von <m>\xi</m>, deren Originalmenge <m>u</m>, die durch <m>a</m> auf <m>\varphi_\xi</m> abgebildet wird, in <m>M^n</m> kompakt ist. <m>u</m> läßt sich daher in endlich viele Elemente <m>E_1^n, E_2^n, \ldots, E_a^n</m> derart einschließen, daß jeder ihrer Punkte im Inneren von wenigstens einem <m>E_\alpha^n</m> liegt, und zwar kann man die Elemente so klein wählen, daß <m>a(E_\alpha^n) \subset \Phi_\xi</m> ist.
+        </p>
+        <!-- page 600 (PDF 606) -->
+        <p>
+            Wir setzen nun <m>f \equiv a</m> in der Menge <m>M^n - \sum_{\alpha=1}^{a} E_\alpha^n</m> und auf dem Rande dieser Menge. Dieser Rand ist zugleich der Rand von <m>\sum E_\alpha^n</m>. Wenn wir <m>f</m> nun noch im Innern von <m>\sum E_\alpha^n</m> so erklären, daß <m>f(\sum E_\alpha^n) \subset \Phi_\xi</m> ist, und daß nur endlich vielen Punkten das Bild <m>\xi</m> zugeordnet wird, so hat die so definierte Abbildung <m>f(M^n)</m> alle geforderten Eigenschaften: sie ist fastglatt in <m>\xi</m>, da die Gleichung <m>f(x) = \xi</m> in <m>\sum E_\alpha^n</m> endlich viele, in <m>M^n - \sum E_\alpha^n</m> keine Lösungen hat; sie gehört zu <m>\mathfrak{K}</m>, da man <m>a</m> in <m>f</m> dadurch stetig übergehen lassen kann, daß man <m>a(x)</m> festhält, falls <m>x</m> nicht innerer Punkt von <m>\sum E_\alpha^n</m> ist, und für <m>x \subset \sum E_\alpha^n</m> den Punkt <m>a(x)</m> im Zeitintervall 1 gleichförmig und geradlinig im Sinne der euklidischen Geometrie von <m>\Phi_\xi</m> in den Punkt <m>f(x)</m> laufen läßt, was infolge der Kompaktheit von <m>\sum E_\alpha^n</m> eine gleichmäßige stetige Änderung ist; es ist <m>\varrho(f(x), a(x)) \lt \delta</m> für <m>x \subset \sum E_\alpha^n</m>, da <m>f(x) \subset \Phi_\xi</m>, <m>a(x) \subset \Phi_\xi</m> ist, und <m>\varrho(f(x), a(x)) = 0</m> für alle anderen Punkte.
+        </p>
+        <p>
+            Wir haben also nur die Abbildung <m>f</m> des Randes <m>\mathfrak{R}</m> von <m>\sum E_\alpha^n</m> auf eine <m>\xi</m> nicht enthaltende Menge des euklidischen Raumes <m>\Phi_\xi</m> zu einer Abbildung <m>f(\sum E_\alpha^n)</m> zu erweitern, die höchstens endlich viele <m>\xi</m>-Stellen besitzt. Dies tun wir mittels wiederholter Anwendung des Hilfssatzes <xref ref="hopf-1928-hilfssatz-IIa" text="custom">IIa</xref> aus <xref ref="hopf-1928-sec-2" text="custom">§ 2</xref>. Nach diesem Hilfssatz können wir <m>f</m> zunächst gewiß in <m>E_1^n</m> so erklären, daß auf dem Rand von <m>E_1^n</m>, der ja in <m>E_1^n</m> nirgends dicht ist, keine <m>\xi</m>-Stelle liegt. Wir definieren nun <m>f</m> durch Schluß von <m>i</m> auf <m>i+1</m>. Sei <m>f</m> in <m>\sum_{\alpha=1}^{i} E_\alpha^n</m> so erklärt, daß der Rand dieser Menge frei von <m>\xi</m>-Stellen ist; betrachten wir nun <m>E_{i+1}^n</m>: in <m>E_{i+1}^n \cdot \bigl(\sum_{\alpha=1}^{i} E_\alpha^n + \mathfrak{R}\bigr) = Q</m> ist <m>f</m> schon erklärt; die gemeinsame Grenze <m>q</m> dieser Menge mit ihrer Komplementärmenge in <m>E_{i+1}^n</m> gehört teils zu dem Rand von <m>\sum_{\alpha=1}^{i} E_\alpha^n</m>, teils zu <m>\mathfrak{R}</m>, ist also jedenfalls frei von <m>\xi</m>-Stellen; <m>f</m> läßt sich daher auf <m>E_{i+1}^n</m> ausdehnen, und zwar so, daß keinem Randpunkt von <m>E_{i+1}^n</m> <m>\xi</m> als Bild zugeordnet wird. Somit ist <m>f</m> jetzt auch in <m>\sum_{\alpha=1}^{i+1} E_\alpha^n</m> erklärt und hat auf dem Rande dieser Menge keine <m>\xi</m>-Stelle. Mithin ist <m>f</m> überall in der gewünschten Weise zu definieren, und Satz <xref ref="hopf-1928-s4-satz-I" text="custom">I</xref> ist bewiesen.
+        </p>
+    </proof>
+    <p>
+        Aus dem Beweis ist ersichtlich, daß man Satz <xref ref="hopf-1928-s4-satz-I" text="custom">I</xref> folgendermaßen verschärfen kann:
+    </p>
+    <!-- Original: Satz Ia. (§ 4) -->
+    <theorem xml:id="hopf-1928-s4-satz-Ia">
+        <title>Ia</title>
+        <statement>
+            <p>
+                Die in Satz <xref ref="hopf-1928-s4-satz-I" text="custom">I</xref> genannte Abbildung <m>f</m> läßt sich sogar so bestimmen, daß sie außerhalb eines beliebig vorgeschriebenen, die Originalmenge von <m>\xi</m> enthaltenden, offenen Teils von <m>M^n</m> mit <m>a</m> identisch ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Ist <m>f \subset \mathfrak{F}_\xi</m>, so lassen sich die Originalpunkte <m>x_1, x_2, \ldots, x_a</m> von <m>\xi</m> in zueinander fremde Elemente <m>E_1^n, E_2^n, \ldots, E_a^n</m> einschließen, deren Bilder in einer beliebig kleinen euklidischen Umgebung <m>\Phi_\xi</m> von <m>\xi</m> enthalten sind.
+        <!-- page 601 (PDF 607) -->
+        Nach <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>, Satz <xref ref="hopf-1928-s1-satz-VIa" text="custom">VIa</xref>, kann man um <m>f</m> in jedem Element <m>E_\alpha^n</m>, ohne daß die Bildpunkte <m>\Phi_\xi</m> verlassen, so abändern, daß die Abbildung in <m>\xi</m> glatt wird; also ist auch <m>\mathfrak{G}_\xi</m> <em>überall dicht</em> in <m>\mathfrak{K}</m>, d. h. es gilt
+    </p>
+    <!-- Original: Satz II. (§ 4) -->
+    <theorem xml:id="hopf-1928-s4-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Jede Abbildung <m>a \subset \mathfrak{K}</m> läßt sich durch eine beliebig kleine stetige Abänderung in <m>\xi</m> <q>glätten</q>, d. h. in eine Abbildung <m>g \subset \mathfrak{G}_\xi</m> überführen.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Da nach Satz <xref ref="hopf-1928-s4-satz-Ia" text="custom">Ia</xref> diese Abänderung die Punkte einer beliebigen, zu der Originalmenge von <m>\xi</m> fremden, abgeschlossenen Punktmenge fest läßt, kann man derartige Abänderungen nacheinander für mehrere Punkte <m>\xi_1, \xi_2, \ldots, \xi_b</m> vornehmen; es gilt also
+    </p>
+    <!-- Original: Satz IIa. (§ 4) -->
+    <theorem xml:id="hopf-1928-s4-satz-IIa">
+        <title>IIa</title>
+        <statement>
+            <p>
+                Ist <m>\mathfrak{K}</m> in den Punkten <m>\xi_1, \xi_2, \ldots, \xi_b</m> kompakt, so läßt sich die Abbildung <m>a \subset \mathfrak{K}</m> durch eine beliebig kleine stetige Abänderung in den Punkten <m>\xi_1, \xi_2, \ldots, \xi_b</m> glätten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wir werden jetzt zeigen, daß die <mdash/> nach den vorstehenden Sätzen a fortiori in <m>\mathfrak{K}</m> überall dichte <mdash/> Menge <m>\mathfrak{H}_\xi</m> <em>zusammenhängend</em> ist; wir werden nämlich folgenden Satz beweisen:
+    </p>
+    <!-- Original: Satz III. (§ 4) -->
+    <theorem xml:id="hopf-1928-s4-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Sind <m>h_0</m>, <m>h_1</m> Abbildungen aus <m>\mathfrak{H}_\xi</m>, so läßt sich der, infolge der Zugehörigkeit von <m>h_0</m> und <m>h_1</m> zu <m>\mathfrak{K}</m> mögliche, stetige Überführungsprozeß <m>a_t</m> <m>(0 \leqq t \leqq 1;\ a_0 = h_0,\ a_1 = h_1)</m> durch einen solchen ersetzen, in dem die die Überführung bewirkenden Abbildungen <m>h_t</m> <m>(0 \leqq t \leqq 1)</m> sämtlich zu <m>\mathfrak{H}_\xi</m> gehören.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Satz <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref> läßt sich auf den Spezialfall III* zurückführen, in dem die folgenden beiden zusätzlichen Voraussetzungen erfüllt sind: 1) <m>h_0^*</m> und <m>h_1^*</m> sind nicht nur <em>halb-</em>, sondern sogar <em>fast-glatt</em><!-- Original: footnote 19 --><fn xml:id="hopf-1928-fn-19"><m>h_i^*</m> spielt hier die Rolle von <m>h_i</m><!-- The dot of the second subscript i is not visible; it could be read as t (PDF 607). --> in <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref>.</fn>; 2) es gibt eine <m>h_0^*</m> in <m>h_1^*</m> stetig überführende Abbildungsschar <m>a_t \subset \mathfrak{K}</m> <m>(t' \leqq t \leqq t'';\ h_0^* = a_{t'},\ h_1^* = a_{t''})</m>, in der <m>\varrho(h_0^*(x), a_t(x)) \lt \Delta</m> für alle <m>x \subset M^n</m> und <m>t' \leqq t \leqq t''</m> ist, wobei <m>\Delta</m> eine nur von <m>\mathfrak{K}</m> und <m>\xi</m>, aber nicht von <m>h_0^*</m> und <m>h_1^*</m> abhängende Konstante ist.
+        </p>
+        <p>
+            Wenn nämlich III* richtig ist, so läßt sich der allgemeine Fall <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref> folgendermaßen auf ihn zurückführen:
+        </p>
+        <p>
+            <m>h_0</m> werde in <m>h_1</m> durch die Schar <m>a_t \subset \mathfrak{K}</m> <m>(0 \leqq t \leqq 1;\ h_0 = a_0,\ h_1 = a_1)</m> übergeführt. <m>c</m> sei eine so große natürliche Zahl, daß <m>\varrho(a_{t_1}(x), a_{t_2}(x)) \lt \frac{1}{2}\Delta</m> für <m>|t_1 - t_2| \leqq \frac{1}{c}</m>, <m>x \subset M^n</m> ist. <m>f_{\frac{i}{c}}</m> <m>(i = 0, 1, \ldots, c)</m> sei irgendeine fastglatte Abbildung, die sich so wenig von <m>a_{\frac{i}{c}}</m> unterscheidet, daß für alle Punkte <m>x</m> <m>\varrho(f_{\frac{i}{c}}(x), a_{\frac{i}{c}}(x)) \lt \frac{1}{4}\Delta</m> ist; die Existenz von <m>f_{\frac{i}{c}}</m> ist durch Satz <xref ref="hopf-1928-s4-satz-I" text="custom">I</xref> gesichert. Dann ist <m>\varrho(f_{\frac{i}{c}}(x), f_{\frac{i+1}{c}}(x)) \lt \Delta</m><!-- The denominators c of these two subscripts are barely printed; only the fraction bars are clear (PDF 607). --> <m>(i = 0, 1, \ldots, c-1)</m>; nach
+            <!-- page 602 (PDF 608) -->
+            III* läßt sich daher <m>f_{\frac{i}{c}}</m> in <m>f_{\frac{i+1}{c}}</m> und mithin <m>f_0</m> in <m>f_1</m> durch eine Schar halbglatter Abbildungen überführen, und wir brauchen uns nur noch davon zu überzeugen, daß sich <m>h_0</m> und <m>h_1</m> mittels halbglatter Abbildungen in <m>f_0</m> bzw. <m>f_1</m> deformieren lassen. Nun dürfen wir aber auf Grund von Satz <xref ref="hopf-1928-s4-satz-Ia" text="custom">Ia</xref> annehmen, daß <m>h_0</m> von <m>f_0</m> nur in einer beliebigen Nähe der Originalmenge von <m>\xi</m> verschieden ist. Diese Menge ist infolge der Halbglattheit von <m>h_0</m> in endlich vielen, zueinander fremden Elementen enthalten; die Abänderung von <m>h_0</m> in <m>f_0</m> geht ganz im Innern dieser Elemente vor sich und ist beliebig klein; sie zerstört daher die Eigenschaft der Halbglattheit in keinem Augenblick. Ebenso verhält es sich mit <m>h_1</m> und <m>f_1</m>.
+        </p>
+        <p>
+            Es genügt also in der Tat, den Spezialfall III* zu beweisen, und wir tun dies, unter Beibehaltung der Bezeichnungen von Satz <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref>, indem wir die Konstante <m>\Delta</m> folgendermaßen bestimmen: <m>\varphi_\xi</m> ist eine euklidische Umgebung von <m>\xi</m>, in deren sämtlichen Punkten <m>\mathfrak{K}</m> kompakt ist; dann sei
+            <!-- Original: (1) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-1">0 \lt \Delta \lt \frac{1}{8}\varrho(\xi, \mu^n - \varphi_\xi). \tag{1}</mrow>
+            </md>
+            <!-- The digit of the fraction reads as 8 on the zoom; an old-style 3 is close in this type (PDF 608). -->
+            Es sei nun <m>A</m> die (abgeschlossene) Menge derjenigen Punkte von <m>M^n</m>, für die
+            <!-- Original: (2) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-2">\varrho(\xi, h_0(x)) \leqq \Delta \tag{2}</mrow>
+            </md>
+            ist; da mithin nach <xref ref="hopf-1928-s4-eq-1" text="custom">(1)</xref> <m>h_0(A) \subset \varphi_\xi</m> ist, ist <m>A</m> kompakt und läßt sich daher ins Innere von endlich vielen Elementen <m>E_\beta^n</m> <m>(\beta = 1, 2, \ldots, b)</m> einschließen. Diese seien so klein, daß für zwei Punkte <m>x_\beta</m>, <m>x_\beta'</m> desselben Elements <m>E_\beta^n</m> stets
+            <!-- Original: (3) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-3">\varrho(h_0(x_\beta), h_0(x_\beta')) \lt \Delta \tag{3}</mrow>
+            </md>
+            ist; ferner lassen sie sich so wählen, daß keine der endlich vielen <m>\xi</m>-Stellen der fastglatten Abbildungen <m>h_0</m> und <m>h_1</m> auf dem Rande eines von ihnen liegt, daß also, wenn <m>\mathfrak{R} E_\beta^n</m> den Rand von <m>E_\beta</m> bezeichnet,
+            <!-- Original: (4) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-4">\xi \not\subset h_i(\mathfrak{R} E_\beta^n) \qquad (i = 0, 1;\ \beta = 1, 2, \ldots, b) \tag{4}</mrow>
+            </md>
+            ist. <mdash/> Da nach Voraussetzung
+            <!-- Original: (5) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-5">\varrho(h_0(x), a_t(x)) \lt \Delta \qquad (0 \leqq t \leqq 1;\ x \subset M^n) \tag{5}</mrow>
+            </md>
+            ist, so folgt, wenn wir den oben benutzten Punkt <m>x_\beta'</m> als im Durchschnitt von <m>E_\beta^n</m> und <m>A</m> gelegen annehmen, aus <xref ref="hopf-1928-s4-eq-2" text="custom">(2)</xref>, <xref ref="hopf-1928-s4-eq-3" text="custom">(3)</xref>, <xref ref="hopf-1928-s4-eq-5" text="custom">(5)</xref>
+            <md>
+                <mrow>\varrho(\xi, a_t(x_\beta)) \lt 3\Delta,</mrow>
+            </md>
+            also aus <xref ref="hopf-1928-s4-eq-1" text="custom">(1)</xref>
+            <!-- Original: (6) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-6">a_t(E_\beta^n) \subset \varphi_\xi \quad (0 \leqq t \leqq 1;\ \beta = 1, 2, \ldots, b). \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Sei <m>B = \sum_{\beta=1}^{b} E_\beta^n</m>, <m>\mathfrak{R} B</m> der Rand von <m>B</m>. Ist dann <m>y \subset M^n - B + \mathfrak{R} B</m>, so ist <m>y \not\subset A</m>, also nach <xref ref="hopf-1928-s4-eq-2" text="custom">(2)</xref>
+            <md>
+                <mrow>\varrho(\xi, h_0(y)) \gt \Delta;</mrow>
+            </md>
+            <!-- page 603 (PDF 609) -->
+            hieraus und aus <xref ref="hopf-1928-s4-eq-5" text="custom">(5)</xref> ergibt sich
+            <!-- Original: (7) (§ 4) -->
+            <md>
+                <mrow xml:id="hopf-1928-s4-eq-7">a_t(y) \neq \xi \quad (0 \leqq t \leqq 1;\ y \subset M^n - B + \mathfrak{R} B). \tag{7}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir definieren die gesuchte Abbildungsschar <m>h_t</m> nun zunächst in <m>M^n - B + \mathfrak{R} B</m> durch die Festsetzung <m>h_t = a_t</m>. <m>\xi</m>-Stellen treten hier infolge <xref ref="hopf-1928-s4-eq-7" text="custom">(7)</xref> nicht auf. Insbesondere sind die Abbildungen <m>h_t</m> also auf <m>\mathfrak{R}(B)</m> definiert, und zwar infolge <xref ref="hopf-1928-s4-eq-6" text="custom">(6)</xref> so, daß
+            <md>
+                <mrow>h_0(B) \subset \varphi_\xi, \quad h_1(B) \subset \varphi_\xi, \quad h_t(\mathfrak{R} B) \subset \varphi_\xi \qquad (0 \leqq t \leqq 1)</mrow>
+            </md>
+            ist; da <m>\varphi_\xi</m> ein euklidisches Koordinatensystem besitzt, ermöglicht dies die Anwendung der Hilfssätze aus <xref ref="hopf-1928-sec-2" text="custom">§ 2</xref> auf die Elemente <m>E_1^n, E_2^n, \ldots, E_b^n</m>.
+        </p>
+        <p>
+            Diese seien durch Kuben <m>k_\beta^n</m> <m>(\beta = 1, 2, \ldots, b)</m> repräsentiert; <m>k_i^{n-1}</m> seien deren Randkuben <m>(i = 1, 2, \ldots, 2nb)</m>. <m>q_{i,j}</m> sei die gemeinsame Grenze des Durchschnitts <m>k_i^{n-1} \cdot k_j^{n-1}</m> <mdash/> (<q>Durchschnitt</q> im Sinne der Koinzidenz in <m>M^n</m>) <mdash/> und der in <m>k_i^{n-1}</m> komplementären Menge <m>k_i^{n-1} - k_i^{n-1} \cdot k_j^{n-1}</m>; <m>q_i = \sum_{j \neq i} q_{i,j}</m> ist nirgends dicht in <m>k_i^{n-1}</m> und <m>q = \sum_i q_i</m> nirgends dicht in <m>\sum_i k_i^{n-1}</m>.
+        </p>
+        <p>
+            Wir erklären die Schar <m>h_t</m> nun zuerst in <m>k_1^{n-1}</m> so, daß sie <m>h_0(k_1^{n-1})</m> in <m>h_1(k_1^{n-1})</m> überführt, daß <m>h_t(k_1^{n-1} \cdot \mathfrak{R} B) = a_t(k_1^{n-1} \cdot \mathfrak{R} B)</m> ist, daß im ganzen nur endlich oft endlich viele <m>\xi</m>-Stellen auftreten und daß <m>q</m> frei von <m>\xi</m>-Stellen bleibt; das alles kann man auf Grund von Satz <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref>, dessen Voraussetzungen infolge <xref ref="hopf-1928-s4-eq-4" text="custom">(4)</xref> und <xref ref="hopf-1928-s4-eq-7" text="custom">(7)</xref> erfüllt sind, und des <q><xref ref="hopf-1928-hilfssatz-star-zusatz-1" text="custom">Zusatzes 1</xref></q> zu Satz <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref> erreichen. Sei jetzt die Schar <m>h_t</m> in <m>\sum_{j=1}^{i} k_j^{n-1}</m> so definiert, daß sie die gewünschte Überführung leistet, daß im ganzen nur endlich viele <m>\xi</m>-Stellen auftreten und daß <m>q</m> frei von <m>\xi</m>-Stellen bleibt. Dann sind für <m>k_{i+1}^{n-1}</m> alle Voraussetzungen des Satzes <xref ref="hopf-1928-hilfssatz-IIa-star" text="custom">IIa*</xref> erfüllt; insbesondere ist die Grenze des Teils von <m>k_{i+1}^{n-1}</m>, in der <m>h_t</m> für <m>0 \lt t \lt 1</m> schon festgelegt ist, frei von <m>\xi</m>-Stellen, weil er zu <m>q</m> gehört; man kann also die <m>h_t</m> auch in <m>\sum_{j=1}^{i+1} k_j</m><!-- As printed: k_j without the superscript n-1 (PDF 609). --> so definieren, daß es im ganzen nur endlich viele <m>\xi</m>-Stellen gibt und daß diese nicht auf <m>q</m> liegen.
+        </p>
+        <p>
+            Somit ist eine derartige Definition von <m>h_t</m> in <m>\sum_{\beta=1}^{b} \mathfrak{R} k_\beta^n</m> möglich, und wir haben nun die Innengebiete der <m>k_\beta^n</m> zu behandeln. Auf Grund von <xref ref="hopf-1928-hilfssatz-IIIb-star" text="custom">IIIb*</xref> tun wir dies der Reihe nach für <m>k_1^n, k_2^n, \ldots, k_b^n</m>. Immer läßt sich die Schar <m>h_t(k_\beta^n)</m> so erklären, daß für jedes einzelne <m>t</m> höchstens endlich viele Häufungspunkte von <m>\xi</m>-Stellen vorhanden sind; denn immer sind die Voraussetzungen von <xref ref="hopf-1928-hilfssatz-IIIb-star" text="custom">IIIb*</xref> erfüllt, da die gemeinsame Grenze von <m>k_\beta^n \cdot \sum_{\lambda=1}^{\beta-1} k_\lambda^n = Q</m> und <m>k_\beta^n - k_\beta^n \cdot \sum_{\lambda=1}^{\beta-1} k_\lambda^n</m> zu <m>\sum_{\beta=1}^{b} \mathfrak{R} k_\beta^n</m> gehört, da also dort im ganzen Intervall
+            <!-- page 604 (PDF 610) -->
+            <m>0 \leqq t \leqq 1</m> nur endlich viele <m>\xi</m>-Stellen auftreten, und da <m>h_0(k_\beta^n)</m> und <m>h_1(k_\beta^n)</m> auch nur endlich viele <m>\xi</m>-Stellen besitzen.
+        </p>
+        <p>
+            Mithin hat jede Abbildung <m>h_t</m> der Schar, die nunmehr für <m>0 \leqq t \leqq 1</m> in ganz <m>M^n</m> erklärt ist, die Eigenschaft, daß die Menge der <m>\xi</m>-Stellen höchstens endlich viele Häufungspunkte <m>x_1, x_2, \ldots, x_a</m> hat. Eine solche Abbildung ist aber gewiß halbglatt; denn die Punkte <m>x_\alpha</m> <m>(\alpha = 1, 2, \ldots, a)</m> lassen sich in zueinander fremde Elemente <m>e_\alpha^n</m> einschließen, die auf ihren Rändern keine <m>\xi</m>-Stellen enthalten und die so klein sind, daß die Bilder <m>h_t(e_\alpha^n) \subset \varphi_\xi</m> sind. Außerhalb der <m>e_\alpha^n</m> liegen nur endlich viele, isolierte <m>\xi</m>-Stellen; jede von ihnen läßt sich in analoger Weise in ein kleines Element einschließen. <m>h_t</m> besitzt also die Eigenschaft der <q>Halbglattheit</q>; damit ist Satz <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref> bewiesen.
+        </p>
+    </proof>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="hopf-1928-sec-5">
+    <title>Der Abbildungsgrad</title>
+    <p>
+        <m>M^n</m> sei orientiert; im übrigen bleibt der Sinn aller Bezeichnungen aus dem vorigen Paragraphen ungeändert.
+    </p>
+    <p>
+        Ist <m>h</m> eine in <m>\xi</m> halbglatte Abbildung, so lassen sich die Originalpunkte von <m>\xi</m> in zueinander fremde Elemente <m>e_1^n, e_2^n, \ldots, e_a^n</m> einschließen, deren Bilder <m>h(e_\alpha^n)</m> <m>(\alpha = 1, 2, \ldots, a)</m> in einer Umgebung <m>\varphi_\xi</m> von <m>\xi</m> liegen, die mit einem euklidischen Koordinatensystem versehen ist. In diesem zeichnen wir willkürlich eine Orientierung als die positive aus. Dann besitzt jede der Abbildungen <m>h(e_\alpha^n)</m> nach <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> einen wohlbestimmten Grad <m>\gamma_\xi(h(e_\alpha^n))</m>; wir behaupten, daß die Summe <m>\sum_{\alpha=1}^{a} \gamma_\xi(h(e_\alpha^n))</m> unabhängig von der Wahl der Elemente <m>e_\alpha^n</m>, d. h. daß
+        <!-- Original: (1) (§ 5) -->
+        <md>
+            <mrow xml:id="hopf-1928-s5-eq-1">\sum_{\alpha=1}^{a} \gamma_\xi(h(e_\alpha^n)) = \sum_{\beta=1}^{b} \gamma_\xi(h(E_\beta^n)) \tag{1}</mrow>
+        </md>
+        ist, falls <m>E_1^n, E_2^n, \ldots, E_b^n</m> ebenfalls zueinander fremde Elemente sind, die die Originalpunkte von <m>\xi</m> im Innern enthalten und deren Bilder <m>h(E_\beta^n)</m> in einer euklidischen Umgebung <m>\Phi_\xi</m> von <m>\xi</m> liegen; dabei sei in <m>\Phi_\xi</m> die positive Orientierung durch <m>\varphi_\xi</m> induziert (siehe <xref ref="hopf-1928-sec-3" text="custom">§ 3</xref>).
+    </p>
+    <p>
+        Die Behauptung ist gewiß in dem Spezialfall richtig, in dem <m>h</m> nicht nur halb-, sondern sogar fastglatt ist; denn dann lassen sich die Originalpunkte <m>x_1, x_2, \ldots, x_d</m> von <m>\xi</m> einzeln in kleine, zueinander fremde Elemente <m>\varepsilon_\delta^n</m> <m>(\delta = 1, 2, \ldots, d)</m> einschließen, die ganz in je einem <m>e_\alpha^n</m> und einem <m>E_\beta^n</m> enthalten sind, und deren Bilder <m>h(\varepsilon_\delta^n)</m> in dem Durchschnitt von <m>\varphi_\xi</m> und <m>\Phi_\xi</m> liegen, und nach <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>, Satz <xref ref="hopf-1928-s1-satz-VIII" text="custom">VIII</xref>, ist
+        <md>
+            <mrow>\sum_{\alpha=1}^{a} \gamma_\xi(h(e_\alpha^n)) = \sum_{\delta=1}^{d} \gamma_\xi(h(\varepsilon_\delta^n)) = \sum_{\beta=1}^{b} \gamma_\xi(h(E_\beta^n)),</mrow>
+        </md>
+        <!-- page 605 (PDF 611) -->
+        wobei es wegen der topologischen Invarianz des Grades und unserer Festsetzung der Orientierung gleichgültig ist, welches der Koordinatensysteme von <m>\varphi_\xi</m> oder <m>\Phi_\xi</m> wir bei der Bestimmung von <m>\gamma_\xi(h(\varepsilon_\delta^n))</m> im Auge haben.
+    </p>
+    <p>
+        Die Richtigkeit von <xref ref="hopf-1928-s5-eq-1" text="custom">(1)</xref> für eine beliebige halbglatte Abbildung <m>h</m> ergibt sich aus diesem Spezialfall nun dadurch, daß man <mdash/> auf Grund von <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>, Satz <xref ref="hopf-1928-s4-satz-Ia" text="custom">Ia</xref> <mdash/> <m>h</m> durch eine kleine Abänderung, welche die Ränder aller <m>e_\alpha^n</m> und <m>E_\beta^n</m> sowie alle Punkte von <m>M^n - (\sum e_\alpha^n + \sum E_\beta^n)</m> festhält, in eine fastglatte Abbildung überführt; hierbei bleibt nach <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> für jedes einzelne Element <m>e_\alpha^n</m> und <m>E_\beta^n</m> der Grad konstant.
+    </p>
+    <p>
+        <m>\sum_{\alpha=1}^{a} \gamma_\xi(h(e_\alpha^n))</m> ist also unabhängig von der Wahl der <m>e_\alpha^n</m> und mithin eine Funktion <m>\gamma_\xi(h)</m> von <m>h</m>. Wir nennen sie den <em>Grad</em> von <m>h</m>.
+    </p>
+    <p>
+        Sind nun <m>h_0</m> und <m>h_1</m> zwei halbglatte Abbildungen aus <m>\mathfrak{K}</m>, so ist
+        <!-- Original: (2) (§ 5) -->
+        <md>
+            <mrow xml:id="hopf-1928-s5-eq-2">\gamma_\xi(h_0) = \gamma_\xi(h_1). \tag{2}</mrow>
+        </md>
+    </p>
+    <proof>
+        <p>
+            Nach <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>, Satz <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref>, gibt es für <m>0 \leqq t \leqq 1</m> eine stetige Schar halbglatter Abbildungen <m>h_t</m>. Aus der Definition von <m>\gamma_\xi(h_t)</m> und aus <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>, Satz <xref ref="hopf-1928-s1-satz-VIIa" text="custom">VIIa</xref>, folgt, daß sich jeder Wert <m>t^*</m> in ein <m>t</m>-Intervall einschließen läßt, innerhalb dessen <m>\gamma_\xi(h_t)</m> konstant ist. Mithin ist sowohl die Menge derjenigen <m>t</m>, für die <m>\gamma_\xi(h_t) = \gamma_\xi(h_0)</m> ist, als ihre Komplementärmenge offen. Folglich ist letztere Menge leer, d. h. es ist <m>\gamma_\xi(h_t) = \gamma_\xi(h_0)</m> für <m>0 \leqq t \leqq 1</m>, also gilt insbesondere Gleichung <xref ref="hopf-1928-s5-eq-2" text="custom">(2)</xref> und mithin
+        </p>
+    </proof>
+    <!-- Original: Satz I. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Die Grade aller halbglatten Abbildungen aus <m>\mathfrak{K}</m> sind einander gleich. Ihr Wert ist eine Invariante von <m>\mathfrak{K}</m> und <m>\xi</m>. Wir nennen ihn den Grad <m>\gamma_\xi(\mathfrak{K})</m> der Klasse <m>\mathfrak{K}</m> im Punkte <m>\xi</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Nach <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>, Satz <xref ref="hopf-1928-s4-satz-II" text="custom">II</xref>, gibt es in <m>\mathfrak{K}</m> Abbildungen, die im Punkt <m>\xi</m> glatt sind; für sie folgt aus <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref>:
+    </p>
+    <!-- Original: Satz Ia. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-Ia">
+        <title>Ia</title>
+        <statement>
+            <p>
+                Ist <m>g</m> eine in <m>\xi</m> glatte Abbildung aus <m>\mathfrak{K}</m>, und bezeichnen <m>p</m> und <m>q</m> die Anzahlen der durch <m>g</m> gelieferten positiven bzw. negativen Bedeckungen einer Umgebung des Punktes <m>\xi</m>, so ist <m>p - q = \gamma_\xi(\mathfrak{K})</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Daher ist z. B., falls eine Umgebung von <m>\xi</m> bei einer Abbildung aus <m>\mathfrak{K}</m> eineindeutig bedeckt wird, <m>\gamma_\xi(\mathfrak{K}) = \pm 1</m>, und, falls <m>\xi</m> gar nicht bedeckt wird, <m>\gamma_\xi(\mathfrak{K}) = 0</m>.
+    </p>
+    <p>
+        Aus den Sätzen des <xref ref="hopf-1928-sec-1" text="custom">§ 1</xref> ist ersichtlich, daß <m>\gamma_\xi(\mathfrak{K})</m> eine topologische Invariante ist, sobald die Elemente von <m>M^n</m> einerseits, eine Umgebung von <m>\xi</m> andererseits <q>relativ orientiert</q> sind; dies ist, da wir <m>M^n</m> als orientiert voraussetzen, der Fall, wenn auch <m>\mu^n</m> orientiert ist. Ist aber <m>\mu^n</m> nicht orientiert, so ist das Vorzeichen von <m>\gamma_\xi(\mathfrak{K})</m> von der Orientierung der Umgebung von <m>\xi</m> abhängig. Der absolute Betrag von <m>\gamma_\xi(\mathfrak{K})</m> ist in jedem Fall eindeutig bestimmt.
+    </p>
+    <!-- page 606 (PDF 612) -->
+    <p>
+        Aus <m>|\gamma_\xi(\mathfrak{K})| = |p - q|</m> und aus der Bedeutung der Zahlen <m>p</m> und <m>q</m> ist ersichtlich, daß der absolute Betrag der Grades in allen Punkten einer Umgebung von <m>\xi</m> denselben Wert hat. Er bleibt daher überhaupt konstant, wenn <m>\xi</m> in einem Gebiet <m>\Gamma</m> variabel ist, in dessen Punkten <m>\mathfrak{K}</m> kompakt, der Grad also erklärt ist. Ist dieses Gebiet, das sich ja als offene Mannigfaltigkeit auffassen läßt (siehe <xref ref="hopf-1928-sec-3" text="custom">§ 3</xref>), orientierbar, so ist nach Festsetzung einer positiven Orientierung von <m>\Gamma</m> auch das Vorzeichen des Grades in <m>\Gamma</m> eindeutig festgelegt. Ist andrerseits <m>\mathfrak{K}</m> in einem Gebiet <m>\Gamma</m>, über dessen Orientierbarkeit wir nichts voraussetzen, überall kompakt, und ist <m>|\gamma_\xi(\mathfrak{K})| \neq 0</m> für <m>\xi \subset \Gamma</m>, so läßt sich jedes Element von <m>\Gamma</m> so orientieren, daß in ihm <m>\gamma_\xi(\mathfrak{K}) \gt 0</m> ist; sind <m>\mathsf{E}^n</m> und <m>\varepsilon^n</m> Elemente von <m>\Gamma</m> und ist <m>\varepsilon^n \subset \mathsf{E}^n</m>, so haben die so in <m>\varepsilon^n</m> und <m>\mathsf{E}^n</m> festgelegten Orientierungen die Eigenschaft, sich gegenseitig zu <q>induzieren</q> (siehe <xref ref="hopf-1928-sec-3" text="custom">§ 3</xref>), da eine positive Bedeckung eines Teiles von <m>\varepsilon^n</m> auch als positiv zu gelten hat, wenn man <m>\varepsilon^n</m> als Teil von <m>\mathsf{E}^n</m> auffaßt. Durch unsere Festsetzung <m>\gamma_\xi(\mathfrak{K}) \gt 0</m> ist also <m>\Gamma</m> orientiert worden. <mdash/> Es liegt mithin für orientierte <m>M^n</m> folgender Sachverhalt vor:
+    </p>
+    <!-- The E of "E^n" in this paragraph is an upright sans-serif capital, unlike the italic E^n elsewhere; written \mathsf{E} (PDF 612). -->
+    <!-- Original: Satz II. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Die (offene) Menge derjenigen Punkte von <m>\mu^n</m>, in denen <m>\mathfrak{K}</m> kompakt ist, wird durch die übrigen Punkte in eine (endliche oder abzählbar unendliche) Anzahl von (zusammenhängenden) Gebieten <m>\Gamma_1, \Gamma_2, \ldots</m> zerlegt. In jedem dieser Gebiete <m>\Gamma_i</m> ist der Betrag des Grades konstant: <m>|\gamma_{\Gamma_i}(\mathfrak{K})| = |\gamma_\xi(\mathfrak{K})|</m> <m>(\xi \subset \Gamma_i)</m>; ist <m>\Gamma_i</m> orientierbar und ist eine Orientierung als positiv ausgezeichnet, <mdash/> was insbesondere der Fall ist, wenn nicht nur <m>M^n</m>, sondern auch <m>\mu^n</m> orientiert ist, <mdash/> so ist auch das Vorzeichen des Grades <m>\gamma_{\Gamma_i}(\mathfrak{K})</m> bestimmt.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz IIa. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-IIa">
+        <title>IIa</title>
+        <statement>
+            <p>
+                Ist <m>\Gamma_i</m> nicht orientierbar, so ist <m>\gamma_{\Gamma_i}(\mathfrak{K}) = 0</m>.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz IIb. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-IIb">
+        <title>IIb</title>
+        <statement>
+            <p>
+                Es sei <m>\mathfrak{K}</m> überall in <m>\mu^n</m> kompakt, (also z. B. <m>M^n</m> geschlossen); ist <m>\mu^n</m> orientiert, so ist der Grad konstant: <m>\gamma_\xi(\mathfrak{K}) = \gamma(\mathfrak{K})</m> <m>(\xi \subset \mu^n)</m>; ist <m>\mu^n</m> nicht orientierbar, so ist <m>\gamma_\xi(\mathfrak{K}) = 0</m><!-- The 0 is printed broken, open at the top (PDF 612). --> <m>(\xi \subset \mu^n)</m>.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz IIc. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-IIc">
+        <title>IIc</title>
+        <statement>
+            <p>
+                Ist <m>M^n</m> geschlossen, <m>\mu^n</m> offen, so ist <m>\gamma(\mathfrak{K}) = 0</m>;
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        denn dann ist die kompakte Bildmenge <m>k(M^n)</m> <m>(k \subset \mathfrak{K})</m> ein echter Teil von <m>\mu^n</m>, und es gibt Punkte <m>\xi</m>, die nicht zu <m>k(M^n)</m> gehören, in denen also <m>\gamma_\xi(k) = 0</m> ist.
+    </p>
+    <!-- Original: Satz III. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Es sei <m>\mu^n</m> einer Abbildung <m>\varphi</m> auf eine dritte Mannigfaltigkeit <m>\mathfrak{M}^n</m> unterworfen; <m>\mathfrak{x}</m> sei ein Punkt von <m>\mathfrak{M}^n</m>, in dem <m>\varphi</m> kompakt ist. In der Originalmenge <m>\Xi</m> von <m>\mathfrak{x}</m> sei <m>\mathfrak{K}</m> kompakt und <m>\gamma_\xi(\mathfrak{K})</m> sei konstant für <m>\xi \subset \Xi</m>. Dann gilt die <q>Produktregel</q>
+                <md>
+                    <mrow>\gamma_{\mathfrak{x}}(\varphi k) = \gamma_\Xi(k) \cdot \gamma_{\mathfrak{x}}(\varphi) \qquad (k \subset \mathfrak{K}).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 607 (PDF 613) -->
+    <p>
+        Zum Beweise <q>glätte</q> (siehe <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>) man <m>\varphi</m> im Punkte <m>\mathfrak{x}</m>; bei der so entstandenen, in <m>\mathfrak{x}</m> glatten Abbildung <m>\varphi^*</m> seien <m>\xi_1, \xi_2, \ldots, \xi_a, \xi_{a+1}, \ldots, \xi_{a+b}</m> die Originalpunkte von <m>\mathfrak{x}</m>, und zwar werde die Umgebung von <m>\mathfrak{x}</m> durch Umgebungen von <m>\xi_1, \xi_2, \ldots, \xi_a</m> positiv, durch Umgebungen von <m>\xi_{a+1}, \ldots, \xi_{a+b}</m> negativ bedeckt. Ferner sei <m>k</m> eine in den Punkten <m>\xi_1, \xi_2, \ldots, \xi_{a+b}</m> glatte Abbildung aus <m>\mathfrak{K}</m> (<xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>, Satz <xref ref="hopf-1928-s4-satz-IIa" text="custom">IIa</xref>); bei ihr seien <m>p_i</m>, <m>q_i</m> die positiven bzw. negativen Bedeckungen von <m>\xi_i</m> <m>(i = 1, 2, \ldots, a+b)</m>. Bei der in <m>\mathfrak{x}</m> glatten Abbildung <m>\varphi^* k(M^n)</m> ist dann die Anzahl der positiven Bedeckungen von <m>\mathfrak{x}</m>: <m>\pi = \sum_{\alpha=1}^{a} p_\alpha + \sum_{\beta=1}^{b} q_{a+\beta}</m>, die der negativen Bedeckungen: <m>\kappa = \sum_{\alpha=1}^{a} q_\alpha + \sum_{\beta=1}^{b} p_{a+\beta}</m> folglich ist
+        <md>
+            <mrow>\gamma_{\mathfrak{x}}(\varphi^* k) = \pi - \kappa \amp = \sum_{\alpha=1}^{a} (p_\alpha - q_\alpha) - \sum_{\beta=1}^{b} (p_{a+\beta} - q_{a+\beta})</mrow>
+            <mrow>\amp = \sum_{\alpha=1}^{a} \gamma_{\xi_\alpha}(\mathfrak{K}) - \sum_{\beta=1}^{b} \gamma_{\xi_{a+\beta}}(\mathfrak{K}) = (a - b) \cdot \gamma_\Xi(\mathfrak{K})</mrow>
+            <mrow>\amp = \gamma_{\mathfrak{x}}(\varphi) \cdot \gamma_\Xi(\mathfrak{K}).</mrow>
+        </md>
+    </p>
+    <p>
+        Der Begriff der <q>Klasse</q> <m>\mathfrak{K}</m> wurde am Anfang des vorigen Paragraphen durch drei Eigenschaften definiert, von denen die zweite in der Identität der Mengen der Punkte bestand, in denen die Abbildungen kompakt sind. Mitunter ist es zweckmäßig, diese Eigenschaft 2) durch die schwächere zu ersetzen, <em>daß die Abbildungen der betrachteten Menge sämtlich in <m>\xi</m> kompakt sind</em>.
+    </p>
+    <p>
+        Eine solche Menge <m>\mathfrak{K}_\xi</m> heiße eine <q><em>Abbildungsklasse in bezug auf <m>\xi</m>.</em></q> Es gilt
+    </p>
+    <!-- Original: Satz IV. (§ 5) -->
+    <theorem xml:id="hopf-1928-s5-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Alle Abbildungen aus <m>\mathfrak{K}_\xi</m> haben in <m>\xi</m> den gleichen Grad,
+            </p>
+            <p>
+                <!-- The words "oder mit anderen Worten:" are set upright between the two italic parts of the statement. -->
+                oder mit anderen Worten:
+            </p>
+            <p>
+                Bei stetiger Abänderung einer im Punkte <m>\xi</m> kompakten Abbildung <m>F</m> bleibt der Grad in <m>\xi</m> konstant, wenn nur die Abbildung immer kompakt in <m>\xi</m> bleibt.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Hängt die Abbildungsschar <m>F_t</m> für <m>0 \leqq t \leqq 1</m> in dem am Anfang von <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref> präzisierten Sinne stetig von <m>t</m> ab und sind alle Abbildungen <m>F_t</m> in <m>\xi</m> kompakt, so sind sie in sämtlichen Punkten einer Umgebung <m>\varphi_\xi</m> von <m>\xi</m> kompakt.
+        </p>
+        <p>
+            Denn andernfalls gäbe es eine gegen einen Wert <m>t^*</m> konvergierende Folge <m>t_i</m> und eine derartige Folge gegen <m>\xi</m> konvergierender Punkte <m>\xi_i</m> <m>(i = 1, 2, \ldots)</m>, daß <m>F_{t_i}</m> in <m>\xi_i</m> nicht kompakt wäre. Ist aber <m>\Phi_\xi</m> eine Umgebung von <m>\xi</m>, in der <m>F_{t^*}</m> kompakt ist, und <m>\varepsilon^n</m> ein Element von <m>\Phi_\xi</m>, das <m>\xi</m> im Innern enthält, so kann man eine Zahl <m>\tau \gt 0</m> so angeben, daß aus <m>|t - t^*| \lt \tau</m>, <m>F_{t^*}(y) \not\subset \Phi_\xi</m> stets <m>F_t(y) \not\subset \varepsilon^n</m> folgt. Die Originalmenge
+            <!-- page 608 (PDF 614) -->
+            von <m>\varepsilon^n</m> bei <m>F_t</m> ist also in der Originalmenge von <m>\Phi_\xi</m> bei <m>F_{t^*}</m> enthalten, mithin kompakt. Im Widerspruch hierzu müßte <m>\xi_i \subset \varepsilon^n</m> für hinreichend großes <m>i</m> sein.
+        </p>
+        <p>
+            Alle <m>F_t</m> sind also in einer Umgebung <m>\varphi_\xi</m> kompakt. <m>H_0</m> und <m>H_1</m> seien Abbildungen, die in <m>\xi</m> halbglatt sind, mit <m>F_0</m> bzw. <m>F_1</m> zu denselben Klassen gehören, und sich von <m>F_0</m> bzw. <m>F_1</m> nur in so kleinen Umgebungen der Originalmengen des Punktes <m>\xi</m> unterscheiden, daß die Originalmengen von <m>\varphi_\xi</m> ungeändert, also kompakt bleiben. Dann bleibt der Beweis von <xref ref="hopf-1928-sec-4" text="custom">§ 4</xref>, Satz <xref ref="hopf-1928-s4-satz-III" text="custom">III</xref>, gültig als Beweis der Tatsache, daß man <m>H_0</m> in <m>H_1</m> durch eine Schar von halbglatten Abbildungen <m>H_t</m> überführen kann, die sämtlich in <m>\varphi_\xi</m> kompakt sind. Hieraus folgt, genau wie beim Beweise von <xref ref="hopf-1928-sec-5" text="custom">§ 5</xref>, Satz <xref ref="hopf-1928-s5-satz-I" text="custom">I</xref>, daß <m>\gamma_\xi(H_0) = \gamma_\xi(H_1)</m>, also <m>\gamma_\xi(F_0) = \gamma_\xi(F_1)</m> ist.
+        </p>
+    </proof>
+    <p>
+        Wird <m>M^n</m> nicht mehr, wie bisher, als orientiert vorausgesetzt, so sind die am Anfang dieses Paragraphen betrachteten Elemente <m>e_\alpha^n</m> und <m>E_\beta^n</m> nicht orientiert. Jedoch sind die in <xref ref="hopf-1928-s5-eq-1" text="custom">(1)</xref> auftretenden Grade <m>\gamma_\xi</m> ihrem absoluten Betrage nach, die Summen in <xref ref="hopf-1928-s5-eq-1" text="custom">(1)</xref> also modulo 2 bestimmt. Die an <xref ref="hopf-1928-s5-eq-1" text="custom">(1)</xref> anschließenden Betrachtungen behalten ihre Gültigkeit für die betreffende Restklasse modulo 2; wir bezeichnen diese als die <q><em>Parität</em></q><!-- Original: footnote 20 --><fn xml:id="hopf-1928-fn-20">Brouwer, <articletitle>Aufzählung der Abbildungsklassen endlichfach zusammenhängender Flächen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 82 (1921), S. 283, Fußnote.</fn> der Abbildung. Es ergibt sich<!-- The h of "sich" is damaged in the print and looks like n (PDF 614). --> ohne weiteres
+    </p>
+    <!-- Original: Satz IV. (§ 5), the second "Satz IV" of this section; printed IV again, as the page has it (PDF 614). -->
+    <theorem xml:id="hopf-1928-s5-satz-IV-2">
+        <title>IV</title>
+        <statement>
+            <p>
+                Ist <m>M^n</m> nicht orientiert, so bleiben, wenn man <q>Grad</q> durch <q>Parität</q> ersetzt, die Sätze dieses Paragraphen mit folgenden Abänderungen bestehen: In Satz <xref ref="hopf-1928-s5-satz-Ia" text="custom">Ia</xref> tritt an Stelle von <m>p - q</m> die modulo 2 reduzierte Anzahl der glatten Bedeckungen. Satz <xref ref="hopf-1928-s5-satz-IIa" text="custom">IIa</xref> und die Teile der Sätze <xref ref="hopf-1928-s5-satz-II" text="custom">II</xref> und <xref ref="hopf-1928-s5-satz-IIb" text="custom">IIb</xref>, in denen von der Orientierbarkeit von <m>\Gamma_i</m> oder <m>\mu^n</m> die Rede ist, verlieren ihren Sinn.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        (Eingegangen am 4. 8. 1927.)
+    </p>
+    </section>
 </chapter>
