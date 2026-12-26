@@ -1,8 +1,266 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bohr-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Verallgemeinerungen fastperiodischer Funktionen</title>
+    <!-- Byline as printed: "Von Harald Bohr in Kopenhagen." -->
     <author>Harald Bohr</author>
+
+    <introduction>
+    <!-- page 357 (PDF 363) -->
     <p>
-        Not yet transcribed (printed pages 357-366).
+        An die ersten Arbeiten über fastperiodische Funktionen (<pubtitle>Acta math.</pubtitle> Bd. 45, 46, 47) hat sich eine Reihe von weiteren Arbeiten angeschlossen. Unter anderem sind mehrere <em>Verallgemeinerungen</em> dieser Funktionenklasse angegeben<fn xml:id="bohr-1928-fn-1">Ich beschäftige mich im folgenden nur mit Funktionen <em>einer reellen</em> Variablen und lasse analytische Funktionen einer komplexen Variabeln sowie Funktionen mehrerer Variablen außer Betracht.</fn>. Die ersten solchen Verallgemeinerungen rühren von Stepanoff her (<pubtitle>Math. Ann.</pubtitle> Bd. 95); unabhängig von Stepanoff wurde auch Wiener (<pubtitle>Math. Zeitschr.</pubtitle> Bd. 24) bei seinen bedeutsamen Untersuchungen über Fourierintegrale auf eine der Stepanoffschen Funktionenklassen geführt. Eine sehr weitgehende Verallgemeinerung wurde nachher von Besicovitsch (<pubtitle>Proc. London Math. Soc.</pubtitle> Bd. 25) angegeben. Schließlich hat Weyl am Ende seiner sehr interessanten Arbeit <articletitle><q>Integralgleichungen und fastperiodische Funktionen</q></articletitle> (<pubtitle>Math Ann.</pubtitle> Bd. 97), in welcher eine neue Begründung der Hauptsätze der Theorie der eigentlichen fastperiodischen Funktionen gegeben wurde, eine von den oben erwähnten verschiedene Verallgemeinerung des Begriffes der Fastperiodizität aufgestellt und die so verallgemeinerte Funktionenklasse mit Hilfe seiner Methoden untersucht. An diese Weylsche Abhandlung schließt sich die der vorliegenden kleinen Abhandlung vorangehende <xref ref="schmidt-1928" text="custom">Arbeit</xref> von R. Schmidt; eine kurze Voranzeige seiner Resultate hatte Schmidt schon in einer Note in den <pubtitle>Jahresberichten der deutschen Mathematikervereinigung</pubtitle> (Bd. 36) veröffentlicht.
     </p>
+    <p>
+        Diese verschiedenen Verallgemeinerungen und andere damit zusammenhängende sind neuerdings von Herrn Besicovitsch und mir einer eingehenden Untersuchung unterworfen worden. Die allgemeinen Gesichtspunkte, die wir dabei zugrunde legen, sowie eine Anwendung derselben auf die
+        <!-- page 358 (PDF 364) -->
+        Stepanoffschen Funktionen, haben wir bereits in einer Abhandlung in den <pubtitle>Mitteilungen der dänischen Akademie</pubtitle> (Bd. 8) dargestellt. Eine umfassende Untersuchung des ganzen Fragenkomplexes werden wir demnächst in einer weiteren gemeinsamen Arbeit in den <pubtitle>Acta mathematica</pubtitle> veröffentlichen. Da so viele der einschlägigen Arbeiten gerade in den <pubtitle>Mathematischen Annalen</pubtitle> erschienen sind, mag es vielleicht gestattet sein, auch an dieser Stelle auf die Gesichtspunkte von Besicovitsch und mir kurz einzugehen <mdash/> und zwar indem ich im wesentlichen einen Vortrag wiedergebe, den ich im Januar 1928 in der Göttinger Mathematischen Gesellschaft gehalten habe <mdash/> und darüber hinaus beispielsweise zu berichten, wie die Resultate von Weyl und Schmidt sich in den Rahmen unserer allgemeinen Untersuchungen einordnen.
+    </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="bohr-1928-sec-1">
+    <title/>
+    <p>
+        Zunächst ein paar Worte über die Theorie der eigentlichen fastperiodischen Funktionen (kurz f. p. Funktionen).
+    </p>
+    <p>
+        Unter der abgeschlossenen Hülle einer Menge <m>\boldsymbol{\Phi}</m> von Funktionen <m>F(x)</m> <m>(-\infty \lt x \lt \infty)</m> wollen wir diejenige Funktionenmenge <m>\boldsymbol{H}(\boldsymbol{\Phi})</m> verstehen, welche aus der gegebenen Menge <m>\boldsymbol{\Phi}</m> entsteht, wenn diese durch Hinzufügung aller solcher Funktionen erweitert wird, die <em>gleichmäßig für alle</em> <m>x</m> durch Funktionen der Menge <m>\boldsymbol{\Phi}</m> approximiert werden können.
+    </p>
+    <p>
+        Es bezeichne überall im folgenden <m>\boldsymbol{E}</m> die Menge aller Exponentialpolynome (endlichen Summen von <q>reinen Schwingungen</q>)
+        <md>
+            <mrow>s(x) = \sum_{\nu=1}^{n} a_\nu e^{i \lambda_\nu x} \qquad (\lambda_\nu \text{ reell}).</mrow>
+        </md>
+    </p>
+    <p>
+        Ferner bezeichne <m>\boldsymbol{F}</m> die Menge der f. p. Funktionen, d. h. die Menge aller stetigen Funktionen <m>f(x)</m> <m>(-\infty \lt x \lt \infty)</m> mit der folgenden Eigenschaft: Zu jedem <m>\varepsilon \gt 0</m> gibt es eine <q>relativ dicht</q> liegende Menge von Zahlen (Verschiebungszahlen) <m>\tau = \tau(\varepsilon)</m> mit
+        <md>
+            <mrow>|f(x + \tau) - f(x)| \lt \varepsilon \qquad (-\infty \lt x \lt \infty);</mrow>
+        </md>
+        hierbei sollen die Worte <q>relativ dicht</q> bedeuten, daß in jedem Intervall einer gewissen Länge <m>l = l(\varepsilon)</m> mindestens eine der Zahlen <m>\tau</m> vorhanden ist.
+    </p>
+    <p>
+        Ein Hauptsatz der Theorie der f. p. Funktionen (der Approximationssatz) besagt, <em>daß die Menge <m>\boldsymbol{F}</m> gerade die abgeschlossene Hülle von <m>\boldsymbol{E}</m> ist</em>, also
+        <md>
+            <!-- Original: (1); the formula is framed. -->
+            <mrow xml:id="bohr-1928-eq-1" number="yes">\boxed{\boldsymbol{F} = \boldsymbol{H}(\boldsymbol{E})}</mrow>
+        </md>
+    </p>
+    <p>
+        Durch diese Gleichung wird unsere Funktionenklasse von zwei verschiedenen Gesichtspunkten aus charakterisiert: einerseits durch <em>Schwingungseigenschaften</em> als abgeschlossene Hülle von endlichen Summen reiner Schwingungen, und andererseits durch <em>Verschiebungseigenschaften</em> (Periodizitätseigenschaften) als f. p. Funktionen.
+    </p>
+    <p>
+        <!-- page 359 (PDF 365) -->
+        Zu jeder f. p. Funktion gehört eine Fourierreihe <m>\sum A_n e^{i \Lambda_n x}</m>, welche ihrerseits die Funktion <m>f(x)</m> eindeutig bestimmt. Der Summationssatz von Bochner (<pubtitle>Math. Ann.</pubtitle>, Bd. 96), der den berühmten Fejérschen Summationssatz für Fourierreihen reinperiodischer Funktionen auf f. p. Funktionen überträgt, liefert einen <em>Algorithmus</em>, welcher von der Fourierreihe aus zu gleichmäßig approximierenden Exponentialpolynomen führt.
+    </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="bohr-1928-sec-2">
+    <title/>
+    <p>
+        Bei der Aufgabe, die Theorie der f. p. Funktionen zu <em>verallgemeinern</em>, wird es sich vor allem darum handeln, den Approximationssatz, d. h. die obige Gleichung <xref ref="bohr-1928-eq-1"/> zu verallgemeinern. Dabei kann man in zwei verschiedenen Weisen vorgehen.
+    </p>
+    <p>
+        Entweder kann man von der linken Seite der Gleichung ausgehen, d. h. direkt versuchen, die Definition der Fastperiodizität zu erweitern, vor allem dadurch, daß man die Forderung der Stetigkeit aufgibt und zu Funktionen übergeht, die nur solchen Bedingungen unterworfen sind wie etwa der der Meßbarkeit oder Integrierbarkeit im Lebesgueschen Sinne. So ist z. B. Stepanoff, der als erster und mit großem Erfolg das Problem der Verallgemeinerung in Angriff genommen hat, vorgegangen. Die Aufgabe wird dann sein, die Schwingungseigenschaften der so definierten verallgemeinerten f. p. Funktionen zu studieren.
+    </p>
+    <p>
+        Oder man kann umgekehrt von der rechten Seite der Gleichung <xref ref="bohr-1928-eq-1"/> (also von den Schwingungseigenschaften) ausgehen, indem man den Begriff der abgeschlossenen Hülle der Klasse <m>\boldsymbol{E}</m> verallgemeinert, d. h. einen anderen Limesbegriff als den der überall gleichmäßigen Konvergenz zugrunde legt. Man wird hier vor die umgekehrte Aufgabe gestellt, nämlich, für die so definierte abgeschlossene Hülle der Menge aller Exponentialpolynome die zugehörigen verallgemeinerten fastperiodischen Eigenschaften zu erforschen. In dieser Weise ist vor allem Besicovitsch vorgegangen.
+    </p>
+    <p>
+        Für eine systematische Behandlung der Theorie der Verallgemeinerungen f. p. Funktionen bietet sich, unserer Ansicht nach, der letzte Gesichtspunkt als der natürlichere dar. Die Aufgabe ist hier eine ganz klare und eindeutige; man betrachte nach und nach verschiedene Grenzprozesse <m>G</m>, bilde jedesmal die entsprechende abgeschlossene Hülle <m>H_G(\boldsymbol{E})</m> und suche danach diese Funktionenklasse durch Periodizitätseigenschaften zu charakterisieren.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="bohr-1928-sec-3">
+    <title/>
+    <p>
+        Im folgenden werde ich mich, der Kürze halber, auf Funktionen der Klasse <m>L^2</m> beschränken, d. h. der Klasse aller Funktionen <m>f(x)</m> <m>(-\infty \lt x \lt \infty)</m>, die samt dem Betrag ihres Quadrats in jedem endlichen Intervall im Lebesgueschen Sinne integrierbar sind; nur diese Klasse <m>L^2</m> kommt nämlich für die spätere Diskussion der Resultate von Weyl und Schmidt in Betracht. Besicovitch und ich haben übrigens alle Klassen <m>L^p</m>,
+        <!-- page 360 (PDF 366) -->
+        wo <m>p</m> eine beliebige Zahl <m>\geqq 1</m> ist, untersucht; hierbei zeigt sich die Klasse <m>L^1</m> (und nicht etwa die Klasse <m>L^2</m>) insofern als die natürliche Grundlage, als man von dieser ersten Klasse heraus leicht zu den höheren Klassen aufsteigen kann.
+    </p>
+    <p>
+        In der Theorie der <em>reinperiodischen</em> Funktionen der Klasse <m>L^2</m>, wo es sich um ein <em>endliches</em> Intervall <m>(a, b)</m> handelt, wird bekanntlich der folgende Limesbegriff zugrunde gelegt: Es soll <m>\lim f_n(x) = f(x)</m> bedeuten, daß der Mittelwert
+        <md>
+            <mrow>\frac{1}{b - a} \int_a^b |f(x) - f_n(x)|^2 \, dx</mrow>
+        </md>
+        für <m>n \to \infty</m> gegen 0 strebt. Oder anders ausgedrückt, indem wir in der bekannten Weise einen Entfernungsbegriff zweier Funktionen einführen: Es wird die Entfernung (Distanz) von <m>f(x)</m> und <m>g(x)</m> durch
+        <md>
+            <mrow>D[f(x), g(x)] = \sqrt{\frac{1}{b - a} \int_a^b |f(x) - g(x)|^2 \, dx}</mrow>
+        </md>
+        definiert, und danach der Limesbegriff <m>\lim f_n(x) = f(x)</m> einfach durch
+        <md>
+            <mrow>D[f(x), f_n(x)] \to 0 \quad \text{für} \quad n \to \infty</mrow>
+        </md>
+        erklärt.
+    </p>
+    <p>
+        In der Theorie der <em>fastperiodischen</em> Funktionen handelt es sich prinzipiell um ein <em>unendliches</em> Intervall <m>-\infty \lt x \lt \infty</m>. Wenn man den obigen Limesbegriff, oder besser den obigen Entfernungsbegriff, von einem endlichen auf ein unendliches Intervall zu übertragen wünscht, wird man vor die Wahl mehrererer verschiedener Möglichkeiten gestellt, von denen jede ihre besonderen Eigentümlichkeiten und ihr besonderes Interesse darbietet. Wir führen drei solcher Entfernungsbegriffe ein, die wir mit <m>D_S[f(x), g(x)]</m>, <m>D_B[f(x), g(x)]</m> und <m>D_W[f(x), g(x)]</m> bezeichnen, weil sie auf das engste mit den Verallgemeinerungen der f. p. Funktionen von Stepanoff, Besicovitch und Weyl verknüpft sind.
+    </p>
+    <p>
+        Der <em>Stepanoffsche Entfernungsbegriff</em> ist durch
+        <md>
+            <mrow>D_S[f(x), g(x)] = \sqrt{\ObGr_{-\infty \lt x \lt \infty} \frac{1}{L} \int_x^{x+L} |f(\xi) - g(\xi)|^2 \, d\xi}</mrow>
+        </md>
+        gegeben. Hierbei ist <m>L</m> eine feste positive Zahl; ihr Wert ist gleichgültig (sie kann z. B. gleich 1 angenommen werden), weil der Grenzbegriff, welcher durch diesen Entfernungsbegriff festgelegt wird, wie leicht zu sehen, von dem speziellen Werte von <m>L</m> nicht abhängt.
+    </p>
+    <p>
+        <!-- page 361 (PDF 367) -->
+        Bei dem <em>Besicovitchschen Entfernungsbegriff</em> <m>D_B[f(x), g(x)]</m> wird der Mittelwert sogleich über das ganze Intervall <m>-\infty \lt x \lt \infty</m> erstreckt:
+        <md>
+            <mrow>D_B[f(x), g(x)] = \sqrt{\limsup_{T \to \infty} \frac{1}{2T} \int_{-T}^{T} |f(x) - g(x)|^2 \, dx}.</mrow>
+        </md>
+    </p>
+    <p>
+        Der <em>Weylsche Entfernungsbegriff</em> ist schließlich ein <q>Mittelding</q> zwischen den beiden obigen; es wird hier zunächst, wie bei Stepanoff, eine feste Länge <m>L</m> betrachtet, die man aber danach über alle Grenzen wachsen läßt:
+        <md>
+            <mrow>D_W[f(x), g(x)] = \sqrt{\lim_{L \to \infty} \ObGr_{-\infty \lt x \lt \infty} \frac{1}{L} \int_x^{x+L} |f(\xi) - g(\xi)|^2 \, d\xi}.</mrow>
+        </md>
+    </p>
+    <p>
+        Es ist mit anderen Worten bei dem Weylschen Entfernungsbegriff die Entfernung zweier Funktionen <m>f(x)</m> und <m>g(x)</m> klein, wenn nur für irgendein (vielleicht ungeheuer großes) <m>L</m> der Mittelwert
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi) - g(\xi)|^2 \, d\xi</mrow>
+        </md>
+        für alle <m>x</m> klein ausfällt.
+    </p>
+    <p>
+        Bei jedem der drei Entfernungsbegriffe wird der entsprechende Limesbegriff
+        <md>
+            <mrow>S\text{-}\lim f_n(x) = f(x), \qquad B\text{-}\lim f_n(x) = f(x), \qquad W\text{-}\lim f_n(x) = f(x)</mrow>
+        </md>
+        durch die Relation
+        <md>
+            <mrow>D_S[f(x), f_n(x)] \to 0, \qquad D_B[f(x), f_n(x)] \to 0, \qquad D_W[f(x), f_n(x)] \to 0</mrow>
+        </md>
+        erklärt. Und jedesmal wird mit Hilfe des zugrunde gelegten Limesbegriffes die abgeschlossene Hülle der Menge <m>\boldsymbol{E}</m> gebildet, also beziehungsweise
+        <md>
+            <mrow>H_S(\boldsymbol{E}), \qquad H_B(\boldsymbol{E}), \qquad H_W(\boldsymbol{E}).</mrow>
+        </md>
+    </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="bohr-1928-sec-4">
+    <title/>
+    <p>
+        Bevor ich zur Besprechung der allgemeinen Methode übergehe, durch welche Besicovitch und ich die <mdash/> zum Teil schon durch die frühere Literatur bekannten <mdash/> Verschiebungseigenschaften aufsuchen, welche diese drei Funktionenklassen <m>H_S(\boldsymbol{E})</m>, <m>H_B(\boldsymbol{E})</m>, <m>H_W(\boldsymbol{E})</m> charakterisieren, seien die folgenden Bemerkungen eingeschaltet über die eigentümlichen Eigenschaften, welche jeder dieser drei Klassen ihr besonderes Interesse verleihen. Die Stepanoffsche Klasse ist die engste und daher die einfachste; in der Tat hat sie sehr viele Eigenschaften mit der (natürlich darin enthaltenen) Klasse der eigentlichen f. p. Funktionen gemeinsam; vor allem bleibt hier <mdash/> im Gegensatz zu den beiden anderen Klassen <mdash/> der Satz von der <em>eindeutigen Bestimmtheit</em> einer Funktion durch ihre Fourierreihe einigermaßen gut
+        <!-- page 362 (PDF 368) -->
+        erhalten; er lautet, daß eine Stepanoffsche Funktion durch ihre Fourierreihe <em>bis auf eine Menge vom Maße Null</em> bestimmt ist. Das Interesse der Besicovitchschen Klasse liegt nicht nur darin, daß sie bei weitem die umfassendste ist; ihre besondere Bedeutung gewinnt sie dadurch, daß erst hier das <em>Analogon des Riesz-Fischerschen Satzes</em> gilt; es besagt, daß die notwendige und hinreichende Bedingung dafür, daß eine unendliche Reihe <m>\sum A_n e^{i \Lambda_n x}</m> die Fourierreihe einer Besicovitchschen Funktion ist, einfach darin besteht, daß <m>\sum |A_n|^2</m> konvergiert. Schließlich bringt die Weylsche Klasse ihre Stellung als natürliche <em>Mittelstufe</em> zwischen der Stepanoffschen und der Besicovitchschen Klasse durch mehrere interessante und charakteristische Eigenschaften zum Ausdruck.
+    </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="bohr-1928-sec-5">
+    <title/>
+    <p>
+        Indem wir nun den Faden der Entwickelung wieder aufnehmen, stehen wir also vor der Aufgabe, die drei Funktionenklassen <m>H_S(\boldsymbol{E})</m>, <m>H_B(\boldsymbol{E})</m>, <m>H_W(\boldsymbol{E})</m> durch Periodizitätseigenschaften zu charakterisieren, also vor genau derselben Aufgabe, welche für die mit Hilfe gleichmäßiger Konvergenz abgeschlossene Hülle <m>\boldsymbol{H}(\boldsymbol{E})</m> durch die Gleichung
+        <md>
+            <!-- Original: (1), the label of the equation on page 358 again, set by hand. -->
+            <mrow xml:id="bohr-1928-eq-1-again">\boldsymbol{H}(\boldsymbol{E}) = \boldsymbol{F} \tag{1}</mrow>
+        </md>
+        gelöst wurde.
+    </p>
+    <p>
+        Durch eine äußerst einfache, aber prinzipiell wichtige Betrachtung führen Besicovitch und ich dieses Problem auf das entsprechende, durch die Gleichung <xref ref="bohr-1928-eq-1"/> gelöste Problem in der ursprünglichen Theorie zurück. <!-- Broken type on the page in this paragraph ("ursprünglichen", "daß", "Grenzprozesse", "abgeschlossene", "der" before "verallgemeinerten"); read as the words. --> Indem wir die Tatsache berücksichtigen, daß die gleichmäßige Konvergenz der engste aller betrachteten Grenzprozesse ist <mdash/> d. h. <em>daß die mit Hilfe gleichmäßiger Konvergenz abgeschlossene Hülle <m>\boldsymbol{H}(\boldsymbol{E})</m> die engste aller Hüllen <m>H(\boldsymbol{E})</m> ist</em> <mdash/> können wir nämlich den Approximationssatz <xref ref="bohr-1928-eq-1"/> der ursprünglichen Theorie beim Aufbau der verallgemeinerten Theorien direkt als fertiges Resultat benutzen, ohne (wie es die früheren Verfasser getan haben) auf den Beweis dieses Satzes zurückzukommen. Aus der Ungleichung
+        <md>
+            <mrow>\boldsymbol{E} \subset \boldsymbol{H}(\boldsymbol{E}) \subset H_G(\boldsymbol{E}),</mrow>
+        </md>
+        wo <m>G</m> irgendeinen der drei obigen Grenzprozesse <m>S</m>-, <m>B</m>- oder <m>W\text{-}\lim</m> bedeutet, folgt nämlich unmittelbar
+        <md>
+            <mrow>H_G(\boldsymbol{E}) = H_G(\boldsymbol{H}(\boldsymbol{E})),</mrow>
+        </md>
+        also, wegen <m>\boldsymbol{H}(\boldsymbol{E}) = \boldsymbol{F}</m>,
+        <md>
+            <!-- The formula is framed; the period stands outside the frame. -->
+            <mrow>\boxed{H_G(\boldsymbol{E}) = H_G(\boldsymbol{F})}\,.</mrow>
+        </md>
+    </p>
+    <p>
+        Hiermit ist aber gezeigt, <em>daß das Problem der fastperiodischen Charakterisierung der Funktionenklasse <m>H_G(\boldsymbol{E})</m> einfach damit gleichbedeutend ist, die Wirkung zu untersuchen, welche der betrachtete Grenzprozeß <m>G</m> hervorbringt,
+        <!-- page 363 (PDF 369) -->
+        wenn er auf die eigentlichen f. p. Funktionen der ursprünglichen Klasse <m>\boldsymbol{F}</m> ausgeübt wird</em>. Wir brauchen uns also gar nicht mehr mit der Klasse <m>\boldsymbol{E}</m>, d. h. mit der Theorie der Schwingungen zu befassen; die Verbindung zwischen Schwingungen und Periodizitätseigenschaften ist ein für allemal durch die ursprüngliche Gleichung <xref ref="bohr-1928-eq-1"/> zustande gebracht; was zu untersuchen übrig bleibt, hat nur noch mit reinen Verschiebungseigenschaften zu tun.
+    </p>
+    <p>
+        Was die Behandlung der Stepanoffschen Funktionen von diesem Gesichtspunkte aus betrifft, vergleiche man die schon oben zitierte Abhandlung von Besicovitch und mir in den <pubtitle>Mitteilungen der dänischen Akademie</pubtitle>, und was die entsprechende <mdash/> aber viel schwierigere <mdash/> Untersuchung der Besicovitchschen Klasse anbelangt, verweise ich auf unsere gemeinsame, bald erscheinende Arbeit in den <pubtitle>Acta mathematica</pubtitle>. Hier soll nur mit einigen Worten auf die Weylschen Funktionen eingegangen werden, die ebenfalls in unserer Acta-Arbeit ausführlich behandelt werden.
+    </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="bohr-1928-sec-6">
+    <title/>
+    <p>
+        Die Definition der von Weyl in seiner Arbeit über Integralgleichungen und f. p. Funktionen eingeführten verallgemeinerten f. p. Funktionen (wir wollen sie als W. f. p. Funktionen bezeichnen) lautet:
+    </p>
+    <p>
+        Eine Funktion der Klasse <m>L^2</m> soll eine W. f. p. Funktion genannt werden, falls es zu jedem <m>\varepsilon \gt 0</m> eine relativ dicht liegende Menge von Zahlen <m>\tau</m> sowie ein zugehöriges <m>L_0</m> derart gibt, daß für jede dieser Zahlen <m>\tau</m> die Ungleichung
+        <md>
+            <mrow>\ObGr_{-\infty \lt x \lt \infty} \frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \lt \varepsilon</mrow>
+        </md>
+        für <m>L \gt L_0</m> besteht.
+    </p>
+    <p>
+        Das Hauptresultat von Weyl, insofern von Verallgemeinerungen die Rede ist, besagt (obwohl in etwas anderer Formulierung), <em>daß die Klasse <m>F_W</m> der W. f. p. Funktionen gerade mit der oben eingeführten Hülle <m>H_W(\boldsymbol{E})</m> übereinstimmt</em>, also
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="bohr-1928-eq-2" number="yes">H_W(\boldsymbol{E}) = F_W.</mrow>
+        </md>
+    </p>
+    <p>
+        Weyl bewies diesen schönen Satz, indem er zeigte, daß die auf der Theorie der Integralgleichungen beruhende Methode, welche er zum Beweise der Hauptgleichung <m>\boldsymbol{H}(\boldsymbol{E}) = \boldsymbol{F}</m> der ursprünglichen Theorie ausgebildet hatte, auf die Klasse der W. f. p. Funktionen übertragbar war. In unserer Acta-Arbeit werden Besicovitch und ich eine neue Begründung dieser Weylschen Gleichung <xref ref="bohr-1928-eq-2"/> geben, und zwar in der oben angedeuteten Weise mit Hilfe der Relation <m>H_W(\boldsymbol{E}) = H_W(\boldsymbol{F})</m>. Da wir somit auf den Beweis der Hauptgleichung <xref ref="bohr-1928-eq-1"/> gar nicht zurückkommen, sondern sie in fertiger Form benutzen, ist es für unsere Herleitung des Weylschen Satzes ganz gleichgültig,
+        <!-- page 364 (PDF 370) -->
+        in welcher Weise diese Gleichung <xref ref="bohr-1928-eq-1"/> abgeleitet wird <mdash/> ob mit der ursprünglichen mehr elementareren Methode, ob mit der von Wiener angegebenen Methode, welche die Hilfsmittel der modernen Theorie der reellen Funktionen heranziehen, oder mit der oben erwähnten Weylschen Methode. Und haben wir erst die Gleichung <m>F_W = H_W(\boldsymbol{E})</m> bewiesen, können wir nachher alle übrigen Eigenschaften der W. f. p. Funktionen: daß die Summe zweier W. f. p. Funktionen wieder eine W. f. p. Funktion ist, daß der Mittelwert einer W. f. p. Funktion existiert, daß sie eine Fourierreihe besitzt usw. sofort ableiten, indem wir von der Charakterisierung <m>H_W(\boldsymbol{E})</m> (statt von <m>F_W</m>) ausgehen.
+    </p>
+    <p>
+        Zu leichterem Verständnis des unten Folgenden werde ich den Weylschen Approximationssatz <m>F_W = H_W(\boldsymbol{E})</m> auch in der folgenden Formulierung aussprechen, wo explizite zum Ausdruck gebracht ist, was es eigentlich bedeutet, daß eine Funktion <m>f(x)</m> der abgeschlossenen Hülle <m>H_W(\boldsymbol{E})</m> angehört.
+    </p>
+    <p>
+        Damit eine Funktion <m>f(x)</m> der Klasse <m>L^2</m> eine W. f. p. Funktion sei, ist notwendig und hinreichend, daß sie in der folgenden Weise durch Summen von Schwingungen approximiert werden kann: Es soll eine Folge von Exponentialpolynomen
+        <md>
+            <mrow>s_1(x),\ s_2(x),\ \ldots,\ s_n(x),\ \ldots</mrow>
+        </md>
+        sowie zwei dazu gehörige Zahlenfolgen
+        <md>
+            <mrow>\varepsilon_1 \gt \varepsilon_2 \ldots \gt \varepsilon_n \ldots \qquad (\varepsilon_n \to 0)</mrow>
+        </md>
+        und
+        <md>
+            <mrow>L_1,\ L_2,\ \ldots,\ L_n,\ \ldots</mrow>
+        </md>
+        derart existieren, daß für jedes <m>n</m> die Ungleichung
+        <md>
+            <mrow>\ObGr_{-\infty \lt x \lt \infty} \frac{1}{L_n} \int_x^{x+L_n} |f(\xi) - s_n(\xi)|^2 \, d\xi \lt \varepsilon_n</mrow>
+        </md>
+        besteht.
+    </p>
+    <p>
+        Hierbei können übrigens, wie aus der Parsevalschen Gleichung folgt, als Approximationssummen <m>s_n(x)</m> einfach die Abschnitte <m>\sum_1^n A_\nu e^{i \Lambda_\nu x}</m> der Fourierreihe von <m>f(x)</m> verwendet werden. Es sei jedoch bemerkt, daß dies nur für die Klasse <m>L^2</m>, und nicht etwa auch für die Klasse <m>L^1</m>, zutrifft. Doch können auch bei den W. f. p. Funktionen der allgemeinen Klasse <m>L^p</m> <m>(p \geqq 1)</m> Approximationssummen in einfacher Weise von der Fourierreihe der Funktion aus gebildet werden; in der Tat haben Besicovitch und ich gezeigt, daß die Fejér-Bochnersche Summationsmethode <mdash/> die innerhalb der Theorie der eigentlichen f. p. Funktionen zu gleichmäßig approximierenden Summen führt <mdash/> auch in der Theorie der W. f. p. Funktionen der
+        <!-- page 365 (PDF 371) -->
+        allgemeinen Klasse <m>L^p</m> Exponentialpolynome der erwünschten Art liefert, d. h. solche, die gegen <m>f(x)</m> im Sinne des hier zugrunde gelegten Entfernungsbegriffes konvergieren.
+    </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="bohr-1928-sec-7">
+    <title/>
+    <p>
+        Schließlich werde ich noch kurz die Resultate von Schmidt besprechen. Die Schmidtsche <xref ref="schmidt-1928" text="custom">Abhandlung</xref> beginnt mit der Definition einer Klasse von verallgemeinerten f. p. Funktionen, die Schmidt als <q>Wellenfunktionen</q> bezeichnet. Diese Definition hat große Ähnlichkeit mit derjenigen der W. f. p. Funktionen, und, wie Schmidt durch einfache Überlegungen zeigt, laufen die beiden Definitionen auch tatsächlich auf genau dasselbe hinaus. Bei der weiteren Behandlung seiner Funktionen benutzt Schmidt ihre Identität mit den W. f. p. Funktionen, indem er sich auf die oben erwähnte Übertragbarkeit der Weylschen Methoden von den eigentlichen f. p. Funktionen auf die W. f. p. Funktionen beruft. Das wesentlich neue, was die Schmidtsche Arbeit über die Weylsche hinaus bringt, besteht darin, daß gezeigt wird, daß die Folge von approximierenden Exponentialpolynomen <m>s_n(x)</m>, die in dem oben angegebenen Sinne zu einer beliebigen W. f. p. Funktion existiert, derart gewählt werden kann, daß sie eine gewisse besondere <q>Glattheit</q> (Monotonieeigenschaft) besitzt. In genauer Formulierung besagt das Resultat von Schmidt, daß es möglich ist, die im Weylschen Sinne approximierende Folge <m>s_n(x)</m> so zu wählen, daß, wenn wir ein <em>festes</em> <m>\varepsilon \gt 0</m> betrachten (und nicht wie oben eine Folge von zu Null abnehmenden Größen <m>\varepsilon_1, \varepsilon_2, \ldots</m>), wir dann auch für alle hinreichend großen <m>n</m> ein <em>festes</em> <m>L = L(\varepsilon)</m> verwenden können. Es sind mit anderen Worten die Schmidtschen Approximationssummen <m>s_n(x)</m> so beschaffen, daß es zu jedem <m>\varepsilon</m> ein <m>N = N(\varepsilon)</m> und ein <m>L = L(\varepsilon)</m> derart gibt, daß die Ungleichung
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="bohr-1928-eq-3" number="yes">\ObGr_{-\infty \lt x \lt \infty} \frac{1}{L} \int_x^{x+L} |f(\xi) - s_n(\xi)|^2 \, d\xi \lt \varepsilon</mrow>
+        </md>
+        für <m>n \gt N</m> besteht. (Lassen wir <m>\varepsilon</m> gegen Null stehen, wird natürlich im allgemeinen <m>L</m> über alle Grenzen wachsen.)
+    </p>
+    <p>
+        Schmidt beweist diesen Satz, indem er von einer Folge <m>s_n(x)</m> ausgeht, für welche <m>W\text{-}\lim s_n(x) = f(x)</m> ist, und dann diese Folge einem gewissen scharfsinnig ausgedachten Glättungsverfahren (unter Heranziehung der Verschiebungszahlen) unterwirft. Von einer Folge <m>s_n(x)</m>, die im Sinne von <xref ref="bohr-1928-eq-3"/> konvergiert, sagt Schmidt, daß sie <q>im Mittel scharf</q> gegen <m>f(x)</m> konvergiert. Ich wollte jedoch das Resultat von Schmidt lieber so interpretieren, daß es sich nicht so sehr um einen selbständigen Konvergenzprozeß handelt, als vielmehr um eine interessante <mdash/> bei der betrachteten speziellen Approximationsaufgabe erfüllbare <mdash/> <em>Nebenbedingung</em>, die man an eine im Weylschen Sinne konvergente Funktionenfolge stellen kann. Verglichen
+        <!-- page 366 (PDF 372) -->
+        z. B. mit den drei obigen Konvergenzbegriffen <m>S\text{-}\lim f_n(x) = f(x)</m>, <m>B\text{-}\lim f_n(x) = f(x)</m>, <m>W\text{-}\lim f_n(x) = f(x)</m>, die ja alle drei verschiedene Varianten von Konvergenz im Mittel über ein unendliches Intervall darstellen, scheint nämlich das Schmidtsche Konvergenzverfahren nicht ein Begriff von derselben allgemeinen Bedeutung zu sein, weil es nicht <mdash/> wie Schmidt selbst betont <mdash/> mit einem Entfernungsbegriff im Funktionenraume verknüpft werden kann.
+    </p>
+    <p>
+        In den Untersuchungen von Besicovitch und mir über die Fourierreihen von W. f. p. Funktionen gewinnen wir das Schmidtsche Resultat <mdash/> das uns von seiner Note in den <pubtitle>Jahresberichten</pubtitle> bekannt war <mdash/> in anderer Weise, und zwar so, daß wir zugleich einen einfachen <em>Algorithmus</em> angeben, der von der Fourierreihe der Funktion aus zu einer Folge von Exponentialpolynomen der gewünschten Art führt. In der Tat ergibt sich, daß die oben erwähnte Fejér-Bochnersche Summationsmethode, auf die Fourierreihe einer W. f. p. Funktion (sogar der beliebigen Klasse <m>L^p</m>) ausgeübt, Approximationssummen liefert, die nicht nur im Weylschen Sinne konvergieren, sondern darüber hinaus gerade der von Schmidt gestellten Monotonieforderung genügen. Es ist interessant, zu sehen, daß nicht nur in der ursprünglichen Theorie, sondern auch in den verallgemeinerten Theorien der f. p. Funktionen, die Bochnersche Summationsmethode sich von ähnlicher Tragweite zeigt wie ihr Spezialfall, die Cesàro-Fejérsche Methode, in der Theorie der reinperiodischen Funktionen.
+    </p>
+    <p>
+        (Eingegangen am 7. 7. 1928.)
+    </p>
+    </section>
 </chapter>
