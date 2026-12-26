@@ -1,0 +1,31 @@
+entry: haar-1928
+decisions:
+  - pdf_page: 496
+    where: "Art. 5, repeated display (III), third equation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the third left-hand side as d ζ with no bar. On PDF 491 the bar over ζ̄ is clear at the same zoom. Now kept as printed, d\\zeta, with an As-printed comment."
+  - pdf_page: 498
+    where: "§ 2, Art. 6, repeated display (III)"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["F", "\\bar{F}"]
+    note: "All six F's carry a bar on the page, as well as their barred subscripts. Bars added, and the As-printed comment now mentions them."
+  - pdf_page: 500
+    where: "Art. 8, display defining d s̄², radicand numerator"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At the largest zoom no bar shows over the p of the first subscript, F̄_{p_1}. The same radicand earlier on the page shows the bar, and the symmetry needs it. A faint mark that does not change the sense: kept as \\bar{p}_1, with the existing comment extended to say what the page shows."
+  - pdf_page: 507
+    where: "Art. 12, proof, display after 'gleichzeitig auch', first line (Ē* = …)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Both ζ's in the Ē* line are printed with no bar, while ξ̄ and η̄ beside them and the ζ̄'s in the F̄* line are barred. This is a misprint, not a faint bar. Now kept as printed, \\zeta_\\alpha^2 and \\zeta_\\beta^2, with an As-printed comment."
+summary: "All four findings concern bars, and all were real. The missing bars over the six F's in the repeated (III) on PDF 498 are added. On PDF 496 and 507 the transcription had silently supplied bars the page leaves out over ζ; those misprints are now kept as printed with comments. On PDF 500 a bar too faint to see is kept, with a comment saying so."
