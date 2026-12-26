@@ -1,0 +1,38 @@
+entry: krull-1928
+decisions:
+  - pdf_page: 693
+    where: "Footnote 1, Steinitz citation, last page number"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi the last digit is an 8 with two closed bowls, matching the 8 elsewhere in the line; the page prints 167–308, as transcribed."
+  - pdf_page: 695
+    where: "§ 1, 'das aus allen den Abbildungen δ besteht. die der Gleichung'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints a full stop before lower-case 'die'; the transcription had changed it to a comma. It is now kept as printed, with an 'As printed' comment."
+  - pdf_page: 696
+    where: "Item c), after 'Umgebungsaxiom C.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The page prints a second '7)' after 'C.' (footnote 7 covers both b) and c)). Added the repeated mark as <xref ref=\"krull-1928-fn-7\" text=\"custom\">7)</xref>, as the entry already does for the repeated marks 1) and 2)."
+  - pdf_page: 697
+    where: "Proof of Satz 2 a), 'endlich ist. daß es also'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints a full stop before lower-case 'daß'; it is now kept as printed, with a comment."
+  - pdf_page: 703
+    where: "§ 4, proof of Satz 10 a), 'Unterkörper enthält. dessen Grad'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints a full stop before lower-case 'dessen'; it is now kept as printed, with a comment."
+summary: "Four of the five findings were real. Three printed full stops before lower-case words (PDF 695, 697, 703) had been changed to commas and are now kept as printed, with comments. The second mark of footnote 7 on PDF 696 is now included as an xref. The claim that the Steinitz page range ends in 303 is a misread: the page shows 308."
