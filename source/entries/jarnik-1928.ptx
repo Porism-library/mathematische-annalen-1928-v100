@@ -341,7 +341,7 @@
     <section xml:id="jarnik-1928-sec-3">
     <title>Allgemeine Bemerkungen und Satz 1</title>
     <p>
-        Für das Folgende (§ <xref ref="jarnik-1928-sec-3" text="custom">3</xref><ndash/><xref ref="jarnik-1928-sec-6" text="custom">6</xref>) machen wir folgende Verabredungen. Wir legen, bei gegebenem <m>x \gt 4</m>, auf das Intervall <m>-\infty \lt t \lt +\infty</m> alle Fareybrüche <m>\frac{h}{k}</m> mit <m>h \gtrless 0</m>, <m>0 \lt k \leqq \sqrt{x}</m>, <m>(h, k) = 1</m> und konstruieren noch ihre Medianten, d. h. die Punkte <m>\frac{h + \bar{h}}{k + \bar{k}}</m>, wo <m>\frac{h}{k}</m>, <m>\frac{\bar{h}}{\bar{k}}</m> zwei benachbarte von unseren Fareybrüchen sind. Mit <m>\mathfrak{B}_{h,k}</m> bezeichnen wir das linksseitig abgeschlossene, rechtsseitig offene Intervall, dessen Endpunkte zwei benachbarte Medianten sind und welches den Punkt <m>\frac{h}{k}</m> enthält. Bekanntlich ist
+        Für das Folgende (§ <xref ref="jarnik-1928-sec-3" text="custom">3</xref><ndash/><xref ref="jarnik-1928-sec-6" text="custom">6</xref>) machen wir folgende Verabredungen. Wir legen, bei gegebenem <m>x \gt 4</m>, auf das Intervall <m>-\infty \lt t \lt +\infty</m> alle Fareybrüche <m>\frac{h}{k}</m> mit <m>h \gtreqless 0</m>, <m>0 \lt k \leqq \sqrt{x}</m>, <m>(h, k) = 1</m> und konstruieren noch ihre Medianten, d. h. die Punkte <m>\frac{h + \bar{h}}{k + \bar{k}}</m>, wo <m>\frac{h}{k}</m>, <m>\frac{\bar{h}}{\bar{k}}</m> zwei benachbarte von unseren Fareybrüchen sind. Mit <m>\mathfrak{B}_{h,k}</m> bezeichnen wir das linksseitig abgeschlossene, rechtsseitig offene Intervall, dessen Endpunkte zwei benachbarte Medianten sind und welches den Punkt <m>\frac{h}{k}</m> enthält. Bekanntlich ist
         <md>
             <mrow>\mathfrak{B}_{h,k} = \Bigl\langle \frac{h}{k} - \frac{\theta}{k\sqrt{x}}, \frac{h}{k} + \frac{\theta'}{k\sqrt{x}} \Bigr),</mrow>
         </md>
@@ -378,8 +378,9 @@
     <!-- Original: Satz 1. -->
     <theorem xml:id="jarnik-1928-satz-1">
         <statement>
+            <!-- As printed: the second term reads alpha_2 u_3^2, a misprint for alpha_2 u_2^2 (PDF 714, zoomed on the 400 dpi photograph). -->
             <p>
-                Es sei <m>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_2^2 + \ldots + \alpha_r u_r^2</m>, <m>\alpha_j \gt 0</m>, <m>r \geqq 4</m>; dann ist
+                Es sei <m>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_3^2 + \ldots + \alpha_r u_r^2</m>, <m>\alpha_j \gt 0</m>, <m>r \geqq 4</m>; dann ist
                 <md>
                     <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log x\Bigr) \quad \text{für} \quad r \gt 4,</mrow>
                     <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^2 x\Bigr) \quad \text{für} \quad r = 4.</mrow>
