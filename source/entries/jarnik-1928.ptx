@@ -1,8 +1,923 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jarnik-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Gitterpunkte in mehrdimensionalen Ellipsoiden</title>
+    <!-- Byline as printed: "Von Vojtěch Jarník in Göttingen." -->
     <author>Vojtěch Jarník</author>
+
+    <!-- page 699 (PDF 705) -->
+    <!-- Original: § 1. -->
+    <section xml:id="jarnik-1928-sec-1">
+    <title>Einleitung</title>
     <p>
-        Not yet transcribed (printed pages 699-721).
+        Es sei <m>Q(u) = \sum_{\mu,\nu=1}^{r} a_{\mu,\nu} u_{\mu} u_{\nu}</m> (<m>r \geqq 4</m>) stets eine positiv-definite quadratische Form der <m>u_{\mu}</m>. Für <m>x \gt 0</m> sei <m>A_Q(x)</m> die Anzahl der Gitterpunkte im <m>r</m>-dimensionalen Ellipsoid <m>Q(u) \leqq x</m>; <m>J_Q(x)</m> sei der Inhalt dieses Ellipsoids,
+        <md>
+            <mrow>\mathsf{P}_Q(x) = A_Q(x) - J_Q(x).</mrow>
+        </md>
+        Dann gilt
+        <md>
+            <mrow xml:id="jarnik-1928-eq-1" number="yes">\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - \frac{r}{r+1}}\Bigr), \qquad \mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r-1}{4}}\Bigr).</mrow>
+        </md>
+        <!-- Original: footnote mark 1) is printed after the first formula of (1), 2) after the second; PreTeXt allows no footnote inside a display, so both follow it. -->
+        <fn xml:id="jarnik-1928-fn-1">E. Landau, <articletitle>Zur analytischen Zahlentheorie der definiten quadratischen Formen</articletitle>. <pubtitle>Berliner Akademieber.</pubtitle> 1915, S. 458<ndash/>476.</fn><fn xml:id="jarnik-1928-fn-2">E. Landau, <articletitle>Über die Anzahl der Gitterpunkte in gewissen Bereichen</articletitle>, vierte Abhandlung, <pubtitle>Göttinger Nachr.</pubtitle> 1924, S. 137<ndash/>150.</fn>
+        Wenn insbesondere die <m>a_{\mu,\nu}</m> rational sind, so ist<fn xml:id="jarnik-1928-fn-3">Vgl. die in der <pubtitle>Math. Zeitschr.</pubtitle> unter dem gemeinsamen Titel <q><articletitle>Über Gitterpunkte in mehrdimensionalen Ellipsoiden</articletitle></q> erschienenen Arbeiten von E. Landau, erste Abhandlung 21 (1924), S. 126<ndash/>132, zweite Abhandlung 24 (1926), S. 299<ndash/>310; A. Walfisz, erste Abhandlung 19 (1924), S. 300<ndash/>307, zweite Abhandlung 26 (1927), S. 106<ndash/>124; V. Jarník 27 (1927), S. 154<ndash/>160. Weiter: H. Petersson, <articletitle>Über die Anzahl der Gitterpunkte in mehrdimensionalen Ellipsoiden</articletitle><!-- The l of "mehrdimensionalen" is broken on the page (PDF 705) and looks like i. -->, <pubtitle>Abhandl. aus dem Math. Seminar in Hamburg</pubtitle> 5 (1926), S. 116<ndash/>150. Ch. H. Müntz, <articletitle>Über den Gebrauch willkürlicher Funktionen in der analytischen Zahlentheorie I</articletitle>, <pubtitle>Sitzungsber. der Berliner Math. Ges.</pubtitle> 24, 2 (1925), S. 81<ndash/>93 und <articletitle>Zur Gittertheorie <m>n</m>-dimensionaler Ellipsoide</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 25 (1926), S. 150<ndash/>165.</fn>
+        <md>
+            <mrow xml:id="jarnik-1928-eq-2" number="yes">\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - 1}\Bigr) \qquad \text{für} \quad r \gt 4,</mrow>
+        </md>
+        <!-- page 700 (PDF 706) -->
+        <md>
+            <mrow xml:id="jarnik-1928-eq-3" number="yes">\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - 1} \log^2 x\Bigr) \quad \text{für} \quad r = 4,</mrow>
+            <mrow xml:id="jarnik-1928-eq-4" number="yes">\mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r}{2} - 1}\Bigr) \qquad \text{für} \quad r \geqq 4.</mrow>
+        </md>
+        Für <m>r = 4</m> ist noch in einigen Spezialfällen (mit rationalen <m>a_{\mu,\nu}</m>) etwas mehr bekannt<fn xml:id="jarnik-1928-fn-4">E. Landau, <articletitle>Über die Anzahl der Gitterpunkte in gewissen Bereichen</articletitle>, <pubtitle>Göttinger Nachr.</pubtitle> 1912, S. 687<ndash/>771; H. D. Kloosterman, <articletitle>Über Gitterpunkte in mehrdimensionalen Ellipsoiden</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 24 (1926), S. 519<ndash/>529; A. Walfisz, <articletitle>Teilerprobleme</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 26 (1927), S. 66<ndash/>88.</fn>.
     </p>
+    <p>
+        In einer vor einigen Wochen erschienenen Arbeit<fn xml:id="jarnik-1928-fn-5">A. Walfisz, <articletitle>Über Gitterpunkte in mehrdimensionalen Ellipsoiden</articletitle>, dritte Abhandlung, <pubtitle>Math. Zeitschr.</pubtitle> 27 (1927), S. 245<ndash/>268.</fn> hat Herr Walfisz das Problem von Formen mit <em>irrationalen</em> Koeffizienten in Angriff genommen und folgende Resultate erhalten:
+    </p>
+    <p>
+        Er betrachtet nur Formen von der speziellen Gestalt
+        <md>
+            <mrow>Q(u) = \alpha u_1^2 + \sum_{\mu,\nu=2}^{r} a_{\mu,\nu} u_{\mu} u_{\nu}, \quad \alpha \gt 0 \text{ irrational}, \quad a_{\mu,\nu} \text{ rational}, \quad r \geqq 10</mrow>
+        </md>
+        und beweist:
+    </p>
+    <p>
+        1. <m>\mathsf{P}_Q(x) = o\Bigl(x^{\frac{r}{2} - 1}\Bigr)</m>.
+    </p>
+    <p>
+        2. Zu jedem <m>\varphi(x) \gt 0</m> mit <m>\varphi(x) = o\Bigl(x^{\frac{r}{2} - 1}\Bigr)</m> läßt sich eine irrationale Zahl <m>\alpha \gt 0</m> so finden, daß
+        <md>
+            <mrow>\mathsf{P}_Q(x) = \Omega(\varphi(x)).</mrow>
+        </md>
+    </p>
+    <p>
+        3. Für fast alle <m>\alpha \gt 0</m> ist trotzdem<fn xml:id="jarnik-1928-fn-6"><q>Fast alle</q> bedeutet: alle bis auf eine Menge vom Maß Null. <q>Maß</q> bedeutet in dieser Arbeit das Lebesguesche Maß.</fn>
+        <md>
+            <mrow>\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - \frac{6}{5}} \log^{\frac{1}{4}} x\Bigr).</mrow>
+        </md>
+        Ich habe inzwischen das Problem mit einer anderen Methode angegriffen und werde hier folgendes zeigen:
+    </p>
+    <p>
+        Ich betrachte ausschließlich Formen<fn xml:id="jarnik-1928-fn-7">Rationale <m>\alpha_j</m> (einige oder alle) werden nicht ausgeschlossen.</fn>
+        <md>
+            <mrow>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_2^2 + \ldots + \alpha_r u_r^2, \qquad \alpha_j \gt 0, \ r \geqq 4.</mrow>
+        </md>
+        Für diese Formen werde ich beweisen:
+    </p>
+    <p>
+        1.
+        <md>
+            <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log x\Bigr) \quad \text{für} \quad r \gt 4,</mrow>
+            <!-- The exponent of log in the next line is printed as a 3 (PDF 706, zoomed at 1200 dpi); Satz 1 (PDF 714) has log^2 x. Kept as printed. -->
+            <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^3 x\Bigr) \quad \text{für} \quad r = 4. \qquad \text{(Satz 1.)}</mrow>
+        </md>
+    </p>
+    <!-- page 701 (PDF 707) -->
+    <p>
+        Daß sich dieses Resultat nicht wesentlich verbessern läßt, zeigt die im Falle rationaler <m>\alpha_j</m> gültige Formel <xref ref="jarnik-1928-eq-4"/>.
+    </p>
+    <p>
+        2. Für <em>fast alle</em> <m>\alpha_j \gt 0</m> ist
+        <md>
+            <mrow>\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{4} + \varepsilon}\Bigr)</mrow>
+        </md>
+        bei jedem <m>\varepsilon \gt 0</m> (Satz <xref ref="jarnik-1928-satz-3" text="custom">3</xref>).
+    </p>
+    <p>
+        Außerdem werde ich mich mit speziellen Formen der Gestalt
+        <!-- In (5) several exponents 2 are broken in the print (PDF 707: the exponent of u_{1,2} looks like a b, that of u_{1,sigma} like |2, that of u_{r_sigma,sigma} like 2 with a stray mark); all are read as 2, as in the same form on PDF 718. -->
+        <md>
+            <mrow xml:id="jarnik-1928-eq-5" number="yes">Q(u) \amp = \beta_1 (u_{1,1}^2 + \ldots + u_{r_1,1}^2) + \beta_2 (u_{1,2}^2 + \ldots + u_{r_2,2}^2) + \ldots</mrow>
+            <mrow number="no">\amp \qquad + \beta_{\sigma} (u_{1,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2)</mrow>
+        </md>
+        mit <m>\beta_j \gt 0</m>, <m>\sigma \geqq 2</m>, <m>r_j \geqq 4</m> beschäftigen, für welche ich folgende, ziemlich scharfe Resultate beweisen werde:
+    </p>
+    <p>
+        <!-- The page prints beta_i here (PDF 707), beta_j in items 4 and 5. -->
+        3. Für <em>fast alle</em> <m>\beta_i \gt 0</m> ist
+        <md>
+            <mrow>\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - \sigma + \varepsilon}\Bigr)</mrow>
+        </md>
+        bei jedem <m>\varepsilon \gt 0</m> (Satz <xref ref="jarnik-1928-satz-2" text="custom">2</xref>).
+    </p>
+    <p>
+        4. Für <em>fast alle</em> <m>\beta_j \gt 0</m> ist
+        <md>
+            <mrow>\mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r}{2} - \sigma} \log^{\frac{\sigma - 1}{\sigma + 1}} x\Bigr) \quad \text{(Satz 4).}</mrow>
+        </md>
+    </p>
+    <p>
+        5. Für <em>alle</em> <m>\beta_j \gt 0</m> ist
+        <md>
+            <mrow>\mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r}{2} - \sigma}\Bigr) \quad \text{(Satz 5).}</mrow>
+        </md>
+    </p>
+    <p>
+        Ich könnte zwar auch für Formen <xref ref="jarnik-1928-eq-5"/> <em>ohne</em> die Voraussetzung <m>r_j \geqq 4</m> einige Resultate bekommen, und zwar unmittelbar aus der Methode des § <xref ref="jarnik-1928-sec-5" text="custom">5</xref>, doch verzichte ich darauf, um nicht unübersichtliche Resultate zu häufen. Ebenso könnte man ohne Mühe das <m>x^{\varepsilon}</m> im Satz <xref ref="jarnik-1928-satz-2" text="custom">2</xref> und <xref ref="jarnik-1928-satz-3" text="custom">3</xref> und das Glied <m>\log^{\frac{\sigma - 1}{\sigma + 1}} x</m> im Satz <xref ref="jarnik-1928-satz-4" text="custom">4</xref> noch verschärfen. Endlich ist es zweifellos möglich, die hier erhaltenen Resultate auch auf Formen von einer etwas allgemeineren Gestalt zu übertragen.
+    </p>
+    <p>
+        Zum Beweis der Sätze <xref ref="jarnik-1928-satz-1" text="custom">1</xref>, <xref ref="jarnik-1928-satz-2" text="custom">2</xref>, <xref ref="jarnik-1928-satz-3" text="custom">3</xref> benutze ich den bekannten Hardy-Littlewoodschen Ansatz, wie er im Falle von Formen mit rationalen Koeffizienten von Herrn Petersson (loc. cit. <xref ref="jarnik-1928-fn-3" text="custom">3)</xref>) konsequent durchgeführt worden ist. Die erzeugende Funktion ist hier freilich keine Potenzreihe mehr, sondern eine Dirichletsche Reihe; statt der Cauchyschen Integralformel wird darum die Perronsche Formel <xref ref="jarnik-1928-eq-6"/> benutzt. Die Unendlichkeit des Integrationsweges bereitet hier einige Schwierigkeiten, die im § <xref ref="jarnik-1928-sec-2" text="custom">2</xref> überwunden werden; dann läßt sich schon Satz <xref ref="jarnik-1928-satz-1" text="custom">1</xref> leicht beweisen (§ <xref ref="jarnik-1928-sec-3" text="custom">3</xref>). Dagegen brauche ich zum Beweis der Sätze <xref ref="jarnik-1928-satz-2" text="custom">2</xref> und <xref ref="jarnik-1928-satz-3" text="custom">3</xref> noch einen Hilfssatz über die Häufigkeit derjenigen Systeme von ganzen positiven Zahlen
+        <!-- page 702 (PDF 708) -->
+        <m>h_1, h_2, \ldots, h_{\sigma}</m>; <m>k_1, k_2, \ldots, k_{\sigma}</m>, die bei gegebenem <m>\gamma_1, \gamma_2, \ldots, \gamma_{\sigma}</m> (<m>\gamma_j \gt 0</m>) die <m>\sigma - 1</m> Ausdrücke
+        <md>
+            <mrow>\left| \frac{h_1}{k_1} \gamma_1 - \frac{h_j}{k_j} \gamma_j \right| \qquad (j = 2, 3, \ldots, \sigma)</mrow>
+        </md>
+        <q>klein</q> machen (§ <xref ref="jarnik-1928-sec-4" text="custom">4</xref>).
+    </p>
+    <p>
+        Zum Beweis der Sätze <xref ref="jarnik-1928-satz-4" text="custom">4</xref>, <xref ref="jarnik-1928-satz-5" text="custom">5</xref> benutze ich eine ganz elementare (bis auf die Benutzung eines Satzes von Herrn Khintchine bei Satz <xref ref="jarnik-1928-satz-4" text="custom">4</xref>) Methode, die im wesentlichen auf einer Approximation der Formen <xref ref="jarnik-1928-eq-5"/> durch Formen mit rationalen Koeffizienten (oder vielmehr Koeffizientenverhältnissen) beruht.
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="jarnik-1928-sec-2">
+    <title>Vorbereitungen</title>
+    <p>
+        Im folgenden sei immer <m>r</m> ganz, <m>r \geqq 4</m>; <m>x \gt 4</m>; <m>\alpha_j \gt 0</m> (<m>j = 1, 2, \ldots, r</m>). Es sei <m>Q(u)</m> eine positiv-definite quadratische Form von der Gestalt
+        <md>
+            <mrow>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_2^2 + \ldots + \alpha_r u_r^2.</mrow>
+        </md>
+        Wir setzen noch<fn xml:id="jarnik-1928-fn-8">Quadratwurzeln sind mit positivem Realteil zu nehmen.</fn>
+        <md>
+            <mrow>A_Q(x) = \sum_{Q(m) \leqq x} 1; \qquad J_Q(x) = \frac{\pi^{\frac{r}{2}} x^{\frac{r}{2}}}{\sqrt{\alpha_1 \alpha_2 \ldots \alpha_r}\, \Gamma\bigl(\frac{r}{2} + 1\bigr)} = M x^{\frac{r}{2}};</mrow>
+            <mrow>\mathsf{P}_Q(x) = A_Q(x) - J_Q(x).</mrow>
+        </md>
+        Dabei ist die Summation über alle ganzen <m>m_1, m_2, \ldots, m_r</m> zu erstrecken, für welche <m>Q(m) \leqq x</m>.
+    </p>
+    <p>
+        Es sei
+        <md>
+            <mrow>\theta(s) = \sum_{m=-\infty}^{+\infty} e^{-m^2 s} \quad \text{für} \quad \Re(s) \gt 0;</mrow>
+        </md>
+        die Dirichletsche Reihe
+        <md>
+            <mrow>\theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s) = \sum_{n=1}^{\infty} a_n e^{-\lambda_n s} \quad (0 = \lambda_1 \lt \lambda_2 \lt \lambda_3 \lt \ldots)</mrow>
+        </md>
+        ist für <m>\Re(s) \gt 0</m> absolut konvergent und es ist
+        <md>
+            <mrow>\sum_{\lambda_n \leqq x} a_n = A_Q(x).</mrow>
+        </md>
+        Für jedes <m>x \gt 4</m>, welches sich nicht in der Form <m>x = \sum_{j=1}^{r} m_j^2 \alpha_j</m> mit ganzen <m>m_j</m> darstellen läßt, gilt demnach die Formel<fn xml:id="jarnik-1928-fn-9">Alle benutzten Integrationswege sind geradlinig. Vgl. z. B. Hardy-Riesz, <pubtitle>The General Theory of Dirichlet's Series</pubtitle>, <pubtitle>Cambridge Tracts</pubtitle> 18 (1915), S. 12.</fn>
+        <md>
+            <mrow xml:id="jarnik-1928-eq-6" number="yes">A_Q(x) = \frac{1}{2\pi i} \int_{\frac{1}{x} - i\infty}^{\frac{1}{x} + i\infty} \theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s) \frac{e^{xs}}{s}\, ds.</mrow>
+        </md>
+    </p>
+    <!-- page 703 (PDF 709) -->
+    <p>
+        <!-- As printed: the opening bar of |x - ...| is missing (PDF 709). -->
+        Wir setzen noch <m>\Delta(x)</m> gleich der kleinsten unter den Zahlen <m>x - \sum_{j=1}^{r} m_j^2 \alpha_j|</m>, wo die <m>m_j</m> unabhängig voneinander alle ganzen Zahlen durchlaufen.
+    </p>
+    <!-- Original: Hilfssatz 1. -->
+    <lemma xml:id="jarnik-1928-hilfssatz-1">
+        <statement>
+            <p>
+                Es sei <m>\gamma \gt 0</m>, <m>\delta \geqq 0</m>. Es sei die Abschätzung
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = O(x^{\gamma} \log^{\delta} x)</mrow>
+                </md>
+                für diejenigen <m>x</m> richtig, für welche <m>\Delta(x) \geqq \frac{1}{x^{\frac{r}{2}}}</m>; dann ist sie auch für stetig wachsendes <m>x</m> richtig.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es ist<fn xml:id="jarnik-1928-fn-10">Mit <m>c</m> bezeichne ich unterschiedslos positive, nur von <m>r, \alpha_1, \alpha_2, \ldots, \alpha_r</m> abhängige Zahlen.</fn> <m>\sum_{\frac{x}{2} \leqq Q(m) \leqq x} 1 \lt c x^{\frac{r}{2}}</m> für <m>x \gt c</m>; daher gibt es auf der Strecke <m>\frac{x}{2} \lt y \lt x</m> mindestens eine Zahl <m>y</m> mit <m>\Delta(y) \gt \frac{x}{c x^{\frac{r}{2}}} \gt \frac{1}{y^{\frac{r}{2}}}</m>. Gesetzt nun, die Behauptung sei falsch; dann würde es eine Folge von Zahlenpaaren <m>x_1, D_1, x_2, D_2, \ldots</m> mit <m>x_n \to +\infty</m>, <m>D_n \to +\infty</m> geben, so daß entweder
+            </p>
+            <p>
+                1. für alle <m>n</m> gelten würde
+                <md>
+                    <mrow>A_Q(x_n) \gt M x_n^{\frac{r}{2}} + D_n x_n^{\gamma} \log^{\delta} x_n</mrow>
+                </md>
+                oder
+            </p>
+            <p>
+                2. für alle <m>n</m> gelten würde
+                <md>
+                    <mrow>A_Q(x_n) \lt M x_n^{\frac{r}{2}} - D_n x_n^{\gamma} \log^{\delta} x_n.</mrow>
+                </md>
+            </p>
+            <p>
+                Aus 1. ergibt sich nun ein Widerspruch folgendermaßen: Es sei <m>y_n</m> die untere Grenze der <m>y</m> mit <m>y \geqq x_n</m>, <m>\Delta(y) \geqq \frac{1}{y^{\frac{r}{2}}}</m>. Dann wäre <m>\Delta(y_n) \geqq \frac{1}{y_n^{\frac{r}{2}}}</m>, <m>x_n \leqq y_n \lt 2 x_n</m> für <m>x_n \gt c</m>; weiter wäre
+                <md>
+                    <mrow>\Delta(y) \leqq \frac{1}{y^{\frac{r}{2}}} \leqq \frac{1}{x_n^{\frac{r}{2}}} \quad \text{für} \quad x_n \lt y \leqq y_n;</mrow>
+                </md>
+                also
+                <md>
+                    <mrow>\sum_{x_n \lt Q(m) \leqq y_n} 1 \geqq (y_n - x_n) \frac{1}{2} x_n^{\frac{r}{2}} - 1.</mrow>
+                </md>
+                <!-- page 704 (PDF 710) -->
+                Also
+                <md>
+                    <mrow>A_Q(y_n) \amp \geqq M x_n^{\frac{r}{2}} + (y_n - x_n) \frac{1}{2} x_n^{\frac{r}{2}} - 1 + D_n x_n^{\gamma} \log^{\delta} x_n</mrow>
+                    <mrow>\amp \geqq M \Bigl(x_n^{\frac{r}{2}} + \frac{r}{2} (y_n - x_n) y_n^{\frac{r}{2} - 1}\Bigr) + \frac{D_n}{2^{1+\gamma}} y_n^{\gamma} \log^{\delta} y_n</mrow>
+                    <mrow>\amp \geqq M y_n^{\frac{r}{2}} + \frac{D_n}{2^{1+\gamma}} y_n^{\gamma} \log^{\delta} y_n \quad \text{für} \quad y_n \gt c(\gamma, \delta),</mrow>
+                </md>
+                gegen die Voraussetzung, da <m>\Delta(y_n) \geqq \frac{1}{y_n^{\frac{r}{2}}}</m>.
+            </p>
+            <p>
+                <!-- The page prints a stray mark like "[" before the y of "der y" (PDF 710); read as "der y". -->
+                Ebenso ergibt sich ein Widerspruch aus 2.: Hier sei <m>y_n</m> die obere Grenze der <m>y \leqq x_n</m> mit <m>\Delta(y) \geqq \frac{1}{y^{\frac{r}{2}}}</m>; also <m>\Delta(y_n) \geqq \frac{1}{y_n^{\frac{r}{2}}}</m>, <m>\frac{x_n}{2} \lt y_n \leqq x_n</m>; <m>\Delta(y) \leqq \frac{1}{y^{\frac{r}{2}}}</m> für <m>y_n \leqq y \lt x_n</m>, alles für <m>x_n \gt c</m>. Also
+                <md>
+                    <mrow>\sum_{y_n \lt Q(m) \leqq x_n} 1 \geqq (x_n - y_n) \frac{1}{2} y_n^{\frac{r}{2}} - 1,</mrow>
+                </md>
+                <md>
+                    <mrow>A_Q(y_n) \amp \leqq M x_n^{\frac{r}{2}} + \frac{r}{2} (y_n - x_n) x_n^{\frac{r}{2} - 1} + 1 - D_n y_n^{\gamma} \log^{\delta} y_n</mrow>
+                    <mrow>\amp \leqq M y_n^{\frac{r}{2}} - \frac{D_n}{2} y_n^{\gamma} \log^{\delta} y_n,</mrow>
+                </md>
+                wieder gegen die Voraussetzung.
+            </p>
+        </proof>
+    </lemma>
+    <!-- Original: Hilfssatz 2. -->
+    <lemma xml:id="jarnik-1928-hilfssatz-2">
+        <statement>
+            <p>
+                Wenn <m>x</m> die Zahlen mit <m>\Delta(x) \geqq \frac{1}{x^{\frac{r}{2}}}</m> durchläuft, so ist
+                <md>
+                    <mrow>A_Q(x) = \frac{1}{2\pi i} \int_{\frac{1}{x} - i x^r}^{\frac{1}{x} + i x^r} \theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s) \frac{e^{xs}}{s}\, ds + O(1).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Wegen <xref ref="jarnik-1928-eq-6"/> und weil der Integrand für konjugiert komplexe Werte von <m>s</m> konjugiert komplexe Werte annimmt, genügt es, für die betreffenden <m>x</m> zu beweisen, daß
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-7" number="yes">\left| \int_{\frac{1}{x} + i x^r}^{\frac{1}{x} + i\xi} \theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s) \frac{e^{xs}}{s}\, ds \right| \lt c</mrow>
+                </md>
+                für alle <m>\xi \gt x^r</m> und alle <m>x \gt c</m>. Die linke Seite von <xref ref="jarnik-1928-eq-7"/> ist gleich
+                <!-- page 705 (PDF 711) -->
+                <!-- In (8) the small letter in the exponents m_j^2 alpha_j is read as alpha (open on the right at 800 dpi), as in the third line. -->
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-8" number="yes">\left\{ \begin{aligned} \amp \left| \sum_{(m)=-\infty}^{+\infty} \int_{\frac{1}{x} + i x^r}^{\frac{1}{x} + i\xi} \frac{e^{(x - \sum_j m_j^2 \alpha_j)\left(\frac{1}{x} + ti\right)}}{s}\, ds \right| \\ \amp \leqq \sum_{(m)=-\infty}^{+\infty} \left| \int_{x^r}^{\xi} \frac{e^{(x - \sum_j m_j^2 \alpha_j)\left(\frac{1}{x} + ti\right)}}{t}\, dt \right| + \frac{1}{x} \sum_{(m)=-\infty}^{+\infty} \left| \int_{x^r}^{\xi} \frac{e^{(x - \sum_j m_j^2 \alpha_j)\left(\frac{1}{x} + ti\right)}}{t\left(\frac{1}{x} + it\right)}\, dt \right| \\ \amp \leqq c \sum_{(m)=-\infty}^{+\infty} e^{-\sum_j m_j^2 \alpha_j \cdot \frac{1}{x}} \Biggl( \frac{1}{x^r \bigl|x - \sum_j m_j^2 \alpha_j\bigr|} + \frac{1}{x^{r+1}} \Biggr). \end{aligned} \right.</mrow>
+                </md>
+                Es ist aber erstens <m>\frac{1}{\bigl|x - \sum_j m_j^2 \alpha_j\bigr|} \leqq x^{\frac{r}{2}}</m>; zweitens <m>\sum_{Q(m) \leqq 2^n x} 1 \lt c (2^n x)^{\frac{r}{2}}</m> für <m>n \geqq 0</m>, <m>x \gt c</m>. Also
+                <md>
+                    <mrow>\sum_{(m)=-\infty}^{+\infty} e^{-\sum_j m_j^2 \alpha_j \cdot \frac{1}{x}} \lt c \sum_{n=1}^{\infty} (2^n x)^{\frac{r}{2}} e^{-2^{n-1}} \lt c x^{\frac{r}{2}};</mrow>
+                </md>
+                also ist die rechte Seite in <xref ref="jarnik-1928-eq-8"/> kleiner als
+                <md>
+                    <mrow>c x^{\frac{r}{2}} \Bigl( \frac{1}{x^r} x^{\frac{r}{2}} + \frac{1}{x^{r+1}} \Bigr) \lt c \quad \text{für} \quad x \gt c;</mrow>
+                </md>
+                w. z. b. w.
+            </p>
+        </proof>
+    </lemma>
+    <!-- Original: Hilfssatz 3. (its footnote 11 is on the heading "Hilfssatz 3"; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement) -->
+    <lemma xml:id="jarnik-1928-hilfssatz-3">
+        <statement>
+            <p>
+                Es sei<fn xml:id="jarnik-1928-fn-11">Vgl. Petersson, loc. cit. <xref ref="jarnik-1928-fn-3" text="custom">3)</xref>, § 2, wo analoge Rechnungen vorkommen.</fn> <m>A</m> eine positive Zahl; dann ist
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-9" number="yes">\frac{1}{2\pi i} \int_{\frac{1}{x} - \frac{A}{\sqrt{x}} i}^{\frac{1}{x} + \frac{A}{\sqrt{x}} i} \theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s) \frac{e^{xs}}{s}\, ds = \frac{\pi^{\frac{r}{2}} x^{\frac{r}{2}}}{\Gamma\bigl(\frac{r}{2} + 1\bigr) \sqrt{\alpha_1 \alpha_2 \ldots \alpha_r}} + O\Bigl(x^{\frac{r}{4}}\Bigr).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Nach einer bekannten Transformationsformel ist
+                <md>
+                    <mrow>\theta(\alpha_j s) = \sqrt{\frac{\pi}{\alpha_j s}} (1 + \psi_j(s)),</mrow>
+                </md>
+                wo
+                <md>
+                    <mrow>\psi_j(s) = 2 \sum_{m=1}^{\infty} e^{-m^2 \frac{\pi^2}{\alpha_j s}};</mrow>
+                </md>
+                <!-- page 706 (PDF 712) -->
+                wir setzen <m>s = \frac{1}{x} + ti</m>; dann ist auf unserem Integrationsweg<fn xml:id="jarnik-1928-fn-12">Mit <m>c_1</m> bezeichne ich unterschiedslos positive Zahlen, die nur von <m>\alpha_j</m>, <m>r</m> und <m>A</m> (<m>j = 1, 2, \ldots, r</m>) abhängen.</fn>
+                <md>
+                    <mrow>\Re\Bigl(\frac{1}{s}\Bigr) = \frac{x}{1 + x^2 t^2} \gt c_1 \quad \text{für} \quad x \gt c_1.</mrow>
+                </md>
+                Also
+                <md>
+                    <mrow>|\psi_j(s)| \leqq 2 e^{-\frac{\pi^2 x}{\alpha_j (1 + x^2 t^2)}} \sum_{m=1}^{\infty} e^{-\frac{\pi^2 c_1}{\alpha_j} (m^2 - 1)} \lt c_1 e^{-c_1 \frac{x}{1 + x^2 t^2}}.</mrow>
+                </md>
+                Demnach ist die linke Seite von <xref ref="jarnik-1928-eq-9"/> gleich
+                <md>
+                    <mrow>\frac{1}{2\pi} \cdot \frac{\pi^{\frac{r}{2}}}{\sqrt{\alpha_1 \alpha_2 \ldots \alpha_r}} \int_{-\frac{A}{\sqrt{x}}}^{\frac{A}{\sqrt{x}}} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}} \Bigl(1 + \chi \cdot e^{-c_1 \frac{x}{1 + x^2 t^2}}\Bigr)\, dt,</mrow>
+                </md>
+                wo <m>|\chi| \lt c_1</m>. Hier ist erstens
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-10" number="yes">\int_{-\frac{A}{\sqrt{x}}}^{\frac{A}{\sqrt{x}}} \left| \frac{e^{x\left(\frac{1}{x} + it\right)} \cdot e^{-c_1 \frac{x}{1 + x^2 t^2}}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}} \right| dt = O\Bigl(x^{\frac{r}{2}}\Bigr) \int_{0}^{A\sqrt{x}} \frac{e^{-c_1 \frac{x}{1 + t^2}}}{(1 + t^2)^{\frac{r}{4} + \frac{1}{2}}}\, dt;</mrow>
+                </md>
+                Das Maximum des Integranden für <m>t \gt 0</m> liegt für <m>x \gt c_1</m> bei <m>t^2 + 1 = \frac{c_1 x}{\frac{r}{2} + 1}</m> und ist gleich <m>O\Bigl(x^{-\frac{r}{4} - \frac{1}{2}}\Bigr)</m>; daher ist die linke Seite von <xref ref="jarnik-1928-eq-10"/> gleich <m>O\Bigl(x^{\frac{r}{4}}\Bigr)</m>. Weiter ist
+                <!-- As printed: in the second integral the exponent reads x(1/x + t), with a gap and no i (PDF 712, zoomed at 800 dpi). -->
+                <md>
+                    <mrow>\left| \int_{-\infty}^{-\frac{A}{\sqrt{x}}} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = \left| \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{e^{x\left(\frac{1}{x} + t\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = O \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{1}{t^{\frac{r}{2} + 1}}\, dt = O\Bigl(x^{\frac{r}{4}}\Bigr).</mrow>
+                </md>
+                <!-- page 707 (PDF 713) -->
+                Endlich ist
+                <md>
+                    <mrow>\int_{-\infty}^{\infty} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt = \frac{2\pi}{\Gamma\bigl(\frac{r}{2} + 1\bigr)} x^{\frac{r}{2}},</mrow>
+                </md>
+                womit die Behauptung bewiesen ist.
+            </p>
+        </proof>
+    </lemma>
+    <!-- Original: Hilfssatz 4. -->
+    <lemma xml:id="jarnik-1928-hilfssatz-4">
+        <statement>
+            <p>
+                Wenn für irgendeine Form
+                <md>
+                    <mrow>Q(u) = \alpha_1 u_1^2 + \ldots + \alpha_r u_r^2 \qquad (\alpha_j \gt 0),</mrow>
+                </md>
+                für irgendein <m>A \gt 0</m>, irgendein <m>\gamma \geqq \frac{r}{4}</m> und irgendein <m>\delta \geqq 0</m> gilt
+                <md>
+                    <mrow>\int_{\frac{1}{x} + i\frac{A}{\sqrt{x}}}^{\frac{1}{x} + i x^r} |\theta(\alpha_1 s) \ldots \theta(\alpha_r s)| \frac{ds}{|s|} = O(x^{\gamma} \log^{\delta} x),</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = O(x^{\gamma} \log^{\delta} x).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Folgt unmittelbar aus Hilfssatz <xref ref="jarnik-1928-hilfssatz-1" text="custom">1</xref>, <xref ref="jarnik-1928-hilfssatz-2" text="custom">2</xref>, <xref ref="jarnik-1928-hilfssatz-3" text="custom">3</xref>, wenn wir noch bemerken, daß der Integrand für konjugiert komplexe Werte von <m>s</m> konjugiert komplexe Werte annimmt und <m>|e^{xs}| = e</m> ist.
+            </p>
+        </proof>
+    </lemma>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="jarnik-1928-sec-3">
+    <title>Allgemeine Bemerkungen und Satz 1</title>
+    <p>
+        Für das Folgende (§ <xref ref="jarnik-1928-sec-3" text="custom">3</xref><ndash/><xref ref="jarnik-1928-sec-6" text="custom">6</xref>) machen wir folgende Verabredungen. Wir legen, bei gegebenem <m>x \gt 4</m>, auf das Intervall <m>-\infty \lt t \lt +\infty</m> alle Fareybrüche <m>\frac{h}{k}</m> mit <m>h \gtreqless 0</m>, <m>0 \lt k \leqq \sqrt{x}</m>, <m>(h, k) = 1</m> und konstruieren noch ihre Medianten, d. h. die Punkte <m>\frac{h + \bar{h}}{k + \bar{k}}</m>, wo <m>\frac{h}{k}</m>, <m>\frac{\bar{h}}{\bar{k}}</m> zwei benachbarte von unseren Fareybrüchen sind. Mit <m>\mathfrak{B}_{h,k}</m> bezeichnen wir das linksseitig abgeschlossene, rechtsseitig offene Intervall, dessen Endpunkte zwei benachbarte Medianten sind und welches den Punkt <m>\frac{h}{k}</m> enthält. Bekanntlich ist
+        <md>
+            <mrow>\mathfrak{B}_{h,k} = \Bigl\langle \frac{h}{k} - \frac{\theta}{k\sqrt{x}}, \frac{h}{k} + \frac{\theta'}{k\sqrt{x}} \Bigr),</mrow>
+        </md>
+        wo <m>\theta, \theta'</m> noch von <m>h, k, x</m> abhängen, aber den Ungleichungen <m>\frac{1}{2} \leqq \theta \leqq 1</m>, <m>\frac{1}{2} \leqq \theta' \leqq 1</m> genügen. Wenn <m>a_1, a_2, a_3</m> drei reelle Zahlen sind, <m>a_1 \gt 0</m>, so wollen wir, wenn <m>J</m> das Intervall <m>\langle a_2, a_3)</m> ist, mit <m>a_1 J</m> das Intervall <m>\langle a_1 a_2, a_1 a_3)</m> bezeichnen.
+    </p>
+    <p>
+        Es gilt nun bekanntlich<fn xml:id="jarnik-1928-fn-13">A. Krazer, <pubtitle>Lehrbuch der Thetafunktionen</pubtitle>, S. 183<ndash/>185. Leipzig: B. G. Teubner 1903.</fn> folgendes: Wenn <m>\bigl(\begin{smallmatrix} l \amp m \\ n \amp p \end{smallmatrix}\bigr)</m> eine Modulsubstitution
+        <!-- page 708 (PDF 714) -->
+        ist mit <m>n \gt 0</m>, <m>\frac{p}{n} = \frac{2h}{k}</m> <m>\bigl(</m>also <m>n = k</m> oder <m>n = \frac{k}{2}\bigr)</m>, so ist
+        <md>
+            <mrow xml:id="jarnik-1928-eq-11" number="yes">\theta(\alpha_j s) = \frac{\mathfrak{B}}{\sqrt{k\bigl(\alpha_j s - 2\pi i \frac{h}{k}\bigr)}} \bar{\theta}\Bigl(-\pi i \frac{l \alpha_j s - m\pi i}{n \alpha_j s - p\pi i}\Bigr),</mrow>
+        </md>
+        wo <m>\mathfrak{B}, \bar{\theta}</m> noch von <m>h, k, l, m, n, p</m> abhängen, dabei aber <m>|\mathfrak{B}|</m> kleiner als eine absolute Konstante ist und <m>\bar{\theta}(s)</m> eine der folgenden Gestalten hat:
+        <md>
+            <mrow xml:id="jarnik-1928-eq-12" number="yes">\left\{ \begin{aligned} \amp \bar{\theta}(s) = \sum_{m=-\infty}^{+\infty} e^{-m^2 s} \quad \text{oder} \quad \bar{\theta}(s) = \sum_{m=-\infty}^{+\infty} (-1)^m e^{-m^2 s} \quad \text{oder} \\ \amp \qquad\qquad \bar{\theta}(s) = \sum_{m=-\infty}^{+\infty} e^{-\left(\frac{2m - 1}{2}\right)^2 s}. \end{aligned} \right.</mrow>
+        </md>
+        Wenn nun <m>s = \frac{1}{x} + ti</m> und <m>t</m> im Intervall <m>\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}</m> liegt, so ist
+        <md>
+            <mrow>\Re\Bigl(-\pi i \frac{l \alpha_j s - m\pi i}{n \alpha_j s - p\pi i}\Bigr) = \frac{\pi^2 \alpha_j}{x n^2 \Bigl(\frac{\alpha_j^2}{x^2} + \bigl(\alpha_j t - \frac{2\pi h}{k}\bigr)^2\Bigr)} \gt c;</mrow>
+        </md>
+        denn es ist
+        <md>
+            <mrow>\Bigl| \alpha_j t - \frac{2\pi h}{k} \Bigr| \lt \frac{c}{k\sqrt{x}}, \qquad 0 \lt n \leqq k \leqq \sqrt{x}.</mrow>
+        </md>
+        Daher ist für <m>s = \frac{1}{x} + ti</m>, <m>t</m> in <m>\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}</m> nach <xref ref="jarnik-1928-eq-11"/> und <xref ref="jarnik-1928-eq-12"/>
+        <md>
+            <mrow xml:id="jarnik-1928-eq-13" number="yes">|\theta(\alpha_j s)| \lt \frac{c}{\sqrt{k} \sqrt[4]{\frac{1}{x^2} + \bigl(t - \frac{2\pi h}{\alpha_j k}\bigr)^2}},</mrow>
+        </md>
+        also
+        <md>
+            <mrow xml:id="jarnik-1928-eq-14" number="yes">|\theta(\alpha_j s)| \lt \frac{c}{\sqrt{k}} \operatorname{Min}\Biggl(\sqrt{x}, \frac{1}{\sqrt{\bigl|t - \frac{2\pi h}{\alpha_j k}\bigr|}}\Biggr) \qquad \Bigl(\operatorname{Min}\bigl(a, \tfrac{1}{0}\bigr) = a\Bigr).</mrow>
+        </md>
+    </p>
+    <!-- Original: Satz 1. -->
+    <theorem xml:id="jarnik-1928-satz-1">
+        <statement>
+            <!-- As printed: the second term reads alpha_2 u_3^2, a misprint for alpha_2 u_2^2 (PDF 714, zoomed on the 400 dpi photograph). -->
+            <p>
+                Es sei <m>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_3^2 + \ldots + \alpha_r u_r^2</m>, <m>\alpha_j \gt 0</m>, <m>r \geqq 4</m>; dann ist
+                <md>
+                    <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log x\Bigr) \quad \text{für} \quad r \gt 4,</mrow>
+                    <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^2 x\Bigr) \quad \text{für} \quad r = 4.</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Ich setze <m>A = \operatorname{Max} \frac{2\pi}{\alpha_j}</m>; dann ist
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-15" number="yes">\int_{\frac{1}{x} + i\frac{A}{\sqrt{x}}}^{\frac{1}{x} + i x^r} \left| \frac{\theta(\alpha_1 s) \ldots \theta(\alpha_r s)}{s}\, ds \right| \leqq \frac{1}{r} \sum_{j=1}^{r} \int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^r(\alpha_j s)}{s} \right| dt,</mrow>
+                </md>
+                wo <m>s = \frac{1}{x} + it</m> <m>\bigl(</m>denn <m>\sqrt[r]{a_1 a_2 \ldots a_r} \leqq \frac{1}{r} (a_1 + a_2 + \ldots + a_r)</m> für <m>a_j \geqq 0\bigr)</m>.
+                <!-- page 709 (PDF 715) -->
+                Aber
+                <md>
+                    <mrow>\int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^r(\alpha_j s)}{s} \right| dt \leqq \sum_{h,k} \int_{\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}} \left| \frac{\theta^r(\alpha_j s)}{s} \right| dt,</mrow>
+                </md>
+                wo ich nur über diejenigen Paare von <m>h, k</m> summiere, für welche mindestens ein Punkt von <m>\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}</m> im Intervall <m>\bigl(\frac{A}{\sqrt{x}}, x^r\bigr)</m> liegt. Es ist also sicher <m>h \gt 0</m>, da <m>\frac{2\pi}{\alpha_j} \mathfrak{B}_{0,1}</m> im Intervall <m>\bigl\langle -\frac{2\pi}{\alpha_j \sqrt{x}}, \frac{2\pi}{\alpha_j \sqrt{x}}\bigr)</m> liegt. Weiter ist für <m>t</m> aus <m>\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}</m> (wegen <m>x \gt 4</m>) <m>|s| \gt |t| \geqq \frac{2\pi}{\alpha_j} \bigl(\frac{h}{k} - \frac{1}{k\sqrt{x}}\bigr) \gt \frac{\pi}{\alpha_j} \frac{h}{k}</m>.
+            </p>
+            <p>
+                Nach <xref ref="jarnik-1928-eq-13"/> gilt also
+                <md>
+                    <mrow>\int_{\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}} \left| \frac{\theta^r(\alpha_j s)}{s} \right| dt \amp \lt c \int_{\frac{2\pi}{\alpha_j} \mathfrak{B}_{h,k}} \frac{k}{h} \frac{dt}{k^{\frac{r}{2}} \Bigl(\frac{1}{x^2} + \bigl(t - \frac{2\pi h}{\alpha_j k}\bigr)^2\Bigr)^{\frac{r}{4}}}</mrow>
+                    <mrow>\amp \lt \frac{c}{k^{\frac{r}{2} - 1} h} \int_{-\infty}^{+\infty} \frac{dt}{\bigl(\frac{1}{x^2} + t^2\bigr)^{\frac{r}{4}}} = \frac{c x^{\frac{r}{2} - 1}}{k^{\frac{r}{2} - 1} h}.</mrow>
+                </md>
+                Dieser Ausdruck ist über einige <m>h \gt 0</m> zu summieren, wobei aber stets <m>h \lt c x^{r + \frac{1}{2}}</m>; dann über <m>k</m> mit <m>0 \lt k \leqq \sqrt{x}</m>. Das ergibt
+                <md>
+                    <mrow>\int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^r(\alpha_j s)}{s} \right| dt \lt c x^{\frac{r}{2} - 1} \log x\, \Psi(x),</mrow>
+                </md>
+                wo <m>\Psi(x) = 1</m> für <m>r \gt 4</m>, <m>\Psi(x) = \log x</m> für <m>r = 4</m>. Wegen <xref ref="jarnik-1928-eq-15"/> und Hilfssatz <xref ref="jarnik-1928-hilfssatz-4" text="custom">4</xref> ist damit der Satz <xref ref="jarnik-1928-satz-1" text="custom">1</xref> bewiesen.
+            </p>
+        </proof>
+    </theorem>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="jarnik-1928-sec-4">
+    <title>Ein Hilfssatz über diophantische Approximationen</title>
+    <p>
+        Wir betrachten nun einen <m>\sigma</m>-dimensionalen Euklidischen Raum <m>R_{\sigma}</m>; seine Punkte seien durch ihre rechtwinkligen Koordinaten <m>\gamma_1, \gamma_2, \ldots, \gamma_{\sigma}</m> charakterisiert. Es sei <m>\sigma \gt 1</m>. Es seien weiter drei Zahlen <m>C, D, a</m> gegeben mit <m>0 \lt C \lt D</m>, <m>a \gt 0</m>; mit <m>W</m> bezeichnen wir den Würfel <m>C \leqq \gamma_j \leqq D</m> (<m>j = 1, 2, \ldots, \sigma</m>); mit <m>W_1</m> bezeichnen wir den Würfel <m>C \leqq \gamma_j \leqq D</m> (<m>j = 2, \ldots, \sigma</m>), den wir als Punktmenge eines (<m>\sigma - 1</m>)-dimensionalen
+        <!-- page 710 (PDF 716) -->
+        Raumes <m>R_{1,\sigma-1}</m> betrachten. Es seien nun ganze nichtnegative Zahlen<fn xml:id="jarnik-1928-fn-14">Man übersehe nicht die Unsymmetrie in bezug auf den Index 1!</fn>
+        <md>
+            <mrow>h_1 \gt 0, h_2 \gt 0, \ldots, h_{\sigma} \gt 0, \qquad k_1 \gt 0, k_2 \gt 0, \ldots, k_{\sigma} \gt 0,</mrow>
+            <mrow>n_2, n_3, \ldots, n_{\sigma}, \quad \varrho</mrow>
+        </md>
+        und eine Zahl <m>\gamma_1</m> mit <m>C \leqq \gamma_1 \leqq D</m> gegeben. Wir bezeichnen mit <m>M(h; k; n; \varrho; \gamma_1)</m> die Menge derjenigen Punkte <m>(\gamma_2, \gamma_3, \ldots, \gamma_{\sigma})</m> von <m>W_1</m>, für welche gilt
+        <md>
+            <mrow xml:id="jarnik-1928-eq-16" number="yes">\Bigl| \frac{h_1}{k_1} \gamma_1 - \frac{h_j}{k_j} \gamma_j \Bigr| \lt \frac{a}{2^{n_j} k_j 2^{\varrho}} \qquad (j = 2, 3, \ldots, \sigma).</mrow>
+        </md>
+        Das Maß der Menge <m>M(h; k; n; \varrho; \gamma_1)</m> im (<m>\sigma - 1</m>)-dimensionalen Raum <m>R_{1,\sigma-1}</m> ist höchstens
+        <md>
+            <mrow>\prod_{j=2}^{\sigma} \frac{2a}{2^{n_j} h_j 2^{\varrho}}.</mrow>
+        </md>
+        Nun sei <m>M(h; k; n; \varrho)</m> die Menge von allen Punkten <m>(\gamma_1, \gamma_2, \ldots, \gamma_{\sigma})</m> des <m>\sigma</m>-dimensionalen Würfels <m>W</m>, in welchen <xref ref="jarnik-1928-eq-16"/> gilt; ihr Maß in <m>R_{\sigma}</m> ist höchstens gleich
+        <md>
+            <mrow>\int_{C}^{D} \prod_{j=2}^{\sigma} \frac{2a}{2^{n_j} h_j 2^{\varrho}}\, d\gamma_1;</mrow>
+        </md>
+        also<fn xml:id="jarnik-1928-fn-15"><m>\mathfrak{m} M</m> sei das Maß von <m>M</m> in <m>R_{\sigma}</m>; mit <m>c_2</m> bezeichne ich unterschiedslos positive Zahlen, die nur von <m>\sigma, C, D, a</m> abhängen.</fn>
+        <md>
+            <mrow>\mathfrak{m} M(h; k; n; \varrho) \leqq \frac{c_2}{2^{n_2 + n_3 + \ldots + n_{\sigma}} h_2 h_3 \ldots h_{\sigma} 2^{\varrho(\sigma - 1)}}.</mrow>
+        </md>
+        Aus <xref ref="jarnik-1928-eq-16"/> folgt noch
+        <md>
+            <mrow>\Bigl| \frac{h_1}{k_1} \frac{k_j}{h_j} \gamma_1 - \gamma_j \Bigr| \lt \frac{a}{2^{n_j} h_j 2^{\varrho}} \qquad (j = 2, 3, \ldots, \sigma);</mrow>
+        </md>
+        für <m>\varrho \gt c_2</m> ist also, wenn <m>M(h; k; n; \varrho)</m> nicht leer ist,
+        <md>
+            <mrow xml:id="jarnik-1928-eq-17" number="yes">c_2 \frac{h_1}{k_1} \lt \frac{h_j}{k_j} \lt c_2 \frac{h_1}{k_1} \qquad (j = 2, 3, \ldots, \sigma)</mrow>
+        </md>
+        Wir beschränken uns im folgenden auf solche <m>\varrho</m>.
+    </p>
+    <p>
+        Es sei nun <m>l</m>; <m>m_1, m_2, \ldots, m_{\sigma}</m>; <m>n_2, n_3, \ldots, n_{\sigma}</m>; <m>\varrho</m> ein System von nichtnegativen ganzen Zahlen. Wir betrachten alle Mengen <m>M(h; k; n; \varrho)</m>, für welche gilt
+        <md>
+            <mrow xml:id="jarnik-1928-eq-18" number="yes">2^l \leqq h_1 \lt 2^{l+1}; \quad 2^{m_j} \leqq k_j \lt 2^{m_j + 1} \qquad (j = 1, 2, \ldots, \sigma).</mrow>
+        </md>
+        Wenn ein solches <m>M(h; k; n; \varrho)</m> nicht leer sein soll, so muß <xref ref="jarnik-1928-eq-17"/> gelten, also
+        <md>
+            <mrow>c_2 2^{l + m_j - m_1} \lt h_j \lt c_2 2^{l + m_j - m_1} \qquad (j = 2, 3, \ldots, \sigma).</mrow>
+        </md>
+        <!-- page 711 (PDF 717) -->
+        Die Summe der Maße aller dieser <m>M(h; k; n; \varrho)</m> ist daher höchstens gleich
+        <!-- The subscripts in the exponents of this display are too small to read on the scan (PDF 717, 600 dpi); they are written as the definitions above require: n_2 + n_3 + ... and m_2 + m_3 + ... in the denominator of the first fraction, m_2 + m_3 + ... and m_1 + m_2 + ... in the numerator of the second. -->
+        <md>
+            <mrow>\amp \frac{c_2 2^{(\sigma - 1) m_1}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1) l} 2^{(\sigma - 1) \varrho} 2^{m_2 + m_3 + \ldots + m_{\sigma}}} \cdot \frac{2^{\sigma l} 2^{m_2 + m_3 + \ldots + m_{\sigma}} 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{(\sigma - 1) m_1}}</mrow>
+            <mrow>\amp \qquad = c_2 \frac{2^l 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1)\varrho}} = \mathfrak{Q}.</mrow>
+        </md>
+        Wir betrachten nun die Menge <m>\bar{M}(l; m; n; \varrho)</m> derjenigen Punkte des Würfels <m>W</m>, in welchen die Ungleichungen <xref ref="jarnik-1928-eq-16"/> für mehr als
+        <md>
+            <mrow>\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2 \frac{2^l 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1)\varrho}} = \mathfrak{M}</mrow>
+        </md>
+        <!-- As printed: "höchsten" (PDF 717, zoomed at 600 dpi). -->
+        Wertsysteme von <m>h_j, k_j</m> mit <xref ref="jarnik-1928-eq-18"/> erfüllt sind; d. h. die Menge der Punkte, die in mehr als <m>\mathfrak{M}</m> Mengen <m>M(h; k; n; \varrho)</m> mit <xref ref="jarnik-1928-eq-18"/> enthalten ist; das Maß dieser Menge ist offenbar höchsten <m>\frac{\mathfrak{Q}}{\mathfrak{M}}</m>, d. h.
+        <md>
+            <mrow xml:id="jarnik-1928-eq-19" number="yes">\mathfrak{m} \bar{M}(l; m; n; \varrho) \leqq \frac{c_2}{\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2};</mrow>
+        </md>
+        alles für <m>\varrho \gt c_2</m>. Der Ausdruck rechts in <xref ref="jarnik-1928-eq-19"/> ist aber das allgemeine Glied einer konvergenten Reihe. Daher bilden diejenigen Punkte von <m>W</m>, die in unendlich vielen Mengen <m>\bar{M}(l; m; n; \varrho)</m> mit <m>\varrho \gt c_2</m> enthalten sind, eine Punktmenge vom Maß Null, die wir mit <m>N(C, D, a)</m> bezeichnen. Insbesondere haben wir also folgenden Hilfssatz bewiesen:
+    </p>
+    <!-- Original: Hilfssatz 5. (proved by the argument before it; no "Beweis") -->
+    <lemma xml:id="jarnik-1928-hilfssatz-5">
+        <statement>
+            <p>
+                Es sei <m>0 \lt C \lt D</m>, <m>a \gt 0</m>, <m>\sigma</m> ganz, <m>\sigma \gt 1</m>. Dann gibt es im Würfel <m>W</m>:
+                <md>
+                    <mrow>C \leqq \gamma_j \leqq D \qquad (j = 1, 2, \ldots, \sigma)</mrow>
+                </md>
+                des <m>\sigma</m>-dimensionalen Raumes <m>R_{\sigma}</m> eine Punktmenge <m>N(C, D, a)</m> vom Maß Null und von folgender Beschaffenheit:
+            </p>
+            <p>
+                <!-- The first rho of the next display is broken on the page (PDF 717). -->
+                Zu jedem Punkt <m>(\gamma_1, \gamma_2, \ldots, \gamma_{\sigma})</m> von <m>W - N(C, D, a)</m> gibt es eine Zahl
+                <md>
+                    <mrow>\varrho_0 = \varrho_0(\gamma_1, \gamma_2, \ldots, \gamma_{\sigma}, a),</mrow>
+                </md>
+                so daß für jedes System von nichtnegativen ganzen Zahlen
+                <md>
+                    <mrow>l; \ m_1, m_2, \ldots, m_{\sigma}; \ n_2, n_3, \ldots, n_{\sigma}; \ \varrho</mrow>
+                </md>
+                mit <m>\varrho \gt \varrho_0</m> die Ungleichungen
+                <md>
+                    <mrow>\Bigl| \frac{h_1}{k_1} \gamma_1 - \frac{h_j}{k_j} \gamma_j \Bigr| \lt \frac{a}{2^{n_j} k_j 2^{\varrho}} \qquad (j = 2, 3, \ldots, \sigma);</mrow>
+                    <mrow>2^l \leqq h_1 \lt 2^{l+1}, \quad 2^{m_1} \leqq k_1 \lt 2^{m_1 + 1}, \quad 2^{m_2} \leqq k_2 \lt 2^{m_2 + 1}, \quad \ldots,</mrow>
+                    <mrow>2^{m_{\sigma}} \leqq k_{\sigma} \lt 2^{m_{\sigma} + 1}</mrow>
+                </md>
+                <!-- page 712 (PDF 718) -->
+                höchstens
+                <md>
+                    <mrow>\mathfrak{M} = \Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2 \frac{2^l 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1)\varrho}}</mrow>
+                </md>
+                Lösungen in ganzen <m>h_j, k_j</m> (<m>j = 1, 2, \ldots, \sigma</m>) besitzen.
+            </p>
+        </statement>
+    </lemma>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="jarnik-1928-sec-5">
+    <title>Satz 2</title>
+    <!-- Original: Hilfssatz 6. -->
+    <lemma xml:id="jarnik-1928-hilfssatz-6">
+        <statement>
+            <p>
+                Es sei <m>\sigma \geqq 2</m>; <m>r_j \geqq 4</m> (<m>j = 1, 2, \ldots, \sigma</m>); <m>\sum_{j=1}^{\sigma} r_j = r</m>; <m>r_j, \sigma</m> ganz. Dann gibt es in dem <m>\sigma</m>-dimensionalen Raum der Punkte <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> eine Punktmenge <m>N</m> vom Maß Null und von folgender Beschaffenheit: Für jeden Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> mit <m>\beta_j \gt 0</m> (<m>j = 1, 2, \ldots, \sigma</m>), welcher nicht zu <m>N</m> gehört, und jedes <m>\varepsilon \gt 0</m> ist
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-20" number="yes">\int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^{r_1}(\beta_1 s) \theta^{r_2}(\beta_2 s) \ldots \theta^{r_{\sigma}}(\beta_{\sigma} s)}{s} \right| dt = O\Bigl(x^{\frac{r}{2} - \sigma + \varepsilon}\Bigr),</mrow>
+                </md>
+                wo <m>A = \max \frac{2\pi}{\beta_j}</m>, <m>s = \frac{1}{x} + it</m>.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Aus Hilfssatz <xref ref="jarnik-1928-hilfssatz-6" text="custom">6</xref> folgt dann wegen Hilfssatz <xref ref="jarnik-1928-hilfssatz-4" text="custom">4</xref> sofort
+    </p>
+    <!-- Original: Satz 2. -->
+    <theorem xml:id="jarnik-1928-satz-2">
+        <statement>
+            <p>
+                Es sei <m>\sigma \geqq 2</m>, <m>r_j \geqq 4</m> (<m>j = 1, 2, \ldots, \sigma</m>); <m>\sum_{j=1}^{\sigma} r_j = r</m>; <m>r_j, \sigma</m> ganz. Es sei
+                <md>
+                    <mrow>Q(u) \amp = \beta_1 (u_{1,1}^2 + u_{2,1}^2 + \ldots + u_{r_1,1}^2) + \beta_2 (u_{1,2}^2 + u_{2,2}^2 + \ldots + u_{r_2,2}^2)</mrow>
+                    <mrow>\amp \qquad + \ldots + \beta_{\sigma} (u_{1,\sigma}^2 + u_{2,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2).</mrow>
+                </md>
+                Dann gibt es in dem <m>\sigma</m>-dimensionalen Raum der Punkte <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> eine Punktmenge <m>N</m> vom Maß Null und von folgender Beschaffenheit:
+            </p>
+            <p>
+                Für jeden Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> mit <m>\beta_j \gt 0</m> (<m>j = 1, 2, \ldots, \sigma</m>), welcher nicht zu <m>N</m> gehört und jedes <m>\varepsilon \gt 0</m> ist
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{2} - \sigma + \varepsilon}\Bigr).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: "Beweis des Hilfssatzes 6." (the proof follows Satz 2) -->
+    <proof ref="jarnik-1928-hilfssatz-6">
+        <p>
+            Weil eine Vereinigungsmenge von abzählbar vielen Nullmengen<fn xml:id="jarnik-1928-fn-16">Statt <q>Menge vom Maß Null</q> sage ich im folgenden oft <q>Nullmenge</q>.</fn> wieder eine Nullmenge ist, genügt es zu zeigen: Zu jedem <m>\bar{C}, \bar{D}</m> mit <m>0 \lt \bar{C} \lt \bar{D}</m> gibt es eine Nullmenge <m>\bar{N}(\bar{C}, \bar{D})</m>, so daß in jedem Punkt des Würfels <m>\bar{W}</m>: <m>\bar{C} \leqq \beta_j \leqq \bar{D}</m> (<m>j = 1, 2, \ldots, \sigma</m>), der nicht zu <m>\bar{N}(\bar{C}, \bar{D})</m> gehört, für jedes <m>\varepsilon \gt 0</m> die Beziehung <xref ref="jarnik-1928-eq-20"/> erfüllt ist.
+        </p>
+        <!-- page 713 (PDF 719) -->
+        <p>
+            Es sei dauernd <m>x \gt 4</m> und wir greifen aus <m>\bar{W}</m> irgendeinen Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> heraus. Zu jedem <m>t</m> unseres Integrationsintervalls <m>\bigl(\operatorname{Max} \frac{2\pi}{\beta_j} \frac{1}{\sqrt{x}}, x^r\bigr)</m> und zu jedem <m>j</m> (<m>j = 1, 2, \ldots, \sigma</m>) gibt es genau ein Paar <m>h_j, k_j</m> so, daß <m>t</m> im Intervall <m>\frac{2\pi}{\beta_j} \mathfrak{B}_{h_j,k_j}</m> liegt; diese Werte <m>h_j, k_j</m> sind also bestimmte Funktionen von <m>t</m>, die freilich noch von <m>x, \beta_1, \beta_2, \ldots, \beta_{\sigma}</m> abhängen. Wir bilden nun zu jedem System von ganzen Zahlen
+            <md>
+                <mrow>n_1, n_2, \ldots, n_{\sigma}; \quad h_1, h_2, \ldots, h_{\sigma}; \quad k_1, k_2, \ldots, k_{\sigma}</mrow>
+            </md>
+            mit
+            <md>
+                <mrow>h_j \geqq 0, \quad 0 \lt k_j \leqq \sqrt{x}, \quad (h_j, k_j) = 1 \qquad (j = 1, 2, \ldots, \sigma)</mrow>
+            </md>
+            die Menge derjenigen <m>t</m> unseres Integrationsintervalls, welche im Durchschnitt der <m>\sigma</m> Intervalle <m>\frac{2\pi}{\beta_j} \mathfrak{B}_{h_j,k_j}</m> (<m>j = 1, 2, \ldots, \sigma</m>) liegen und die Ungleichungen
+            <md>
+                <mrow xml:id="jarnik-1928-eq-21" number="yes">\frac{1}{2^{n_j + 1} k_j \sqrt{x}} \lt \Bigl| \frac{\beta_j}{2\pi} t - \frac{h_j}{k_j} \Bigr| \leqq \frac{1}{2^{n_j} k_j \sqrt{x}} \qquad (j = 1, 2, \ldots, \sigma)</mrow>
+            </md>
+            erfüllen. Diese Menge bezeichnen wir mit <m>Q(h; k; n)</m>. Weil in <m>\frac{2\pi}{\beta_j} \mathfrak{B}_{h_j,k_j}</m> gilt
+            <md>
+                <mrow>\Bigl| \frac{\beta_j}{2\pi} t - \frac{h_j}{k_j} \Bigr| \leqq \frac{1}{k_j \sqrt{x}},</mrow>
+            </md>
+            so sind diejenigen Mengen <m>Q(h; k; n)</m> leer, für welche mindestens eine der Zahlen <m>n_j</m> negativ ist; ebenso sind diejenigen Mengen <m>Q(h; k; n)</m> leer, für welche mindestens eine der Zahlen <m>h_j</m> gleich Null ist. Weiter kommen nur die <m>h_j</m> mit <m>h_j \lt \bar{c}_2 x^{r + \frac{1}{2}}</m> in Betracht<fn xml:id="jarnik-1928-fn-17"><m>\bar{c}_2</m> bedeuten positive, nur von <m>r_j, \sigma, \bar{C}, \bar{D}</m> abhängige Zahlen.</fn>. Endlich ist jeder Punkt <m>t</m> unseres Integrationsintervalls in genau einer der abzählbar vielen Mengen <m>Q(h; k; n)</m> enthalten, ausgenommen die endlich vielen Punkte <m>t = \frac{2\pi}{\beta_j} \frac{h_j}{k_j}</m>.
+        </p>
+        <p>
+            Es genügt also zu zeigen: für fast alle Punkte <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> von <m>\bar{W}</m> gilt
+            <md>
+                <mrow>\sum_{(h),(k),(n)} \int_{Q(h;k;n)} \left| \frac{\theta^{r_1}(\beta_1 s) \ldots \theta^{r_{\sigma}}(\beta_{\sigma} s)}{s} \right| dt = O\Bigl(x^{\frac{r}{2} - \sigma + \varepsilon}\Bigr)</mrow>
+            </md>
+            für jedes <m>\varepsilon \gt 0</m>. Dabei können wir uns nach dem eben Gesagten auf die <m>Q(h; k; n)</m> mit <m>h_j \gt 0</m>, <m>n_j \geqq 0</m>, <m>h_j \lt \bar{c}_2 x^{r + \frac{1}{2}}</m> beschränken. Aus Symmetriegründen dürfen und wollen wir uns sogar auf die <m>Q(h; k; n)</m> mit
+            <md>
+                <mrow xml:id="jarnik-1928-eq-22" number="yes">2^{n_1} k_1 \geqq 2^{n_2} k_2 \geqq \ldots \geqq 2^{n_{\sigma}} k_{\sigma}</mrow>
+            </md>
+            beschränken.
+        </p>
+        <!-- page 714 (PDF 720) -->
+        <p>
+            Es sei nun <m>l</m>; <m>m_1, m_2, \ldots, m_{\sigma}</m>; <m>n_1, n_2, \ldots, n_{\sigma}</m> ein System von ganzen nichtnegativen Zahlen; wir wollen sagen, daß eine Menge <m>Q(h; k; n)</m> mit <xref ref="jarnik-1928-eq-22"/> zur Klasse <m>[l; m; n]</m> gehört, wenn
+            <md>
+                <mrow xml:id="jarnik-1928-eq-23" number="yes">2^l \leqq h_1 \lt 2^{l+1}, \quad 2^{m_j} \leqq k_j \lt 2^{m_j + 1} \qquad (j = 1, 2, \ldots, \sigma).</mrow>
+            </md>
+            Jede von unseren Mengen <m>Q(h; k; n)</m> gehört also genau einer Klasse an. Wenn eine Menge <m>Q(h; k; n)</m> der Klasse <m>[l; m; n]</m> nicht leer sein soll, so muß nach <xref ref="jarnik-1928-eq-21"/> (wegen <m>2^{n_1} k_1 \geqq 2^{n_j} k_j</m> für <m>j = 2, 3, \ldots, \sigma</m>) gelten
+            <md>
+                <mrow>\Bigl| \frac{1}{\beta_1} \frac{h_1}{k_1} - \frac{1}{\beta_j} \frac{h_j}{k_j} \Bigr| \lt \frac{\bar{c}_2}{2^{n_j} k_j 2^{\varrho}} \qquad (j = 2, 3, \ldots, \sigma),</mrow>
+            </md>
+            wo die ganze Zahl <m>\varrho</m> durch <m>2^{\varrho} \leqq \sqrt{x} \lt 2^{\varrho + 1}</m> definiert ist. Wenn wir nun den Hilfssatz <xref ref="jarnik-1928-hilfssatz-5" text="custom">5</xref> mit <m>\gamma_j = \frac{1}{\beta_j}</m>, <m>C = \frac{1}{\bar{D}}</m>, <m>D = \frac{1}{\bar{C}}</m>, <m>a = \bar{c}_2</m> anwenden, finden wir:
+        </p>
+        <p>
+            Es gibt im Würfel <m>\bar{W}</m> (<m>\bar{C} \leqq \beta_j \leqq \bar{D}</m>) eine Punktmenge <m>\bar{N}(\bar{C}, \bar{D})</m> von folgender Beschaffenheit:
+        </p>
+        <p>
+            1. Wenn der Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> die Menge <m>\bar{N}(\bar{C}, \bar{D})</m> durchläuft, so durchläuft der Punkt <m>\bigl(\frac{1}{\beta_1}, \frac{1}{\beta_2}, \ldots, \frac{1}{\beta_{\sigma}}\bigr)</m> eine Menge vom Maß Null.
+        </p>
+        <p>
+            2. Zu jedem Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> der Menge <m>\bar{W} - \bar{N}(\bar{C}, \bar{D})</m> gibt es eine Zahl
+            <md>
+                <mrow>\varrho_0 = \varrho_0(\beta_1, \beta_2, \ldots, \beta_{\sigma}; \bar{C}, \bar{D}, \sigma, r_1, r_2, \ldots, r_{\sigma}),</mrow>
+            </md>
+            so daß für alle <m>\varrho \geqq \varrho_0</m> (also für alle <m>x \geqq 2^{(\varrho_0 + 1)}</m>) und für jedes System von ganzen nichtnegativen Zahlen
+            <md>
+                <mrow>l; \ m_1, m_2, \ldots, m_{\sigma}; \ n_1, n_2, \ldots, n_{\sigma}</mrow>
+            </md>
+            höchstens
+            <!-- The upper limit of the first product is broken on the page (PDF 720) and is read as sigma. -->
+            <md>
+                <mrow>\bar{\mathfrak{M}} = 2^{\sigma - 1} \Bigl( \log x\, (l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2 \frac{2^{l + m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + \ldots + n_{\sigma}} x^{\frac{\sigma - 1}{2}}}</mrow>
+            </md>
+            Mengen <m>Q(h; k; n)</m> der Klasse <m>[l; m; n]</m> nicht leer sind.
+        </p>
+        <p>
+            Aus 1. folgt freilich, daß auch
+        </p>
+        <p>
+            3. die Menge <m>\bar{N}(\bar{C}, \bar{D})</m> das Maß Null hat.
+        </p>
+        <p>
+            Es sei nun <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> im Rest des Beweises ein fester Punkt von <m>\bar{W} - \bar{N}(\bar{C}, \bar{D})</m>; und es sei <m>x \gt \operatorname{Max}(4, 2^{\varrho_0 + 1})</m>. Wir vereinigen die Klassen <m>[l; m; n]</m> in Oberklassen <m>\{0\}, \{1\}, \ldots, \{\sigma\}</m> folgendermaßen: wenn genau <m>\tau</m> von den <m>\sigma</m> Zahlen <m>2^{m_j + n_j}</m> (<m>j = 1, 2, \ldots, \sigma</m>) größer oder gleich <m>\sqrt{x}</m> sind, so werde die Klasse <m>[l; m; n]</m> zur Oberklasse <m>\{\tau\}</m> gezählt. Wegen <xref ref="jarnik-1928-eq-22"/>, <xref ref="jarnik-1928-eq-23"/> ist offenbar
+            <md>
+                <mrow>2^{n_1 + m_1} \geqq 2^{n_2 + m_2} \geqq \ldots \geqq 2^{n_{\sigma} + m_{\sigma}}.</mrow>
+            </md>
+        </p>
+        <!-- page 715 (PDF 721) -->
+        <p>
+            Es genügt uns also zu zeigen: für unseren Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m>, für jedes <m>\varepsilon \gt 0</m> und für jedes <m>\tau</m> (<m>\tau = 0, 1, 2, \ldots, \sigma</m>) ist
+            <md>
+                <mrow xml:id="jarnik-1928-eq-24" number="yes">\sum \int_{Q(h;k;n)} \left| \frac{\theta^{r_1}(\beta_1 s) \ldots \theta^{r_{\sigma}}(\beta_{\sigma} s)}{s} \right| dt = O\Bigl(x^{\frac{r}{2} - \sigma + \varepsilon}\Bigr),</mrow>
+            </md>
+            wenn <m>Q(h; k; n)</m> alle nicht leeren Mengen der Oberklasse <m>\{\tau\}</m> durchläuft. Für ein <m>Q(h; k; n)</m> der Klasse <m>[l; m; n]</m>, die zur Oberklasse <m>\{\tau\}</m> gehört, ist nach <xref ref="jarnik-1928-eq-14"/> der Integrand kleiner als<fn xml:id="jarnik-1928-fn-18">Denn es ist <m>|s| \gt t \geqq \frac{2\pi}{\beta_1} \Bigl(\frac{h_1}{k_1} - \frac{1}{k_1 \sqrt{x}}\Bigr) \gt c_3 \frac{h_1}{k_1}</m>; mit <m>c_3</m> bezeichne ich unterschiedslos positive, nur von <m>\beta_j, r_j, \sigma</m> (<m>j = 1, 2, \ldots, \sigma</m>) abhängige Zahlen.</fn>
+            <md>
+                <mrow>c_3 \frac{2^{m_1}}{2^l} \frac{x^{\frac{r_1}{2} + \ldots + \frac{r_{\tau}}{2}}}{2^{m_1 \frac{r_1}{2} + \ldots + m_{\tau} \frac{r_{\tau}}{2}}} \cdot x^{\frac{r_{\tau+1}}{4} + \ldots + \frac{r_{\sigma}}{4}} \cdot 2^{n_{\tau+1} \frac{r_{\tau+1}}{2} + \ldots + n_{\sigma} \frac{r_{\sigma}}{2}};</mrow>
+            </md>
+            das Maß von <m>Q(h; k; n)</m> ist wegen <xref ref="jarnik-1928-eq-21"/> kleiner als
+            <md>
+                <mrow>\frac{c_3}{2^{m_1 + n_1} \sqrt{x}};</mrow>
+            </md>
+            endlich ist die Anzahl der nicht leeren <m>Q(h; k; n)</m> der Klasse <m>[l; m; n]</m> höchstens <m>\bar{\mathfrak{M}}</m>.
+        </p>
+        <p>
+            Also ist der Beitrag aller <m>Q(h; k; n)</m> der Klasse <m>[l; m; n]</m> zum Integral auf der linken Seite von <xref ref="jarnik-1928-eq-24"/> höchstens gleich
+            <md>
+                <mrow xml:id="jarnik-1928-eq-25" number="yes">\left\{ \begin{aligned} \amp c_3 x^{\frac{r_1}{2} + \ldots + \frac{r_{\tau}}{2} + \frac{r_{\tau+1}}{4} + \ldots + \frac{r_{\sigma}}{4} - \frac{\sigma}{2}} \prod_{j=1}^{\tau} \frac{1}{2^{n_j + m_j \left(\frac{r_j}{2} - 1\right)}} \cdot \prod_{j=\tau+1}^{\sigma} 2^{n_j \left(\frac{r_j}{2} - 1\right) + m_j} \\ \amp \qquad\qquad \times \log^2 x \Bigl( (l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2. \end{aligned} \right.</mrow>
+            </md>
+            Diesen Ausdruck sollen wir nun über die nichtnegativen ganzen Zahlen
+            <md>
+                <mrow>l; \ m_1, m_2, \ldots, m_{\sigma}; \ n_1, n_2, \ldots, n_{\sigma}</mrow>
+            </md>
+            summieren, wobei zu beachten ist
+            <md>
+                <mrow>2^{m_j + n_j} \geqq \sqrt{x} \quad \text{für} \quad j \leqq \tau; \quad 2^{m_j + n_j} \lt \sqrt{x} \quad \text{für} \quad j \gt \tau;</mrow>
+                <mrow>2^{m_j} \leqq \sqrt{x} \quad \text{für} \quad j = 1, 2, \ldots, \sigma; \quad 2^l \lt c_3 x^{r + \frac{1}{2}}.</mrow>
+            </md>
+            Es sei nun <m>1 \gt \varepsilon \gt 0</m>, <m>\eta = \frac{\varepsilon}{\sigma + 2}</m>. Mit <m>c_3(\varepsilon)</m> bezeichne ich unterschiedslos positive, nur von <m>\varepsilon, \beta_j, r_j, \sigma</m> (<m>j = 1, 2, \ldots, \sigma</m>) abhängige Zahlen. Die angekündigte Summation ergibt:
+            <!-- page 716 (PDF 722) -->
+            <md>
+                <mrow>\sum_{2^l \lt c_3 x^{r + \frac{1}{2}}} (l + 1)^2 \lt c_3 \log^3 x \lt c_3(\varepsilon) x^{\eta};</mrow>
+            </md>
+            <md>
+                <mrow>\sum_{\substack{2^{m_j + n_j} \geqq \sqrt{x} \\ 2^{m_j} \leqq \sqrt{x}}} \frac{(m_j + 1)^2 (n_j + 1)^2}{2^{n_j + m_j \left(\frac{r_j}{2} - 1\right)}} \amp \lt c_3(\varepsilon) \log^2 x \sum_{2^{m_j} \leqq \sqrt{x}} \frac{1}{2^{m_j \left(\frac{r_j}{2} - 1\right)}} \sum_{2^{n_j} \geqq \frac{\sqrt{x}}{2^{m_j}}} \frac{1}{2^{n_j (1 - \eta)}}</mrow>
+                <mrow>\amp \lt c_3(\varepsilon) \frac{x^{\eta}}{\sqrt{x}} \sum_{2^{m_j} \leqq \sqrt{x}} \frac{1}{2^{m_j \left(\frac{r_j}{2} - 2 + \eta\right)}} \lt c_3(\varepsilon) \frac{x^{\eta}}{\sqrt{x}};</mrow>
+            </md>
+            <md>
+                <mrow>\sum_{2^{m_j + n_j} \lt \sqrt{x}} (m_j + 1)^2 (n_j + 1)^2 2^{n_j \left(\frac{r_j}{2} - 1\right)} 2^{m_j} \amp \lt c_3 \log^4 x \cdot \sqrt{x} \sum_{2^{n_j} \lt \sqrt{x}} 2^{n_j \left(\frac{r_j}{2} - 2\right)}</mrow>
+                <mrow>\amp \lt c_3(\varepsilon) x^{\frac{r_j}{4} - \frac{1}{2} + \eta}.</mrow>
+            </md>
+            (Für <m>j = 1</m> haben wir sogar den überflüssigen Faktor <m>(n_j + 1)^2</m> hinzugefügt: man vergesse bei der Summation nicht die Bedingungen <m>r_j \geqq 4</m>.)
+        </p>
+        <p>
+            Aus diesen drei Abschätzungen sieht man aber, daß die durchzuführende Summation des Ausdruckes <xref ref="jarnik-1928-eq-25"/> höchstens
+            <!-- The r of r_j in the exponent of the last product is broken on the page (PDF 722). -->
+            <md>
+                <mrow>c_3(\varepsilon) x^{\frac{r_1}{2} + \ldots + \frac{r_{\tau}}{2} + \frac{r_{\tau+1}}{4} + \ldots + \frac{r_{\sigma}}{4} - \frac{\sigma}{2}} x^{2\eta} \prod_{j=1}^{\tau} \Bigl(\frac{x^{\eta}}{\sqrt{x}}\Bigr) \prod_{j=\tau+1}^{\sigma} \Bigl(x^{\frac{r_j}{4} - \frac{1}{2} + \eta}\Bigr) = c_3(\varepsilon) x^{\frac{r}{2} - \sigma + \varepsilon}</mrow>
+            </md>
+            ergibt, w. z. b. w.
+        </p>
+    </proof>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="jarnik-1928-sec-6">
+    <title>Satz 3</title>
+    <!-- Original: Hilfssatz 7. -->
+    <lemma xml:id="jarnik-1928-hilfssatz-7">
+        <statement>
+            <p>
+                Es sei <m>r</m> ganz, <m>r \geqq 4</m>. Dann gibt es im <m>r</m>-dimensionalen Raum der Punkte <m>(\alpha_1, \alpha_2, \ldots, \alpha_r)</m> eine Punktmenge <m>N</m> vom Maß Null und von folgender Beschaffenheit: Für jeden Punkt <m>(\alpha_1, \alpha_2, \ldots, \alpha_r)</m> mit <m>\alpha_j \gt 0</m> (<m>j = 1, 2, \ldots, r</m>), der nicht zu <m>N</m> gehört, und jedes <m>\varepsilon \gt 0</m> gilt
+                <md>
+                    <mrow>\int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta(\alpha_1 s) \theta(\alpha_2 s) \ldots \theta(\alpha_r s)}{s} \right| dt = O\Bigl(x^{\frac{r}{4} + \varepsilon}\Bigr);</mrow>
+                </md>
+                dabei ist <m>s = \frac{1}{x} + ti</m>, <m>A = \operatorname{Max} \frac{2\pi}{\alpha_j}</m>.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Nach Hilfssatz <xref ref="jarnik-1928-hilfssatz-4" text="custom">4</xref> folgt daraus sofort
+    </p>
+    <!-- Original: Satz 3. -->
+    <theorem xml:id="jarnik-1928-satz-3">
+        <statement>
+            <p>
+                Es sei <m>r</m> ganz, <m>r \geqq 4</m>. Dann gibt es im <m>r</m>-dimensionalen Raum der Punkte <m>(\alpha_1, \alpha_2, \ldots, \alpha_r)</m> eine Punktmenge <m>N</m> vom Maß Null und von folgender Beschaffenheit:
+            </p>
+            <!-- page 717 (PDF 723) -->
+            <p>
+                Es sei <m>(\alpha_1, \alpha_2, \ldots, \alpha_r)</m> ein Punkt mit <m>\alpha_j \gt 0</m> (<m>j = 1, 2, \ldots, r</m>), der nicht in <m>N</m> liegt; es sei <m>\varepsilon \gt 0</m>; endlich sei
+                <!-- The page prints a small dot before the final full stop of the next display (PDF 723); not transcribed. -->
+                <md>
+                    <mrow>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_2^2 + \ldots + \alpha_r u_r^2.</mrow>
+                </md>
+                Dann ist
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = O\Bigl(x^{\frac{r}{4} + \varepsilon}\Bigr).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: "Beweis des Hilfssatzes 7." (the proof follows Satz 3) -->
+    <proof ref="jarnik-1928-hilfssatz-7">
+        <p>
+            Wir wenden den Hilfssatz <xref ref="jarnik-1928-hilfssatz-6" text="custom">6</xref> mit <m>r_j = 4</m>, <m>\alpha_j</m> statt <m>\beta_j</m>, <m>r</m> statt <m>\sigma</m> und <m>4r</m> statt <m>r</m> an; <m>N</m> sei die dort erklärte Menge vom Maß Null, <m>(\alpha_1, \alpha_2, \ldots, \alpha_r)</m> ein Punkt mit <m>\alpha_j \gt 0</m> (<m>j = 1, 2, \ldots, r</m>), der nicht zu <m>N</m> gehört; dann ist nach dem Hilfssatz <xref ref="jarnik-1928-hilfssatz-6" text="custom">6</xref>
+            <md>
+                <mrow>\int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^4(\alpha_1 s) \ldots \theta^4(\alpha_r s)}{s} \right| dt \amp \leqq \int_{\frac{A}{\sqrt{x}}}^{x^{4r}} \left| \frac{\theta^4(\alpha_1 s) \ldots \theta^4(\alpha_r s)}{s} \right| dt</mrow>
+                <mrow>\amp = O\Bigl(x^{\frac{4r}{2} - r + \varepsilon}\Bigr) = O(x^{r + \varepsilon}).</mrow>
+            </md>
+            Nach einer Hölderschen Ungleichung<fn xml:id="jarnik-1928-fn-19">O. Hölder, <articletitle>Über einen Mittelwertsatz</articletitle>, <pubtitle>Göttinger Nachrichten</pubtitle> 1889, S. 38<ndash/>47; vgl. besonders S. 44.</fn> ist aber für <m>a_{\nu} \geqq 0</m>, <m>x_{\nu} \geqq 0</m>, <m>m \gt 1</m>
+            <md>
+                <mrow>\Bigl(\sum_{\nu=1}^{n} a_{\nu} x_{\nu}\Bigr)^m \leqq \sum_{\nu=1}^{n} a_{\nu} x_{\nu}^m \Bigl(\sum_{\nu=1}^{n} a_{\nu}\Bigr)^{m-1}.</mrow>
+            </md>
+            Durch Grenzübergang ergibt sich daraus sofort eine analoge Ungleichung für Integrale aus nichtnegativen Funktionen, aus welcher sich ergibt:
+            <md>
+                <mrow>\Biggl( \int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta(\alpha_1 s) \ldots \theta(\alpha_r s)}{s} \right| dt \Biggr)^4 \amp \leqq \int_{\frac{A}{\sqrt{x}}}^{x^r} \left| \frac{\theta^4(\alpha_1 s) \ldots \theta^4(\alpha_r s)}{s} \right| dt \Biggl( \int_{\frac{A}{\sqrt{x}}}^{x^r} \frac{dt}{|s|} \Biggr)^3</mrow>
+                <mrow>\amp = O(x^{r + \varepsilon}) \cdot O(x^{\varepsilon}) = O(x^{r + 4\varepsilon}),</mrow>
+            </md>
+            w. z. b. w.
+        </p>
+    </proof>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="jarnik-1928-sec-7">
+    <title>Satz 4</title>
+    <!-- Original: Satz 4. -->
+    <theorem xml:id="jarnik-1928-satz-4">
+        <statement>
+            <p>
+                Es sei <m>\sigma \geqq 2</m>, <m>r_j \geqq 1</m> (<m>j = 1, 2, \ldots, \sigma</m>); <m>\sum_{j=1}^{\sigma} r_j = r</m>; <m>\sigma, r_j</m> ganz. Es sei
+                <md>
+                    <mrow>Q(u) \amp = \beta_1 (u_{1,1}^2 + u_{2,1}^2 + \ldots + u_{r_1,1}^2) + \beta_2 (u_{1,2}^2 + \ldots + u_{r_2,2}^2) + \ldots</mrow>
+                    <mrow>\amp \qquad + \beta_{\sigma} (u_{1,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2).</mrow>
+                </md>
+                Dann gibt es eine Punktmenge <m>P</m> des <m>\sigma</m>-dimensionalen Raumes der Punkte <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> vom Maß Null und von folgender Beschaffenheit:
+            </p>
+            <!-- page 718 (PDF 724) -->
+            <p>
+                Wenn <m>\beta_j \gt 0</m> (<m>j = 1, 2, \ldots, \sigma</m>) und der Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> nicht zu <m>P</m> gehört, so ist
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r}{2} - \sigma} \log^{\frac{\sigma - 1}{\sigma + 1}} x\Bigr).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Herr Khintchine<fn xml:id="jarnik-1928-fn-20">A. Khintchine, <articletitle>Zur metrischen Theorie der diophantischen Approximationen</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 24 (1926), S. 706<ndash/>714. Sein Resultat ist noch schärfer und in symmetrischer Form dargestellt.</fn> hat bewiesen: es gibt im Raum der Punkte <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> eine Punktmenge <m>P</m> vom Maß Null und von folgender Beschaffenheit:
+            </p>
+            <p>
+                Zu jedem Punkt <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m>, der nicht zu <m>P</m> gehört, gibt es eine Folge von Systemen von ganzen Zahlen
+                <md>
+                    <mrow xml:id="jarnik-1928-eq-26" number="yes">\left\{ \begin{aligned} \amp \qquad\qquad p_{2,n}, p_{3,n}, \ldots, p_{\sigma,n}, q_n \qquad (n = 1, 2, 3, \ldots), \\ \amp \text{mit} \quad q_n \to +\infty, \quad \Bigl| \frac{\beta_j}{\beta_1} - \frac{p_{j,n}}{q_n} \Bigr| \lt \frac{1}{q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma - 1}} q_n} \quad (j = 2, 3, \ldots, \sigma). \end{aligned} \right.</mrow>
+                </md>
+            </p>
+            <p>
+                Wir nehmen ein solches System <m>(\beta_1, \beta_2, \ldots, \beta_{\sigma})</m> mit <m>\beta_j \gt 0</m> (<m>j = 1, 2, \ldots, \sigma</m>) und eine zugehörige Folge <xref ref="jarnik-1928-eq-26"/>. Es sei
+                <md>
+                    <mrow>Q_n(u) \amp = \beta_1 \Bigl( u_{1,1}^2 + u_{2,1}^2 + \ldots + u_{r_1,1}^2 + \frac{p_{2,n}}{q_n} (u_{1,2}^2 + \ldots + u_{r_2,2}^2) + \ldots</mrow>
+                    <mrow>\amp \qquad + \frac{p_{\sigma,n}}{q_n} (u_{1,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2) \Bigr);</mrow>
+                </md>
+                <!-- The first subscript of u_{i,k} is a short letter, read as i (PDF 724, 1000 dpi; also PDF 726). -->
+                für ganzzahlige Werte von <m>u_{i,k}</m> (d. h. in jedem Gitterpunkt) nimmt diese Form einen Wert von der Gestalt <m>\beta_1 \frac{m}{q_n}</m> (<m>m</m> ganz) an. Es ist
+                <md>
+                    <mrow>|Q_n(u) - Q(u)| \amp \leqq \frac{\beta_1}{q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma - 1}} q_n} (u_{1,2}^2 + \ldots + u_{r_{\sigma},\sigma}^2)</mrow>
+                    <mrow>\amp \leqq \frac{Q(u)}{q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma}} q_n} \quad \text{für} \quad n \gt c_3.</mrow>
+                </md>
+                Es sei <m>M_n</m> ganz, <m>M_n \leqq q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma + 1}} q_n \lt M_n + 1</m>. Wenn
+                <md>
+                    <mrow>\beta_1 \frac{M_n + \frac{1}{3}}{q_n} \leqq Q(u) \leqq \beta_1 \frac{M_n + \frac{2}{3}}{q_n},</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\beta_1 \frac{M_n + \frac{1}{3}}{q_n} \Bigl(1 - \frac{1}{q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma}} q_n}\Bigr) \leqq Q_n(u) \leqq \beta_1 \frac{M_n + \frac{2}{3}}{q_n} \Bigl(1 + \frac{1}{q_n^{1 + \frac{1}{\sigma - 1}} \log^{\frac{1}{\sigma}} q_n}\Bigr),</mrow>
+                </md>
+                <!-- page 719 (PDF 725) -->
+                also (wenn sich das Zeichen <m>o</m> auf wachsendes <m>n</m> bezieht)
+                <md>
+                    <mrow>\beta_1 \frac{M_n + \frac{1}{3} + o(1)}{q_n} \leqq Q_n(u) \leqq \beta_1 \frac{M_n + \frac{2}{3} + o(1)}{q_n},</mrow>
+                </md>
+                also
+                <md>
+                    <mrow>\beta_1 \frac{M_n}{q_n} \lt Q_n(u) \lt \beta_1 \frac{M_n + 1}{q_n}</mrow>
+                </md>
+                für <m>n \gt c_3</m>. In dem Gebiet
+                <md>
+                    <mrow>\beta_1 \frac{M_n + \frac{1}{3}}{q_n} \leqq Q(u) \leqq \beta_1 \frac{M_n + \frac{2}{3}}{q_n}</mrow>
+                </md>
+                liegen also für <m>n \gt c_3</m> keine Gitterpunkte; also ist
+                <md>
+                    <mrow>A_Q\Bigl(\beta_1 \frac{M_n + \frac{1}{3}}{q_n}\Bigr) = A_Q\Bigl(\beta_1 \frac{M_n + \frac{2}{3}}{q_n}\Bigr);</mrow>
+                </md>
+                dagegen ist
+                <md>
+                    <mrow>J_Q\Bigl(\beta_1 \frac{M_n + \frac{2}{3}}{q_n}\Bigr) - J_Q\Bigl(\beta_1 \frac{M_n + \frac{1}{3}}{q_n}\Bigr) \amp = c_3 \frac{\bigl(M_n + \frac{2}{3}\bigr)^{\frac{r}{2}} - \bigl(M_n + \frac{1}{3}\bigr)^{\frac{r}{2}}}{q_n^{\frac{r}{2}}} \gt c_3 \frac{M_n^{\frac{r}{2} - 1}}{q_n^{\frac{r}{2}}}</mrow>
+                    <mrow>\amp \gt c_3 \Bigl(\frac{M_n}{q_n}\Bigr)^{\frac{r}{2} - \sigma} \Bigl(\log \frac{M_n}{q_n}\Bigr)^{\frac{\sigma - 1}{\sigma + 1}}</mrow>
+                </md>
+                für <m>n \gt c_3</m>. Für <m>n \gt c_3</m> ist also mindestens eine der beiden Zahlen
+                <md>
+                    <mrow>\Bigl| \mathsf{P}_Q\Bigl(\beta_1 \frac{M_n + \frac{1}{3}}{q_n}\Bigr) \Bigr|, \qquad \Bigl| \mathsf{P}_Q\Bigl(\beta_1 \frac{M_n + \frac{2}{3}}{q_n}\Bigr) \Bigr|</mrow>
+                </md>
+                größer als
+                <md>
+                    <mrow>c_3 \Bigl(\frac{M_n}{q_n}\Bigr)^{\frac{r}{2} - \sigma} \Bigl(\log \frac{M_n}{q_n}\Bigr)^{\frac{\sigma - 1}{\sigma + 1}},</mrow>
+                </md>
+                womit wegen <m>\frac{M_n}{q_n} \to +\infty</m> der Satz bewiesen ist.
+            </p>
+        </proof>
+    </theorem>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="jarnik-1928-sec-8">
+    <title>Satz 5</title>
+    <!-- Original: Satz 5. -->
+    <theorem xml:id="jarnik-1928-satz-5">
+        <statement>
+            <p>
+                Es sei <m>\sigma \geqq 2</m>; <m>r_j \geqq 1</m> (<m>j = 1, 2, \ldots, \sigma</m>); <m>\sum_{j=1}^{\sigma} r_j = r</m>; <m>\sigma, r_j</m> ganz; <m>\beta_1 \gt 0, \beta_2 \gt 0, \ldots, \beta_{\sigma} \gt 0</m>. Es sei
+                <md>
+                    <mrow>Q(u) \amp = \beta_1 (u_{1,1}^2 + u_{2,1}^2 + \ldots + u_{r_1,1}^2) + \beta_2 (u_{1,2}^2 + \ldots + u_{r_2,2}^2) + \ldots</mrow>
+                    <mrow>\amp \qquad + \beta_{\sigma} (u_{1,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2).</mrow>
+                </md>
+            </p>
+            <!-- page 720 (PDF 726) -->
+            <p>
+                Behauptung:
+                <md>
+                    <mrow>\mathsf{P}_Q(x) = \Omega\Bigl(x^{\frac{r}{2} - \sigma}\Bigr).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es gibt bekanntlich eine Folge von Systemen von ganzen Zahlen
+                <md>
+                    <mrow>p_{2,n}, p_{3,n}, \ldots, p_{\sigma,n}, q_n \qquad (n = 1, 2, \ldots)</mrow>
+                </md>
+                mit <m>q_n \to +\infty</m>, <m>\Bigl| \frac{\beta_j}{\beta_1} - \frac{p_{j,n}}{q_n} \Bigr| \lt \frac{1}{q_n^{1 + \frac{1}{\sigma - 1}}}</m> (<m>j = 2, 3, \ldots, \sigma</m>). Es sei
+                <md>
+                    <mrow>Q_n(u) \amp = \beta_1 \Bigl( u_{1,1}^2 + u_{2,1}^2 + \ldots + u_{r_1,1}^2 + \frac{p_{2,n}}{q_n} (u_{1,2}^2 + \ldots + u_{r_2,2}^2) + \ldots</mrow>
+                    <mrow>\amp \qquad + \frac{p_{\sigma,n}}{q_n} (u_{1,\sigma}^2 + \ldots + u_{r_{\sigma},\sigma}^2) \Bigr);</mrow>
+                </md>
+                für jedes ganzzahlige System von <m>u_{i,k}</m> hat der Wert von <m>Q_n(u)</m> die Form <m>\beta_1 \frac{m}{q_n}</m> (<m>m</m> ganz). Es ist
+                <md>
+                    <mrow>|Q_n(u) - Q(u)| \leqq \frac{\beta_1}{q_n^{1 + \frac{1}{\sigma - 1}}} (u_{1,2}^2 + \ldots + u_{r_{\sigma},\sigma}^2) \leqq \frac{d\, Q(u)}{q_n^{1 + \frac{1}{\sigma - 1}}},</mrow>
+                </md>
+                wo <m>d = \operatorname*{Max}_{j=1,2,\ldots,\sigma} \frac{\beta_1}{\beta_j}</m> (<m>d</m> ist also ein <m>c_3</m>).
+            </p>
+            <p>
+                Nun sei <m>\bar{M}_n</m> ganz, <m>\bar{M}_n \leqq \frac{1}{6d} q_n^{1 + \frac{1}{\sigma - 1}} \lt \bar{M}_n + 1</m>. Wenn
+                <md>
+                    <mrow>\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n} \leqq Q(u) \leqq \beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n},</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n} \Bigl(1 - \frac{d}{q_n^{1 + \frac{1}{\sigma - 1}}}\Bigr) \lt Q_n(u) \lt \beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n} \Bigl(1 + \frac{d}{q_n^{1 + \frac{1}{\sigma - 1}}}\Bigr),</mrow>
+                </md>
+                also für <m>n \gt c_3</m>
+                <md>
+                    <mrow>\beta_1 \frac{\bar{M}_n}{q_n} \lt Q_n(u) \lt \beta_1 \frac{\bar{M}_n + 1}{q_n};</mrow>
+                </md>
+                im Gebiet
+                <md>
+                    <mrow>\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n} \leqq Q(u) \leqq \beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n}</mrow>
+                </md>
+                liegen also für <m>n \gt c_3</m> keine Gitterpunkte; also
+                <md>
+                    <mrow>A_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n}\Bigr) = A_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n}\Bigr);</mrow>
+                </md>
+                <!-- page 721 (PDF 727) -->
+                andererseits
+                <md>
+                    <mrow>J_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n}\Bigr) - J_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n}\Bigr) \gt c_3 \frac{\bar{M}_n^{\frac{r}{2} - 1}}{q_n^{\frac{r}{2}}} \gt c_3 \Bigl(\frac{\bar{M}_n}{q_n}\Bigr)^{\frac{r}{2} - \sigma} \quad \text{für} \quad n \gt c_3.</mrow>
+                </md>
+                Für <m>n \gt c_3</m> ist also mindestens eine der beiden Zahlen
+                <md>
+                    <mrow>\Bigl| \mathsf{P}_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{1}{3}}{q_n}\Bigr) \Bigr|, \qquad \Bigl| \mathsf{P}_Q\Bigl(\beta_1 \frac{\bar{M}_n + \frac{2}{3}}{q_n}\Bigr) \Bigr|</mrow>
+                </md>
+                größer als <m>c_3 \Bigl(\frac{\bar{M}_n}{q_n}\Bigr)^{\frac{r}{2} - \sigma}</m>, womit wegen <m>\frac{\bar{M}_n}{q_n} \to +\infty</m> der Satz bewiesen ist.
+            </p>
+        </proof>
+    </theorem>
+    <p>
+        Göttingen, den 21. November 1927.
+    </p>
+    <p>
+        (Eingegangen am 22. 11. 1927.)
+    </p>
+    </section>
 </chapter>

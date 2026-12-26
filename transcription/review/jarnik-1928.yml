@@ -1,0 +1,39 @@
+entry: jarnik-1928
+decisions:
+  - pdf_page: 706
+    where: "§ 1, final display, (Satz 1.)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The reference is printed inside the display line, kept as \\text{(Satz 1.)} in the mrow. An xref cannot go inside math. The running-text references to the same Satz are already xrefs."
+  - pdf_page: 707
+    where: "§ 1, item 4, (Satz 4)."
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The reference is printed inside the display, so it stays as \\text in the mrow. An xref cannot go inside math."
+  - pdf_page: 707
+    where: "§ 1, item 5, (Satz 5)."
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The reference is printed inside the display, so it stays as \\text in the mrow. An xref cannot go inside math."
+  - pdf_page: 713
+    where: "§ 3, opening paragraph, condition on h"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\gtrless", "\\gtreqless"]
+    note: "The page prints a stacked sign with a bar between > and <, i.e. ⋛. The mathematics needs it too: h = 0 has to be allowed, because the proof of Satz 1 (PDF 715) uses the interval B_{0,1}. Checked on the 150 dpi page only, since ./scan zoom could not be run in this session."
+  - pdf_page: 714
+    where: "Satz 1, statement, Q(u), second term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed on the 400 dpi photograph (q714-u2-tight, q714-u2-max). The subscript of u has a round lower bowl that curls to the left. The α₂ subscript right beside it, and the a₂ subscripts at the foot of the same page (q714-a2-bottom), are 2s with a flat foot. The u subscript instead matches the printed subscript 3 in a₃ on PDF 713 (q713-a3f, q713-a3g). So the page prints u₃², a misprint for u₂², which the mathematics and the same form elsewhere require. Now kept as printed, u_3, with an <!-- As printed --> comment. The transcription had silently corrected it."
+summary: "Two errors fixed. On PDF 713, h ⋛ 0 had been transcribed as ≷. On PDF 714, the photograph shows the misprint α₂u₃² in Satz 1, which the transcription had silently corrected; it is now kept as printed with a comment. Three xref requests were rejected because the references sit inside displays."
