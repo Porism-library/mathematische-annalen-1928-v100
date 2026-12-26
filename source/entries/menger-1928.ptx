@@ -89,7 +89,7 @@
     <p>
         Von den Konsequenzen der Dreiecksungleichung heben wir hier bloß eine hervor, auf die wir im folgenden öfters unter dem Namen <q><em>Stetigkeit der Metrik</em></q> hinweisen werden: <em>Sind <m>\{a_n\}</m> und <m>\{b_n\}</m></em> <m>(n = 1, 2, \ldots \text{ ad inf.})</m> <em>zwei Punktefolgen, so daß <m>\lim\limits_{n=\infty} a_n = a</m> und <m>\lim\limits_{n=\infty} b_n = b</m> gilt, dann ist <m>\lim\limits_{n=\infty} a_n b_n = ab</m>.</em> Wäre diese Behauptung unrichtig, dann gäbe es unter den Zahlen <m>a_n b_n</m> unendlich viele, etwa die Zahlen der Teilfolge <m>\{a_{i_n} b_{i_n}\}</m> <m>(n = 1, 2, \ldots \text{ ad. inf.})</m>, die sich von <m>ab</m> um mehr als eine gewisse positive Zahl <m>\varepsilon</m> unterschieden. Es wäre also für alle <m>n</m>
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-77">|a_{i_n} b_{i_n} - ab| > \varepsilon > 0. \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-77">|a_{i_n} b_{i_n} - ab| > \varepsilon > 0. \tag{$\dagger$}</mrow>
         </md>
         Da die Folgen <m>\{a_{i_n}\}</m> bzw. <m>\{b_{i_n}\}</m> als Teilfolgen von <m>\{a_n\}</m> bzw. <m>\{b_n\}</m> gegen <m>a</m> bzw. <m>b</m> konvergieren, so gilt für eine gewisse natürliche Zahl <m>\bar{n}</m>:
         <md>
@@ -136,7 +136,7 @@
         </md>
         Da die Dreiecksungleichung für die Punktetripel <m>a, b, d</m> und <m>b, c, d</m> sicher erfüllt ist, gibt es zwei nicht-negative Zahlen <m>v</m> und <m>w</m>, so daß gilt
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-78">ab + bd = ad + v, \qquad bc + cd = bd + w. \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-78">ab + bd = ad + v, \qquad bc + cd = bd + w. \tag{$\dagger$}</mrow>
         </md>
         Substituieren wir den Wert von <m>bd</m>, der sich aus der zweiten Gleichung ergibt, in die erste, so erhalten wir <m>ab + bc + cd - w = ad + v</m>. Falls nun <m>b</m> zwischen <m>a</m> und <m>c</m> liegt, so ist die linke Seite der letzten Gleichung
         <!-- page 79 (PDF 85) -->
@@ -279,8 +279,8 @@
     <p>
         2. <em>Jeder Punkt, der zwischen <m>a'</m> und <m>b</m> liegt, hat einen Abstand <m>> \frac{\lambda}{\lambda+1} ab</m> von <m>a</m>.</em> Sei nämlich <m>c</m> ein Punkt zwischen <m>a'</m> und <m>b</m>. Nach Voraussetzung liegt <m>a'</m> zwischen <m>a</m> und <m>b</m>. Aus diesen beiden Tatsachen folgt nach der Eigenschaft 3 der Zwischenbeziehung:
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-84">c \text{ ist Zwischenpunkt von } a \text{ und } b; \tag{\dagger}</mrow>
-            <mrow xml:id="menger-1928-eq-ddagger-84">a' \text{ ist Zwischenpunkt von } a \text{ und } c. \tag{\dagger\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-84">c \text{ ist Zwischenpunkt von } a \text{ und } b; \tag{$\dagger$}</mrow>
+            <mrow xml:id="menger-1928-eq-ddagger-84">a' \text{ ist Zwischenpunkt von } a \text{ und } c. \tag{$\dagger\dagger$}</mrow>
         </md>
         Der Punkt <m>c</m> ist nach <xref ref="menger-1928-eq-dagger-84" text="custom">(†)</xref> ein Zwischenpunkt von <m>a</m> und <m>b</m>, dessen Abstand von <m>a'</m> nach <xref ref="menger-1928-eq-ddagger-84" text="custom">(††)</xref> den Abstand <m>ac</m> übertrifft. Nach Definition des Punktes <m>a'</m> kann also <m>c</m> nicht in der Menge <m>A</m> liegen. Da <m>A</m> alle Zwischenpunkte von <m>a</m> und <m>b</m>, die von <m>a</m> einen Abstand <m>\leqq \frac{\lambda}{\lambda+1} ab</m> haben, enthält, so muß also <m>a'c > \frac{\lambda}{\lambda+1} ab</m> sein, w. z. b. w.
     </p>
@@ -315,8 +315,8 @@
     <p>
         Wir setzen <m>a = c_0</m> und nehmen an, es sei <m>\alpha</m> eine Ordinalzahl der ersten oder zweiten Zahlenklasse, so daß für jede Ordinalzahl <m>\beta</m>, die <m>> 0</m> und <m>\lt \alpha</m> ist, bereits ein Punkt <m>c_\beta</m> zwischen <m>a</m> und <m>b</m> bestimmt sei gemäß folgenden Bedingungen:
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-85">0 \leqq ac_\gamma \lt ac_\beta \lt r \qquad (\gamma \lt \beta \lt \alpha); \tag{\dagger}</mrow>
-            <mrow xml:id="menger-1928-eq-ddagger-85">c_\delta c_\gamma + c_\gamma c_\beta = c_\delta c_\beta \qquad (\delta \lt \gamma \lt \beta \lt \alpha). \tag{\dagger\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-85">0 \leqq ac_\gamma \lt ac_\beta \lt r \qquad (\gamma \lt \beta \lt \alpha); \tag{$\dagger$}</mrow>
+            <mrow xml:id="menger-1928-eq-ddagger-85">c_\delta c_\gamma + c_\gamma c_\beta = c_\delta c_\beta \qquad (\delta \lt \gamma \lt \beta \lt \alpha). \tag{$\dagger\dagger$}</mrow>
         </md>
         Unter diesen Voraussetzungen wählen wir einen Punkt <m>c_\alpha</m> gemäß folgenden Bedingungen:
     </p>
@@ -325,7 +325,7 @@
         <!-- page 86 (PDF 92) -->
         diesen Limespunkt wählen wir als <m>c_\alpha</m>. Offenbar ist für jedes <m>\beta \lt \alpha</m> <m>ac_\beta \lt ac_\alpha</m>. Ferner ist <m>ac_\alpha \lt r</m>. Wäre nämlich <m>ac_\alpha = r</m>, so könnte die Menge <m>\bar{U}(a; r)</m> keinen Zwischenpunkt <m>d</m> von <m>a</m> und <m>b</m> enthalten, so daß <m>c_\alpha</m> Zwischenpunkt von <m>a</m> und <m>d</m> ist, d. h. es wäre <m>c_\alpha</m> ein letzter Zwischenpunkt von <m>a</m> und <m>b</m> in <m>\bar{U}(a; r)</m>, während doch ein solcher laut Annahme nicht existiert. Es gilt also
         <md>
-            <mrow xml:id="menger-1928-eq-daggerp-86">0 \lt ac_\gamma \lt ac_\beta \lt r \qquad (\gamma \lt \beta \lt \alpha + 1) \tag{\dagger'}</mrow>
+            <mrow xml:id="menger-1928-eq-daggerp-86">0 \lt ac_\gamma \lt ac_\beta \lt r \qquad (\gamma \lt \beta \lt \alpha + 1) \tag{$\dagger'$}</mrow>
         </md>
         und wegen der Stetigkeit der Metrik für jedes <m>\beta, \gamma</m>, <m>(\beta \lt \gamma \lt \alpha)</m>
         <md>
@@ -333,7 +333,7 @@
         </md>
         also wegen <xref ref="menger-1928-eq-ddagger-85" text="custom">(††)</xref>
         <md>
-            <mrow xml:id="menger-1928-eq-ddaggerp-86">c_\delta c_\gamma + c_\gamma c_\beta = c_\delta c_\beta \qquad (\delta \lt \gamma \lt \beta \lt \alpha + 1). \tag{\dagger\dagger'}</mrow>
+            <mrow xml:id="menger-1928-eq-ddaggerp-86">c_\delta c_\gamma + c_\gamma c_\beta = c_\delta c_\beta \qquad (\delta \lt \gamma \lt \beta \lt \alpha + 1). \tag{$\dagger\dagger'$}</mrow>
         </md>
     </p>
     <p>
@@ -368,14 +368,14 @@
     <p>
         Es sei nun ein vollständiger Raum gegeben und eine abgeschlossene Teilmenge <m>M</m> des Raumes, welche zu je zweien ihrer Punkte einen Mittelpunkt enthält. Es seien <m>a_0</m> und <m>a_1</m> zwei Punkte von <m>M</m>. Wir wählen einen der in <m>M</m> sicherlich existierenden Mittelpunkte von <m>a_0</m> und <m>a_1</m> und bezeichnen ihn mit <m>a\left(\tfrac{1}{2}\right)</m>. Sein Abstand sowohl von <m>a_0</m> als auch von <m>a_1</m> ist <m>\frac{1}{2} a_0 a_1</m>. Wir nehmen an, es seien bereits für <m>p = 1, 2, \ldots 2^n</m> Punkte <m>a\left(\frac{p}{2^n}\right)</m> definiert, so daß der Abstand
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-87">a\left(\frac{p}{2^n}\right) a\left(\frac{q}{2^n}\right) = \frac{|p-q|}{2^n} a_0 a_1. \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-87">a\left(\frac{p}{2^n}\right) a\left(\frac{q}{2^n}\right) = \frac{|p-q|}{2^n} a_0 a_1. \tag{$\dagger$}</mrow>
         </md>
         Wir wählen dann einen der in <m>M</m> enthaltenen Mittelpunkte von <m>a\left(\frac{p}{2^n}\right)</m> und <m>a\left(\frac{p+1}{2^n}\right)</m> und bezeichnen ihn mit <m>a\left(\frac{2p+1}{2^{n+1}}\right)</m>. Wir setzen ferner
         <m>a\left(\frac{2p}{2^{n+1}}\right) = a\left(\frac{p}{2^n}\right)</m>. Dadurch ist für <m>p = 1, 2, \ldots, 2^{n+1}</m> ein Punkt <m>a\left(\frac{p}{2^{n+1}}\right)</m>
         <!-- page 88 (PDF 94) -->
         definiert. Betrachten wir den Abstand von <m>a\left(\frac{p}{2^{n+1}}\right)</m> und <m>a\left(\frac{q}{2^{n+1}}\right)</m>. Sind <m>p</m> und <m>q</m> beide gerade Zahlen, so ergibt sich der Abstand aus <xref ref="menger-1928-eq-dagger-87" text="custom">(†)</xref> <m>= \frac{|p-q|}{2^{n+1}} a_0 a_1</m>. Es sei eine der beiden Zahlen ungerade, etwa <m>p = 2p'</m>, <m>q = 2q' - 1</m>, wo <m>p'</m> und <m>q'</m> ganze Zahlen sind, und es sei etwa <m>p \lt q</m>. Der Punkt <m>a\left(\frac{q}{2^{n+1}}\right)</m> ist Zwischenpunkt von <m>a\left(\frac{q'-1}{2^n}\right)</m> und <m>a\left(\frac{q'}{2^n}\right)</m> und für <m>p' \lt q' - 1</m> ist <m>a\left(\frac{q'-1}{2^n}\right)</m> Zwischenpunkt von <m>a\left(\frac{q'}{2^n}\right)</m> und <m>a\left(\frac{p'}{2^n}\right)</m>. Also ist, wofern nicht <m>q' - 1 = p'</m> gilt, <m>a\left(\frac{q}{2^{n+1}}\right)</m> Zwischenpunkt von <m>a\left(\frac{p'}{2^n}\right)</m> und <m>a\left(\frac{q'}{2^n}\right)</m>. Der Abstand <m>a\left(\frac{q}{2^{n+1}}\right) a\left(\frac{q'-1}{2^n}\right) = \frac{1}{2^{n+1}} a_0 a_1</m>; nach <xref ref="menger-1928-eq-dagger-87" text="custom">(†)</xref> ist der Abstand <m>a\left(\frac{q'-1}{2^n}\right) a\left(\frac{p'}{2^n}\right) = \frac{|p'-q'+1|}{2^n} a_0 a_1</m>, also ist <m>a\left(\frac{q}{2^{n+1}}\right) a\left(\frac{p}{2^{n+1}}\right) = \frac{|p-q|}{2^n} a_0 a_1</m>.<!-- As printed: denominator 2^n in this last formula (PDF 94). --> Analog beweist man diese Formel für den Fall <m>p > q</m>, und für den Fall, daß <m>p</m> und <m>q</m> zwei ungerade Zahlen sind. Dadurch ist die Formel <xref ref="menger-1928-eq-dagger-87" text="custom">(†)</xref> für <m>n + 1</m> bewiesen. Wir können demnach durch eine abzählbare Folge von Auswahlen (nämlich von Wahlen der sukzessiven Mittelpunkte) sukzessive für jede natürliche Zahl <m>n</m> und für jedes <m>p \leqq 2^n</m> einen Punkt <m>a\left(\frac{p}{2^n}\right)</m> definieren, so daß für je zwei dieser Punkte die Formel <xref ref="menger-1928-eq-dagger-87" text="custom">(†)</xref> gilt. Das heißt, wir können für jede dyadisch rationale Zahl <m>r</m> einen Punkt <m>a(r)</m> definieren, so daß für je zwei dyadisch rationale Zahlen <m>r</m> und <m>r'</m> die Beziehung gilt
         <md>
-            <mrow xml:id="menger-1928-eq-ddagger-88">a(r) a(r') = |r - r'| \cdot a_0 a_1. \tag{\dagger\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-ddagger-88">a(r) a(r') = |r - r'| \cdot a_0 a_1. \tag{$\dagger\dagger$}</mrow>
         </md>
     </p>
     <p>
@@ -1410,7 +1410,7 @@
     <p>
         Um dies zu zeigen, betrachten wir in einer <m>n</m>-dimensionalen Ebene <m>J</m> des <m>R_{n+2}</m> ein System von Punkten <m>p_1', \ldots, p_{n+1}'</m>, so daß <m>p_i' p_k' = p_i p_k</m> <m>(i, k = 1, \ldots, n+1)</m> gilt. Ferner betrachten wir eine Hyperebene <m>H</m> des <m>R_{n+2}</m>, welche <m>J</m> enthält. In <m>H</m>, aber außerhalb von <m>J</m>, wählen wir zwei Punktefolgen <m>\{p_{n+2}^k\}</m> und <m>\{p_{n+3}^k\}</m> <m>(k = 1, 2, \ldots \text{ ad inf.})</m>, so daß <m>\lim\limits_{k=\infty} p_{n+2}^k = p_{n+2}'</m> und <m>\lim\limits_{k=\infty} p_{n+3}^k = p_{n+3}'</m> ist. Es gilt dann offenbar:
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-131">\begin{gathered} \lim_{k=\infty} p_{n+2}^k p_i' = p_{n+2}' p_i', \qquad \lim_{k=\infty} p_{n+3}^k p_i' = p_{n+3}' p_i', \\ \lim_{k=\infty} p_{n+2}^k p_{n+3}^k = p_{n+2}' p_{n+3}'. \end{gathered} \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-131">\begin{gathered} \lim_{k=\infty} p_{n+2}^k p_i' = p_{n+2}' p_i', \qquad \lim_{k=\infty} p_{n+3}^k p_i' = p_{n+3}' p_i', \\ \lim_{k=\infty} p_{n+2}^k p_{n+3}^k = p_{n+2}' p_{n+3}'. \end{gathered} \tag{$\dagger$}</mrow>
         </md>
         Da für jedes <m>k</m> die Punkte <m>p_1', \ldots, p_{n+1}', p_{n+2}^k, p_{n+3}^k</m> in <m>H</m> liegen, so gilt nach der <xref ref="menger-1928-eq-volumsformel" text="custom">Volumsformel</xref> für jedes <m>k</m> die Beziehung <m>D(p_1', \ldots, p_{n+1}', p_{n+2}^k, p_{n+3}^k) = 0</m>.
         <!-- page 132 (PDF 138) -->
@@ -1541,11 +1541,11 @@
     <p>
         Eine Betrachtung der Bedingungen unseres Theorems zeigt auch, warum die Aussage nicht nur für metrische, sondern für beliebige <em>halbmetrische</em> Räume gilt, mit anderen Worten: warum die Gültigkeit der Dreiecksungleichung nicht eigens vorausgesetzt werden muß. Für einen Raum, der mit einer Teilmenge eines <m>R_n</m> abstandsgleich ist, gilt die Dreiecksungleichung von selbst. Anderseits wird sie auch durch die Bedingungen unseres Theorems gewährleistet. Denn angenommen, es sei für je drei Punkte von <m>R_n</m> <m>\operatorname{sign} D(p_1, p_2, p_3) \neq \operatorname{sign}(-1)^2</m>, also
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-136">D(p_1, p_2, p_3) \leqq 0. \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-136">D(p_1, p_2, p_3) \leqq 0. \tag{$\dagger$}</mrow>
         </md>
         Es ist
         <md>
-            <mrow xml:id="menger-1928-eq-ddagger-136">\begin{aligned} D(p_1, p_2, p_3) = {} \amp -(p_1 p_2 + p_1 p_3 + p_2 p_3)(p_1 p_2 - p_1 p_3 + p_2 p_3) \\ \amp (p_1 p_2 - p_1 p_3 + p_2 p_3)(-p_1 p_2 + p_1 p_3 + p_2 p_3), \end{aligned} \tag{\dagger\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-ddagger-136">\begin{aligned} D(p_1, p_2, p_3) = {} \amp -(p_1 p_2 + p_1 p_3 + p_2 p_3)(p_1 p_2 - p_1 p_3 + p_2 p_3) \\ \amp (p_1 p_2 - p_1 p_3 + p_2 p_3)(-p_1 p_2 + p_1 p_3 + p_2 p_3), \end{aligned} \tag{$\dagger\dagger$}</mrow>
         </md>
         <!-- As printed: the second and the third factor are both "(p_1 p_2 - p_1 p_3 + p_2 p_3)" (checked at 600 dpi, PDF 142). -->
         und man bestätigt sofort, daß aus <xref ref="menger-1928-eq-dagger-136" text="custom">(†)</xref> und <xref ref="menger-1928-eq-ddagger-136" text="custom">(††)</xref> folgt, daß jeder der drei letzten Faktoren auf der rechten Seite von <xref ref="menger-1928-eq-ddagger-136" text="custom">(††)</xref> nicht-negativ ist. Die Bedingung <m>B_3</m> ist also mit der Dreiecksungleichung äquivalent, was übrigens
@@ -1732,7 +1732,7 @@
     <p>
         Es möge nun die Metrik eines vorgelegten halbmetrischen Raumes der schärfsten Stetigkeitsforderung genügen, nämlich <em>gleichmäßig stetig</em> sein. Die Forderung besagt, daß es zu jedem <m>\varepsilon > 0</m> ein <m>\delta > 0</m> gibt, so daß für alle Punktequadrupel <m>a_1, a_2, b_1, b_2</m>, welche der Bedingung <m>a_1 b_1 + a_2 b_2 \lt \delta</m> genügen, stets auch die Beziehung <m>|a_1 a_2 - b_1 b_2| \lt \varepsilon</m> gilt. Mit anderen Worten: Bezeichnet <m>f(\delta)</m> die obere Schranke der Werte der Funktion <m>|a_1 a_2 - b_1 b_2|</m> auf der Menge aller Punktequadrupel, die der Beziehung <m>a_1 b_1 + a_2 b_2 = \delta</m> genügen, dann gilt <m>\lim\limits_{x=0} f(x) = 0</m>. Ist nun die mit <m>x</m> monoton wachsende (gleichsam <em>stetigkeitserzeugende</em>) Funktion <m>f(x)</m> die in gewissem Sinn einfachste Funktion, welche der vorgeschriebenen Bedingung <m>\lim\limits_{x=0} f(x) = 0</m> genügt, nämlich <m>f(x) = x</m>, so gilt für je vier Punkte <m>a_1, a_2, b_1, b_2</m> die Beziehung:
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-144">|a_1 a_2 - b_1 b_2| \leqq a_1 b_1 + a_2 b_2. \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-144">|a_1 a_2 - b_1 b_2| \leqq a_1 b_1 + a_2 b_2. \tag{$\dagger$}</mrow>
         </md>
         Dies ist aber gleichbedeutend damit, daß für je drei Punkte <m>a, b, c</m> die sogenannte <em>Dreiecksungleichung</em>
         <md>
@@ -1763,7 +1763,7 @@
     <p>
         Herr L. Vietoris hat mich darauf hingewiesen, daß die Menge aller reellen Zahlen zwischen 0 und 1 <m>(0 \leqq x \leqq 1)</m>, wenn man als Abstand der Punkte <m>x</m> und <m>y</m> die Zahl <m>(x - y)^2</m> festsetzt, einen Bogen darstellt, welcher im angeführten Sinn die untere Länge Null hat. In Verfolgung des Gedankens von Herrn Vietoris sieht man: <em>Zu jeder reellen Zahl <m>\gamma \lt 1</m> gibt es einen halbmetrischen Raum mit gleichmäßig stetiger Metrik, in welchem für je drei Punkte <m>a, b, c</m> die Beziehung</em>
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-145">ab + bc \geqq \gamma \cdot ac \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-145">ab + bc \geqq \gamma \cdot ac \tag{$\dagger$}</mrow>
         </md>
         <em>erfüllt ist und welcher Bögen von der unteren Länge Null enthält.</em> Sei eine Zahl <m>\gamma \lt 1</m> vorgegeben. Um die Richtigkeit der Behauptung einzusehen, betrachte man die Menge aller reellen Zahlen <m>x</m>, die der Ungleichung <m>0 \leqq x \leqq 1</m> genügen und setzen als Abstand <m>r(x, y)</m> der Punkte <m>x</m> und <m>y</m> die Zahl <m>r(x, y) = |x - y|^{\kappa}</m> fest, wo <m>\kappa</m> eine reelle Zahl bedeutet,
         <!-- page 146 (PDF 152) -->
@@ -1890,12 +1890,12 @@
         Es seien in einem Raum, in dem eine Flächenmetrik vorliegt (d. h. eine nicht-negative Funktion der Punktetripel definiert ist, welche den Bedingungen <m>S_2, U_2, O_2^s</m> genügt), zwei geordnete Tripel von Punkten <m>a_1, a_2, a_3</m>, und <m>b_1, b_2, b_3</m> gegeben. Als ihren Abstand im Sinne der Flächenmetrik bezeichnen wir folgenden in den beiden Tripeln symmetrischen Ausdruck, der als Summe von Dreiecksinhalten ausschließlich auf Grund der Flächenfunktion berechenbar ist und den wir <m>r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix}</m> nennen:
         <!-- page 150 (PDF 156) -->
         <md>
-            <mrow xml:id="menger-1928-eq-dagger-150">r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix} = \frac{1}{2} \left( \begin{array}{l} \phantom{+}\, a_1 b_1 b_2 + a_2 b_1 b_2 + a_1 a_2 b_1 + a_1 a_2 b_2 + \\ + a_1 b_1 b_3 + a_3 b_1 b_3 + a_1 a_3 b_1 + a_1 a_3 b_3 + \\ + a_2 b_2 b_3 + a_3 b_2 b_3 + a_2 a_3 b_2 + a_2 a_3 b_3 \end{array} \right). \tag{\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-dagger-150">r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix} = \frac{1}{2} \left( \begin{array}{l} \phantom{+}\, a_1 b_1 b_2 + a_2 b_1 b_2 + a_1 a_2 b_1 + a_1 a_2 b_2 + \\ + a_1 b_1 b_3 + a_3 b_1 b_3 + a_1 a_3 b_1 + a_1 a_3 b_3 + \\ + a_2 b_2 b_3 + a_3 b_2 b_3 + a_2 a_3 b_2 + a_2 a_3 b_3 \end{array} \right). \tag{$\dagger$}</mrow>
         </md>
         <!-- The subscripts 2 and 3 are much alike in this type; in this display and in the inequalities below they are read by the structure of the formulas (the pairs 1-2, 1-3, 2-3 in the three lines; each inequality an instance of U_2), PDF 156-157. -->
         Fordern wir, daß die Flächenfunktion hinsichtlich dieser aus ihr abgeleiteten Abstandsfunktion eine <em>gleichmäßig stetige Funktion</em> der Punktetripel sei, so bedeutet dies: Zu jedem <m>\varepsilon > 0</m> existiert ein <m>\delta > 0</m>, so daß für je zwei geordnete Punktetripel <m>a_1, a_2, a_3</m> und <m>b_1, b_2, b_3</m>, welche einen Abstand <m>r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix} \lt \delta</m> besitzen, die Beziehung <m>|a_1 a_2 a_3 - b_1 b_2 b_3| \lt \varepsilon</m> gilt. Mit anderen Worten: Bezeichnet <m>f(\delta)</m> die obere Schranke der Werte der Funktion <m>|a_1 a_2 a_3 - b_1 b_2 b_3|</m> auf der Menge aller Punktetripel, die der Beziehung <m>r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix} = \delta</m> genügen, dann gilt <m>\lim\limits_{\delta=0} f(\delta) = 0</m>. Ist nun diese mit <m>x</m> monoton wachsende stetigkeitserzeugende Funktion <m>f(x)</m> die in gewissem Sinn einfachste Funktion, welche der vorgeschriebenen Bedingung <m>\lim\limits_{x=0} f(x) = 0</m> genügt, nämlich <m>f(x) = x</m>, so gilt für je sechs Punkte <m>a_1, a_2, a_3, b_1, b_2, b_3</m> die Beziehung
         <md>
-            <mrow xml:id="menger-1928-eq-ddagger-150">|a_1 a_2 a_3 - b_1 b_2 b_3| \leqq r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix}, \tag{\dagger\dagger}</mrow>
+            <mrow xml:id="menger-1928-eq-ddagger-150">|a_1 a_2 a_3 - b_1 b_2 b_3| \leqq r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix}, \tag{$\dagger\dagger$}</mrow>
         </md>
         wo für <m>r\begin{pmatrix} a_1, a_2, a_3 \\ b_1, b_2, b_3 \end{pmatrix}</m> der Ausdruck <xref ref="menger-1928-eq-dagger-150" text="custom">(†)</xref> zu substituieren ist. Dies ist aber gleichbedeutend damit, daß für je vier Punkte <m>a, b, c, d</m> die Tetraederungleichung
         <md>
