@@ -1,8 +1,1024 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gotzky-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eine zahlentheoretische Anwendung von Modulfunktionen zweier Veränderlicher</title>
+    <!-- Byline as printed: "Von Fritz Götzky in Bieber." -->
     <author>Fritz Götzky</author>
+
+    <introduction>
+    <!-- page 411 (PDF 417) -->
     <p>
-        Not yet transcribed (printed pages 411-437).
+        Die <em>Modulfunktionen von mehreren Variablen</em> hat Herr Hilbert eingeführt. Die ersten Arbeiten darüber sind von Herrn Blumenthal veröffentlicht worden. In letzter Zeit hat sich, und zwar besonders vom zahlentheoretischen Standpunkt aus, Herr Hecke mit diesen Funktionen befaßt, vor allem mit den dem allgemeinen reellen quadratischen Zahlkörper zugeordneten Modulfunktionen. Schon auf diese letzteren scheinen manche fundamentalen Sätze über elliptische Modulfunktionen nicht verallgemeinerungsfähig zu sein. Es ist daher wohl zweckmäßig, zunächst einmal in speziellen quadratischen Zahlkörpern zu arbeiten, in denen diese Funktionen noch besonders einfache Eigenschaften haben, um dann aus den Ergebnissen Schlüsse auf die allgemeineren Modulfunktionen zu ziehen, für deren Untersuchung so auch die arithmetischen Sonderheiten spezieller Zahlkörper nutzbar werden.
     </p>
+    <p>
+        In dieser Arbeit wird der Körper <m>\boldsymbol{k}(\sqrt{5})</m>, der quadratische Zahlkörper mit der Diskriminante 5, zugrunde gelegt. Das Ziel ist der Beweis des folgenden arithmetischen Satzes mit Hilfe von Modulfunktionen dieses Körpers.
+    </p>
+    <!-- Original: Satz I. -->
+    <theorem xml:id="gotzky-1928-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Jede ungerade ganze total positive Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m> ist so oft als Summe von vier ganzen Quadratzahlen desselben Körpers darstellbar, als die achtfache Summe der Normen der Idealteiler der Zahl beträgt. Jede gerade ganze total positive Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m> ist so oft als Summe von vier ganzen Quadratzahlen des Körpers darstellbar, als die 12-fache Summe der Normen der geraden Idealteiler, vermindert um die 24-fache Summe der Normen der ungeraden Idealteiler, beträgt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Im ersteren Fall einer ungeraden Zahl, in welchem genaue Analogie zum Jacobischen Satz im rationalen Zahlkörper besteht, ist der Satz be-
+        <!-- page 412 (PDF 418) -->
+        reits von Herrn Kirmse<!-- Original: footnote 1 --><fn xml:id="gotzky-1928-fn-1">Joh. Kirmse, <articletitle>Zur Darstellung total positiver Zahlen als Summen von vier Quadraten</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 21 (1924), S. 195<ndash/>202.</fn> auf anderem Wege bewiesen. Man kann leicht einsehen, daß in keinem weiteren quadratischen Zahlkörper jede ganze total positive Zahl als Quadratsumme von vier ganzen Körperzahlen darstellbar ist. Dem Beweis von Satz I liegt der folgende Gedankengang zugrunde.
+    </p>
+    <p>
+        Satz I, zunächst das Ergebnis empirischer Rechnung, gibt Veranlassung zur Aufstellung der vermutlichen Identität
+        <md>
+            <mrow xml:id="gotzky-1928-eq-1" number="yes">\Bigl(\sum_{\mu} q^{\mu^2} q'^{\mu'^2}\Bigr)^4 = 1 + \sum_{\mu \succ 0} A_{\mu} q^{\mu} q'^{\mu'}</mrow>
+        </md>
+        in zwei unabhängigen komplexen Variablen <m>q</m> und <m>q'</m> (<m>|q| \lt 1, |q'| \lt 1</m>), wobei <m>\mu</m> links alle ganzen, rechts alle total positiven ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> durchläuft, <m>\mu'</m> die Konjugierte zu <m>\mu</m> bedeutet und <m>A_{\mu}</m> diejenige arithmetische Funktion ist, die nach Satz I die Anzahl der Zerlegungen von <m>\mu</m> in vier Quadrate angibt. Auf beiden Seiten dieser Formel treten Reihen vom Typus
+        <md>
+            <mrow>\sum_{\mu \succ 0} a_{\mu} q^{\mu} q'^{\mu'}</mrow>
+        </md>
+        auf, die Herr Hecke als Potenzreihen im Körper <m>\boldsymbol{k}(\sqrt{5})</m> bezeichnet hat. Da jede Funktion auf höchstens eine Art in Form einer solchen Potenzreihe darstellbar ist, so ist die Identität <xref ref="gotzky-1928-eq-1"/> völlig gleichbedeutend mit dem arithmetischen Satz I. Von dem Quotienten
+        <md>
+            <mrow>\frac{1 + \sum\limits_{\mu \succ 0} A_{\mu} q^{\mu} q'^{\mu'}}{\Bigl(\sum\limits_{\mu} q^{\mu^2} q'^{\mu'^2}\Bigr)^4},</mrow>
+        </md>
+        der aus den beiden Seiten der Formel <xref ref="gotzky-1928-eq-1"/> gebildet ist, wird nun nachgewiesen, daß er in seiner Abhängigkeit von <m>\tau</m> und <m>\tau'</m>, wenn man <m>q = e^{\frac{\pi i \tau}{\sqrt{5}}}</m>, <m>q' = e^{\frac{-\pi i \tau'}{\sqrt{5}}}</m> setzt, eine <em>Modulfunktion</em> darstellt, d. h. daß er bei Ausübung aller Substitutionen der <em>Modulgruppe in <m>\boldsymbol{k}(\sqrt{5})</m></em> nur in endlich viele, und zwar neun weitere Funktionen übergeht. Die so erhaltenen zehn Modulfunktionen erweisen sich sämtlich als <em>regulär</em> im <em>Fundamentalbereich</em> dieser Modulgruppe, woraus nach einem allgemeinen Satz ihre Konstanz und damit die Identität <xref ref="gotzky-1928-eq-1"/> folgt.
+    </p>
+    <p>
+        Die §§ <xref ref="gotzky-1928-sec-1" text="custom">1</xref> bis <xref ref="gotzky-1928-sec-3" text="custom">3</xref> handeln von der Theorie der <em>Modulfunktionen im Körper <m>\boldsymbol{k}(\sqrt{5})</m></em>. Es wird in § <xref ref="gotzky-1928-sec-1" text="custom">1</xref> die <em>Modulgruppe in <m>\boldsymbol{k}(\sqrt{5})</m></em> gemäß der Hilbertschen Definition<!-- Original: footnote 2 --><fn xml:id="gotzky-1928-fn-2">Vgl. Blumenthal, <articletitle>Über Modulfunktionen von mehreren Veränderlichen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 56 (1903), S. 510.</fn> aufgestellt und ihre Erzeugung durch drei spezielle
+        <!-- page 413 (PDF 419) -->
+        <em>Modulsubstitutionen</em> durchgeführt. Der in § <xref ref="gotzky-1928-sec-2" text="custom">2</xref> eingeführte <em>Fundamentalbereich</em> <m>\mathfrak{M}</m>, der keinen Spezialfall des von Herrn Blumenthal für die allgemeineren Modulgruppen aufgestellten Fundamentalbereichs darstellt, ist wohl die richtige Verallgemeinerung des bekannten Fundamentalbereichs<!-- Original: footnote 3 --><fn xml:id="gotzky-1928-fn-3">Der Bereich (bis auf abzurechnende Randpunkte): <m>-\frac{1}{2} \leqq \Re\tau \lt \frac{1}{2}</m>, <m>|\tau| \geqq 1</m>, <m>\Im\tau \gt 0</m> (<m>\Re\tau = {}</m>Realteil von <m>\tau</m>, <m>\Im\tau = {}</m>Imaginärteil von <m>\tau</m>).</fn> der gewöhnlichen Modulgruppe. § <xref ref="gotzky-1928-sec-3" text="custom">3</xref> bringt einen allgemeinen Satz über <em>reguläre Modulfunktionen</em> des Körpers <m>\boldsymbol{k}(\sqrt{5})</m>. In den §§ <xref ref="gotzky-1928-sec-4" text="custom">4</xref> und <xref ref="gotzky-1928-sec-6" text="custom">6</xref> werden die Transformationsformeln für die in der zu beweisenden Identität <xref ref="gotzky-1928-eq-1"/> auftretenden Reihen abgeleitet, wobei für die in der rechten Seite enthaltenen Funktionen ein von Herrn Hecke in seiner Arbeit <q><articletitle>Analytische Funktionen und algebraische Zahlen. II. Teil</articletitle></q><!-- Original: footnote 4; its mark is printed inside the closing quotation mark, where PreTeXt allows no footnote --><fn xml:id="gotzky-1928-fn-4"><pubtitle>Abhandlungen aus dem Math. Seminar der Hamburgischen Universität</pubtitle>. III. Bd. (1924), S. 213<ndash/>236. Leipzig: B. G. Teubner.</fn> angewandtes Verfahren benutzt wird. Die in § <xref ref="gotzky-1928-sec-5" text="custom">5</xref> ausgeführten Abschätzungen der <em>Thetafunktionen</em>, die durch die Wahl des Fundamentalbereiches <m>\mathfrak{M}</m> ermöglicht werden, besagen übrigens, daß diese Funktionen im ganzen Definitionsbereich, von trivialen Faktoren abgesehen, absolut genommen oberhalb einer festen positiven Schranke liegen, eine Eigenschaft, die man den elliptischen Thetafunktionen in ihrer Produktdarstellung ohne weiteres ansieht. In § <xref ref="gotzky-1928-sec-7" text="custom">7</xref> wird der Beweis von Satz I zu Ende geführt, wobei sich ein Zusammenhang zwischen der Dedekindschen <m>\eta</m>-Funktion aus der Theorie der elliptischen Modulfunktionen und Funktionen des Körpers <m>\boldsymbol{k}(\sqrt{5})</m> ergibt. Erwähnt sei noch, daß zu den Funktionen des § <xref ref="gotzky-1928-sec-6" text="custom">6</xref>, die auf Grund des empirisch gefundenen Satzes I aufgestellt wurden, auch die von Herrn Siegel in seiner Arbeit <q><articletitle>Additive Theorie der Zahlkörper. I</articletitle> (<pubtitle>Math. Annalen</pubtitle> 87 (1922), S. 1<ndash/>35)</q> veröffentlichte approximative Methode führt, die eine Verallgemeinerung der Hardy-Littlewood-Ramanujanschen analytischen Methode auf algebraische Zahlkörper darstellt.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="gotzky-1928-sec-1">
+    <title>Die Modulgruppe in <m>\boldsymbol{k}(\sqrt{5})</m></title>
+    <p>
+        Es sei <m>\boldsymbol{k}(\sqrt{5})</m> der quadratische Zahlkörper mit der Diskriminante 5. Mit <m>\alpha, \beta, \gamma, \delta</m> seien ganze Zahlen dieses Körpers, mit <m>\alpha', \beta', \gamma', \delta'</m> die zugehörigen Konjugierten bezeichnet; <m>\tau</m> und <m>\tau'</m> sollen zwei unabhängige komplexe Variable sein. Unter einer <em>Modulsubstitution in <m>\boldsymbol{k}(\sqrt{5})</m></em> sind dann die beiden simultanen Substitutionen
+        <md>
+            <mrow>\tau_1 = \frac{\alpha\tau + \beta}{\gamma\tau + \delta}, \qquad \tau_1' = \frac{\alpha'\tau' + \beta'}{\gamma'\tau' + \delta'}</mrow>
+        </md>
+        <!-- page 414 (PDF 420) -->
+        mit
+        <md>
+            <mrow>\alpha\delta - \beta\gamma = 1</mrow>
+        </md>
+        <!-- Original: footnote 5; its mark stands at the end of the display above -->
+        <fn xml:id="gotzky-1928-fn-5">Läßt man für <m>\alpha\delta - \beta\gamma</m> beliebige total positive Einheiten zu, wie es der Hilbertschen Definition genau entsprechen würde, so gelangt man in diesem Körper, wo die Norm der Grundeinheit <m>-1</m> ist, zu keinen weiteren Substitutionen.</fn>
+        zu verstehen, wofür
+        <md>
+            <mrow>\tau_1, \tau_1' = \begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix} \tau, \tau'</mrow>
+        </md>
+        oder einfach
+        <md>
+            <mrow>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</mrow>
+        </md>
+        eine abgekürzte Bezeichnung sei. Diese Modulsubstitutionen bilden in ihrer Gesamtheit eine Gruppe <m>\mathfrak{G}</m>, die <em>Modulgruppe in <m>\boldsymbol{k}(\sqrt{5})</m></em>. Das <em>Produkt</em> zweier Modulsubstitutionen <m>G_1 = \begin{pmatrix} \alpha_1 \amp \beta_1 \\ \gamma_1 \amp \delta_1 \end{pmatrix}</m> und <m>G_2 = \begin{pmatrix} \alpha_2 \amp \beta_2 \\ \gamma_2 \amp \delta_2 \end{pmatrix}</m> ist (wenn zuerst <m>G_1</m> und dann <m>G_2</m> ausgeführt wird)
+        <md>
+            <mrow>G_2 G_1 = \begin{pmatrix} \alpha_1\alpha_2 + \gamma_1\beta_2 \amp \beta_1\alpha_2 + \delta_1\beta_2 \\ \alpha_1\gamma_2 + \gamma_1\delta_2 \amp \beta_1\gamma_2 + \delta_1\delta_2 \end{pmatrix}.</mrow>
+        </md>
+    </p>
+    <!-- Original: Satz 1. -->
+    <theorem xml:id="gotzky-1928-satz-1">
+        <statement>
+            <p>
+                Jede Modulsubstitution in <m>\boldsymbol{k}(\sqrt{5})</m> läßt sich aus den drei speziellen
+                <md>
+                    <mrow>S = \begin{pmatrix} 1 \amp 1 \\ 0 \amp 1 \end{pmatrix}, \quad T = \begin{pmatrix} 0 \amp -1 \\ 1 \amp 0 \end{pmatrix}, \quad U = \begin{pmatrix} \varepsilon \amp 0 \\ 0 \amp \varepsilon^{-1} \end{pmatrix}</mrow>
+                </md>
+                zusammensetzen, wo <m>\varepsilon</m> die Grundeinheit <m>\frac{1 + \sqrt{5}}{2}</m> ist.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Jede ganze Zahl <m>\nu</m> aus <m>\boldsymbol{k}(\sqrt{5})</m> ist, da <m>1, \varepsilon = \frac{1 + \sqrt{5}}{2}</m> eine Körperbasis bilden, auf genau eine Art in der Gestalt
+                <md>
+                    <mrow>\nu = n_1 + n_2\varepsilon</mrow>
+                </md>
+                mit ganzen rationalen <m>n_1</m>, <m>n_2</m> darstellbar. Also ist jede Substitution <m>S_{\nu} = \begin{pmatrix} 1 \amp \nu \\ 0 \amp 1 \end{pmatrix}</m> aus <m>S = S_1 = \begin{pmatrix} 1 \amp 1 \\ 0 \amp 1 \end{pmatrix}</m> und <m>S_{\varepsilon} = \begin{pmatrix} 1 \amp \varepsilon \\ 0 \amp 1 \end{pmatrix}</m> erzeugbar in der Form
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-2" number="yes">S_{\nu} = S_{\varepsilon}^{n_2} S^{n_1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Bei einer Substitution der Gestalt <m>\begin{pmatrix} \alpha \amp \beta \\ 0 \amp \delta \end{pmatrix}</m> sind <m>\alpha</m> und <m>\delta</m> reziproke Einheiten, da <m>\alpha\delta = 1</m>; d. h. <m>\alpha</m> und <m>\delta</m> sind darstellbar in der Form <m>\alpha = \pm\varepsilon^{n}</m>, <m>\delta = \pm\varepsilon^{-n}</m> mit ganzem rationalem <m>n</m>. Folglich ist
+                <md>
+                    <mrow>\begin{pmatrix} \alpha \amp \beta \\ 0 \amp \delta \end{pmatrix} = \begin{pmatrix} \varepsilon^{n} \amp \pm\beta \\ 0 \amp \varepsilon^{-n} \end{pmatrix} = \begin{pmatrix} \varepsilon^{n} \amp 0 \\ 0 \amp \varepsilon^{-n} \end{pmatrix} \begin{pmatrix} 1 \amp \beta_1 \\ 0 \amp 1 \end{pmatrix}</mrow>
+                </md>
+                <!-- page 415 (PDF 421) -->
+                mit einer ganzen Körperzahl <m>\beta_1</m>. Bezeichnet man die Substitution <m>\begin{pmatrix} \varepsilon \amp 0 \\ 0 \amp \varepsilon^{-1} \end{pmatrix}</m> mit <m>U</m>, so folgt in Verbindung mit <xref ref="gotzky-1928-eq-2"/>, wenn <m>n_1 + n_2\varepsilon</m> die Basisdarstellung der Zahl <m>\beta_1</m> ist,
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-3" number="yes">\begin{pmatrix} \alpha \amp \beta \\ 0 \amp \delta \end{pmatrix} = U^{n} S_{\beta_1} = U^{n} S_{\varepsilon}^{n_2} S^{n_1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Nun sei <m>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m> eine Modulsubstitution mit <m>\gamma \neq 0</m>. Für jedes <m>\nu</m> ist
+                <md>
+                    <mrow>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix} = \begin{pmatrix} \alpha\nu - \beta \amp \alpha \\ \gamma\nu - \delta \amp \gamma \end{pmatrix} \begin{pmatrix} 0 \amp -1 \\ 1 \amp 0 \end{pmatrix} \begin{pmatrix} 1 \amp \nu \\ 0 \amp 1 \end{pmatrix}.</mrow>
+                </md>
+                Man kann nun, wie gezeigt werden soll, <m>\nu</m> als ganze Körperzahl so bestimmen, daß
+                <md>
+                    <mrow>|N(\gamma\nu - \delta)| \lt |N(\gamma)|,</mrow>
+                </md>
+                wenn allgemein <m>N(\kappa)</m> die Norm <m>\kappa\kappa'</m><!-- Original: footnote 6 --><fn xml:id="gotzky-1928-fn-6">Ist <m>\kappa</m> irgendeine Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m>, so soll <m>\kappa'</m> stets die Konjugierte zu <m>\kappa</m> bedeuten.</fn> der Körperzahl <m>\kappa</m> bedeutet. Wegen <m>N(\gamma\nu - \delta) = N(\gamma) N\bigl(\nu - \frac{\delta}{\gamma}\bigr)</m> ist diese Ungleichung gleichbedeutend mit
+                <md>
+                    <mrow>\Bigl|N\Bigl(\nu - \frac{\delta}{\gamma}\Bigr)\Bigr| \lt 1.</mrow>
+                </md>
+                Ist <m>\frac{\delta}{\gamma} = r_1 + r_2\varepsilon</m> mit rationalen <m>r_1</m>, <m>r_2</m>, so wähle man <m>\nu = n_1 + n_2\varepsilon</m> mit solchen ganzen rationalen <m>n_1, n_2</m>, daß
+                <md>
+                    <mrow>|n_1 - r_1| \leqq \frac{1}{2}, \quad |n_2 - r_2| \leqq \frac{1}{2}.</mrow>
+                </md>
+                Dann ist <m>\bigl|N\bigl(\nu - \frac{\delta}{\gamma}\bigr)\bigr| = |(n_1 - r_1)^2 + (n_1 - r_1)(n_2 - r_2) - (n_2 - r_2)^2| \lt 1</m>. Es ist also jede Modulsubstitution <m>G = \begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m> mit <m>\gamma \neq 0</m> darstellbar in der Form
+                <md>
+                    <mrow>G = G_1 T S_{\nu},</mrow>
+                </md>
+                wobei <m>G_1 = \begin{pmatrix} \alpha_1 \amp \beta_1 \\ \gamma_1 \amp \delta_1 \end{pmatrix}</m> mit <m>|N(\gamma_1)| \lt |N(\gamma)|</m>. Daraus folgt die Darstellbarkeit
+                <md>
+                    <mrow>G = \begin{pmatrix} \alpha_0 \amp \beta_0 \\ 0 \amp \delta_0 \end{pmatrix} T S_{\nu_{\varrho}} T S_{\nu_{\varrho-1}} \ldots T S_{\nu_2} T S_{\nu_1}</mrow>
+                </md>
+                oder wegen <xref ref="gotzky-1928-eq-2"/> und <xref ref="gotzky-1928-eq-3"/>
+                <md>
+                    <mrow>G = U^{n} S_{\varepsilon}^{m_{\varrho}} S^{n_{\varrho}} T S_{\varepsilon}^{m_{\varrho-1}} S^{n_{\varrho-1}} T \ldots T S_{\varepsilon}^{m_1} S^{n_1},</mrow>
+                </md>
+                wobei <m>n_1, m_1, \ldots, n_{\varrho}, m_{\varrho}, n</m> ganze rationale Zahlen sind.
+            </p>
+            <p>
+                <!-- page 416 (PDF 422) -->
+                Da
+                <md>
+                    <mrow>S_{\varepsilon} = S^{-1} U S U^{-1},</mrow>
+                </md>
+                so läßt sich also jede Modulsubstitution aus <m>S</m>, <m>T</m> und <m>U</m> zusammensetzen. Dabei kann man noch Potenzen von <m>S</m> und <m>U</m> mit negativem Exponenten beseitigen vermöge der Relationen
+                <md>
+                    <mrow>(UT)^2 = 1 \quad \text{oder} \quad U^{-1} = TUT,</mrow>
+                    <mrow>(ST)^3 = 1 \quad \text{oder} \quad S^{-1} = TSTST.</mrow>
+                </md>
+            </p>
+        </proof>
+    </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="gotzky-1928-sec-2">
+    <title>Der Fundamentalbereich</title>
+    <p>
+        Die Real- und Imaginärteile der komplexen Variablen <m>\tau</m> und <m>\tau'</m> seien bezeichnet mit <m>\Re\tau = r</m>, <m>\Im\tau = s</m>, <m>\Re\tau' = r'</m>, <m>\Im\tau' = -s'</m>, also <m>\tau = r + is</m>, <m>\tau' = r' - is'</m><!-- Original: footnote 7 --><fn xml:id="gotzky-1928-fn-7">Werden verschiedene Werte <m>\tau, \tau'</m> durch Indizes (<m>n = 0, 1, 2, \ldots</m>) unterschieden, so sollen stets <m>r_n, r_n'</m> und <m>s_n, -s_n'</m> die Real- bzw. Imaginärteile von <m>\tau_n, \tau_n'</m> bedeuten.</fn>. Es soll stets
+        <md>
+            <mrow>s \gt 0, \quad s' \gt 0</mrow>
+        </md>
+        sein. Die vier Größen <m>r, r', s, s'</m> deute man sich als Koordinaten im vierdimensionalen Raum. Die Modulgruppe <m>\mathfrak{G}</m> transformiert den Bereich <m>s \gt 0, s' \gt 0</m> in sich; denn ist <m>\tau_1, \tau_1' = \begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix} \tau, \tau'</m>, so ist, wenn <m>\bar{\tau}, \bar{\tau}'</m> konjugiert komplex zu <m>\tau, \tau'</m> sind,
+        <md>
+            <mrow xml:id="gotzky-1928-eq-4" number="yes">s_1 = \Im \frac{(\alpha\tau + \beta)(\gamma\bar{\tau} + \delta)}{|\gamma\tau + \delta|^2} = \frac{s}{|\gamma\tau + \delta|^2} \gt 0, \quad \text{wenn} \quad s \gt 0,</mrow>
+        </md>
+        und
+        <md>
+            <mrow xml:id="gotzky-1928-eq-5" number="yes">s_1' = \Im \frac{-(\alpha'\tau' + \beta')(\gamma'\bar{\tau}' + \delta')}{|\gamma'\tau' + \delta'|^2} = \frac{s'}{|\gamma'\tau' + \delta'|^2} \gt 0, \quad \text{wenn} \quad s' \gt 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Irgend zwei Punkte in diesem Raume sollen <em>äquivalent in bezug auf eine Gesamtheit von Modulsubstitutionen</em> heißen, wenn sie durch eine dieser Substitutionen ineinander überführbar sind. <em>Äquivalent</em> schlechthin soll <em>äquivalent in bezug auf</em> <m>\mathfrak{G}</m> bedeuten. Eine Punktmenge heiße ein <em>Fundamentalbereich für eine Gesamtheit von Modulsubstitutionen</em>, wenn sie zu jedem Punkte <m>\tau, \tau'</m> genau einen in bezug auf diese Substitutionen äquivalenten enthält.
+    </p>
+    <!-- Original: Hilfssatz 1. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-1">
+        <statement>
+            <p>
+                Ein ganz im Endlichen gelegener abgeschlossener Bereich <m>\mathfrak{B}</m> innerhalb <m>s \gt 0</m>, <m>s' \gt 0</m> kann nur endlich viele einander äquivalente Punkte enthalten.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es seien <m>\tau_1, \tau_1'</m> und <m>\tau_2, \tau_2'</m> irgend zwei Punkte von <m>\mathfrak{B}</m>, die durch eine Modulsubstitution
+                <!-- page 417 (PDF 423) -->
+                <md>
+                    <mrow>\tau_1, \tau_1' = \begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix} \tau_2, \tau_2'</mrow>
+                </md>
+                verknüpft sind. Da für jeden Punkt <m>\tau, \tau'</m> von <m>\mathfrak{B}</m> <m>|r|, |r'|</m> nach oben, <m>s, s'</m> nach oben und unten positive Schranken besitzen, so liefern die Gleichungen
+                <md>
+                    <mrow>s_1 = \Im\tau_1 = \frac{s_2}{(\gamma r_2 + \delta)^2 + (\gamma s_2)^2},</mrow>
+                    <mrow>\frac{s_1}{|\tau_1|^2} = \Im\Bigl(-\frac{1}{\tau_1}\Bigr) = \frac{s_2}{(\alpha r_2 + \beta)^2 + (\alpha s_2)^2}</mrow>
+                </md>
+                und die entsprechenden in den gestrichenen Größen Schranken für <m>|\gamma|, |\gamma'|, |\alpha|, |\alpha'|</m> und damit auch für <m>|\delta|, |\delta'|, |\beta|, |\beta'|</m>. Da es nun nur endlich viele Möglichkeiten für eine mit ihrer Konjugierten beschränkte ganze Körperzahl gibt, so sind nur endlich viele Werte <m>\alpha, \beta, \gamma, \delta</m> möglich. Es kommen also für die Äquivalenz irgend zweier Punkte in <m>\mathfrak{B}</m> nur beschränkt viele Substitutionen <m>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m> in Betracht. Daher können in <m>\mathfrak{B}</m> zu einem beliebigen Punkt immer nur endlich viele äquivalente existieren.
+            </p>
+        </proof>
+    </lemma>
+    <p>
+        Im Bereich <m>s \gt 0</m>, <m>s' \gt 0</m> seien die folgenden Punktmengen definiert.
+    </p>
+    <p>
+        <m>\mathfrak{U}</m> sei der Bereich
+        <md>
+            <mrow>\varepsilon'^2 \leqq \frac{s'}{s} \lt \varepsilon^2,</mrow>
+        </md>
+        der offenbar einen Fundamentalbereich der aus <m>U = \begin{pmatrix} \varepsilon \amp 0 \\ 0 \amp \varepsilon^{-1} \end{pmatrix}</m> erzeugten Untergruppe <m>U^{n}</m> (<m>n = 0, \pm 1, \pm 2, \ldots</m>) von <m>\mathfrak{G}</m> darstellt.
+    </p>
+    <p>
+        Mit <m>\mathfrak{T}</m> sei der Bereich
+        <md>
+            <mrow>|\tau\tau'| \geqq 1</mrow>
+        </md>
+        bezeichnet, der nach Abrechnung gewisser Randpunkte ein Fundamentalbereich für die Substitution <m>T</m> ist.
+    </p>
+    <p>
+        Unter <m>\mathfrak{E}_{s,s'}</m> soll die zu dem festen Wertepaar <m>s, s'</m> gehörige Ebene der Variablen <m>r, r'</m> verstanden werden. <m>\mathfrak{S}_{s,s'}</m> sei dann die Punktmenge, die entsteht, wenn man innerhalb <m>\mathfrak{E}_{s,s'}</m> aus jedem System in bezug auf die Substitutionsgruppe
+        <md>
+            <mrow>r_1 = r + \nu, \quad r_1' = r' + \nu' \qquad (\nu = n_1 + n_2\varepsilon;\ n_1, n_2 = 0, \pm 1, \pm 2, \ldots)</mrow>
+        </md>
+        äquivalenter Punkte einen solchen herausgreift, für den
+        <md>
+            <mrow>(r^2 + s^2)(r'^2 + s'^2) = |\tau\tau'|^2</mrow>
+        </md>
+        einen möglichst kleinen Wert hat. Die so definierten <m>\mathfrak{S}_{s,s'}</m> bestimmen in ihrer Gesamtheit eine Punktmenge <m>\mathfrak{S}</m> im vierdimensionalen Raum <m>s \gt 0</m>, <m>s' \gt 0</m>, die auf Grund ihrer Definition ein Fundamentalbereich für die aus <m>S</m> und <m>S_{\varepsilon}</m> erzeugbare Gruppe <m>\mathfrak{S}_{\nu}</m> von Modulsubstitutionen ist.
+    </p>
+    <!-- page 418 (PDF 424) -->
+    <!-- Original: Hilfssatz 2. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-2">
+        <statement>
+            <p>
+                Die Punktmenge <m>(\mathfrak{U}, \mathfrak{S})</m><!-- Original: footnote 8 --><fn xml:id="gotzky-1928-fn-8">Sind <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots</m> irgendwelche Punktmengen, so soll unter <m>(\mathfrak{B}_1, \mathfrak{B}_2, \ldots)</m> der Durchschnitt dieser Punktmengen verstanden werden, d. h. diejenige Punktmenge, die aus den gleichzeitig <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots</m> angehörenden Punkten besteht.</fn> ist ein Fundamentalbereich der Gruppe aller Modulsubstitutionen <m>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m> mit <m>\gamma = 0</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Jeder Punkt <m>\tau, \tau'</m> ist in bezug auf die Gruppe <m>U^{n}</m> genau einem Punkt von <m>\mathfrak{U}</m> äquivalent, der vermittels einer Substitution <m>S_{\nu}</m>, die ja die Imaginärteile ungeändert läßt, auf genau eine Art nach <m>\mathfrak{S}</m>, also nach <m>(\mathfrak{U}, \mathfrak{S})</m>, transformierbar ist. Da sich <m>\begin{pmatrix} \alpha \amp \beta \\ 0 \amp \delta \end{pmatrix}</m> stets in der Form <m>S_{\nu} U^{n}</m> darstellen läßt, so ist Hilfssatz <xref ref="gotzky-1928-hilfssatz-2" text="custom">2</xref> bewiesen.
+            </p>
+        </proof>
+    </lemma>
+    <p>
+        Die Punktmenge <m>(\mathfrak{U}, \mathfrak{T}, \mathfrak{S})</m> sei mit <m>\mathfrak{M}</m> bezeichnet. Es besteht
+    </p>
+    <!-- Original: Hilfssatz 3. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-3">
+        <statement>
+            <p>
+                Zu jedem Punkt des Bereiches <m>s \gt 0</m>, <m>s' \gt 0</m> existiert in <m>\mathfrak{M}</m> mindestens ein äquivalenter.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                <!-- As printed: "Hilfssstz" -->
+                Nach Hilfssstz <xref ref="gotzky-1928-hilfssatz-2" text="custom">2</xref> ist jeder Punkt von <m>s \gt 0</m>, <m>s' \gt 0</m> einem <m>\tau_1, \tau_1'</m> von <m>(\mathfrak{U}, \mathfrak{S})</m> äquivalent. Ist <m>|\tau_1\tau_1'| \geqq 1</m>, so liegt <m>\tau_1, \tau_1'</m> bereits in <m>\mathfrak{M}</m>. Es werde <m>|\tau_1\tau_1'| \lt 1</m> angenommen; dann geht <m>\tau_1, \tau_1'</m> vermöge <m>T</m> in einen Punkt <m>\tau_{11}, \tau_{11}'</m> von <m>\mathfrak{T}</m> über mit
+                <md>
+                    <mrow>s_{11} s_{11}' \gt s_1 s_1',</mrow>
+                </md>
+                denn <m>s_{11} s_{11}' = s_1 s_1' |\tau_1\tau_1'|^{-2}</m>. Durch eine geeignete Substitution <m>\begin{pmatrix} \alpha \amp \beta \\ 0 \amp \delta \end{pmatrix}</m> kann man <m>\tau_{11}, \tau_{11}'</m> wieder in einen Punkt <m>\tau_2, \tau_2'</m> von <m>(\mathfrak{U}, \mathfrak{S})</m> transformieren, wobei <m>s_2 s_2' = s_{11} s_{11}'</m>, also
+                <md>
+                    <mrow>s_2 s_2' \gt s_1 s_1'.</mrow>
+                </md>
+                Ist immer noch <m>|\tau_2\tau_2'| \lt 1</m>, so verfahre man jetzt mit <m>\tau_2, \tau_2'</m> wie vorher mit <m>\tau_1, \tau_1'</m>, d. h. man transformiere den Punkt zuerst nach <m>\mathfrak{T}</m> und dann nach <m>(\mathfrak{U}, \mathfrak{S})</m> in einen Punkt <m>\tau_3, \tau_3'</m>, wobei dann
+                <md>
+                    <mrow>s_3 s_3' \gt s_2 s_2',</mrow>
+                </md>
+                usw. Nach endlich vielen Schritten muß man zu einem Punkt von <m>\mathfrak{M}</m> gelangen; denn andernfalls erhielte man unendlich viele äquivalente Punkte <m>\tau_1, \tau_1', \tau_2, \tau_2', \tau_3, \tau_3', \ldots</m> mit
+                <md>
+                    <mrow>s_1 s_1' \lt s_2 s_2' \lt s_3 s_3' \lt \ldots,</mrow>
+                </md>
+                die im Widerspruch zu Hilfssatz <xref ref="gotzky-1928-hilfssatz-1" text="custom">1</xref> alle in dem endlichen abgeschlossenen Bereich
+                <md>
+                    <mrow>|\tau\tau'| \leqq 1, \quad \varepsilon'^2 \leqq \frac{s'}{s} \leqq \varepsilon^2, \quad s s' \geqq s_1 s_1'</mrow>
+                </md>
+                liegen müßten.
+            </p>
+        </proof>
+    </lemma>
+    <!-- page 419 (PDF 425) -->
+    <!-- Original: Hilfssatz 4. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-4">
+        <statement>
+            <p>
+                In <m>(\mathfrak{S}, \mathfrak{T})</m> ist <m>ss' \gt 0{,}54</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es sei
+                <md>
+                    <mrow>f_{s,s'}(r, r') = f(r, r') = (r^2 + s^2)(r'^2 + s'^2).</mrow>
+                </md>
+                In der Ebene <m>\mathfrak{E}_{s,s'}</m> soll ein Fundamentalbereich der Gruppe
+                <md>
+                    <mrow>r_1 = r + \nu, \quad r_1' = r' + \nu' \quad (\nu = n_1 + n_2\varepsilon;\ n_1, n_2 = 0, \pm 1, \pm 2, \ldots)</mrow>
+                </md>
+                ein <m>\mathfrak{F}_{s,s'}</m>-Bereich heißen. Dann ist auf Grund der Definition von <m>\mathfrak{S}_{s,s'}</m> eine obere Schranke für <m>f(r, r')</m> in irgendeinem <m>\mathfrak{F}_{s,s'}</m>-Bereich stets eine solche in <m>\mathfrak{S}_{s,s'}</m>. Das Parallelogramm
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-6" number="yes">-\frac{\sqrt{5}}{2} \leqq r - r' \lt +\frac{\sqrt{5}}{2},</mrow>
+                    <mrow xml:id="gotzky-1928-eq-7" number="yes">-1 \leqq (1 + a)r + (1 - a)r' \lt +1</mrow>
+                </md>
+                auf <m>\mathfrak{E}_{s,s'}</m>, wo <m>a</m> eine reelle Zahl aus dem Intervall <m>-\frac{1}{\sqrt{5}} \leqq a \leqq +\frac{1}{\sqrt{5}}</m> ist, sei mit <m>\mathfrak{F}_a</m> bezeichnet. <m>\mathfrak{F}_a</m> ist ein <m>\mathfrak{F}_{s,s'}</m>-Bereich; denn zu jedem Punkt <m>r, r'</m> existiert genau ein <m>r_1, r_1'</m> im Streifen <xref ref="gotzky-1928-eq-6"/>, so daß <m>r_1 = r + n_2\varepsilon</m>, <m>r_1' = r' + n_2\varepsilon'</m> mit ganzem rationalem <m>n_2</m>, und zu <m>r_1, r_1'</m> gehört in <xref ref="gotzky-1928-eq-6"/> genau ein gleichzeitig in <xref ref="gotzky-1928-eq-7"/> gelegener Punkt <m>r_2, r_2'</m> mit <m>r_2 = r_1 + n_1</m>, <m>r_2' = r_1' + n_1</m>, wo <m>n_1</m> ganz rational ist. Das Parallelogramm <m>\mathfrak{F}_a</m> hat die Ecken
+                <md>
+                    <mrow>(r_1, r_1'), \quad (r_2, r_2'), \quad (-r_1, -r_1'), \quad (-r_2, -r_2'),</mrow>
+                </md>
+                wo <m>r_1 = \frac{1}{4}\{2 + (1 - a)\sqrt{5}\}</m>, <m>r_1' = \frac{1}{4}\{2 - (1 + a)\sqrt{5}\}</m>, <m>r_2 = \frac{1}{4}\{2 - (1 - a)\sqrt{5}\}</m>, <m>r_2' = \frac{1}{4}\{2 + (1 + a)\sqrt{5}\}</m>.
+            </p>
+            <p>
+                Es soll nun eine obere Schranke für
+                <md>
+                    <mrow>f(r, r') = r^2 r'^2 + r^2 s'^2 + r'^2 s^2 + s^2 s'^2</mrow>
+                </md>
+                in <m>\mathfrak{F}_a</m> angegeben werden. Der Ausdruck <m>r^2 r'^2</m> erreicht in <m>\mathfrak{F}_a</m> seinen größten Wert im Punkte <m>r = -\frac{\sqrt{5}}{4}</m>, <m>r' = \frac{\sqrt{5}}{4}</m> der Geraden <m>r - r' + \frac{\sqrt{5}}{2} = 0</m> oder im Punkte <m>r = -\frac{1}{2(1 + a)}</m>, <m>r' = -\frac{1}{2(1 - a)}</m> der Geraden <m>(1 + a)r + (1 - a)r' + 1 = 0</m>. Im ersteren Fall ist <m>(rr')^2 = \bigl(\frac{5}{16}\bigr)^2</m>, im zweiten Fall <m>(rr')^2 = \bigl(\frac{1}{4(1 - a^2)}\bigr)^2 \leqq \bigl(\frac{5}{16}\bigr)^2</m>, da <m>|a| \leqq \frac{1}{\sqrt{5}}</m>. Das Maximum von <m>r^2 s'^2 + r'^2 s^2</m> liegt in einem Eckpunkt des Parallelogramms. Setzt man zur Abkürzung <m>ss' = b</m>, <m>\frac{s'}{s} = c</m>, so ist demnach in <m>\mathfrak{F}_a</m>
+                <md>
+                    <mrow>\text{entweder} \quad \amp f(r, r') \leqq \Bigl(\frac{5}{16}\Bigr)^2 + \Bigl(c r_1^2 + \frac{1}{c} r_1'^2\Bigr) b + b^2</mrow>
+                    <mrow>\text{oder} \quad \amp f(r, r') \leqq \Bigl(\frac{5}{16}\Bigr)^2 + \Bigl(c r_2^2 + \frac{1}{c} r_2'^2\Bigr) b + b^2.</mrow>
+                </md>
+                <!-- page 420 (PDF 426) -->
+                Man wähle nun <m>c</m> so, daß <m>c r_1^2 + \frac{1}{c} r_1'^2 = c r_2^2 + \frac{1}{c} r_2'^2</m>, d. h.
+                <md>
+                    <mrow>c^2 = \frac{r_2'^2 - r_1'^2}{r_1^2 - r_2^2} = \frac{1 + a}{1 - a}.</mrow>
+                </md>
+                Dann wird
+                <md>
+                    <mrow>c r_1^2 + \frac{1}{c} r_1'^2 = c r_2^2 + \frac{1}{c} r_2'^2 = \frac{9}{8} \cdot \frac{1 - \frac{5}{9} a^2}{\sqrt{1 - a^2}} \leqq \frac{9}{8},</mrow>
+                </md>
+                da <m>a^2 \leqq \frac{1}{5}</m>. Somit gilt in <m>\mathfrak{F}_a</m>
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-8" number="yes">f(r, r') \leqq \Bigl(\frac{5}{16}\Bigr)^2 + \frac{9}{8} b + b^2,</mrow>
+                </md>
+                falls <m>\frac{s'}{s} = \sqrt{\frac{1 + a}{1 - a}}</m>, <m>-\frac{1}{\sqrt{5}} \leqq a \leqq \frac{1}{\sqrt{5}}</m>.
+            </p>
+            <p>
+                In der Ebene <m>\mathfrak{E}_{s,s'}</m> sei <m>\mathfrak{F}_a^{(n)}</m> das aus <m>\mathfrak{F}_a</m> vermöge der Transformation
+                <md>
+                    <mrow>r_n = \varepsilon^{n} r, \quad r_n' = \varepsilon'^{n} r' \quad (n \text{ ganz rational})</mrow>
+                </md>
+                hervorgehende Parallelogramm, das, wie leicht einzusehen ist, wieder einen <m>\mathfrak{F}_{s,s'}</m>-Bereich darstellt. Wegen
+                <md>
+                    <mrow>f_{s,s'}(r_n, r_n') = r^2 r'^2 + r^2 \varepsilon^{2n} s'^2 + r'^2 \varepsilon'^{2n} s^2 + s^2 s'^2 = f_{\varepsilon^{-n} s, \varepsilon^{n} s'}(r, r')</mrow>
+                </md>
+                gilt dann Ungleichung <xref ref="gotzky-1928-eq-8"/> in <m>\mathfrak{F}_a^{(n)}</m> und zufolge der am Anfang des Beweises gemachten Bemerkung auch in <m>\mathfrak{S}_{s,s'}</m>, falls <m>\frac{\varepsilon^{n} s'}{\varepsilon^{-n} s} = \sqrt{\frac{1 + a}{1 - a}}</m>, also <m>\frac{s'}{s} = \varepsilon^{-2n} \sqrt{\frac{1 + a}{1 - a}}</m>, <m>-\frac{1}{\sqrt{5}} \leqq a \leqq \frac{1}{\sqrt{5}}</m>, <m>n = 0, \pm 1, \pm 2, \ldots</m>. Nun ist <m>\sqrt{\frac{1 + a}{1 - a}} = \varepsilon</m> bzw. <m>\varepsilon^{-1}</m> für <m>a = \frac{1}{\sqrt{5}}</m> bzw. <m>-\frac{1}{\sqrt{5}}</m>. Also gilt <xref ref="gotzky-1928-eq-8"/> in <m>\mathfrak{S}_{s,s'}</m> für alle <m>\frac{s'}{s} \gt 0</m>, d. h. in <m>\mathfrak{S}</m>.
+            </p>
+            <p>
+                Liegt <m>\tau, \tau'</m> in <m>(\mathfrak{S}, \mathfrak{T})</m>, so muß wegen <m>f(r, r') = |\tau\tau'|^2 \geqq 1</m> die Ungleichung
+                <md>
+                    <mrow>\Bigl(\frac{5}{16}\Bigr)^2 + \frac{9}{8} b + b^2 \geqq 1</mrow>
+                </md>
+                gelten. Daraus folgt
+                <md>
+                    <mrow>b \geqq \frac{-9 + \sqrt{312}}{16} \gt 0{,}54,</mrow>
+                </md>
+                womit Hilfssatz <xref ref="gotzky-1928-hilfssatz-4" text="custom">4</xref> bewiesen ist.
+            </p>
+        </proof>
+    </lemma>
+    <p>
+        Aus <m>ss' \gt 0{,}54</m> und <m>\varepsilon'^2 \leqq \frac{s'}{s} \lt \varepsilon^2</m> folgt
+        <md>
+            <mrow xml:id="gotzky-1928-eq-9" number="yes">s \gt 0{,}45, \quad s' \gt 0{,}45 \text{ in } \mathfrak{M}.</mrow>
+        </md>
+        Ferner ist <m>s + s' \geqq 2\sqrt{ss'} \gt 2\sqrt{0{,}54}</m> und daher
+        <md>
+            <mrow xml:id="gotzky-1928-eq-10" number="yes">e^{-\frac{\pi}{\sqrt{5}}(s + s')} \lt \frac{1}{7} \text{ in } \mathfrak{M}.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- page 421 (PDF 427) -->
+        Aus den positiven unteren Schranken für <m>s</m> und <m>s'</m> ergeben sich übrigens leicht auf Grund der Definition von <m>\mathfrak{S}</m> obere Schranken für <m>|r|</m> und <m>|r'|</m> in <m>\mathfrak{M}</m>. In Verbindung mit <m>\varepsilon'^2 \leqq \frac{s'}{s} \lt \varepsilon^2</m> folgt hieraus, daß <m>\tau</m> oder <m>\tau'</m> in <m>\mathfrak{M}</m> nur dann unendlich werden können, wenn dies für <m>s</m> und <m>s'</m> gleichzeitig der Fall ist. Es hat also <m>\mathfrak{M}</m> nur einen unendlich fernen Punkt.
+    </p>
+    <!-- Original: Satz 2. (footnote 9 is on the heading "Satz 2"; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement) -->
+    <theorem xml:id="gotzky-1928-satz-2">
+        <statement>
+            <p>
+                Die Punktmenge<!-- Original: footnote 9 --><fn xml:id="gotzky-1928-fn-9">Dieser Satz, der der Vollständigkeit halber hier abgeleitet werden soll, findet im folgenden, wo man stets mit Hilfssatz <xref ref="gotzky-1928-hilfssatz-3" text="custom">3</xref> auskommt, keine Verwendung.</fn> <m>\mathfrak{M}</m> stellt bei Abrechnung gewisser Randpunkte einen Fundamentalbereich der Modulgruppe in <m>\boldsymbol{k}(\sqrt{5})</m> dar.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Nach Hilfssatz <xref ref="gotzky-1928-hilfssatz-3" text="custom">3</xref> existiert in <m>\mathfrak{M}</m> zu jedem Punkt des Raumes <m>s \gt 0</m>, <m>s' \gt 0</m> ein äquivalenter. Es ist noch zu untersuchen, wann zwei Punkte <m>\tau_1, \tau_1'</m> und <m>\tau_2, \tau_2'</m> von <m>\mathfrak{M}</m> einander äquivalent sind. Dabei kann man sich wegen Hilfssatz <xref ref="gotzky-1928-hilfssatz-2" text="custom">2</xref> auf den Fall <m>\gamma \neq 0</m>, also <m>|N(\gamma)| \geqq 1</m>, beschränken, wenn
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-11" number="yes">\tau_1, \tau_1' = \begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix} \tau_2, \tau_2'.</mrow>
+                </md>
+                Nun folgt aus <xref ref="gotzky-1928-eq-11"/> nach <xref ref="gotzky-1928-eq-4"/> und <xref ref="gotzky-1928-eq-5"/>
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-12" number="yes">s_1 s_1' = s_2 s_2' |\gamma\tau_2 + \delta|^{-2} |\gamma'\tau_2' + \delta'|^{-2} = s_2 s_2' N|\gamma\tau_2 + \delta|^{-2}.</mrow>
+                </md>
+                <!-- Original: footnote 10; its mark stands at the end of display (12) -->
+                <fn xml:id="gotzky-1928-fn-10">Sind <m>\alpha, \alpha'; \beta, \beta'; \ldots</m> Paare konjugierter Körperzahlen, <m>u, u', v, v', \ldots</m> irgendwelche Variable, so soll unter der <q>Norm</q> <m>Nf</m>, wenn <m>f = f(\alpha, \beta, \ldots, u, v, \ldots)</m> ein Ausdruck in den <m>\alpha, \beta, \ldots, u, v, \ldots</m> ist, stets das Produkt <m>f(\alpha, \beta, \ldots, u, v, \ldots) \cdot f(\alpha', \beta', \ldots, u', v', \ldots)</m> verstanden werden. Ebenso soll <m>Sf</m> die <q>Spur</q> <m>f(\alpha, \beta, \ldots, u, v, \ldots) + f(\alpha', \beta', \ldots, u', v', \ldots)</m> bedeuten.</fn>
+                Da
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-13" number="yes">N|\gamma\tau_2 + \delta|^2 = N\{(\gamma r_2 + \delta)^2 + \gamma^2 s_2^2\} \geqq N(\gamma^2 s_2^2) = N(\gamma)^2 (s_2 s_2')^2,</mrow>
+                </md>
+                so folgt
+                <md>
+                    <mrow>N(\gamma)^2 \leqq \frac{1}{s_1 s_1' s_2 s_2'}.</mrow>
+                </md>
+                Da nun <m>\tau_1, \tau_1'</m> und <m>\tau_2, \tau_2'</m> in <m>\mathfrak{M}</m> liegen, so ist nach Hilfssatz <xref ref="gotzky-1928-hilfssatz-4" text="custom">4</xref> <m>s_1 s_1' \gt \frac{1}{2}</m> und <m>s_2 s_2' \gt \frac{1}{2}</m>, also
+                <md>
+                    <mrow>N(\gamma)^2 \lt 4.</mrow>
+                </md>
+                Somit kommt nur <m>N(\gamma) = \pm 1</m> in Betracht. In diesem Fall hat man wegen <xref ref="gotzky-1928-eq-12"/> und der linken Seite von <xref ref="gotzky-1928-eq-13"/>
+                <md>
+                    <mrow>\frac{s_2 s_2'}{s_1 s_1'} = N\{(\gamma r_2 + \delta)^2 + \gamma^2 s_2^2\} = N\{(r_2 + \nu)^2 + s_2^2\},</mrow>
+                </md>
+                wo <m>\nu = \frac{\delta}{\gamma}</m> eine ganze Körperzahl ist. Daher ist auf Grund der Definition von <m>\mathfrak{S}</m>
+                <md>
+                    <mrow>N\{(r_2 + \nu)^2 + s_2^2\} \geqq N(r_2^2 + s_2^2) = |\tau_2\tau_2'|^2</mrow>
+                </md>
+                <!-- page 422 (PDF 428) -->
+                und somit
+                <md>
+                    <mrow>\frac{s_2 s_2'}{s_1 s_1'} \geqq |\tau_2\tau_2'|^2.</mrow>
+                </md>
+                Ebenso folgt aber, wenn man von der zu <xref ref="gotzky-1928-eq-11"/> inversen Substitution <m>\tau_2, \tau_2' = \begin{pmatrix} -\delta \amp \beta \\ \gamma \amp -\alpha \end{pmatrix} \tau_1, \tau_1'</m> ausgeht,
+                <md>
+                    <mrow>\frac{s_1 s_1'}{s_2 s_2'} \geqq |\tau_1\tau_1'|^2.</mrow>
+                </md>
+                Also ist
+                <md>
+                    <mrow>|\tau_1\tau_1'| \cdot |\tau_2\tau_2'| \leqq 1.</mrow>
+                </md>
+                Da nun in <m>\mathfrak{M}</m> <m>|\tau\tau'| \geqq 1</m>, so folgt
+                <md>
+                    <mrow>|\tau_1\tau_1'| = |\tau_2\tau_2'| = 1.</mrow>
+                </md>
+                <!-- As printed: a full stop after "sein", where the sentence continues -->
+                Zwei verschiedene Punkte von <m>\mathfrak{M}</m> können also nur dann äquivalent sein. wenn sie beide auf dem Randgebiet <m>|\tau\tau'| = 1</m> liegen.
+            </p>
+        </proof>
+    </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="gotzky-1928-sec-3">
+    <title>Ein Satz über Modulfunktionen des Körpers <m>\boldsymbol{k}(\sqrt{5})</m></title>
+    <p>
+        Ist <m>\mathfrak{B}</m> eine Punktmenge innerhalb <m>s \gt 0</m>, <m>s' \gt 0</m>, so soll eine Funktion von <m>\tau</m> und <m>\tau'</m> <em>regulär</em> in <m>\mathfrak{B}</m> heißen, wenn sie in jedem Punkt von <m>\mathfrak{B}</m> in beiden Variablen regulär analytisch ist.
+    </p>
+    <!-- Original: Satz 3. -->
+    <theorem xml:id="gotzky-1928-satz-3">
+        <statement>
+            <p>
+                Eine in <m>\mathfrak{M}</m> reguläre Funktion <m>\Phi(\tau, \tau')</m>, die den Transformationsformeln
+                <md>
+                    <mrow>\Phi(\tau + 1, \tau' + 1) = \Phi(\tau, \tau'),</mrow>
+                    <mrow>\Phi(\varepsilon^2\tau, \varepsilon'^2\tau') = \Phi(\tau, \tau'),</mrow>
+                    <mrow>\Phi\Bigl(-\frac{1}{\tau}, -\frac{1}{\tau'}\Bigr) = \Phi(\tau, \tau')</mrow>
+                </md>
+                genügt, ist eine Konstante<!-- Original: footnote 11 --><fn xml:id="gotzky-1928-fn-11">Dieser Satz weicht offenbar insofern von dem analogen über elliptische Modulfunktionen ab, als bei ihm keine einschränkende Voraussetzung über das Verhalten der Funktion im Unendlichen auftritt.</fn>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Aus Satz <xref ref="gotzky-1928-satz-1" text="custom">1</xref> und Hilfssatz <xref ref="gotzky-1928-hilfssatz-3" text="custom">3</xref> folgt, daß <m>\Phi(\tau, \tau')</m> ungeändert bleibt bei Ausübung einer beliebigen Modulsubstitution und im ganzen Bereich <m>s \gt 0</m>, <m>s' \gt 0</m> regulär ist. Führt man durch die Gleichungen
+                <md>
+                    <mrow>\tau = -\varepsilon' u + v, \qquad \tau' = -\varepsilon u + v</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>u = \frac{\tau - \tau'}{\sqrt{5}} = S\frac{\tau}{\sqrt{5}}, \quad v = \frac{\varepsilon\tau - \varepsilon'\tau'}{\sqrt{5}} = S\frac{\varepsilon\tau}{\sqrt{5}}</mrow>
+                </md>
+                <!-- Original: footnote 12; its mark stands at the end of the display above -->
+                <fn xml:id="gotzky-1928-fn-12">Vgl. <xref ref="gotzky-1928-fn-10" text="custom">10)</xref>.</fn>
+                <!-- page 423 (PDF 429) -->
+                neue Variable <m>u</m>, <m>v</m> ein, so geht <m>\Phi(\tau, \tau')</m> in eine für <m>\Im(-\varepsilon' u + v) \gt 0</m>, <m>\Im(-\varepsilon u + v) \lt 0</m> reguläre Funktion <m>\Psi(u, v)</m> über, die den Transformationsformeln
+                <md>
+                    <mrow>\Psi(u + 1, v) = \Psi(u, v), \quad \Psi(u, v + 1) = \Psi(u, v)</mrow>
+                </md>
+                genügt, denn diese Transformationen in <m>u</m> und <m>v</m> bedeuten Modulsubstitutionen für <m>\tau</m> und <m>\tau'</m>. Es besteht folglich die Fouriersche Entwicklung
+                <md>
+                    <mrow>\Psi(u, v) = \sum_{m, n = -\infty}^{+\infty} a_{mn} e^{2\pi i(mu + nv)}</mrow>
+                </md>
+                mit
+                <md>
+                    <mrow>a_{mn} = \int\limits_{-\frac{1}{2} + iu_0}^{+\frac{1}{2} + iu_0} \int\limits_{-\frac{1}{2} + iv_0}^{+\frac{1}{2} + iv_0} \Psi(u, v) e^{-2\pi i(mu + nv)}\, du\, dv</mrow>
+                    <mrow>\Bigl(u_0 = \frac{s + s'}{\sqrt{5}},\ v_0 = \frac{\varepsilon s + \varepsilon' s'}{\sqrt{5}},\ s \gt 0,\ s' \gt 0\Bigr).</mrow>
+                </md>
+                Führt man <m>\tau</m> und <m>\tau'</m> wieder ein, so wird
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-14" number="yes">\Phi(\tau, \tau') = \sum_{\nu} a_{\nu} e^{2\pi i S\frac{\nu\tau}{\sqrt{5}}},</mrow>
+                    <mrow xml:id="gotzky-1928-eq-15" number="yes">a_{\nu} = \frac{1}{\sqrt{5}} \iint\limits_{\mathfrak{F}_{s,s'}} \Phi(\tau, \tau') e^{-2\pi i S\frac{\nu\tau}{\sqrt{5}}}\, d\tau\, d\tau',</mrow>
+                </md>
+                wobei <m>\nu = m + n\varepsilon</m> alle ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> durchläuft und <m>\mathfrak{F}_{s,s'}</m> der Bereich <m>-\frac{1}{2} \leqq \frac{r - r'}{\sqrt{5}} \leqq \frac{1}{2}</m>, <m>-\frac{1}{2} \leqq \frac{\varepsilon r - \varepsilon' r'}{\sqrt{5}} \leqq \frac{1}{2}</m> bei festem <m>s, s'</m> ist, was (bei geeigneter Abrechnung von Randpunkten) ein <m>\mathfrak{F}_{s,s'}</m>-Bereich im Sinne von § <xref ref="gotzky-1928-sec-2" text="custom">2</xref> <m>\Bigl(</m>nämlich der Bereich <m>\mathfrak{F}_a</m> für <m>a = \frac{1}{\sqrt{5}}\Bigr)</m> ist. Aus <xref ref="gotzky-1928-eq-15"/> folgt für jedes <m>s \gt 0</m>, <m>s' \gt 0</m>
+                <md>
+                    <mrow>|a_{\nu}| \leqq e^{\frac{2\pi}{\sqrt{5}}(\nu s + \nu' s')} M_{s,s'},</mrow>
+                </md>
+                wo <m>M_{s,s'}</m> das Maximum von <m>|\Phi(\tau, \tau')|</m> in <m>\mathfrak{F}_{s,s'}</m> und damit in der ganzen Ebene <m>\mathfrak{E}_{s,s'}</m> ist. Setzt man
+                <md>
+                    <mrow>s = \varepsilon^{2n} s_0, \quad s' = \varepsilon'^{2n} s_0 \quad (n = 0, \pm 1, \pm 2, \ldots;\ s_0 \gt 0)</mrow>
+                </md>
+                und berücksichtigt, daß <m>M_{s,s'} = M_{s_0,s_0}</m> wegen <m>\Phi(\varepsilon^{2n}\tau, \varepsilon'^{2n}\tau') = \Phi(\tau, \tau')</m>, so folgt
+                <md>
+                    <mrow>|a_{\nu}| \leqq e^{\frac{2\pi}{\sqrt{5}} s_0(\nu\varepsilon^{2n} + \nu'\varepsilon'^{2n})} M_{s_0,s_0}.</mrow>
+                </md>
+                Für alle <m>\nu</m> mit <m>\nu \lt 0</m> oder <m>\nu' \lt 0</m> folgt hieraus, wenn man <m>n \to +\infty</m> bzw. <m>-\infty</m> streben läßt, <m>a_{\nu} = 0</m>. In der Reihe <xref ref="gotzky-1928-eq-14"/> treten somit außer
+                <!-- page 424 (PDF 430) -->
+                <m>a_0</m> nur Glieder mit total positivem <m>\nu</m> (<m>\nu \succ 0</m>) auf:
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-16" number="yes">\Phi(\tau, \tau') = a_0 + \sum_{\nu \succ 0} a_{\nu} e^{2\pi i S\frac{\nu\tau}{\sqrt{5}}}.</mrow>
+                </md>
+                Für <m>s \to \infty</m>, <m>s' \to \infty</m> strebt folglich <m>\Phi(\tau, \tau') \to a_0</m>. Es ist demnach <m>\Phi(\tau, \tau')</m> auch im unendlich fernen Punkt von <m>\mathfrak{M}</m> stetig, und <m>|\Phi(\tau, \tau')|</m> muß in der zu <m>\mathfrak{M}</m> gehörigen abgeschlossenen Punktmenge <m>\mathfrak{M}'</m> (einschließlich des unendlich fernen Punktes) einen endlichen Maximalwert <m>M</m> annehmen.
+            </p>
+            <p>
+                Es sei nun <m>\Phi(\tau, \tau')</m> in wenigstens einer Variablen, etwa in <m>\tau</m>, nicht konstant, und <m>|\Phi(\tau, \tau')|</m> möge das Maximum <m>M</m> in einem nicht unendlich fernen Punkt <m>\tau_1, \tau_1'</m> von <m>\mathfrak{M}'</m> annehmen. Dann umgebe man den Punkt <m>\tau_1, \tau_1'</m> in der durch ihn gehenden Ebene der Variablen <m>\tau</m> mit einem noch ganz im Regularitätsgebiet gelegenen Kreis. Auf dessen Rand muß es nach einem funktionentheoretischen Satz einen Punkt <m>\tau_2, \tau_1'</m> geben, so daß <m>|\Phi(\tau_2, \tau_1')| \gt M</m>, was unmöglich ist, weil <m>\tau_2, \tau_1'</m> nach Hilfssatz <xref ref="gotzky-1928-hilfssatz-3" text="custom">3</xref> einem Punkt von <m>\mathfrak{M}'</m> äquivalent ist. So folgt, daß <m>|\Phi(\tau, \tau')|</m> das Maximum <m>M</m> im unendlich fernen Punkt von <m>\mathfrak{M}'</m> annimmt. Setzt man in <xref ref="gotzky-1928-eq-16"/> <m>e^{2\pi i\frac{\tau}{\sqrt{5}}} = q</m>, <m>e^{-2\pi i\frac{\tau'}{\sqrt{5}}} = z \cdot q</m> (<m>|q| \lt 1</m>, <m>|zq| \lt 1</m>), so muß also der absolute Betrag der im Kreise <m>|q| \leqq c</m> <m>\bigl(c \lt 1, c \lt \frac{1}{|z|}\bigr)</m> regulär analytischen Funktion von <m>q</m>
+                <md>
+                    <mrow>\Phi(\tau, \tau') = a_0 + \sum_{\nu \succ 0} a_{\nu} z^{\nu'} q^{\nu + \nu'}</mrow>
+                </md>
+                das Maximum im Punkte <m>q = 0</m> haben, was auf Grund des bereits oben angewandten Satzes aus der Funktionentheorie nur möglich ist, wenn die Funktion eine Konstante in bezug auf <m>q</m> ist. Setzt man <m>q = 0</m>, so folgt
+                <md>
+                    <mrow>\Phi(\tau, \tau') = a_0</mrow>
+                </md>
+                identisch in <m>\tau</m> und <m>\tau'</m>, womit Satz <xref ref="gotzky-1928-satz-3" text="custom">3</xref> bewiesen ist.
+            </p>
+        </proof>
+    </theorem>
+    <!-- Original: Hilfssatz 5. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-5">
+        <statement>
+            <p>
+                Sind <m>\Phi_1(\tau, \tau'), \Phi_2(\tau, \tau'), \ldots, \Phi_n(\tau, \tau')</m> reguläre Funktionen in <m>\mathfrak{M}</m>, die bei Ausübung einer beliebigen Modulsubstitution in <m>\boldsymbol{k}(\sqrt{5})</m> lediglich eine Permutation erleiden, so sind sie sämtlich Konstanten.
+            </p>
+        </statement>
+    </lemma>
+    <!-- The word "Beweis" is letter-spaced here inside the sentence; no run-in "Beweis." heading, so this is a plain paragraph. -->
+    <p>
+        Der Beweis dieses Satzes ergibt sich ohne weiteres durch Anwendung von Satz <xref ref="gotzky-1928-satz-3" text="custom">3</xref> auf die <m>n</m> elementar-symmetrischen Funktionen von <m>\Phi_1(\tau, \tau')</m>, <m>\Phi_2(\tau, \tau'), \ldots, \Phi_n(\tau, \tau')</m>.
+    </p>
+    <p>
+        Das Ergebnis dieses Paragraphen kann offenbar, wie es auch in dieser Arbeit geschehen soll, verwandt werden, um Identitäten zwischen Funktionen zweier Veränderlicher nachzuweisen, deren Verhalten bei den drei Modulsubstitutionen <m>S</m>, <m>T</m>, <m>U</m> bekannt ist.
+    </p>
+    </section>
+
+    <!-- page 425 (PDF 431) -->
+    <!-- Original: § 4. -->
+    <section xml:id="gotzky-1928-sec-4">
+    <title>Thetafunktionen in <m>\boldsymbol{k}(\sqrt{5})</m></title>
+    <p>
+        Die Kongruenz
+        <md>
+            <mrow xml:id="gotzky-1928-eq-17" number="yes">\nu x \equiv \mu \pmod{2}</mrow>
+        </md>
+        hat für alle ganzen Zahlen <m>\mu, \nu</m> aus <m>\boldsymbol{k}(\sqrt{5})</m> mit <m>\nu \not\equiv 0 \pmod{2}</m> und festem Quotienten <m>\frac{\mu}{\nu} = \kappa</m> ein und dieselbe eindeutig bestimmte Lösung <m>x</m> unter den Zahlen <m>0, 1, \varepsilon, \varepsilon'</m>, da dieselben ein vollständiges Restsystem mod 2 bilden. Man nennt dann <m>\kappa \equiv x \pmod{2}</m>. Trifft man noch die Verabredung, daß die Kongruenz <xref ref="gotzky-1928-eq-17"/> im Falle <m>\nu \equiv 0 \pmod{2}</m>, <m>\mu \not\equiv 0 \pmod{2}</m> die Lösung <m>x = \infty</m> hat und nennt dann <m>\kappa \equiv \infty \pmod{2}</m>, so ist somit jede Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m> genau einer der fünf Zahlen
+        <md>
+            <mrow xml:id="gotzky-1928-eq-18" number="yes">0, 1, \varepsilon, \varepsilon', \infty</mrow>
+        </md>
+        nach dem Modul 2 kongruent. Es seien nun Funktionen <m>\vartheta_{\kappa\lambda}(\tau, \tau') = \vartheta_{\kappa\lambda}(\tau)</m> mit irgendwelchen Zahlen <m>\kappa, \lambda</m> aus <m>\boldsymbol{k}(\sqrt{5})</m>, die zwei verschiedenen der fünf Zahlen <xref ref="gotzky-1928-eq-18"/> mod 2 kongruent sind (<m>\kappa + \lambda \not\equiv 0 \pmod{2}</m>), als Indizes definiert durch die Gleichung
+        <md>
+            <mrow xml:id="gotzky-1928-eq-19" number="yes">\vartheta_{\kappa\lambda}(\tau) = \vartheta_{\lambda\kappa}(\tau) = \sum_{\nu} (-1)^{S\frac{\beta\nu}{\sqrt{5}}} e^{\pi i S\frac{\bigl(\nu + \frac{\alpha}{2}\bigr)^2 \tau}{\sqrt{5}}},</mrow>
+        </md>
+        wo in der Summe <m>\nu</m> alle ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> durchläuft, während <m>\alpha</m> und <m>\beta</m> zwei (eventuell zwei gleiche) der Zahlen <m>0, 1, \varepsilon, \varepsilon'</m> sind, die sich (wegen <m>\kappa + \lambda \not\equiv 0 \pmod{2}</m>) aus den Kongruenzen
+        <md>
+            <mrow xml:id="gotzky-1928-eq-20" number="yes">\alpha \equiv \frac{1}{\kappa' + \lambda'} \pmod{2}, \qquad \beta \equiv \frac{\kappa'\lambda'}{\kappa' + \lambda'} \pmod{2}</mrow>
+        </md>
+        eindeutig ergeben. <m>\vartheta_{\kappa\lambda}(\tau)</m> stellt also für alle mod 2 kongruenten Wertepaare <m>\kappa, \lambda</m> ein und dieselbe Funktion dar. Formel <xref ref="gotzky-1928-eq-19"/> definiert demnach zehn Funktionen, entsprechend den <m>\binom{5}{2} = 10</m> Kombinationen von zwei verschiedenen der fünf Elemente <m>0, 1, \varepsilon, \varepsilon', \infty</m>. Läßt man auch die Zahl <m>\infty</m> selbst für den Index <m>\kappa</m> oder <m>\lambda</m> zu, wobei die Rechenregeln <m>\frac{1}{\infty} \equiv 0</m>, <m>\frac{1}{0} \equiv \infty</m>, <m>\infty + \alpha \equiv \infty</m>, <m>\alpha \cdot \infty \equiv \infty</m> (<m>\alpha \not\equiv 0 \pmod{2}</m>), <m>\frac{\alpha \cdot \infty + \beta}{\gamma \cdot \infty + \delta} \equiv \alpha \cdot \frac{1}{\gamma}</m> (<m>\alpha</m> und <m>\gamma</m> nicht beide <m>\equiv 0 \pmod{2}</m>), <m>\infty' \equiv \infty</m>, <m>\infty \equiv \infty \pmod{2}</m> gelten sollen, wenn <m>\alpha, \beta, \gamma, \delta</m> Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> sind, so besteht
+    </p>
+    <!-- Original: Hilfssatz 6. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-6">
+        <statement>
+            <p>
+                Für jede Modulsubstitution <m>\left(\begin{smallmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{smallmatrix}\right)</m> ist
+                <!-- page 426 (PDF 432) -->
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-21" number="yes">\vartheta_{\kappa\lambda}^{8}\Bigl(\frac{\alpha\tau + \beta}{\gamma\tau + \delta}\Bigr) = N(\gamma\tau + \delta)^4 \vartheta^{8}_{\frac{-\delta\kappa + \beta}{\gamma\kappa - \alpha}, \frac{-\delta\lambda + \beta}{\gamma\lambda - \alpha}}(\tau).</mrow>
+                </md>
+                <!-- Original: footnote 13; its mark stands at the end of display (21) -->
+                <fn xml:id="gotzky-1928-fn-13">Ist <m>\Phi(\tau, \tau') = \Phi(\tau)</m> eine Funktion von <m>\tau, \tau'</m>, so soll unter <m>\Phi\bigl(\frac{\alpha\tau + \beta}{\gamma\tau + \delta}\bigr)</m> stets <m>\Phi\bigl(\frac{\alpha\tau + \beta}{\gamma\tau + \delta}, \frac{\alpha'\tau' + \beta'}{\gamma'\tau' + \delta'}\bigr)</m> für jede Modulsubstitution <m>\left(\begin{smallmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{smallmatrix}\right)</m> verstanden werden. Vgl. ferner <xref ref="gotzky-1928-fn-10" text="custom">10)</xref>.</fn>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Gilt Formel <xref ref="gotzky-1928-eq-21"/> für zwei Modulsubstitutionen <m>G_1</m> und <m>G_2</m>, so gilt sie auch für das Produkt <m>G_2 G_1</m>. Daher genügt es auf Grund von Satz <xref ref="gotzky-1928-satz-1" text="custom">1</xref> die Formel für die drei speziellen Substitutionen <m>S, U, T</m> zu beweisen. Ersetzt man in <xref ref="gotzky-1928-eq-20"/> <m>\kappa, \lambda</m> durch <m>\kappa - 1, \lambda - 1</m> bzw. <m>\varepsilon'^2\kappa, \varepsilon'^2\lambda</m>, so gehen <m>\alpha, \beta</m> in <m>\alpha_1, \beta_1</m> bzw. <m>\alpha_2, \beta_2</m> über, wobei <m>\alpha_1 \equiv \alpha</m>, <m>\beta_1 \equiv \alpha + \beta - 1</m>, <m>\alpha_2 \equiv \varepsilon'^2\alpha</m>, <m>\beta_2 \equiv \varepsilon^2\beta \pmod{2}</m>. Berücksichtigt man nun, daß <m>\vartheta_{\kappa\lambda}^{8}(\tau)</m> ungeändert bleibt, wenn man in der Definitionsformel <xref ref="gotzky-1928-eq-19"/> <m>\alpha</m> oder <m>\beta</m> durch eine mod 2 kongruente ganze Körperzahl ersetzt, so folgen aus der Darstellung
+                <md>
+                    <mrow>\vartheta_{\kappa\lambda}(\tau) = e^{\frac{\pi i}{4} S\frac{\alpha^2\tau}{\sqrt{5}}} \sum_{\nu} e^{\pi i S\frac{\tau\nu^2 + (\alpha\tau + \beta)\nu}{\sqrt{5}}}</mrow>
+                </md>
+                die Formeln
+                <md>
+                    <mrow>\vartheta_{\kappa\lambda}^{8}(\tau + 1) = \vartheta^{8}_{\kappa - 1, \lambda - 1}(\tau), \quad \vartheta_{\kappa\lambda}^{8}(\varepsilon^2\tau) = \vartheta^{8}_{\varepsilon'^2\kappa, \varepsilon'^2\lambda}(\tau).</mrow>
+                </md>
+                Die Transformationsformel für die Substitution <m>T</m> möge abgeleitet werden aus der für den Körper <m>\boldsymbol{k}(\sqrt{5})</m> spezialisierten Heckeschen Thetaformel<!-- Original: footnote 14 --><fn xml:id="gotzky-1928-fn-14">Hecke, <pubtitle>Vorlesungen über die Theorie der algebraischen Zahlen</pubtitle>. Leipzig 1923, S. 230.</fn>
+                <md>
+                    <mrow>\sum_{\nu} e^{-\pi\{t_1(\nu + z_1)^2 + t_2(\nu' + z_2)^2\}} = \frac{1}{\sqrt{5}\sqrt{t_1 t_2}} \sum_{\nu} e^{-\frac{\pi}{5}\bigl(\frac{\nu^2}{t_1} + \frac{\nu'^2}{t_2}\bigr) - \frac{2\pi i}{\sqrt{5}}(\nu z_1 - \nu' z_2)},</mrow>
+                </md>
+                wobei <m>\Re t_1 \gt 0</m>, <m>\Re t_2 \gt 0</m>, <m>\Re\sqrt{t_1 t_2} \gt 0</m>. Setzt man
+                <md>
+                    <mrow>t_1 = -\frac{i\tau}{\sqrt{5}}, \quad t_2 = \frac{i\tau'}{\sqrt{5}}, \qquad 2z_1 = \frac{\alpha}{\tau} + \beta, \quad 2z_2 = \frac{\alpha'}{\tau'} + \beta',</mrow>
+                </md>
+                so folgt nach leichter Umformung
+                <md>
+                    <mrow>e^{\frac{\pi i}{2} S\frac{\alpha\beta}{\sqrt{5}}} e^{\frac{\pi i}{4} S\frac{\beta^2\tau}{\sqrt{5}}} \sum_{\nu} e^{\pi i S\frac{\tau\nu^2 + (\alpha + \beta\tau)\nu}{\sqrt{5}}} = \frac{1}{\sqrt{\tau\tau'}} e^{-\frac{\pi i}{4} S\frac{\alpha^2}{\tau\sqrt{5}}} \sum_{\nu} e^{-\pi i S\frac{\frac{\nu^2}{\tau} + \bigl(\frac{\alpha}{\tau} + \beta\bigr)\nu}{\sqrt{5}}}.</mrow>
+                </md>
+                Da nun <m>\alpha</m> und <m>\beta</m> sich vertauschen, wenn man <m>\kappa, \lambda</m> durch <m>-\frac{1}{\kappa}, -\frac{1}{\lambda}</m> ersetzt, so besagt diese Formel
+                <md>
+                    <mrow>\vartheta_{\kappa\lambda}^{8}\Bigl(-\frac{1}{\tau}\Bigr) = (\tau\tau')^4 \vartheta^{8}_{-\frac{1}{\kappa}, -\frac{1}{\lambda}}(\tau).</mrow>
+                </md>
+                Somit ist Formel <xref ref="gotzky-1928-eq-21"/> für die Substitutionen <m>S, U, T</m> und damit allgemein bewiesen.
+            </p>
+        </proof>
+    </lemma>
+    </section>
+
+    <!-- page 427 (PDF 433) -->
+    <!-- Original: § 5. -->
+    <section xml:id="gotzky-1928-sec-5">
+    <title>Abschätzung der Thetafunktionen im Fundamentalbereich</title>
+    <p>
+        Es sei <m>e^{\pi i S\frac{\mu\tau}{\sqrt{5}}} = h_{\mu}</m> gesetzt für jede Zahl <m>\mu</m> aus <m>\boldsymbol{k}(\sqrt{5})</m>. Dann ist nach <xref ref="gotzky-1928-eq-19"/>
+        <md>
+            <mrow xml:id="gotzky-1928-eq-22" number="yes">h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) = \sum_{\nu} (-1)^{S\frac{\beta\nu}{\sqrt{5}}} h_{\nu(\nu + \alpha)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Es sei zunächst <m>\alpha = 0</m> oder <m>1</m>.<!-- Original: footnote 15 --><fn xml:id="gotzky-1928-fn-15">Im Falle <m>\alpha = 0</m> (<m>\kappa + \lambda \equiv \infty \pmod{2}</m>) ist <m>\beta = 0, 1, \varepsilon</m> oder <m>\varepsilon'</m>, im Falle <m>\alpha = 1</m> (<m>\kappa + \lambda \equiv 1 \pmod{2}</m>) ist <m>\beta = 0</m> oder <m>1</m>.</fn> Dann ist, wenn man <m>\nu = n_1\varepsilon + n_2\varepsilon'</m> (die Zahlen <m>\varepsilon, \varepsilon'</m> bilden eine Körperbasis) setzt,
+        <md>
+            <mrow>h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) = \sum_{n_1, n_2 = -\infty}^{+\infty} (-1)^{S\frac{\beta(n_1\varepsilon + n_2\varepsilon')}{\sqrt{5}}} h_1^{(n_1 - n_2)^2} h_{\varepsilon}^{n_1(n_1 + \alpha)} h_{\varepsilon'}^{n_2(n_2 + \alpha)}.</mrow>
+        </md>
+        <!-- As printed: "gleichzeitg" -->
+        Addiert man hierzu die Formel mit vertauschten Summationsbuchstaben und greift gleichzeitg die Glieder mit <m>n_1 = n_2 = 0</m>, <m>n_1 = n_2 = -\alpha</m> heraus, so folgt
+        <md>
+            <mrow>\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) - (1 + \alpha)\bigr|</mrow>
+            <mrow>\leqq -(1 + \alpha) + \frac{1}{2} \sum_{n_1, n_2 = -\infty}^{+\infty} |h_1|^{(n_1 - n_2)^2} \bigl(|h_{\varepsilon}|^{n_1(n_1 + \alpha)} |h_{\varepsilon'}|^{n_2(n_2 + \alpha)} + |h_{\varepsilon}|^{n_2(n_2 + \alpha)} |h_{\varepsilon'}|^{n_1(n_1 + \alpha)}\bigr).</mrow>
+        </md>
+        Nun ist in <m>\mathfrak{M}</m> für jedes reelle Zahlenpaar <m>p, q</m>
+        <md>
+            <mrow>|h_{\varepsilon}|^{p} |h_{\varepsilon'}|^{q} + |h_{\varepsilon}|^{q} |h_{\varepsilon'}|^{p} \leqq |h_1|^{p} + |h_1|^{q},</mrow>
+        </md>
+        denn <m>h_{\varepsilon} h_{\varepsilon'} = h_1</m>, <m>|h_{\varepsilon}| \leqq 1</m>, <m>|h_{\varepsilon'}| \leqq 1</m> in <m>\mathfrak{M}</m> und daher
+        <md>
+            <mrow>|h_1|^{p} + |h_1|^{q} - |h_{\varepsilon}|^{p} |h_{\varepsilon'}|^{q} - |h_{\varepsilon}|^{q} |h_{\varepsilon'}|^{p} = \bigl(|h_{\varepsilon}|^{p} - |h_{\varepsilon}|^{q}\bigr)\bigl(|h_{\varepsilon'}|^{p} - |h_{\varepsilon'}|^{q}\bigr) \geqq 0.</mrow>
+        </md>
+        Folglich ist in <m>\mathfrak{M}</m>
+        <md>
+            <mrow>\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) - (1 + \alpha)\bigr| \amp \leqq -(1 + \alpha) + \frac{1}{2} \sum_{n_1, n_2 = -\infty}^{+\infty} |h_1|^{(n_1 - n_2)^2} \bigl(|h_1|^{n_1(n_1 + \alpha)} + |h_1|^{n_2(n_2 + \alpha)}\bigr)</mrow>
+            <mrow>\amp \leqq -(1 + \alpha) + \sum_{m = -\infty}^{+\infty} |h_1|^{m^2} \sum_{n = -\infty}^{+\infty} |h_1|^{n(n + \alpha)}</mrow>
+        </md>
+        und demnach
+        <md>
+            <!-- As printed: the lower limit of the first sum is "m = +\infty" -->
+            <mrow xml:id="gotzky-1928-eq-23" number="yes">\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau)\bigr| \geqq 2(1 + \alpha) - \sum_{m = +\infty}^{+\infty} |h_1|^{m^2} \sum_{n = -\infty}^{+\infty} |h_1|^{n(n + \alpha)} \gt \frac{1}{3},</mrow>
+        </md>
+        da <m>|h_1| = e^{-\frac{\pi}{\sqrt{5}}(s + s')} \lt \frac{1}{7}</m> in <m>\mathfrak{M}</m> (nach <xref ref="gotzky-1928-eq-10"/>).
+    </p>
+    <p>
+        <!-- page 428 (PDF 434) -->
+        Jetzt sei <m>\alpha = \varepsilon</m> oder <m>\varepsilon'</m>.<!-- Original: footnote 16 --><fn xml:id="gotzky-1928-fn-16">Im Falle <m>\alpha = \varepsilon</m> (<m>\kappa + \lambda \equiv \varepsilon \pmod{2}</m>) ist <m>\beta = 0</m> oder <m>\varepsilon'</m>, im Falle <m>\alpha = \varepsilon'</m> (<m>\kappa + \lambda \equiv \varepsilon' \pmod{2}</m>) ist <m>\beta = 0</m> oder <m>\varepsilon</m>.</fn> Dann ist <m>\beta = b\alpha'</m>, wo <m>b = 0</m> oder <m>1</m>. Setzt man in <xref ref="gotzky-1928-eq-22"/> <m>\nu = n_2 - n_1\alpha'</m>, so folgt
+        <md>
+            <mrow xml:id="gotzky-1928-eq-24" number="yes">h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) \amp = \sum_{n_1, n_2 = -\infty}^{+\infty} (-1)^{b(n_1 + n_2)} h_1^{n_1(n_1 + 1)} h_{\alpha}^{n_2(n_2 + 1)} h_{\alpha'}^{(n_1 - n_2)^2}</mrow>
+            <mrow number="no">\amp = 2 \sum_{n_1, n_2 = 0}^{\infty} (-1)^{b(n_1 + n_2)} h_1^{n_1(n_1 + 1)} h_{\alpha}^{n_2(n_2 + 1)} \bigl(h_{\alpha'}^{(n_1 - n_2)^2} + (-1)^{b} h_{\alpha'}^{(n_1 + n_2 + 1)^2}\bigr).</mrow>
+        </md>
+        Dabei ist
+        <md>
+            <mrow>h_{\alpha'}^{(n_1 - n_2)^2} + (-1)^{b} h_{\alpha'}^{(n_1 + n_2 + 1)^2} \amp = h_{\alpha'}^{(n_1 - n_2)^2} \bigl(1 + (-1)^{b} h_{\alpha'}^{(2n_1 + 1)(2n_2 + 1)}\bigr)</mrow>
+            <mrow>\amp = h_{\alpha'}^{(n_1 - n_2)^2} \bigl(1 + (-1)^{b} h_{\alpha'}\bigr) \sum_{n = 0}^{(2n_1 + 1)(2n_2 + 1) - 1} (-1)^{(b + 1)n} h_{\alpha'}^{n}.</mrow>
+        </md>
+        Trägt man dies in <xref ref="gotzky-1928-eq-24"/> ein, dividiert durch <m>2(1 + (-1)^{b} h_{\alpha'})</m>, greift die Glieder mit <m>n_1^2 + n_2^2 \leqq 2</m> heraus und berücksichtigt <m>h_{\alpha} h_{\alpha'} = h_1</m>, <m>|h_{\alpha}| \leqq 1</m>, <m>|h_{\alpha'}| \leqq 1</m> in <m>\mathfrak{M}</m>, so folgt
+        <md>
+            <mrow>\Biggl|\frac{\vartheta_{\kappa\lambda}(\tau)}{2 h_{\alpha^2}^{\frac{1}{4}} (1 + (-1)^{b} h_{\alpha'})} - 1\Biggr| \amp \leqq |h_1| \bigl(|h_{\alpha}| + 4|h_{1 + \alpha'}|\bigr) + 2|h_1|^2 + |h_1|^3 + 7|h_1|^4</mrow>
+            <mrow>\amp \quad + \sum_{\substack{n_1, n_2 = 0 \\ n_1^2 + n_2^2 \gt 2}}^{\infty} (2n_1 + 1)(2n_2 + 1) |h_1|^{n_1(n_1 + 1)} |h_{\alpha}|^{n_2(n_2 + 1)} |h_{\alpha'}|^{(n_1 - n_2)^2}.</mrow>
+        </md>
+        Nun ist <m>|h_{\alpha}| + 4|h_{1 + \alpha'}| \leqq 1 + 4|h_1|^2</m> in <m>\mathfrak{M}</m>, weil <m>1 + 4|h_1|^2 - |h_{\alpha}| - 4|h_{1 + \alpha'}| = (1 - |h_{\alpha}|)(1 - 4|h_{1 + \alpha'}|) \geqq 0</m> in <m>\mathfrak{M}</m>, und ferner
+        <md>
+            <mrow>\bigl|h_1^{n_1(n_1 + 1)} h_{\alpha}^{n_2(n_2 + 1)} h_{\alpha'}^{(n_1 - n_2)^2}\bigr| \amp \leqq e^{-\frac{\pi}{\sqrt{5}}\{(\alpha'^2 s + \alpha^2 s') n_1^2 - 2(\alpha' s + \alpha s') n_1 n_2 + (s + s') n_2^2\}}</mrow>
+            <mrow>\amp \leqq e^{-\frac{\pi}{\sqrt{5}} s_{\alpha}(1 + \varepsilon'^2)(n_1^2 + n_2^2)} \qquad (s_{\varepsilon} = s,\ s_{\varepsilon'} = s')</mrow>
+        </md>
+        wegen <m>n_1^2(\alpha'^2 s + \alpha^2 s') - 2(\alpha' s + \alpha s') n_1 n_2 + (s + s') n_2^2 - s_{\alpha}(1 + \varepsilon'^2)(n_1^2 + n_2^2) = \bigl(\sqrt{\varepsilon^2 s_{\alpha'} - s_{\alpha}} \cdot n_1 - \sqrt{s_{\alpha'} - \varepsilon'^2 s_{\alpha}} \cdot n_2\bigr)^2 \geqq 0</m> in <m>\mathfrak{M}</m>. Da noch <m>e^{-\frac{\pi}{\sqrt{5}} s_{\alpha}(1 + \varepsilon'^2)} = e^{-\frac{\pi}{\varepsilon} s_{\alpha}} \leqq 0{,}42</m> wegen <xref ref="gotzky-1928-eq-9"/>, so folgt
+        <md>
+            <mrow>\Biggl|\frac{\vartheta_{\kappa\lambda}(\tau)}{2 h_{\alpha^2}^{\frac{1}{4}} (1 + (-1)^{b} h_{\alpha'})} - 1\Biggr| \amp \leqq |h_1| + 2|h_1|^2 + 5|h_1|^3 + 7|h_1|^4</mrow>
+            <mrow>\amp \quad + \Bigl(\sum_{n = 0}^{\infty} (2n + 1) p^{n^2}\Bigr)^2 - (1 + 6p + 9p^2) \qquad (p = 0{,}42)</mrow>
+        </md>
+        <!-- page 429 (PDF 435) -->
+        in <m>\mathfrak{M}</m>. Die rechte Seite dieser Ungleichung ist aber <m>\lt 1 - \frac{1}{100}</m>, was aus <m>|h_1| \lt \frac{1}{7}</m> und <m>\sum_{n = 0}^{\infty} (2n + 1) p^{n^2} \lt 1 + 3p + 5p^4 \bigl(1 - \frac{7}{5} p^5\bigr)^{-1}</m> folgt; d. h.
+        <md>
+            <mrow xml:id="gotzky-1928-eq-25" number="yes">\Biggl|\frac{\vartheta_{\kappa\lambda}(\tau)}{2 h_{\alpha^2}^{\frac{1}{4}} (1 + (-1)^{b} h_{\alpha'})}\Biggr| \gt \frac{1}{100} \text{ in } \mathfrak{M}.</mrow>
+        </md>
+        Man bestätigt leicht, daß <m>b \equiv S\frac{\kappa\alpha'}{\sqrt{5}} \pmod{2}</m>. Aus <xref ref="gotzky-1928-eq-23"/> und <xref ref="gotzky-1928-eq-25"/> folgt somit
+    </p>
+    <!-- Original: Hilfssatz 7. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-7">
+        <statement>
+            <p>
+                Die 10 Funktionen
+                <md>
+                    <mrow>\amp \vartheta_{\kappa\lambda}^{-8}(\tau) \amp \amp (\kappa + \lambda \equiv 1 \text{ oder } \infty \pmod{2}),</mrow>
+                    <mrow>\Bigl(1 + (-1)^{S\frac{\kappa\alpha'}{\sqrt{5}}} h_{\alpha'}\Bigr)^{8} \amp \vartheta_{\kappa\lambda}^{-8}(\tau) \amp \amp (\kappa + \lambda \equiv \alpha \pmod{2},\ \alpha = \varepsilon \text{ oder } \varepsilon')</mrow>
+                </md>
+                sind regulär in <m>\mathfrak{M}</m>.
+            </p>
+        </statement>
+    </lemma>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="gotzky-1928-sec-6">
+    <title>Einführung neuer Funktionen und deren Transformation</title>
+    <p>
+        Es sei <m>\kappa</m> eine ganze Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m>. Dann soll unter <m>F_{\kappa}(\tau, \tau') = F_{\kappa}(\tau)</m> die Summe
+        <md>
+            <mrow xml:id="gotzky-1928-eq-26" number="yes">F_{\kappa}(\tau) = \sum_{\substack{(\nu), \mu \\ \nu\mu \succ 0}} (-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}} |N(\nu)| e^{\pi i S\frac{\nu\mu\tau}{\sqrt{5}}}</mrow>
+        </md>
+        verstanden werden. Darin durchläuft <m>(\nu)</m> alle ganzen Ideale, <m>\mu</m> alle ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m>, für die <m>\nu\mu</m> total positiv ist. Setzt man <m>e^{\pi i\frac{\tau}{\sqrt{5}}} = q</m>, <m>e^{-\pi i\frac{\tau'}{\sqrt{5}}} = q'</m>, so läßt sich <m>F_{\kappa}(\tau)</m> in Form einer Potenzreihe in <m>\boldsymbol{k}(\sqrt{5})</m> schreiben:
+        <md>
+            <mrow>F_{\kappa}(\tau) = \sum_{\mu \succ 0} a_{\mu} q^{\mu} q'^{\mu'}, \quad a_{\mu} = (-1)^{S\frac{\mu\kappa}{\sqrt{5}}} \sum_{(\nu) | \mu} |N(\nu)|.</mrow>
+        </md>
+        Die Reihe konvergiert gleichmäßig in jedem Bereich <m>|q| \leqq q_0</m>, <m>|q'| \leqq q_0</m> mit <m>0 \lt q_0 \lt 1</m>; denn setzt man <m>q = q'</m>, so wird
+        <md>
+            <mrow>F_{\kappa}(\tau) = \sum_{\mu \succ 0} a_{\mu} q^{\mu + \mu'} = \sum_{n = 1}^{\infty} b_n q^{n}, \quad b_n = \sum_{\mu + \mu' = n} a_{\mu},</mrow>
+        </md>
+        was eine gewöhnliche Potenzreihe mit dem Konvergenzradius 1 ist, da <m>b_n</m> nicht stärker als eine Potenz von <m>n</m> unendlich wird. Es ist daher <m>F_{\kappa}(\tau)</m>
+        <!-- page 430 (PDF 436) -->
+        eine im Bereich <m>s \gt 0</m>, <m>s' \gt 0</m> reguläre Funktion von <m>\tau, \tau'</m>. Wie ohne weiteres aus <xref ref="gotzky-1928-eq-26"/> folgt, stellt <m>F_{\kappa}(\tau)</m> für alle derselben Restklasse mod 2 angehörenden <m>\kappa</m> ein und dieselbe Funktion dar mit
+        <md>
+            <mrow xml:id="gotzky-1928-eq-27" number="yes">F_{\kappa}(\tau + 1) = F_{\kappa - 1}(\tau), \quad F_{\kappa}(\varepsilon^2\tau) = F_{\varepsilon'^2\kappa}(\tau).</mrow>
+        </md>
+        <!-- Original: footnote 17; its mark stands at the end of display (27) -->
+        <fn xml:id="gotzky-1928-fn-17">Vgl. <xref ref="gotzky-1928-fn-13" text="custom">13)</xref>.</fn>
+    </p>
+    <p>
+        Zwecks Ableitung der Transformationsformel für die Substitution <m>T</m> sei die Funktion
+        <md>
+            <mrow xml:id="gotzky-1928-eq-28" number="yes">A(\tau, \tau'; k) \amp = \sum_{(\nu), \mu} \frac{1}{(\nu\tau + \mu)^2 (\nu'\tau' + \mu')^2 |\nu\tau + \mu|^{2k} |\nu'\tau' + \mu'|^{2k}}</mrow>
+            <mrow number="no">\amp = \sum_{(\nu), \mu} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2}</mrow>
+        </md>
+        eingeführt, wobei <m>k</m> eine positive Zahl ist und die Summation sich über alle ganzen Ideale <m>(\nu)</m> und alle ganzen Körperzahlen <m>\mu</m> aus <m>\boldsymbol{k}(\sqrt{5})</m> erstreckt. Zunächst soll die Konvergenz der Reihe nachgewiesen werden.
+    </p>
+    <p>
+        Zu jedem <m>s \gt 0</m>, <m>s' \gt 0</m> existiert eine von <m>\nu</m> und <m>\mu</m> unabhängige Zahl <m>p \gt 0</m>, so daß
+        <md>
+            <mrow>|\nu\tau + \mu|^2 \gt p(\nu^2 + \mu^2), \quad |\nu'\tau' + \mu'|^2 \gt p(\nu'^2 + \mu'^2).</mrow>
+        </md>
+        Setzt man <m>\mu = (-1)^{a} \varepsilon^{n} \varrho</m>, läßt <m>a</m> die Zahlen 0 und 1, <m>n</m> alle ganzen rationalen Zahlen, <m>(\varrho)</m> alle ganzen Ideale von <m>\boldsymbol{k}(\sqrt{5})</m> durchlaufen, so durchläuft <m>\mu</m> genau alle ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m>, die Null ausgenommen. Es ist dann
+        <md>
+            <mrow>N|\nu\tau + \mu|^2 \gt p^2 N(\nu^2 + \mu^2) = p^2 N(\nu^2 + \varepsilon^{2n}\varrho^2) \gt p^2(\varepsilon^{2n}\nu'^2\varrho^2 + \varepsilon'^{2n}\nu^2\varrho'^2).</mrow>
+        </md>
+        Denkt man, was stets möglich ist, <m>\nu</m> und <m>\varrho</m> so gewählt, daß <m>\nu^2 \gt \frac{1}{2}|N(\nu)|</m>, <m>\nu'^2 \gt \frac{1}{2}|N(\nu)|</m>, <m>\varrho^2 \gt \frac{1}{2}|N(\varrho)|</m>, <m>\varrho'^2 \gt \frac{1}{2}|N(\varrho)|</m>, so folgt
+        <md>
+            <mrow>N|\nu\tau + \mu|^2 \gt \frac{p^2}{4}(\varepsilon^{2n} + \varepsilon'^{2n}) |N(\nu)| \cdot |N(\varrho)|.</mrow>
+        </md>
+        Daher hat <xref ref="gotzky-1928-eq-28"/> die Majorante
+        <md>
+            <mrow>\Bigl(\frac{1}{p^2}\Bigr)^{1 + k} \sum_{(\nu)} |N(\nu)|^{-2(1 + k)} + 2\Bigl(\frac{4}{p^2}\Bigr)^{1 + k} \sum_{n = -\infty}^{+\infty} \sum_{(\nu), (\varrho)} \{(\varepsilon^{2n} + \varepsilon^{-2n}) |N(\nu)| \cdot |N(\varrho)|\}^{-(1 + k)}</mrow>
+        </md>
+        Hierin ist die erste Summe eine konvergente Zetareihe in <m>\boldsymbol{k}(\sqrt{5})</m> und die letzte Summe ein Produkt von drei einfachen konvergenten Reihen, wenn <m>k \gt 0</m>. Damit ist die absolute Konvergenz der Reihe <m>A(\tau, \tau'; k)</m> im Bereiche <m>s \gt 0</m>, <m>s' \gt 0</m> nachgewiesen.
+    </p>
+    <p>
+        <!-- page 431 (PDF 437) -->
+        Als Teilsumme von <xref ref="gotzky-1928-eq-28"/> konvergiert auch
+        <md>
+            <mrow>A_{\kappa}(\tau, \tau'; k) = A_{\kappa}(\tau; k) = \sum_{\substack{(\nu), \mu \\ \nu\kappa \equiv \mu \ (\mathrm{mod}\ 2)}} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2},</mrow>
+        </md>
+        worin <m>\kappa</m> eine ganze Zahl aus <m>\boldsymbol{k}(\sqrt{5})</m> und <m>k \gt 0</m> ist.
+    </p>
+    <p>
+        Im Falle <m>\kappa \equiv 0 \pmod{2}</m> ist
+        <md>
+            <mrow>A_{\kappa}(2\tau; k) \amp = \frac{1}{16^{1 + k}} \sum_{(\nu), \mu} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2}</mrow>
+            <mrow>\amp = \frac{1}{16^{1 + k} (\tau\tau')^2 |\tau\tau'|^{2k}} \sum_{(\nu)} |N(\nu)|^{-2(1 + k)} + \frac{1}{16^{1 + k}} \sum_{(\nu), \mu \neq 0} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2}.</mrow>
+        </md>
+        Da hierin die letzte Summe sich nur mit <m>(\tau\tau')^2 |\tau\tau'|^{2k}</m> multipliziert, wenn man <m>\tau, \tau'</m> durch <m>-\frac{1}{\tau}, -\frac{1}{\tau'}</m> ersetzt, so folgt die Funktionalgleichung
+        <md>
+            <mrow xml:id="gotzky-1928-eq-29" number="yes">A_{\kappa}\Bigl(-\frac{2}{\tau}; k\Bigr) + \frac{\zeta_k(2 + 2k)}{16^{1 + k}} = (\tau\tau')^2 |\tau\tau'|^{2k} \Bigl\{A_{\kappa}(2\tau; k) + \frac{\zeta_k(2 + 2k)}{16^{1 + k}}\Bigr\}</mrow>
+            <mrow number="no">(\kappa \equiv 0 \pmod{2}),</mrow>
+        </md>
+        wo <m>\zeta_k(s) = \sum_{(\nu)} |N(\nu)|^{-s}</m>.
+    </p>
+    <p>
+        Im Falle <m>\kappa \not\equiv 0 \pmod{2}</m> ist
+        <md>
+            <mrow>A_{\kappa}(\tau; k) \amp = \frac{1}{(\tau\tau')^2 |\tau\tau'|^{2k}} \sum_{(\nu)} |N(2\nu)|^{-2(1 + k)} + \sum_{\substack{(\nu), \mu \neq 0 \\ \nu\kappa \equiv \mu \ (\mathrm{mod}\ 2)}} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2}</mrow>
+            <mrow>\amp = \frac{1}{(\tau\tau')^2 |\tau\tau'|^{2k}} \frac{\zeta_k(2 + 2k)}{16^{1 + k}} + \sum_{\substack{(\mu), \nu \neq 0 \\ \mu\kappa' \equiv \nu \ (\mathrm{mod}\ 2)}} N\{(\nu\tau + \mu) |\nu\tau + \mu|^{k}\}^{-2}.</mrow>
+        </md>
+        Vertauscht man <m>\tau, \tau'</m> mit <m>-\frac{1}{\tau}, -\frac{1}{\tau'}</m>, so folgt
+        <md>
+            <mrow xml:id="gotzky-1928-eq-30" number="yes">A_{\kappa}\Bigl(-\frac{1}{\tau}; k\Bigr) + \frac{\zeta_k(2 + 2k)}{16^{1 + k}} = (\tau\tau')^2 |\tau\tau'|^{2k} \Bigl\{A_{\kappa'}(\tau; k) + \frac{\zeta_k(2 + 2k)}{16^{1 + k}}\Bigr\}</mrow>
+            <mrow number="no">(\kappa \not\equiv 0 \pmod{2}).</mrow>
+        </md>
+    </p>
+    <p>
+        Auf die Funktion
+        <md>
+            <mrow>f(m_1, m_2) = N\{(\nu\tau + \varrho) |\nu\tau + \varrho|^{k}\}^{-2},</mrow>
+            <mrow>\varrho = 2(m_1 + m_2\varepsilon) + \nu\kappa, \quad \varrho' = 2(m_1 + m_2\varepsilon') + \nu'\kappa',</mrow>
+        </md>
+        wende man die Formel
+        <md>
+            <mrow>\sum_{m_1, m_2 = -\infty}^{+\infty} f(m_1, m_2) = \sum_{n_1, n_2 = -\infty}^{+\infty} \iint\limits_{-\infty}^{+\infty} e^{2\pi i(n_1 u_1 + n_2 u_2)} f(u_1, u_2)\, du_1\, du_2</mrow>
+        </md>
+        an. Dann folgt
+        <!-- page 432 (PDF 438) -->
+        <md>
+            <mrow>\amp \sum_{\mu} N\{(\nu\tau + 2\mu + \nu\kappa) |\nu\tau + 2\mu + \nu\kappa|^{k}\}^{-2}</mrow>
+            <mrow>\amp = \sum_{n_1, n_2 = -\infty}^{+\infty} \iint\limits_{-\infty}^{+\infty} \frac{e^{2\pi i(n_1 u_1 + n_2 u_2)}\, du_1\, du_2}{N\{(\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa) |\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa|^{k}\}^2}</mrow>
+            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{n_1, n_2} \iint\limits_{-\infty}^{+\infty} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}} e^{\frac{\pi i}{\sqrt{5}}(\mu v - \mu' v')}\, dv\, dv'}{(\nu\tau + v)^2 |\nu\tau + v|^{2k} (\nu'\tau' + v')^2 |\nu'\tau' + v'|^{2k}}</mrow>
+            <mrow>\amp \qquad (\mu = n_2 - n_1\varepsilon')</mrow>
+            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{\mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |\tau' + v'|^{2k}}.</mrow>
+        </md>
+        Summiert man noch über alle Ideale <m>(\nu)</m>, so folgt
+        <md>
+            <mrow>A_{\kappa}(\tau; k) = \frac{1}{4\sqrt{5}} \sum_{(\nu), \mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |\tau' + v'|^{2k}}.</mrow>
+        </md>
+        Die so gewonnene Reihe für <m>A_{\kappa}(\tau; k)</m> konvergiert auch noch für <m>k = 0</m>. Sie hat nämlich, wegen
+        <md>
+            <!-- As printed: the exponent 2 of (t + v) stands low, as a subscript -->
+            <mrow>\int\limits_{-\infty}^{+\infty} \frac{e^{\pi i c v}}{(t + v)_2}\, dv = \begin{cases} 0, \text{ wenn } c \geqq 0,\ \Im t \gt 0 \text{ oder } c \leqq 0,\ \Im t \lt 0, \\ 2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \lt 0,\ \Im t \gt 0, \\ -2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \gt 0,\ \Im t \lt 0, \end{cases}</mrow>
+        </md>
+        an der Stelle <m>k = 0</m> den Wert
+        <md>
+            <mrow>\frac{\pi^4}{5\sqrt{5}} \sum_{\substack{(\nu), \mu \\ \nu\mu \succ 0}} (-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}} |N(\mu)| e^{\pi i S\frac{\nu\mu\tau}{\sqrt{5}}} = \frac{\pi^4}{5\sqrt{5}} F_{\kappa}(\tau).</mrow>
+        </md>
+        Da sie, wie leicht einzusehen, in <m>k \geqq 0</m> gleichmäßig konvergiert, so besteht der Grenzwert
+        <md>
+            <mrow>\lim_{k \to 0} A_{\kappa}(\tau; k) = \frac{\pi^4}{5\sqrt{5}} F_{\kappa}(\tau),</mrow>
+        </md>
+        und es folgt durch Grenzübergang (<m>k \to 0</m>) aus <xref ref="gotzky-1928-eq-29"/> und <xref ref="gotzky-1928-eq-30"/>
+        <md>
+            <mrow xml:id="gotzky-1928-eq-31" number="yes">F_{\kappa}\Bigl(-\frac{2}{\tau}\Bigr) + C = (\tau\tau')^2 \{F_{\kappa}(2\tau) + C\} \quad (\kappa \equiv 0 \pmod{2}),</mrow>
+            <mrow xml:id="gotzky-1928-eq-32" number="yes">F_{\kappa}\Bigl(-\frac{1}{\tau}\Bigr) + C = (\tau\tau')^2 \{F_{\kappa'}(\tau) + C\} \quad (\kappa \not\equiv 0 \pmod{2}),</mrow>
+        </md>
+        wobei <m>C = \frac{5\sqrt{5}}{16\pi^4} \zeta_k(2) = \frac{1}{120}</m>, da <m>\zeta_k(2)</m>, was gleich dem Produkt aus der
+        <!-- page 433 (PDF 439) -->
+        gewöhnlichen Zetareihe und einer leicht summierbaren <m>L</m>-Reihe ist, den Wert <m>\frac{2\sqrt{5}}{375}\pi^4</m> hat.
+    </p>
+    <p>
+        Setzt man allgemein
+        <md>
+            <mrow xml:id="gotzky-1928-eq-33" number="yes">F_{\kappa}(\tau) + \frac{1}{120} = G_{\kappa}(\tau)</mrow>
+        </md>
+        und außerdem, falls <m>\kappa \equiv 0 \pmod{2}</m>,
+        <md>
+            <mrow xml:id="gotzky-1928-eq-34" number="yes">16\Bigl\{F_{\kappa}(4\tau) + \frac{1}{120}\Bigr\} = G_{\infty}(\tau),</mrow>
+        </md>
+        wobei der Index <m>\infty</m> die in § <xref ref="gotzky-1928-sec-4" text="custom">4</xref> festgesetzten Eigenschaften haben möge, definiert man ferner <m>G_{\kappa}(\tau)</m> für jede beliebige Körperzahl <m>\kappa</m> durch die Forderung <m>G_{\kappa}(\tau) = G_{\lambda}(\tau)</m>, wenn die Kongruenz <m>\kappa \equiv \lambda \pmod{2}</m> im Sinne von § <xref ref="gotzky-1928-sec-4" text="custom">4</xref> besteht, so kann man die Formeln <xref ref="gotzky-1928-eq-27"/>, <xref ref="gotzky-1928-eq-31"/> und <xref ref="gotzky-1928-eq-32"/> zusammenfassen in der Gestalt
+        <md>
+            <mrow>G_{\kappa}(\tau + 1) = G_{\kappa - 1}(\tau), \quad G_{\kappa}(\varepsilon^2\tau) = G_{\varepsilon'^2\kappa}(\tau), \quad G_{\kappa}\Bigl(-\frac{1}{\tau}\Bigr) = (\tau\tau')^2 G_{-\frac{1}{\kappa}}(\tau).</mrow>
+        </md>
+        Hieraus folgt (wie beim Beweise von Hilfssatz <xref ref="gotzky-1928-hilfssatz-6" text="custom">6</xref>) für eine beliebige Modulsubstitution <m>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m>
+        <md>
+            <mrow xml:id="gotzky-1928-eq-35" number="yes">G_{\kappa}\Bigl(\frac{\alpha\tau + \beta}{\gamma\tau + \delta}\Bigr) = N(\gamma\tau + \delta)^2 G_{\frac{-\delta\kappa + \beta}{\gamma\kappa - \alpha}}(\tau)</mrow>
+        </md>
+        und ebenso aus <xref ref="gotzky-1928-eq-27"/>, <xref ref="gotzky-1928-eq-31"/>, <xref ref="gotzky-1928-eq-33"/>
+        <md>
+            <mrow xml:id="gotzky-1928-eq-36" number="yes">G_{\kappa}\Bigl(2\frac{\alpha\tau + \beta}{\gamma\tau + \delta}\Bigr) = N(\gamma\tau + \delta)^2 G_{\kappa}(2\tau) \quad (\kappa \equiv 0 \pmod{2}).</mrow>
+        </md>
+        Setzt man für irgend zwei mod 2 inkongruente Indizes <m>\kappa, \lambda</m>
+        <md>
+            <mrow xml:id="gotzky-1928-eq-37" number="yes">8\{G_{\kappa}(\tau) + G_{\lambda}(\tau)\} - 16 G_0(2\tau) = \Theta_{\kappa\lambda}(\tau, \tau') = \Theta_{\kappa\lambda}(\tau),</mrow>
+        </md>
+        so erhält man zehn Funktionen <m>\Theta_{\kappa\lambda}(\tau) = \Theta_{\lambda\kappa}(\tau)</m>, die wegen <xref ref="gotzky-1928-eq-35"/> und <xref ref="gotzky-1928-eq-36"/> die Transformationseigenschaft
+        <md>
+            <mrow xml:id="gotzky-1928-eq-38" number="yes">\Theta_{\kappa\lambda}\Bigl(\frac{\alpha\tau + \beta}{\gamma\tau + \delta}\Bigr) = N(\gamma\tau + \delta)^2 \Theta_{\frac{-\delta\kappa + \beta}{\gamma\kappa - \alpha}, \frac{-\delta\lambda + \beta}{\gamma\lambda - \alpha}}(\tau)</mrow>
+        </md>
+        für jede Modulsubstitution <m>\begin{pmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{pmatrix}</m> besitzen. Daraus folgt in Verbindung mit Hilfssatz <xref ref="gotzky-1928-hilfssatz-6" text="custom">6</xref>
+    </p>
+    <!-- Original: Hilfssatz 8. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-8">
+        <statement>
+            <p>
+                Die zehn Funktionen
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-39" number="yes">\Theta_{\kappa\lambda}^{2}(\tau) \vartheta_{\kappa\lambda}^{-8}(\tau)</mrow>
+                </md>
+                erleiden bei Ausübung einer beliebigen Modulsubstitution lediglich eine Permutation.
+            </p>
+        </statement>
+    </lemma>
+    </section>
+
+    <!-- page 434 (PDF 440) -->
+    <!-- Original: § 7. -->
+    <section xml:id="gotzky-1928-sec-7">
+    <title>Schluß des Beweises</title>
+    <p>
+        Damit auf die zehn Funktionen <xref ref="gotzky-1928-eq-39"/> Hilfssatz <xref ref="gotzky-1928-hilfssatz-5" text="custom">5</xref> anwendbar wird, muß noch ihre Regularität in <m>\mathfrak{M}</m> nachgewiesen werden. Diese folgt nun aus Hilfssatz <xref ref="gotzky-1928-hilfssatz-7" text="custom">7</xref> ohne weiteres in den Fällen <m>\kappa + \lambda \equiv 1</m> oder <m>\infty \pmod{2}</m>, während für die restlichen vier Funktionen sich offenbar nur die Regularität von <m>\Bigl(1 + (-1)^{S\frac{\kappa\alpha'}{\sqrt{5}}} h_{\alpha'}\Bigr)^{8} \Theta_{\kappa\lambda}^{2}(\tau) \vartheta_{\kappa\lambda}^{-8}(\tau)</m> (<m>\kappa + \lambda \equiv \alpha \pmod{2}</m>, <m>\alpha = \varepsilon</m> oder <m>\varepsilon'</m>) ergibt. In der Tat verschwindet in diesen Fällen, wie aus § <xref ref="gotzky-1928-sec-5" text="custom">5</xref> hervorgeht, <m>\vartheta_{\kappa\lambda}(\tau)</m> identisch für <m>1 + (-1)^{S\frac{\kappa\alpha'}{\sqrt{5}}} h_{\alpha'} = 0</m>. Zur Beseitigung dieser Schwierigkeit muß gezeigt werden, wie es in Hilfssatz <xref ref="gotzky-1928-hilfssatz-10" text="custom">10</xref> geschehen soll, daß die vier Funktionen <m>\Theta_{\kappa\lambda}(\tau)</m> (<m>\kappa + \lambda \equiv \alpha \pmod{2}</m>, <m>\alpha = \varepsilon</m> oder <m>\varepsilon'</m>) in ihrer Abhängigkeit von <m>h_1</m>, <m>h_{\alpha'}</m> betrachtet, an der Stelle <m>h_{\alpha'} = -(-1)^{S\frac{\kappa\alpha'}{\sqrt{5}}}</m> von vierter Ordnung identisch in <m>h_1</m> verschwinden. Der Nachweis hiervon erfolgt mit Hilfe von Modulfunktionen einer Veränderlichen auf Grund des bekannten Satzes:
+    </p>
+    <!-- Original: Hilfssatz 9. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-9">
+        <statement>
+            <p>
+                Eine zur Modulgruppe <m>\mathfrak{G}_1</m> (der Modulgruppe im rationalen Zahlkörper) gehörige Modulfunktion <m>\Phi(u)</m>, die im Fundamentalbereich <m>\mathfrak{M}_1</m> (im Bereiche <m>-\frac{1}{2} \leqq \Re u \leqq \frac{1}{2}</m>, <m>|u| \geqq 1</m>, <m>\Im u \gt 0</m>) regulär und beschränkt ist, ist eine Konstante.
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz 10. -->
+    <lemma xml:id="gotzky-1928-hilfssatz-10">
+        <statement>
+            <p>
+                Die Funktionen
+                <md>
+                    <mrow>\Bigl(1 + (-1)^{S\frac{\kappa\alpha'}{\sqrt{5}}} h_{\alpha'}\Bigr)^{-4} \Theta_{\kappa\lambda}(\tau) \quad (\kappa + \lambda \equiv \alpha \pmod{2},\ \alpha = \varepsilon \text{ oder } \varepsilon')</mrow>
+                </md>
+                sind regulär in <m>\mathfrak{M}</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Die Funktion <m>\Theta_{1\varepsilon}(\tau)</m> geht durch die Substitution
+                <md>
+                    <mrow>\tau = -\varepsilon' u + v, \quad \tau' = -\varepsilon u + v \quad \text{oder} \quad u = S\frac{\tau}{\sqrt{5}}, \quad v = S\frac{\varepsilon\tau}{\sqrt{5}}</mrow>
+                </md>
+                in eine für <m>\Im(-\varepsilon' u + v) \gt 0</m>, <m>\Im(-\varepsilon u + v) \lt 0</m> reguläre Funktion <m>\varphi(u, v)</m> über, wobei
+                <md>
+                    <mrow>\varphi(u + 1, v) = \Theta_{1\varepsilon}(\tau - \varepsilon'),</mrow>
+                    <mrow>\varphi\Bigl(-\frac{u + v}{u^2 + uv - v^2}, \frac{v}{u^2 + uv - v^2}\Bigr) = \Theta_{1\varepsilon}\Bigl(-\frac{1}{\varepsilon^2\tau}\Bigr).</mrow>
+                </md>
+                Nun ist nach <xref ref="gotzky-1928-eq-38"/> <m>\Theta_{1\varepsilon}(\tau - \varepsilon') = \Theta_{1\varepsilon}(\tau)</m> und <m>\Theta_{1\varepsilon}\bigl(-\frac{1}{\varepsilon^2\tau}\bigr) = (\tau\tau')^2 \Theta_{1\varepsilon}(\tau)</m>, so daß
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-40" number="yes">\left\{\begin{aligned} \amp \varphi(u + 1, v) = \varphi(u, v), \\ \amp \varphi\Bigl(-\frac{u + v}{u^2 + uv - v^2}, \frac{v}{u^2 + uv - v^2}\Bigr) = (u^2 + uv - v^2)^2 \varphi(u, v). \end{aligned}\right.</mrow>
+                </md>
+                <!-- page 435 (PDF 441) -->
+                Für <m>v = 0</m> lauten diese Formeln
+                <md>
+                    <mrow>\varphi(u + 1, 0) = \varphi(u, 0), \quad \varphi\Bigl(-\frac{1}{u}, 0\Bigr) = u^4 \varphi(u, 0).</mrow>
+                </md>
+                Dabei ist <m>\varphi(u, 0)</m> eine für <m>\Im u \gt 0</m> reguläre Funktion.
+            </p>
+            <p>
+                Die Dedekindsche <m>\eta</m>-Funktion
+                <md>
+                    <mrow>\eta(u) = e^{\frac{\pi i u}{12}} \prod_{n = 1}^{\infty} (1 - e^{2\pi i n u}),</mrow>
+                </md>
+                eine für <m>\Im u \gt 0</m> reguläre und nicht verschwindende Funktion, hat die Eigenschaften
+                <md>
+                    <mrow>\eta^{24}(u + 1) = \eta^{24}(u), \quad \eta^{24}\Bigl(-\frac{1}{u}\Bigr) = u^{12} \eta^{24}(u); \quad e^{-2\pi i u} \eta^{24}(u) \to 1,</mrow>
+                </md>
+                wenn <m>u \to \infty</m> in <m>\mathfrak{M}_1</m>. Folglich genügt <m>\Phi(u) = \varphi^3(u, 0) \eta^{-24}(u)</m> den Transformationsformeln
+                <md>
+                    <mrow>\Phi(u + 1) = \Phi(u), \quad \Phi\Bigl(-\frac{1}{u}\Bigr) = \Phi(u)</mrow>
+                </md>
+                und ist somit eine zur Modulgruppe <m>\mathfrak{G}_1</m> gehörige Modulfunktion. Da <m>e^{-\pi i u} \varphi(u, 0) \to c_1</m><!-- Original: footnote 18 --><fn xml:id="gotzky-1928-fn-18"><m>c_1, c_2, c_3</m> sollen Konstanten bedeuten.</fn> für <m>u \to \infty</m> in <m>\mathfrak{M}_1</m>,<!-- Original: footnote 19 --><fn xml:id="gotzky-1928-fn-19">Es ist nämlich, wie aus <xref ref="gotzky-1928-eq-26"/>, <xref ref="gotzky-1928-eq-33"/>, <xref ref="gotzky-1928-eq-37"/> wegen <m>\varphi(u, v) = \Theta_{1\varepsilon}(\tau)</m> folgt, <!-- The two lines that follow are displayed in the original; PreTeXt allows no display in a footnote, so they are inline here. --><m>\frac{1}{(\pi i)^k} \Bigl\{\frac{\partial^k}{\partial v^k} \varphi(u, v)\Bigr\}_{v = 0} = 8 \sum\limits_{\substack{(\nu), \mu \\ \nu\mu \succ 0,\ (\mu, 2) = 1}} |N(\nu)| \{(-1)^{n_2} + (-1)^{n_1 + n_2}\} n_2^k h_1^{n_1}</m>, <m>h_1 = e^{\pi i u}</m>, <m>\nu\mu = n_1 + n_2\varepsilon</m> (<m>k = 0, 1, 2, \ldots</m>). Da <m>n_1 \geqq 1</m> wegen <m>\nu\mu \succ 0</m> und <m>(-1)^{n_2} + (-1)^{n_1 + n_2} = 0</m> für <m>n_1 = 1</m>, so enthält diese Potenzreihe in <m>h_1</m> keine Glieder mit <m>h_1^0</m> und <m>h_1^1</m>.</fn> so strebt
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-41" number="yes">\Phi(u) \to 0, \quad \text{wenn} \quad u \to \infty \text{ in } \mathfrak{M}_1.</mrow>
+                </md>
+                Somit ist <m>\Phi(u)</m> regulär und beschränkt in <m>\mathfrak{M}_1</m>, verschwindet also wegen Hilfssatz <xref ref="gotzky-1928-hilfssatz-9" text="custom">9</xref> und <xref ref="gotzky-1928-eq-41"/> identisch. Daher ist auch
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-42" number="yes">\varphi(u, 0) = 0.</mrow>
+                </md>
+                Aus <xref ref="gotzky-1928-eq-40"/> und <xref ref="gotzky-1928-eq-42"/> folgt für <m>\varphi'(u, v) = \frac{\partial\varphi(u, v)}{\partial v}</m>
+                <md>
+                    <mrow>\varphi'(u + 1, 0) = \varphi'(u, 0), \quad \varphi'\Bigl(-\frac{1}{u}, 0\Bigr) = u^6 \varphi'(u, 0).</mrow>
+                </md>
+                Demnach ist <m>\varphi'^2(u, 0) \eta^{-24}(u)</m> eine zur Modulgruppe <m>\mathfrak{G}_1</m> gehörige Modulfunktion, die wegen <m>e^{-\pi i u} \varphi'(u, 0) \to 0</m> für <m>u \to \infty</m> in <m>\mathfrak{M}_1</m><!-- the footnote mark 19) is printed again here; it refers to the same footnote --><xref ref="gotzky-1928-fn-19" text="custom">19)</xref> nach Hilfssatz <xref ref="gotzky-1928-hilfssatz-9" text="custom">9</xref> eine Konstante, und zwar <m>= 0</m> ist. Folglich ist
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-43" number="yes">\varphi'(u, 0) = 0.</mrow>
+                </md>
+                <!-- page 436 (PDF 442) -->
+                Aus <xref ref="gotzky-1928-eq-40"/>, <xref ref="gotzky-1928-eq-42"/>, <xref ref="gotzky-1928-eq-43"/> folgt für <m>\varphi''(u, v) = \frac{\partial^2\varphi(u, v)}{\partial v^2}</m>
+                <md>
+                    <mrow>\varphi''(u + 1, 0) = \varphi''(u, 0), \quad \varphi''\Bigl(-\frac{1}{u}, 0\Bigr) = u^8 \varphi''(u, 0)</mrow>
+                </md>
+                und hieraus bei Betrachtung der Funktion <m>\varphi''^3(u, 0) \eta^{-48}(u)</m> wegen <m>e^{-2\pi i u} \varphi''(u, 0) \to c_2</m> für <m>u \to \infty</m> in <m>\mathfrak{M}_1</m><!-- the footnote mark 19) is printed again here --><xref ref="gotzky-1928-fn-19" text="custom">19)</xref> analog wie vorher
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-44" number="yes">\varphi''(u, 0) = 0.</mrow>
+                </md>
+                Aus <xref ref="gotzky-1928-eq-40"/>, <xref ref="gotzky-1928-eq-42"/>, <xref ref="gotzky-1928-eq-43"/>, <xref ref="gotzky-1928-eq-44"/> folgt für <m>\varphi'''(u, v) = \frac{\partial^3\varphi(u, v)}{\partial v^3}</m>
+                <md>
+                    <mrow>\varphi'''(u + 1, 0) = \varphi'''(u, 0), \quad \varphi'''\Bigl(-\frac{1}{u}, 0\Bigr) = u^{10} \varphi'''(u, 0)</mrow>
+                </md>
+                und hieraus bei Betrachtung von <m>\varphi'''^6(u, 0) \eta^{-120}(u)</m> wegen <m>e^{-2\pi i u} \varphi'''(u, 0) \to c_3</m> für <m>u \to \infty</m> in <m>\mathfrak{M}_1</m><!-- the footnote mark 19) is printed again here --><xref ref="gotzky-1928-fn-19" text="custom">19)</xref>
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-45" number="yes">\varphi'''(u, 0) = 0.</mrow>
+                </md>
+                <!-- Original: footnote 20; its mark stands at the end of display (45) -->
+                <fn xml:id="gotzky-1928-fn-20">Setzt man das Verfahren noch einen Schritt fort, so erhält man den folgenden Zusammenhang zwischen <m>\eta^{24}(u)</m> und <m>\varphi^{(4)}(u, v) = \frac{\partial^4\varphi(u, v)}{\partial v^4}</m>: <!-- displayed in the original; PreTeXt allows no display in a footnote --><m>-384\pi^4 \eta^{24}(u) = \varphi^{(4)}(u, 0)</m>.</fn>
+            </p>
+            <p>
+                Die Formeln <xref ref="gotzky-1928-eq-42"/>, <xref ref="gotzky-1928-eq-43"/>, <xref ref="gotzky-1928-eq-44"/>, <xref ref="gotzky-1928-eq-45"/> besagen, daß <m>v^{-4} \varphi(u, v)</m> und damit auch <m>(1 - e^{\pi i v})^{-4} \varphi(u, v)</m> eine im ganzen Definitionsbereich <m>\Im(-\varepsilon' u + v) \gt 0</m>, <m>\Im(-\varepsilon u + v) \lt 0</m> reguläre Funktion von <m>u</m> und <m>v</m> ist. Wegen <m>e^{\pi i v} = h_{\varepsilon}</m>, <m>\varphi(u, v) = \Theta_{1\varepsilon}(\tau)</m> ist also
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-46" number="yes">(1 - h_{\varepsilon})^{-4} \Theta_{1\varepsilon}(\tau),</mrow>
+                </md>
+                als Funktion von <m>\tau, \tau'</m> aufgefaßt, regulär im Bereiche <m>s \gt 0</m>, <m>s' \gt 0</m>. Das gleiche gilt somit von
+                <md>
+                    <mrow xml:id="gotzky-1928-eq-47" number="yes">(1 + h_{\varepsilon})^{-4} \Theta_{0\varepsilon'}(\tau),</mrow>
+                </md>
+                wozu man gelangt, wenn man in <xref ref="gotzky-1928-eq-46"/> <m>\tau, \tau'</m> durch <m>\tau + 1</m>, <m>\tau' + 1</m> ersetzt. Berücksichtigt man nun noch, daß <m>\Theta_{1\varepsilon}(-\tau', -\tau) = \Theta_{1\varepsilon'}(\tau, \tau')</m> und <m>\Theta_{0\varepsilon'}(-\tau', -\tau) = \Theta_{0\varepsilon}(\tau, \tau')</m>, was sich unmittelbar aus <xref ref="gotzky-1928-eq-26"/>, <xref ref="gotzky-1928-eq-33"/>, <xref ref="gotzky-1928-eq-37"/> ergibt, so folgt, wenn man in <xref ref="gotzky-1928-eq-46"/> und <xref ref="gotzky-1928-eq-47"/> <m>\tau, \tau'</m> mit <m>-\tau', -\tau</m> vertauscht, daß auch <m>(1 - h_{\varepsilon'})^{-4} \Theta_{1\varepsilon'}(\tau)</m> und <m>(1 + h_{\varepsilon'})^{-4} \Theta_{0\varepsilon}(\tau)</m> regulär im Bereiche <m>s \gt 0</m>, <m>s' \gt 0</m> sind. Damit ist Hilfssatz <xref ref="gotzky-1928-hilfssatz-10" text="custom">10</xref> bewiesen.
+            </p>
+        </proof>
+    </lemma>
+    <p>
+        Auf Grund der Hilfssätze <xref ref="gotzky-1928-hilfssatz-7" text="custom">7</xref>, <xref ref="gotzky-1928-hilfssatz-8" text="custom">8</xref> und <xref ref="gotzky-1928-hilfssatz-10" text="custom">10</xref> sind nunmehr die Voraussetzungen von Hilfssatz <xref ref="gotzky-1928-hilfssatz-5" text="custom">5</xref> für die zehn Funktionen <xref ref="gotzky-1928-eq-39"/> erfüllt. Folglich sind diese zehn Funktionen Konstanten. Speziell ist also
+        <md>
+            <mrow>\vartheta_{0\infty}^{4}(\tau) = c \cdot \Theta_{0\infty}(\tau),</mrow>
+        </md>
+        <!-- page 437 (PDF 443) -->
+        wo <m>c</m> eine Konstante ist. Nun ist nach <xref ref="gotzky-1928-eq-19"/>, <xref ref="gotzky-1928-eq-20"/>
+        <md>
+            <mrow>\vartheta_{0\infty}^{4}(\tau) = \Bigl(\sum_{\nu} e^{\pi i S\frac{\nu^2\tau}{\sqrt{5}}}\Bigr)^4 = 1 + \sum_{\nu \succ 0} a_{\nu} e^{\pi i S\frac{\nu\tau}{\sqrt{5}}},</mrow>
+        </md>
+        wo <m>a_{\nu}</m> gleich der Anzahl der Darstellungen von <m>\nu</m> als Summe von vier ganzen Quadratzahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> ist. Ferner folgt aus <xref ref="gotzky-1928-eq-26"/>, <xref ref="gotzky-1928-eq-33"/>, <xref ref="gotzky-1928-eq-34"/>, <xref ref="gotzky-1928-eq-37"/>
+        <md>
+            <mrow>\Theta_{0\infty}(\tau) \amp = 1 + 8 \sum_{\substack{(\nu), \mu \\ \nu\mu \succ 0}} |N(\nu)| e^{\pi i S\frac{\nu\mu\tau}{\sqrt{5}}} - 16 \sum_{\substack{(\nu), \mu \\ \nu\mu \succ 0}} |N(\nu)| e^{2\pi i S\frac{\nu\mu\tau}{\sqrt{5}}} + 128 \sum_{\substack{(\nu), \mu \\ \nu\mu \succ 0}} |N(\nu)| e^{4\pi i S\frac{\nu\mu\tau}{\sqrt{5}}}</mrow>
+            <mrow>\amp = 1 + \sum_{\mu \succ 0} \Bigl\{8 \sum_{(\nu) | \mu} |N(\nu)| - 4 \sum_{2 | (\nu) | \mu} |N(\nu)| + 8 \sum_{4 | (\nu) | \mu} |N(\nu)|\Bigr\} e^{\pi i S\frac{\mu\tau}{\sqrt{5}}}.</mrow>
+        </md>
+        Hierbei durchläuft <m>\mu</m> alle total positiven ganzen Zahlen aus <m>\boldsymbol{k}(\sqrt{5})</m>, während innerhalb der Klammer <m>(\nu)</m> in der ersten Summe alle, in der zweiten alle geraden, in der dritten alle durch 4 teilbaren Idealteiler von <m>\mu</m> durchläuft. Da die Reihen für <m>\vartheta_{0\infty}^{4}(\tau)</m> und <m>\Theta_{0\infty}(\tau)</m> mit demselben konstanten Glied beginnen, so muß <m>c = 1</m> sein. Es besteht daher die Identität
+        <md>
+            <mrow>\vartheta_{0\infty}^{4}(\tau) = \Theta_{0\infty}(\tau),</mrow>
+        </md>
+        und durch Koeffizientenvergleich folgt
+    </p>
+    <!-- Original: Satz 4. -->
+    <theorem xml:id="gotzky-1928-satz-4">
+        <statement>
+            <p>
+                Jede ganze total positive Zahl <m>\mu</m> aus <m>\boldsymbol{k}(\sqrt{5})</m> ist auf genau
+                <md>
+                    <mrow>8 \sum_{(\nu) | \mu} |N(\nu)| - 4 \sum_{2 | (\nu) | \mu} |N(\nu)| + 8 \sum_{4 | (\nu) | \mu} |N(\nu)|</mrow>
+                </md>
+                Arten als Summe von vier ganzen Quadratzahlen aus <m>\boldsymbol{k}(\sqrt{5})</m> darstellbar.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Betrachtet man ungerade und gerade <m>\mu</m> gesondert, so kann man das Ergebnis auch in Form von Satz <xref ref="gotzky-1928-satz-I" text="custom">I</xref> der Einleitung aussprechen.
+    </p>
+    <!-- Place and date, the place letter-spaced. -->
+    <p>
+        Bieber b. Offenbach, 24. Oktober 1927.
+    </p>
+    <!-- Date of receipt, printed centred at the end of the article. -->
+    <p>
+        (Eingegangen am 8. 11. 1927.)
+    </p>
+    </section>
 </chapter>
