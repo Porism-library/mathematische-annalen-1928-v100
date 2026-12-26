@@ -1,0 +1,17 @@
+entry: kneser-1928
+decisions:
+  - pdf_page: 615
+    where: "Byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Every entry in the volume (e.g. behr-1928, \"Von J. v. Behr in Köln.\") puts only the name in the chapter-level <author> and keeps the printed byline, with its town, in a comment. That is done here: <!-- Byline as printed: \"Von Hellmuth Kneser in Greifswald.\" -->. Putting \"in Greifswald\" in the rendered byline would need a new book-wide rule, and nothing on this page calls for one."
+  - pdf_page: 620
+    where: "§ 4, Fig. 3, middle panel (kneser-1928-fig-3b)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "Zoomed: the middle panel really is labelled \"Fig. 3a.\" (a misprint; the text calls it Fig. 3b). PreTeXt letters subfigures itself, so it cannot print the same letter twice. The skill says lettered panels are subfigures, and the text's references to Fig. 3b need the target. The misprint is recorded in the comment just before the panel, as the book does with misprints it keeps."
+summary: "Both findings rejected; the entry is unchanged. The town in the byline is kept in a comment, as in every other entry of the volume. The misprinted middle label of Fig. 3 (\"Fig. 3a.\", confirmed in the scan) cannot be shown, because PreTeXt letters subfigures itself; it is recorded in a comment."

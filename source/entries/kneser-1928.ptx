@@ -1,8 +1,292 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="kneser-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Glättung von Flächenabbildungen</title>
+    <!-- Byline as printed: "Von Hellmuth Kneser in Greifswald." -->
     <author>Hellmuth Kneser</author>
+
+    <introduction>
+    <!-- page 609 (PDF 615) -->
     <p>
-        Not yet transcribed (printed pages 609-617).
+        Bekanntlich<!-- Original: footnote 1 --><fn xml:id="kneser-1928-fn-1">L. E. J. Brouwer, <articletitle>Über Abbildung von Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71 (1911), S. 97<ndash/>115; B. v. Kerékjártó, <pubtitle>Vorlesungen über Topologie I</pubtitle> (1923), S. 230<ndash/>237.</fn> kommt jeder stetigen Abbildung <m>\mathfrak{A}</m> einer zusammenhängenden orientierten geschlossenen Fläche <m>F</m> auf eine andere, <m>G</m>, in jedem Punkte von <m>G</m> eine bestimmte ganze Zahl <m>n</m>, ihr Grad, zu, und dieser Grad ist derselbe in jedem Punkt von <m>G</m> und bei jeder Abbildung, die sich aus <m>\mathfrak{A}</m> durch stetige Deformation ableiten läßt, d. h. für alle Abbildungen derselben Klasse. Gibt es auf <m>G</m> ein Gebiet, dessen Punkte bei <m>\mathfrak{A}</m> höchstens <m>r</m>-fach überdeckt werden, d. h. Bildpunkte von je höchstens <m>r</m> Punkten von <m>F</m> sind, so ist <m>|n| \leqq r</m>. Beispiele führen zu der Vermutung:
     </p>
+    <!-- Original: unnumbered italic statement, page 609 (PDF 615), introduced as "die Vermutung" -->
+    <conjecture xml:id="kneser-1928-conjecture">
+        <statement>
+            <p>
+                Jede stetige Abbildung vom Grade <m>n</m> einer geschlossenen orientierten Fläche <m>F</m> auf eine andere <m>G</m> läßt sich stetig deformieren in eine solche, bei der ein Gebiet auf <m>G</m> genau <m>|n|</m>-fach überdeckt wird.
+            </p>
+        </statement>
+    </conjecture>
+    <p>
+        Diese soll im folgenden bewiesen werden. Bei dem entsprechenden Satze über Mannigfaltigkeiten einer von 2 verschiedenen Dimension führt ein Beweis von Herrn H. Hopf<!-- Original: footnote 2 --><fn xml:id="kneser-1928-fn-2">In einer demnächst in den <pubtitle>Math. Annalen</pubtitle> erscheinenden Arbeit.<!-- XREF: hopf-1928, possibly (the whole article, printed just before this one in the volume); not certain, the footnote names no title --></fn>, dem ich die Anregung zu dieser Untersuchung verdanke, zum Ziel.
+    </p>
+    <p>
+        Die Hilfsmittel sind größtenteils die von Brouwer<!-- Original: footnote 3 --><fn xml:id="kneser-1928-fn-3">L. E. J. Brouwer, <articletitle>Over éénéénduidige, continue transformaties van oppervlakken in zichzelf (5de mededeeling)</articletitle>. <pubtitle>Kon. Ak. van Wet. Amsterdam, Versl. d. wis. en natuurk. Afd.</pubtitle> 21 (1912), S. 300<ndash/>309.</fn><!-- Original: footnote 4 --><fn xml:id="kneser-1928-fn-4">L. E. J. Brouwer, <articletitle>Aufzählung der Abbildungsklassen endlichfach zusammenhängender Flächen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 82 (1921), S. 280<ndash/>286.</fn> in die Topologie eingeführten und bei der Aufzählung der Abbildungsklassen benutzten, worauf im einzelnen durch Fußnoten verwiesen wird. Des Zusammenhangs halber wurden sie jedoch vollständig dargelegt.
+    </p>
+    </introduction>
+
+    <!-- page 610 (PDF 616) -->
+    <!-- Original: § 1. -->
+    <section xml:id="kneser-1928-sec-1">
+    <title>Maßbestimmung und Triangulation</title>
+    <p>
+        Auf den Flächen <m>F</m> und <m>G</m> werde in bekannter Weise eine Metrik konstanten Krümmungsmaßes eingeführt, indem die universelle Überlagerungsfläche mit der euklidischen oder nichteuklidischen Ebene, die Fläche selbst mit dem endlichen Fundamentalbereich einer fixpunkte- und umlegungsfreien Bewegungsgruppe <m>\mathfrak{G}_F</m> bzw. <m>\mathfrak{G}_G</m> <mdash/> im Falle des Geschlechtes Null mit der Kugelfläche vom Radius Eins <mdash/> identifiziert werden. Die Abbildung <m>\mathfrak{A}</m> bestimmt eine Abbildung <m>\overline{\mathfrak{A}}</m> der Überlagerungsfläche von <m>F</m> auf die von <m>G</m>. Alle Konstruktionen, die mit Punkten der Überlagerungsflächen vorgenommen werden, sollen gleichzeitig an allen nach <m>\mathfrak{G}_F</m> bzw. <m>\mathfrak{G}_G</m> äquivalenten Punkten vorgenommen werden, so daß z. B. Abänderungen von <m>\overline{\mathfrak{A}}</m> zugleich auch Abänderungen von <m>\mathfrak{A}</m> bestimmen.
+    </p>
+    <p>
+        Die Flächen <m>F</m> und <m>G</m> seien trianguliert, und zwar seien die Dreiecke geradlinige Dreiecke im Sinne der Maßbestimmung. Die dabei beteiligten Punkte und Strecken heißen Ecken und Seiten. Zwei verschiedene Seiten sollen höchstens einen Endpunkt, zwei verschiedene Dreiecke entweder eine Ecke oder eine Seite oder keinen Punkt gemeinsam haben. Im Falle des Geschlechts Null seien die Durchmesser<!-- The u of "Durchmesser" is damaged in the print (PDF 616). --> der Dreiecke kleiner als <m>\pi : 3</m>.
+    </p>
+    <p>
+        Werden zwei Dreiecke mit einer gemeinsamen Seite geteilt durch die Verbindungsstrecken der Seitenmitte mit den gegenüberliegenden Ecken, so entsteht eine Triangulation mit denselben Eigenschaften.
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="kneser-1928-sec-2">
+    <title>Normalabbildungen. Erste Reduktion</title>
+    <p>
+        Eine Abbildung von <m>\overline{F}</m> auf <m>\overline{G}</m> heiße halbnormal, wenn sie jedes Dreieck der Triangulation nach einer (ausgearteten oder nicht ausgearteten) Kollineation abbildet, die die Seitenmitten wieder in die Seitenmitten verwandelt. Schreibt man die Lage der drei Ecken vor, so ist dadurch die halbnormale Abbildung des Dreiecks eindeutig bestimmt <mdash/> im Falle des Geschlechts Null unter der Voraussetzung, daß die Abstände der drei Punkte kleiner als <m>\pi : 3</m> sind.
+    </p>
+    <p>
+        Die Abbildung <m>\overline{\mathfrak{A}}</m> werde jetzt in eine halbnormale Abbildung <m>\overline{\mathfrak{B}}</m> deformiert, und zwar in diejenige, die die Ecken von <m>\overline{F}</m> ebenso abbildet wie <m>\overline{\mathfrak{A}}</m>. Es wandere z. B. jeder Bildpunkt von seiner ursprünglichen Lage in seine Lage bei <m>\overline{\mathfrak{B}}</m> auf geradem Wege mit konstanter Geschwindigkeit, so daß er in der Zeiteinheit gerade ankommt. Hat <m>G</m> das Geschlecht Null, so ist vorher die Triangulation von <m>F</m> so fein zu wählen, daß das Bild jedes Dreiecks einen Durchmesser kleiner als <m>\pi : 3</m> hat; dann ist die Entfernung
+        <!-- page 611 (PDF 617) -->
+        eines Bildpunktes vom Zielpunkt kleiner als <m>2\pi : 3</m>, und die Verbindungsstrecke ist als kürzeste eindeutig und in stetiger Abhängigkeit von der Lage des Punktes bestimmt.
+    </p>
+    <p>
+        Da bei der Deformation von <m>\overline{\mathfrak{A}}</m> in <m>\overline{\mathfrak{B}}</m> die Bilder nach <m>\mathfrak{G}_F</m> äquivalenter Punkte nach <m>\mathfrak{G}_G</m> äquivalente Bahnen beschreiben, ergibt sich eine Deformation der Abbildung <m>\mathfrak{A}</m> in eine halbnormale <m>\mathfrak{B}</m>.
+    </p>
+    <p>
+        Wird jetzt die Triangulation von <m>F</m> verfeinert und werden für die neu eingeführten Ecken dieselben Bildpunkte vorgeschrieben wie bei <m>\mathfrak{A}</m>, so ist die dadurch bestimmte halbnormale Abbildung im allgemeinen von <m>\mathfrak{B}</m> verschieden; doch läßt sich <m>\mathfrak{B}</m> in sie deformieren nach dem soeben benutzten Verfahren der gleichförmig-geradlinigen Wanderung.
+    </p>
+    <p>
+        Eine halbnormale Abbildung heiße normal, wenn die Endpunkte jeder Seite von <m>F</m> auf dieselbe Ecke von <m>G</m> oder auf die Endpunkte einer Seite von <m>G</m> abgebildet werden. Nach den Eigenschaften der Triangulation von <m>G</m> wird dann jedes Dreieck von <m>F</m> entweder auf ein Dreieck von <m>G</m> oder auf eine Seite von <m>G</m> (und zwar mit einer Seite auf den einen, mit der gegenüberliegenden Ecke auf den anderen Endpunkt) oder auf eine Ecke von <m>G</m> abgebildet.
+    </p>
+    <p>
+        Um nun die halbnormale Abbildung <m>\mathfrak{B}</m> in eine normale Abbildung <m>\mathfrak{C}</m> zu deformieren, genügt es, jeder Ecke <m>p</m> von <m>F</m> eine Ecke <m>p'</m> von <m>G</m> zuzuordnen derart, daß den Endpunkten einer Seite von <m>F</m> dieselbe Ecke oder wieder die Endpunkte einer Seite von <m>G</m> zugeordnet sind, und daß, wenn <m>G</m> das Geschlecht Null hat, der Abstand des Bildes von <m>p</m> bei <m>\mathfrak{B}</m> von <m>p'</m> kleiner als <m>\pi : 3</m> ist. Zu diesem Zweck wird die Triangulation von <m>F</m> so verfeinert, daß das Bild der Gesamtheit der an eine Seite von <m>F</m> anstoßenden Dreiecke immer ganz im Innern eines Dreieckssterns von <m>G</m> liegt<!-- Original: footnote 5 --><fn xml:id="kneser-1928-fn-5">Als Dreiecksstern bezeichnet man bekanntlich die Gesamtheit der an eine Ecke anstoßenden Dreiecke. Ist <m>d_i</m> der Abstaud<!-- As printed: "Abstaud" (a turned n), PDF 617. --> des Dreiecks <m>\Delta_i</m> von der Gesamtheit der zu ihm punktfremden Dreiecke und <m>d</m> der kleinste der Abstände <m>d_i</m>, ist ferner <m>e</m> kleiner als <m>d</m> und als die kleinste Länge, die die längste Seite eines einem Dreieck von <m>G</m> eingeschriebenen Dreiecks haben kann, so ist jede zusammenhängende Punktmenge vom Durchmesser <m>e</m> in einem Dreiecksstern enthalten. Beziehen sich diese Angaben auf die Fläche <m>G</m>, so braucht die Triangulation von <m>F</m> nur so fein gewählt zu werden, daß die Durchmesser der Bilder der Dreiecke von <m>F</m> sämtlich kleiner sind als <m>e : 3</m>.</fn>. Um so mehr liegt dann auch das Bild jedes Dreieckssterns von <m>F</m> in einem Stern von <m>G</m>. Wird nun jeder Ecke <m>p</m> von <m>F</m> eine Ecke <m>p'</m> von <m>G</m> so zugeordnet, daß das Bild des Sternes von <m>p</m> im Stern von <m>p'</m> liegt, so erfüllt diese Zuordnung die gestellte Forderung. In der Tat; das Bild einer Seite <m>pq</m> von <m>F</m> liegt in einem Stern <m>s</m> von <m>G</m>. Die Ecken <m>p</m> und <m>q</m> müssen also zwei dem Stern <m>s</m> angehörenden Ecken <m>p'</m> und <m>q'</m> von <m>G</m> zugeordnet sein, deren Sterne innere Punkte gemeinsam haben, die zugleich
+        <!-- page 612 (PDF 618) -->
+        in <m>s</m> liegen. Das ist nur der Fall, wenn <m>p'</m> und <m>q'</m> zusammenfallen oder Endpunkte einer Seite sind.
+    </p>
+    <p>
+        In die durch diese Zuordnung bestimmte Normalabbildung <m>\mathfrak{C}</m> wird <m>\mathfrak{B}</m> nach dem Verfahren der geradlinig-gleichförmigen Wanderung deformiert.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="kneser-1928-sec-3">
+    <title>Falten. Zweite Reduktion</title>
+    <p>
+        Die Dreiecke von <m>F</m> zerfallen jetzt in drei Klassen: Ecken-, Seiten- und Volldreiecke, je nachdem ob ihre Ecken auf eine, zwei oder drei verschiedene Ecken von <m>G</m> abgebildet sind. Ebenso zerfallen die Seiten in Eckenseiten, die auf je eine Ecke, und Vollseiten, die auf je eine Seite von <m>G</m> abgebildet sind. Jedes Seitendreieck hat eine Ecken- und zwei Vollseiten. Mit den Vollseiten grenzt es an Voll- oder Seitendreiecke. Jedes Eckendreieck wird von Eckenseiten berandet und grenzt in ihnen an Ecken- oder Seitendreiecke.
+    </p>
+    <p>
+        Zwei Vollseiten von <m>F</m> heißen verbunden, wenn sie die beiden Vollseiten eines Seitendreiecks sind; sie werden dann auf dieselbe Seite von <m>G</m> abgebildet. Da eine Vollseite höchstens zwei Seitendreiecke berandet und jedes von diesen nur eine weitere Vollseite hat, so ist jede Vollseite mit höchstens zwei Vollseiten verbunden. Daher ordnen sich alle Vollseiten zu endlichen Ketten, in denen benachbarte verbunden sind. (Eine Kette kann auch aus einer einzigen Seite bestehen.) Schließt sich die Kette nicht, so beranden ihr erstes und letztes Glied je ein Volldreieck; besteht sie nur aus einer Seite, so berandet diese zwei Volldreiecke. Jedes dieser beiden Dreiecke wird auf eines der beiden Dreiecke von <m>G</m> abgebildet, die von der Bildseite der Seiten der Kette berandet werden. Die <em>Kette</em> heiße von <em>erster Art</em>, wenn beide Dreiecke auf verschiedene Dreiecke abgebildet werden, sonst von <em>zweiter Art</em>. Geschlossene Ketten sollen <em>Ketten dritter Art</em> heißen.
+    </p>
+    <!-- Fig. 1a, 1b, 1c stand between the first and second lines of the next paragraph in the original (PDF 618). The printed labels have no caption text. -->
+    <figure xml:id="kneser-1928-fig-1">
+        <caption/>
+        <sidebyside widths="31% 31% 31%">
+            <!-- Original: Fig. 1a. -->
+            <figure xml:id="kneser-1928-fig-1a">
+                <caption/>
+                <image source="kneser-1928-figure-1">
+                    <description><p>A wide, flat quadrilateral above a downward-pointing triangle: two vertices at the far left and far right, two vertices a little higher and nearer the middle at the top, and one vertex at the bottom. The upper part is divided into thin triangles by a long horizontal line and a long diagonal. Two dashed lines run from the two upper vertices down to a point in the middle of the lower triangle.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 1b. -->
+            <figure xml:id="kneser-1928-fig-1b">
+                <caption/>
+                <image source="kneser-1928-figure-2">
+                    <description><p>The same outline as Fig. 1a, with its thin triangles divided further by lines from the midpoints of their sides: a vertical line through the middle and several more lines fan across the upper part. The dashed lines to the inner point are drawn as before, and a doubled vertical line runs from the middle of the top down to the bottom vertex.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 1c. -->
+            <figure xml:id="kneser-1928-fig-1c">
+                <caption/>
+                <image source="kneser-1928-figure-3">
+                    <description><p>A V shape: two small square-like ends at the upper left and upper right, joined to a column of points stacked just above the bottom vertex by fans of lines, so that the upper part of Fig. 1a is folded down into two narrow wings.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <p>
+        Ist eine Kette zweiter Art vorhanden, so wird die Abbildung <m>\mathfrak{C}</m> so abgeändert, wie es <xref ref="kneser-1928-fig-1a" text="custom">Fig. 1a</xref>, <xref ref="kneser-1928-fig-1b" text="custom">1b</xref>, <xref ref="kneser-1928-fig-1c" text="custom">1c</xref> andeuten<!-- Original: footnote 6 --><fn xml:id="kneser-1928-fn-6">Vgl. Brouwer a. a. O. <xref ref="kneser-1928-fn-3" text="custom">³)</xref>, S. 303.</fn>. Stellt <xref ref="kneser-1928-fig-1a" text="custom">Fig. 1a</xref> die Abbildung der Seitendreiecke einer Kette zweiter Art und der anstoßenden beiden Volldreiecke dar (Punkte mit denselben Bildpunkten sind nahe beieinander
+        <!-- page 613 (PDF 619) -->
+        gezeichnet), so wird zuerst die Triangulation von <m>F</m> verfeinert durch die in <xref ref="kneser-1928-fig-1b" text="custom">Fig. 1b</xref> angegebenen Seitenhalbierungen und Dreiecksteilungen (vgl. Schluß von <xref ref="kneser-1928-sec-1" text="custom">§ 1</xref>) und dann die Abbildung abgeändert, indem den neu hinzukommenden Ecken die in <xref ref="kneser-1928-fig-1c" text="custom">Fig. 1c</xref> angegebenen Plätze zugewiesen werden. Offenbar entsteht wieder eine Normalabbildung, in die sich die vorliegende durch Deformation verwandeln läßt. Da bei der neuen Abbildung zwei Volldreiecke weniger vorhanden sind, führt dies Verfahren nach einer endlichen Zahl von Wiederholungen zu einer Abbildung <m>\mathfrak{D}</m>, bei der keine Ketten zweiter Art mehr vorhanden sind.
+    </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="kneser-1928-sec-4">
+    <title>Dritte Reduktion</title>
+    <p>
+        Ein Volldreieck von <m>F</m> heiße <em>positiv</em>, wenn seine durch die Abbildung <m>\mathfrak{D}</m> auf <m>G</m> übertragene Orientierung mit der von <m>G</m> übereinstimmt, sonst <em>negativ</em>.
+    </p>
+    <p>
+        Sind <m>\Delta_1</m> und <m>\Delta_2</m> die beiden von einer Seite <m>s</m> von <m>G</m> berandeten Dreiecke von <m>G</m>, so geht von jedem auf <m>\Delta_1</m> abgebildeten Volldreieck <m>\Delta_1^*</m> von <m>F</m> eine auf <m>s</m> abgebildete Kette erster Art aus, die in einem auf <m>\Delta_2</m> abgebildeten Volldreieck <m>\Delta_2^*</m> ihr Ende findet. Diese Zuordnung der auf <m>\Delta_1</m> und <m>\Delta_2</m> abgebildeten Volldreiecke ist eindeutig umkehrbar. <xref ref="kneser-1928-fig-2" text="custom">Fig. 2</xref> zeigt, daß gepaarte Dreiecke beide positiv oder beide negativ sind. Also werden auf Nachbardreiecke von <m>G</m> und daher auf irgend zwei Dreiecke von <m>G</m> gleichviel positive und negative Volldreiecke abgebildet. Sind nur positive oder nur negative Dreiecke vorhanden, so ist die Anzahl der Bedeckungen, mit dem Plus- bzw. Minuszeichen versehen, der Abbildungsgrad, und der zu beweisende Satz ist bestätigt. Anderenfalls verfährt man wie folgt.
+    </p>
+    <!-- Fig. 2 stands at the right of the preceding paragraph, beside the lines "Zuordnung der auf Δ1 ..." to "... Volldreiecke abgebildet.", in the original (PDF 619). -->
+    <!-- Original: Fig. 2. -->
+    <figure xml:id="kneser-1928-fig-2">
+        <caption/>
+        <image source="kneser-1928-figure-4" width="44%">
+            <description><p>Two triangles of a surface with a common side, drawn as a wide rhombus with its left and right vertices pointed, the common side vertical in the middle. The middle is divided into several long thin triangles (a chain of side triangles). Small arrows along the edges, in the outer triangles and in the thin ones, show the orientation carried over by the map: both outer triangles are traversed in the same sense.</p></description>
+        </image>
+    </figure>
+    <p>
+        Die Gesamtheit der auf eine bestimmte Ecke von <m>G</m> abgebildeten Zellen (d. h. Ecken, Seiten und Dreiecke) von <m>F</m> zerfällt in eine Anzahl größter zusammenhängender Komplexe, die <em>Bündel</em> heißen mögen. Stößt an eine Zelle eines Bündels ein Volldreieck an, so heiße das Bündel ein <em>Hauptbündel</em>, sonst ein <em>Nebenbündel</em>. Stößt eine Kette erster Art an ein Bündel an, so ist dieses ein Hauptbündel.
+    </p>
+    <p>
+        Die Abbildung soll so abgeändert werden, daß ein Hauptbündel vorhanden ist, an das sowohl positive wie negative Volldreiecke anstoßen. Ist dies noch nicht der Fall, so können die Hauptbündel in positive und negative eingeteilt werden. Eine Ecke <m>p</m> eines beliebigen positiven Bündels
+        <!-- page 614 (PDF 620) -->
+        werde mit einer Ecke <m>q</m> eines beliebigen negativen Bündels durch einen Seitenzug verbunden. Dieser Zug werde so gewählt, daß in ihm möglichst wenig Vollseiten auftreten. (Mindestens eine ist vorhanden, sonst würde der ganze Zug demselben Bündel angehören.) Dann enthält der Zug außer je einem Teilzug am Anfang und am Ende keine Ecke (und daher auch keine Seite) eines Hauptbündels. Wäre nämlich <m>r</m> eine solche, so wäre <m>pr</m> oder <m>rq</m> ein Zug mit weniger Vollseiten und mit denselben Eigenschaften (je nachdem, ob <m>r</m> einem negativen oder positiven Hauptbündel angehört). Ein Nebenbündel <m>b</m> kann der Zug nur einmal betreten und verlassen. Hätte er nämlich mit <m>b</m> zwei getrennte Teilzüge gemeinsam, so würde man den dazwischen liegenden Teil, der mehrere Vollseiten enthält, ersetzen durch einen ganz in <m>b</m> verlaufenden Zug, der ja nur Eckenseiten enthält.
+    </p>
+    <!-- Fig. 3a, 3b, 3c stand between the second and third lines of the next paragraph, and Fig. 4a, 4b, 4c between its fifth and sixth lines, in the original (PDF 620). In the original Fig. 3 is wider than the text block. -->
+    <figure xml:id="kneser-1928-fig-3">
+        <caption/>
+        <sidebyside widths="32% 32% 32%">
+            <!-- Original: Fig. 3a. -->
+            <figure xml:id="kneser-1928-fig-3a">
+                <caption/>
+                <image source="kneser-1928-figure-5">
+                    <description><p>A regular octagon with a point at its centre joined to all eight vertices, dividing it into eight triangles: the star of a vertex.</p></description>
+                </image>
+            </figure>
+            <!-- Original: the middle panel is captioned "Fig. 3a." as printed (PDF 620); the text calls it Fig. 3b, and PreTeXt letters it (b). -->
+            <figure xml:id="kneser-1928-fig-3b">
+                <caption/>
+                <image source="kneser-1928-figure-6">
+                    <description><p>The octagon of Fig. 3a with the same eight spokes, and in addition, in the triangles on the left half, extra points on the spokes and on the triangles' sides joined by further lines, so that those triangles are subdivided into smaller ones.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 3c. -->
+            <figure xml:id="kneser-1928-fig-3c">
+                <caption/>
+                <image source="kneser-1928-figure-7">
+                    <description><p>The octagon after the deformation: the centre and the subdivision points of Fig. 3b have been moved to the right, so that many thin triangles fan out from the rightmost vertex, which is drawn doubled, towards a small cluster of points left of the centre; the left part keeps triangles reaching the outer vertices.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <figure xml:id="kneser-1928-fig-4">
+        <caption/>
+        <sidebyside widths="16% 17% 28%">
+            <!-- Original: Fig. 4a. -->
+            <figure xml:id="kneser-1928-fig-4a">
+                <caption/>
+                <image source="kneser-1928-figure-8">
+                    <description><p>A narrow vertical strip of two long thin triangles between two pairs of close points at the top and at the bottom, with short lines leaving the four corners obliquely outwards.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 4b. -->
+            <figure xml:id="kneser-1928-fig-4b">
+                <caption/>
+                <image source="kneser-1928-figure-9">
+                    <description><p>The strip of Fig. 4a divided at its middle by points on both long sides, with short lines leaving these points obliquely, and further diagonals, so that the strip consists of more thin triangles.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 4c. -->
+            <figure xml:id="kneser-1928-fig-4c">
+                <caption/>
+                <image source="kneser-1928-figure-10">
+                    <description><p>The strip bent into an L: its upper half stays vertical, its lower half has been swung out to the right and lies nearly horizontal, the thin triangles fanning from the corner at the lower left.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <p>
+        Das Anfangsbündel <m>b_0</m> des Zuges werde auf die Ecke <m>p</m> von <m>G</m>, die erste Vollseite des Zuges auf die Seite <m>pt</m>, das zweite Bündel <m>b_1</m> des Zuges also auf die Ecke <m>t</m> abgebildet. <xref ref="kneser-1928-fig-3a" text="custom">Fig. 3a</xref> stelle den Stern von <m>p</m> dar; die rechts gelegene Ecke sei <m>t</m>. Die an das Bündel <m>b_0</m> anstoßenden Seiten- und Volldreiecke werden so geteilt, wie es <xref ref="kneser-1928-fig-3b" text="custom">Fig. 3b</xref> angibt; wie mit den Seitendreiecken zu verfahren<!-- The n at the end of "verfahren" is broken in the print (PDF 620). --> ist, zeigt die <xref ref="kneser-1928-fig-4" text="custom">Teilfigur 4</xref>. Dann wird die Abbildung der behandelten Zellen durch stetige Deformation so abgeändert, wie es <xref ref="kneser-1928-fig-3c" text="custom">Fig. 3c</xref> zeigt. Die Strecken und Dreiecke aus <xref ref="kneser-1928-fig-3b" text="custom">Fig. 3b</xref> erkennt man
+        <!-- page 615 (PDF 621) -->
+        an ihrer kombinatorischen Stellung wieder. Jetzt ist offenbar aus <m>b_1</m> ein positives Hauptbündel geworden. Dagegen ist bei keinem weiteren Bündel des Zuges die Abbildung geändert worden; denn jedes Bündel <m>r</m>, an das Zellen anstoßen, deren Abbildung geändert wurde, wird mit <m>b_0</m> durch eine einzige Vollseite verbunden, so daß der Zug, wenn er das Bündel <m>r</m> erreichte, in seinem ersten Teil durch einzige Vollseite <m>b_0 r</m> zu ersetzen, also nicht in dem vorher geforderten Sinne der kürzeste wäre. Jetzt hat also der <m>b_1</m> mit dem Schlußbündel verbindende, um eine Vollseite kürzere Teil des Zuges die Eigenschaft, ein positives Hauptbündel mit einem negativen zu verbinden. Wiederholung dieses Verfahrens führt schließlich zu einer Abbildung, bei der an ein Bündel <m>b^*</m> sowohl positive wie negative Volldreiecke anstoßen.
+    </p>
+    <p>
+        Das Bündel <m>b^*</m> sei auf die Ecke <m>p^*</m> von <m>G</m> abgebildet. Schreitet man von einem an <m>b^*</m> anstoßenden positiven bzw. negativen Volldreiecke über die eine der beiden an ihm liegenden und an <m>b^*</m> anstoßenden Ketten erster Art fort zu dem nächsten Volldreieck, so wird dies gleichfalls positiv bzw. negativ abgebildet auf das an <m>p^*</m> anstoßende Nachbardreieck von <m>G</m> und stößt gleichfalls an <m>b^*</m> an. Also werden auf jedes an <m>p^*</m> anstoßende Dreieck gleichviele an <m>b^*</m> anstoßende Volldreiecke positiv und gleichviele negativ abgebildet; insbesondere also auf jedes von ihnen mindestens eines positiv und eines negativ.
+    </p>
+    <!-- Fig. 5a, 5b, 5c stand between the third and fourth lines of the next paragraph in the original (PDF 621). -->
+    <figure xml:id="kneser-1928-fig-5">
+        <caption/>
+        <sidebyside widths="31% 31% 32%">
+            <!-- Original: Fig. 5a. -->
+            <figure xml:id="kneser-1928-fig-5a">
+                <caption/>
+                <image source="kneser-1928-figure-11">
+                    <description><p>A wide rhombus with pointed left and right vertices, its middle divided by two vertical lines and a diagonal between them into a narrow strip of two thin triangles.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 5b. -->
+            <figure xml:id="kneser-1928-fig-5b">
+                <caption/>
+                <image source="kneser-1928-figure-12">
+                    <description><p>The rhombus of Fig. 5a with further lines: from points near the top of the middle strip, lines run to the left and right vertices and across the outer triangles, cutting off a triangle or a quadrilateral of two triangles from each piece next to the top.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 5c. -->
+            <figure xml:id="kneser-1928-fig-5c">
+                <caption/>
+                <image source="kneser-1928-figure-13">
+                    <description><p>The rhombus after the change of the map: the pieces cut off in Fig. 5b are drawn shrunk together near the top of the middle strip, which now consists of several long thin triangles meeting in a small cluster of points at the top.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <p>
+        Nunmehr<!-- Original: footnote 7 --><fn xml:id="kneser-1928-fn-7">Vgl. Brouwer a. a. O. <xref ref="kneser-1928-fn-3" text="custom">³)</xref>, S. 306.</fn> werde von jedem an <m>b^*</m> anstoßenden Voll- und Seitendreieck nach <xref ref="kneser-1928-fig-5" text="custom">Fig. 5</xref> ein Dreieck oder ein aus zwei Dreiecken bestehendes Viereck abgetrennt und die Abbildung so abgeändert, daß alle diese auch auf <m>p^*</m> abgebildet werden, wie es <xref ref="kneser-1928-fig-5" text="custom">Fig. 5</xref> andeutet. Die zu oberst nahe bei einander gelegenen Punkte seien auf <m>p_0</m> abgebildet; die beiden schmalen Dreiecke seien Seitendreiecke. Dadurch wird zu <m>b^*</m> längs jeder Randlinie ein Kranz von Dreiecken hinzugefügt, und <m>b^*</m> wird zweidimensional zusammenhängend, d. h. man kann irgend zwei Seiten von <m>b^*</m> durch eine ganz zu <m>b^*</m> gehörige Kette von Dreiecken verbinden, in der Nachbardreiecke je eine Seite gemeinsam haben. Außerdem ist dadurch erreicht, daß an jedem Volldreieck ein Seitendreieck liegt, dessen Eckenseite zu <m>b^*</m>
+        <!-- page 616 (PDF 622) -->
+        gehört, und zwar sei dies so geschehen, daß die besagten Seitendreiecke bei zwei Volldreiecken, die auf dasselbe Dreieck von <m>G</m> abgebildet sind, auf dieselbe Seite dies letzteren abgebildet sind. Man wähle zwei Seitendreiecke, die in dieser Weise an zwei Volldreiecken liegen, die, das eine positiv, das andere negativ, auf dasselbe Dreieck <m>\Delta</m> von <m>G</m> abgebildet sind. Sind <m>uv</m> bzw. <m>u_1 v_1</m> die Eckenseiten der beiden Seitendreiecke, und zwar <m>u</m> und <m>u_1</m> die an den beiden Volldreiecken gelegenen Ecken, so lassen sich <m>uv</m> und <m>u_1 v_1</m> durch eine Kette zu <m>b^*</m> gehöriger Dreiecke verbinden. Diese sei zunächst<!-- The page ends the line with "zu", with no hyphen, and begins the next with "nächst" (PDF 622). --> so gewählt, daß kein Dreieck in ihr zweimal auftritt. Trennt man dann nach <xref ref="kneser-1928-fig-6a" text="custom">Fig. 6a</xref> und <xref ref="kneser-1928-fig-6b" text="custom">6b</xref> beiderseits einen Streifen von ihr ab, so zeigt die Betrachtung der Orientierung, daß von den beiden in <xref ref="kneser-1928-fig-6b" text="custom">Fig. 6b</xref> senkrecht gezeichneten Seitenzügen der eine <m>u'</m> mit <m>u_1'</m>, der andere <m>v'</m> mit <m>v_1'</m><!-- The prime of v_1' is set a little high and to the left (PDF 622). --> verbinden muß. Sonst würde sich nämlich ergeben, daß die beiden Volldreiecke mit gleicher Orientierung auf <m>G</m> abgebildet werden, während doch das eine positiv, das andere negativ ist.
+    </p>
+    <!-- Fig. 6a, 6b stand between the ninth and tenth lines of the preceding paragraph in the original (PDF 622). -->
+    <figure xml:id="kneser-1928-fig-6">
+        <caption/>
+        <sidebyside widths="31% 27%">
+            <!-- Original: Fig. 6a. -->
+            <figure xml:id="kneser-1928-fig-6a">
+                <caption/>
+                <image source="kneser-1928-figure-14">
+                    <description><p>Two large triangles overlapping, each with a horizontal top side running from a small cluster of points at the upper left to a vertex at the right, and a lower vertex; dashed lines mark the second triangle. In the cluster at the upper left, labelled u, u₁ and v, a band of small triangles is cut off.</p></description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 6b. -->
+            <figure xml:id="kneser-1928-fig-6b">
+                <caption/>
+                <image source="kneser-1928-figure-15">
+                    <description><p>An enlarged view of the cluster at the upper left of Fig. 6a: a small grid of triangles whose vertices carry small labels (u₁, u₁′ and u₁ along the top, u, u′ and v, v′ at the right and along the lower edge, as far as they can be read), from which long parallel lines, some dashed, run down to the lower right. Two vertical rows of sides cross the grid.</p></description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <!-- Fig. 7 and Fig. 8 stand side by side between the second and third lines of the next paragraph in the original (PDF 622). -->
+    <sidebyside widths="34% 26%" margins="10%">
+        <!-- Original: Fig. 7. -->
+        <figure xml:id="kneser-1928-fig-7">
+            <caption/>
+            <image source="kneser-1928-figure-16">
+                <description><p>A large triangle with its top side horizontal and its third vertex at the bottom. At its upper left corner several close points labelled v, v′, u′ and u lie in a row, each joined to the bottom vertex, and a point w just inside below u is joined to u and to the right-hand vertex.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Fig. 8. -->
+        <figure xml:id="kneser-1928-fig-8">
+            <caption/>
+            <image source="kneser-1928-figure-17">
+                <description><p>A triangle with its top side horizontal and its third vertex at the bottom. The upper left vertex is labelled u, a point w on the top side is joined by a vertical line to the bottom vertex, and a point v′ on the left side is joined to w.</p></description>
+            </image>
+        </figure>
+    </sidebyside>
+    <p>
+        Schließlich<!-- Original: footnote 8 --><fn xml:id="kneser-1928-fn-8">Vgl. für den Fall der Kugelfläche Brouwer a. a. O. <xref ref="kneser-1928-fn-3" text="custom">³)</xref>, S. 308.</fn> werden die beiden Volldreiecke und die beiden Seitendreiecke nach <xref ref="kneser-1928-fig-7" text="custom">Fig. 7</xref> geteilt, das Dreieck <m>\Delta</m> nach <xref ref="kneser-1928-fig-8" text="custom">Fig. 8</xref> und die Abbildung dahin abgeändert, daß die Punkte <m>u'</m> und <m>u_1'</m> so wie der sie verbindende, in <xref ref="kneser-1928-fig-6b" text="custom">Fig. 6b</xref> senkrecht gezeichnete Zug in die in <xref ref="kneser-1928-fig-8" text="custom">Fig. 8</xref> mit <m>w</m> bezeichnete Lage kommen, <m>w</m> und der im anderen Volldreieck entsprechende Punkt <m>w_1</m>
+        <!-- page 617 (PDF 623) -->
+        ebendorthin, <m>v'</m>, <m>v_1'</m> und der Streckenzug <m>v' v_1'</m> in den mit <m>v'</m> bezeichneten Punkt von <xref ref="kneser-1928-fig-8" text="custom">Fig. 8</xref>. Alle übrigen Ecken von <m>F</m> werden wie vorher abgebildet. Die so bestimmte halbnormale Abbildung läßt sich auch aus der ursprünglichen durch Deformation ableiten. Bei ihr wird das Dreieck <m>u v' w</m> in <xref ref="kneser-1928-fig-8" text="custom">Fig. 8</xref> zweimal weniger überdeckt als vorher. Auch diese Abbildung läßt sich in eine normale verwandeln, indem man geeignete Dreiecksteilungen in <m>F</m> vornimmt und dann in den einzelnen Dreiecken von der vorliegenden Abbildung zu der dadurch bestimmten normalen übergeht.
+    </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="kneser-1928-sec-5">
+    <title>Schlußfolgerung. Bemerkungen</title>
+    <p>
+        Die Wirkung der angegebenen Reduktionen ist die folgende. Die erste verwandelt eine beliebige Abbildung in eine normale; die beiden anderen verwandeln eine Normalabbildung wieder in eine solche. Die zweite Reduktion ändert die Triangulation von <m>G</m> nicht, erhöht die Mindestzahl der Überdeckungen bei den einzelnen Dreiecken von <m>G</m> nicht und vermindert die Gesamtzahl der Überdeckungen der Dreiecke. Die dritte ist anwendbar, wenn es die zweite nicht ist, außer wenn der in dem zu beweisenden Satz als Ziel hingestellte Sachverhalt besteht; sie vermindert die Mindestzahl der Überdeckungen der einzelnen Dreiecke von <m>G</m>. Aus diesen Wirkungen folgt, daß die zweite und dritte Reduktion nur endlich oft stattfinden können, daß sich also nach endlich vielen stetigen Deformationen der in der Einleitung behauptete Sachverhalt einstellt. Damit ist das Ziel der Arbeit erreicht, sogar noch mehr; es ist die Abbildung verwandelt in eine solche, bei der alle Punkte von <m>G</m> außerhalb der Seiten einer gewissen Triangulation genau <m>|n|</m>-fach überdeckt sind.
+    </p>
+    <p>
+        Die in <xref ref="kneser-1928-sec-1" text="custom">§ 1</xref> eingeführten Hilfsmittel, nämlich die Darstellung der Flächen als Fundamentalbereiche euklidischer oder nichteuklidischer Bewegungsgruppen, lassen sich natürlich nicht ohne weiteres auf die entsprechende Fragestellung bei mehrdimensionalen Mannigfaltigkeiten übertragen; doch sind sie nicht so wesentlich, daß sich nicht durch Einführung geeigneter örtlicher Koordinatensysteme Ersatz schaffen ließe. Dagegen lassen sich die zweite und dritte Reduktion ohne weiteres sinngemäß übertragen; nur gestaltet sich die hier gewählte eingehende kombinatorische Darstellung naturgemäß langwieriger.
+    </p>
+    <!-- Date of receipt, printed centred at the end of the article. As printed: no full stop after "21" (PDF 623). -->
+    <p>
+        (Eingegangen am 21 11. 1927.)
+    </p>
+    </section>
 </chapter>
