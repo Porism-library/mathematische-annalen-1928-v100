@@ -1,10 +1,1329 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="courant-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die partiellen Differenzengleichungen der mathematischen Physik</title>
+    <!-- Byline as printed: "Von R. Courant, K. Friedrichs und H. Lewy in Göttingen." -->
     <author>R. Courant</author>
     <author>K. Friedrichs</author>
     <author>H. Lewy</author>
+
+    <introduction>
+    <!-- page 32 (PDF 38) -->
     <p>
-        Not yet transcribed (printed pages 32-74).
+        Ersetzt man bei den klassischen linearen Differentialgleichungsproblemen der mathematischen Physik die Differentialquotienten durch Differenzenquotienten in einem <mdash/> etwa rechtwinklig angenommenen <mdash/> Gitter, so gelangt man zu algebraischen Problemen von sehr durchsichtiger Struktur. Die vorliegende Arbeit untersucht nach einer elementaren Diskussion dieser algebraischen Probleme vor allem die Frage, wie sich die Lösungen verhalten, wenn man die Maschen des Gitters gegen Null streben läßt. Dabei beschränken wir uns vielfach auf die einfachsten, aber typischen Fälle, die wir derart behandeln, daß die Anwendbarkeit der Methoden auf allgemeinere Differenzengleichungen und solche mit beliebig vielen unabhängigen Veränderlichen deutlich wird.
     </p>
+    <p>
+        Entsprechend den für Differentialgleichungen geläufigen Fragestellungen behandeln wir Randwert- und Eigenwertprobleme für elliptische Differenzengleichungen und das Anfangswertproblem für hyperbolische bzw. parabolische Differenzengleichungen. Wir werden an einigen typischen Beispielen beweisen, daß der Grenzübergang stets möglich ist, nämlich daß die Lösungen der Differenzengleichungen gegen die Lösungen der entsprechenden Differentialgleichungsprobleme konvergieren; ja wir werden sogar erkennen, daß bei elliptischen Gleichungen<!-- The page shows "Gl·ichungen": the first e of "Gleichungen" is broken in the print (PDF 38). --> i. a. die Differenzenquotienten beliebig hoher Ordnung gegen die entsprechenden Differentialquotienten streben. Die Lösbarkeit der Differentialgleichungsprobleme setzen wir nirgends voraus; vielmehr erhalten wir durch den Grenzübergang hierfür einen einfachen Beweis<fn xml:id="courant-1928-fn-1">Unsere Beweismethode läßt sich ohne Schwierigkeit so erweitern, daß sie bei beliebigen linearen elliptischen Differentialgleichungen das Rand- und Eigenwertproblem und bei beliebigen linearen hyperbolischen Differentialgleichungen das Anfangswertproblem zu lösen gestattet.</fn>. Während aber beim elliptischen
+        <!-- page 33 (PDF 39) -->
+        Falle einfache und weitgehend von der Wahl des Gitters unabhängige Konvergenzverhältnisse herrschen, werden wir bei dem Anfangswertproblem hyperbolischer Gleichungen erkennen, daß die Konvergenz allgemein nur dann vorhanden ist, wenn die Verhältnisse der Gittermaschen in verschiedenen Richtungen gewissen Ungleichungen genügen, die durch die Lage der Charakteristiken zum Gitter bestimmt werden.
+    </p>
+    <p>
+        Das typische Beispiel ist für uns im elliptischen Falle das Randwertproblem der Potentialtheorie. Seine Lösung von der Lösung des entsprechenden Differenzengleichungsproblems her ist übrigens in den letzten Jahren mehrfach behandelt worden<fn xml:id="courant-1928-fn-2">J. le Roux, <articletitle>Sur le problème de Dirichlet</articletitle>, <pubtitle>Journ. de mathém. pur. et appl.</pubtitle> (6) 10 (1914), p. 189. R. G. D. Richardson, <articletitle>A new method in boundary problems for differential equations</articletitle>, <pubtitle>Transactions of the Americ. Mathem. Soc.</pubtitle> 18 (1917), p. 489 ff. H. B. Philips and N. Wiener, <articletitle>Nets and the Dirichlet Problem</articletitle>, <pubtitle>Publ. of the Mass. Institute of Technology</pubtitle> (1925). <!-- New paragraph in the original: --> Leider waren diese Abhandlungen dem ersten der drei Verfasser bei der Abfassung seiner Note <q><articletitle>Zur Theorie der partiellen Differenzengleichungen</articletitle></q>, <pubtitle>Gött. Nachr.</pubtitle> 23. X. 1925, an welche die vorliegende Arbeit anschließt, entgangen. <!-- New paragraph in the original: --> Vgl. ferner: L. Lusternik, <articletitle>Über einige Anwendungen der direkten Methoden in der Variationsrechnung</articletitle>, <pubtitle>Recueil de la Société Mathém. de Moscou</pubtitle>, 1926. G. Bouligand, <articletitle>Sur le problème de Dirichlet</articletitle>, <pubtitle>Ann. de la soc. polon. de mathém.</pubtitle> 4, Krakau 1926. <!-- New paragraph in the original: --> Über die Bedeutung des Differenzenansatzes und über weitere sie verwendende Arbeiten vgl. R. Courant, <articletitle>Über direkte Methoden in der Variationsrechnung</articletitle>, <pubtitle>Math. Annalen</pubtitle> 97, S. 711 und die dort angegebene Literatur.</fn>. Allerdings werden dabei im Gegensatz zu der vorliegenden Arbeit meist spezielle Eigenschaften der Potentialgleichung benutzt, so daß die Anwendbarkeit der Methode auf andere Probleme nicht ohne weiteres zu übersehen ist.
+    </p>
+    <p>
+        Abgesehen von dem gekennzeichneten Hauptziel der Arbeit werden wir im Anschluß an die elementare algebraische Diskussion des Randwertproblems elliptischer Gleichungen dessen Zusammenhang mit dem aus der Statistik bekannten Probleme der Irrwege erörtern.
+    </p>
+    </introduction>
+
+    <!-- Original: I. -->
+    <section xml:id="courant-1928-I">
+    <title>Der elliptische Fall</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="courant-1928-I-s1">
+    <title>Vorbemerkungen</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="courant-1928-I-s1-1">
+    <title>Definitionen</title>
+    <p>
+        Wir betrachten zunächst in der Ebene mit den rechtwinkligen Koordinaten <m>x, y</m> ein quadratisches Punktgitter der Maschenweite <m>h > 0</m>, etwa alle Punkte mit den Koordinaten <m>x = nh</m>, <m>y = mh</m>,
+        <md>
+            <mrow>m, n = 0, \pm 1, \pm 2, \ldots\,.</mrow>
+        </md>
+    </p>
+    <!-- page 34 (PDF 40) -->
+    <p>
+        Es sei <m>G</m> ein Gebiet der Ebene, begrenzt von einer stetigen, doppelpunktfreien geschlossenen Kurve. Dann soll das zugehörige <mdash/> bei genügend kleiner Maschenweite eindeutig bestimmte <mdash/> Gittergebiet <m>G_h</m> aus allen denjenigen Gitterpunkten bestehen, welche in <m>G</m> liegen und sich von einem festen vorgegebenen Gitterpunkt aus <m>G</m> durch eine zusammenhängende Kette von Gitterpunkten verbinden lassen. Wir nennen zusammenhängende Kette von Gitterpunkten eine Folge solcher Punkte, bei der jeder Punkt einer der vier Nachbarpunkte des folgenden ist. Als Randpunkt von <m>G_h</m> bezeichnen wir einen solchen, dessen vier Nachbarpunkte nicht alle zu <m>G_h</m> gehören. Alle anderen Punkte von <m>G_h</m> nennen wir innere Punkte.
+    </p>
+    <p>
+        Wir betrachten Funktionen <m>u, v, \ldots</m> des Ortes im Gitter, d. h. Funktionen, welche nur für die Gitterpunkte definiert sind. Wir bezeichnen sie auch mit <m>u(x, y)</m>, <m>v(x, y), \ldots</m>. Für ihre vorderen und hinteren Differenzenquotienten verwenden wir die folgenden Abkürzungen:
+        <md>
+            <mrow>\amp \frac{1}{h}(u(x + h, y) - u(x, y)) = u_x, \amp\amp \frac{1}{h}(u(x, y + h) - u(x, y)) = u_y,</mrow>
+            <mrow>\amp \frac{1}{h}(u(x, y) - u(x - h, y)) = u_{\bar{x}}, \amp\amp \frac{1}{h}(u(x, y) - u(x, y - h)) = u_{\bar{y}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Entsprechend bilden wir Differenzenquotienten höherer Ordnung, z. B.
+        <md>
+            <mrow>(u_x)_{\bar{x}} = u_{x\bar{x}} = u_{\bar{x}x} = \frac{1}{h^2}(u(x + h, y) - 2u(x, y) + u(x - h, y))</mrow>
+        </md>
+        usw.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="courant-1928-I-s1-2">
+    <title>Differenzenausdrücke und Greensche Umformungen</title>
+    <p>
+        Zu der einfachsten allgemeinen Übersicht über lineare Differenzenausdrücke zweiter Ordnung gelangen wir nach dem Muster der Theorie der partiellen Differentialgleichungen, indem wir aus zwei Funktionen <m>u</m> und <m>v</m> und ihren vorderen Differenzenquotienten einen bilinearen Ausdruck
+        <md>
+            <mrow>B(u, v) \amp = a u_x v_x + b u_x v_y + c u_y v_x + d u_y v_y + \alpha u_x v + \beta u_y v + \gamma u v_x</mrow>
+            <mrow>\amp \qquad + \delta u v_y + g u v</mrow>
+        </md>
+        bilden, wobei
+        <md>
+            <mrow>a = a(x, y), \ldots, \quad \alpha = \alpha(x, y), \ldots, \quad g = g(x, y)</mrow>
+        </md>
+        Funktionen im Gitter sind.
+    </p>
+    <p>
+        Aus dem Bilinearausdruck erster Ordnung leiten wir einen Differenzenausdruck zweiter Ordnung in folgender Weise ab: Wir bilden die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} B(u, v)</mrow>
+        </md>
+        über alle Punkte eines Gebietes <m>G_h</m> im Gitter, wobei in <m>B(u, v)</m> für die Differenzenquotienten zwischen einem Randpunkte und einem nicht zu <m>G_h</m>
+        <!-- page 35 (PDF 41) -->
+        gehörigen Punkte Null zu setzen ist. Die Summe formen wir nun durch partielle Summation um (d. h. wir ordnen nach <m>v</m>), und zerspalten sie in eine Summe über die Menge der inneren Punkte <m>G_h'</m> und eine Summe über die Menge der Randpunkte <m>\Gamma_h</m>. Wir erhalten so:
+        <md>
+            <mrow xml:id="courant-1928-I-eq-1">h^2 \mathop{\sum\sum}_{G_h} B(u, v) = - h^2 \mathop{\sum\sum}_{G_h'} v\, L(u) - h \sum_{\Gamma_h} v\, \mathfrak{R}(u). \tag{1}</mrow>
+        </md>
+        <m>L(u)</m> ist der für alle inneren Punkte von <m>G_h</m> definierte lineare <q>Differenzenausdruck zweiter Ordnung</q>:
+        <md>
+            <mrow>L(u) \amp = (a u_x)_{\bar{x}} + (b u_x)_{\bar{y}} + (c u_y)_{\bar{x}} + (d u_y)_{\bar{y}}</mrow>
+            <mrow>\amp \qquad - \alpha u_x - \beta u_y + (\gamma u)_{\bar{x}} + (\delta u)_{\bar{y}} - g u.</mrow>
+        </md>
+        <m>\mathfrak{R}(u)</m> ist für jeden Randpunkt ein linearer Differenzenausdruck, dessen genaue Gestalt wir hier nicht angeben.
+    </p>
+    <p>
+        Ordnet man <m>\mathop{\sum\sum}_{G_h} B(u, v)</m> nach <m>u</m>, so erhält man
+        <md>
+            <mrow xml:id="courant-1928-I-eq-2">h^2 \mathop{\sum\sum}_{G_h} B(u, v) = - h^2 \mathop{\sum\sum}_{G_h'} u\, M(v) - h \sum_{\Gamma_h} u\, \mathfrak{S}(v). \tag{2}</mrow>
+        </md>
+        <m>M(v)</m> heißt der zu <m>L(u)</m> adjungierte Differenzenausdruck; er lautet:
+        <md>
+            <mrow>M(v) \amp = (a v_x)_{\bar{x}} + (b v_y)_{\bar{x}} + (c v_x)_{\bar{y}} + (d v_y)_{\bar{y}}</mrow>
+            <mrow>\amp \qquad + (\alpha v)_{\bar{x}} + (\beta v)_{\bar{y}} - \gamma v_x - \delta v_y - g v,</mrow>
+        </md>
+        während <m>\mathfrak{S}(v)</m> ein <m>\mathfrak{R}(u)</m> entsprechender Differenzenausdruck für den Rand ist.
+    </p>
+    <p>
+        Die Formeln <xref ref="courant-1928-I-eq-1" text="custom">(1)</xref>, <xref ref="courant-1928-I-eq-2" text="custom">(2)</xref> und die aus ihnen folgende Formel
+        <md>
+            <mrow xml:id="courant-1928-I-eq-3">h^2 \mathop{\sum\sum}_{G_h'} (v\, L(u) - u\, M(v)) + h \sum_{\Gamma_h} (v\, \mathfrak{R}(u) - u\, \mathfrak{S}(v)) = 0 \tag{3}</mrow>
+        </md>
+        nennen wir die Greenschen Formeln.
+    </p>
+    <p>
+        Der einfachste und wichtigste Fall ergibt sich, wenn die Bilinearform symmetrisch ist, d. h. wenn die Gleichungen <m>b = c</m>, <m>\alpha = \gamma</m>, <m>\beta = \delta</m> bestehen. In diesem Falle stimmt der Ausdruck <m>L(u)</m> mit seinem adjungierten <m>M(u)</m> überein; wir nennen ihn deshalb selbstadjungiert, und er ist schon aus dem quadratischen Ausdruck
+        <md>
+            <mrow>B(u, u) = a u_x^2 + 2 b u_x u_y + d u_y^2 + 2 \alpha u_x u + 2 \beta u_y u + g u^2</mrow>
+        </md>
+        ableitbar.
+    </p>
+    <p>
+        Wir beschränken uns im folgenden meist auf Ausdrücke <m>L(u)</m>, die sich selbst adjungiert<!-- The final t of "adjungiert" is faint on the page (PDF 41). --> sind. Der Charakter des Differenzenausdruckes <m>L(u)</m> hängt vor allem von der Natur derjenigen Glieder aus der quadratischen Form <m>B(u, u)</m> ab, die in den ersten Differenzenquotienten quadratisch sind. Wir nennen diesen Teil von <m>B(u, u)</m> die charakteristische Form:
+        <md>
+            <mrow>P(u, u) = a u_x^2 + 2 b u_x u_y + d u_y^2.</mrow>
+        </md>
+    </p>
+    <!-- page 36 (PDF 42) -->
+    <p xml:id="courant-1928-p36-definit">
+        Je nachdem nun <m>P(u, u)</m> in den Differenzenquotienten (positiv) definit oder indefinit ist, nennen wir den zugehörigen Differenzenausdruck <m>L(u)</m> elliptisch oder hyperbolisch.
+    </p>
+    <p>
+        Der Differenzenausdruck
+        <md>
+            <mrow>\Delta u = u_{x\bar{x}} + u_{y\bar{y}},</mrow>
+        </md>
+        mit dem wir uns vorzugsweise in den folgenden Paragraphen beschäftigen werden, ist elliptisch. Er entsteht nämlich aus dem quadratischen Ausdruck
+        <md>
+            <mrow>B(u, u) = u_x^2 + u_y^2 \quad \text{bzw.} \quad u_{\bar{x}}^2 + u_{\bar{y}}^2.</mrow>
+        </md>
+        Die zugehörigen Greenschen Formeln lauten also:
+        <md>
+            <mrow xml:id="courant-1928-I-eq-4">h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2) = - h^2 \mathop{\sum\sum}_{G_h'} u\, \Delta u - h \sum_{\Gamma_h} u\, \mathfrak{R}(u), \tag{4}</mrow>
+        </md>
+        <!-- The mark of footnote 3 stands inside display (4), after its comma; a display holds no footnote, so it follows the display here. --><fn xml:id="courant-1928-fn-3">Der Randausdruck <m>\mathfrak{R}(u)</m> läßt sich hier so beschreiben: Sind <m>u_0, u_1, \ldots, u_\nu</m> die Funktionswerte in dem betreffenden Randpunkte und seinen <m>\nu</m> Nachbarpunkten <m>(\nu \leqq 3)</m>, so ist <!-- The next formula is a display in the original; a footnote holds no display. --> <m>\mathfrak{R}(u) = \frac{1}{h}(u_1 + \ldots + u_\nu - \nu u_0)</m>.</fn>
+        <md>
+            <mrow xml:id="courant-1928-I-eq-5">h^2 \mathop{\sum\sum}_{G_h'} (v\, \Delta u - u\, \Delta v) + h \sum_{\Gamma_h} (v\, \mathfrak{R}(u) - u\, \mathfrak{R}(v)) = 0. \tag{5}</mrow>
+        </md>
+    </p>
+    <p>
+        Der Differenzenausdruck <m>\Delta u = u_{x\bar{x}} + u_{y\bar{y}}</m> ist offenbar das Analogon des Differentialausdruckes <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2}</m> für eine Funktion <m>u(x, y)</m> der kontinuierlichen Variablen <m>x</m> und <m>y</m>. Ausführlich geschrieben lautet der Differenzenausdruck
+        <md>
+            <mrow>\Delta u = \frac{1}{h^2}\{u(x + h, y) + u(x, y + h) + u(x - h, y) + u(x, y - h) - 4u(x, y)\}.</mrow>
+        </md>
+        Es ist also <m>\frac{h^2}{4}\Delta u</m> der Überschuß des arithmetischen Mittels der Funktionswerte in den vier Nachbarpunkten über den Funktionswert in dem betreffenden Punkt.
+    </p>
+    <p>
+        Ganz ähnliche Überlegungen führen zu linearen Differenzenausdrücken vierter Ordnung und entsprechenden Greenschen Formeln, wenn wir von bilinearen Differenzenausdrücken ausgehen, welche aus Differenzenquotienten zweiter Ordnung gebildet sind. Wir begnügen uns mit dem Beispiel des Differenzenausdruckes
+        <md>
+            <mrow>\Delta\Delta u = u_{xx\bar{x}\bar{x}} + 2u_{x\bar{x}y\bar{y}} + u_{yy\bar{y}\bar{y}}.</mrow>
+        </md>
+        Er entspringt aus dem quadratischen Ausdruck
+        <md>
+            <mrow>B(u, u) = (u_{xx} + u_{y\bar{y}})^2 = (\Delta u)^2,</mrow>
+        </md>
+        <!-- As printed: "u_{xx}" with no bar over the second x (zoomed at 600 dpi, PDF 42); Δu = u_{x x̄} + u_{y ȳ}. -->
+        wenn wir die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} \Delta u\, \Delta v</mrow>
+        </md>
+        <!-- page 37 (PDF 43) -->
+        nach <m>v</m> ordnen, etwa indem wir in der Formel <xref ref="courant-1928-I-eq-5" text="custom">(5)</xref> an Stelle von <m>u</m> den Ausdruck <m>\Delta u</m> setzen. Wir müssen dabei beachten, daß in dem Ausdruck <m>\Delta\Delta u</m> der Funktionswert an einer Stelle mit den Funktionswerten in seinen Nachbarpunkten und deren Nachbarpunkten verknüpft ist und daher nur für solche Punkte des Gebietes <m>G_h</m> definiert ist, die innere Punkte auch von <m>G_h'</m> sind (vgl. <xref ref="courant-1928-I-eq-5" text="custom">5</xref>) und deren Gesamtheit wir mit <m>G_h''</m> bezeichnen wollen. Wir erhalten dann die Greensche Formel
+        <md>
+            <mrow xml:id="courant-1928-I-eq-6">h^2 \mathop{\sum\sum}_{G_h'} \Delta u \cdot \Delta v = h^2 \mathop{\sum\sum}_{G_h''} v \cdot \Delta\Delta u + h \sum_{\Gamma_h + \Gamma_h'} v \cdot \mathfrak{R}(u), \tag{6}</mrow>
+        </md>
+        wo <m>\mathfrak{R}(u)</m> ein für jeden Punkt des Randstreifens <m>\Gamma_h + \Gamma_h'</m> definierbarer linearer Differenzenausdruck ist, den wir nicht näher angeben. <m>\Gamma_h'</m> bedeutet dabei die Menge der Randpunkte von <m>G_h'</m>.
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="courant-1928-I-s2">
+    <title>Randwertprobleme und Eigenwertprobleme</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="courant-1928-I-s2-1">
+    <title>Die Theorie des Randwertproblems</title>
+    <p>
+        Die Randwertaufgabe für lineare elliptische homogene Differenzengleichungen zweiter Ordnung, welche der klassischen Randwertaufgabe für partielle Differentialgleichungen entspricht, formulieren wir folgendermaßen:
+    </p>
+    <p>
+        In einem Gittergebiete <m>G_h</m> sei ein selbstadjungierter elliptischer linearer Differenzenausdruck zweiter Ordnung <m>L(u)</m> gegeben. Er möge aus einem quadratischen Ausdruck <m>B(u, u)</m> entspringen, der positiv-definit ist in dem Sinne, daß er nicht verschwinden kann, wenn nicht <m>u_x</m> und <m>u_y</m> selbst verschwinden.
+    </p>
+    <p>
+        Man bestimme nun in <m>G_h</m> eine solche der Differenzengleichung
+        <md>
+            <mrow>L(u) = 0</mrow>
+        </md>
+        genügende Funktion <m>u</m>, welche in den Randpunkten dieses Gittergebietes mit vorgegebenen Werten übereinstimmt.
+    </p>
+    <p>
+        Unsere Forderung wird dargestellt durch ebenso viele lineare Gleichungen wie es innere Gitterpunkte des Gittergebietes, also zu bestimmende Funktionswerte <m>u</m> gibt<fn xml:id="courant-1928-fn-4">Bildet man zu einer beliebigen Differenzengleichung zweiter Ordnung <m>L(u) = 0</m>, indem man sie als ein lineares Gleichungssystem auffaßt, das transponierte Gleichungssystem, so wird dieses durch die adjungierte Differenzengleichung <m>M(v) = 0</m> dargestellt. Die oben betrachtete selbstadjungierte Differenzengleichung stellt also ein lineares Gleichungssystem mit symmetrischem Koeffizientenschema dar.</fn>. Einige dieser Gleichungen, nämlich soweit sie zu Gitterpunkten gehören, welche mit ihren vier Nachbarn im Innern liegen, sind homogen; andere, bei welchen Randpunkte des Gittergebietes mit eingehen, sind inhomogen. Setzen wir die rechten Seiten dieses inhomogenen
+        <!-- page 38 (PDF 44) -->
+        Gleichungssystems, d. h. die Randwerte von <m>u</m> gleich Null, so folgt aus der Greenschen Formel <xref ref="courant-1928-I-eq-1" text="custom">(1)</xref>, wenn wir dort <m>u = v</m> setzen, sofort das Verschwinden von <m>B(u, u)</m> und wegen des Definitheitscharakters von <m>B(u, u)</m> das Verschwinden von <m>u_x</m>, <m>u_y</m> und damit auch von <m>u</m>. Die Differenzengleichung hat also die Lösung <m>u = 0</m>, wenn die Randwerte verschwinden, oder mit anderen Worten, die Lösung ist durch die Randwerte, wenn überhaupt, eindeutig bestimmt, da die Differenz zweier Lösungen mit denselben Randwerten verschwinden muß. Wenn aber ein lineares Gleichungssystem mit ebenso vielen Unbekannten wie Gleichungen die Eigenschaft besitzt, daß bei verschwindenden rechten Seiten auch die Unbekannten sämtlich verschwinden müssen, so besagt der Fundamentalsatz der Gleichungstheorie, daß bei beliebig vorgegebenen rechten Seiten genau eine Lösung vorhanden sein muß. In unserem Falle folgt somit die Existenz einer Lösung der Randwertaufgabe.
+    </p>
+    <p>
+        Wir sehen also, daß bei unseren elliptischen Differenzengleichungen die eindeutige Bestimmtheit und die Existenz der Lösung der Randwertaufgabe durch den Fundamentalsatz der Theorie der linearen Gleichungen miteinander zusammenhängen, während in der Theorie der partiellen Differentialgleichungen bekanntlich beide Tatsachen mit ganz verschiedenen Methoden bewiesen werden müssen. Der Grund für diese Schwierigkeit ist darin zu erblicken, daß Differentialgleichungen nicht mehr mit endlich vielen Gleichungen äquivalent sind; und man sich daher nicht mehr auf die Gleichheit der Anzahl von Unbekannten und Gleichungen berufen kann.
+    </p>
+    <p xml:id="courant-1928-p38-solvable">
+        Da die Differenzengleichung
+        <md>
+            <mrow>\Delta u = 0</mrow>
+        </md>
+        aus dem positiv-definiten quadratischen Ausdruck
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2)</mrow>
+        </md>
+        entspringt, ist also das Randwertproblem dieser Differenzengleichung stets eindeutig lösbar.
+    </p>
+    <p>
+        Ganz entsprechend wie für die Differenzengleichungen zweiter Ordnung entwickelt sich die Theorie für Differenzengleichungen höherer, z. B. vierter Ordnung, wofür das Beispiel der Differenzengleichung
+        <md>
+            <mrow>\Delta\Delta u = 0</mrow>
+        </md>
+        genügen möge. Hier müssen die Werte der Funktion <m>u</m> in dem Randstreifen <m>\Gamma_h + \Gamma_h'</m> vorgegeben werden. Offenbar liefert auch die Differenzengleichung <m>\Delta\Delta u = 0</m> ebensoviel lineare Gleichungen wie unbekannte Funktionswerte in den Punkten von <m>G_h''</m>. Um die eindeutige Lösbarkeit der Randwertaufgabe nachzuweisen, brauchen wir wieder nur zu zeigen, daß
+        <!-- page 39 (PDF 45) -->
+        eine Lösung, deren Werte im Randstreifen <m>\Gamma_h + \Gamma_h'</m> Null sind, notwendig identisch verschwindet. Zu dem Zweck bemerken wir, daß die Summe über den zugehörigen quadratischen Ausdruck:
+        <md>
+            <mrow xml:id="courant-1928-I-eq-7">h^2 \mathop{\sum\sum}_{G_h'} (\Delta u)^2 \tag{7}</mrow>
+        </md>
+        für eine solche Funktion verschwindet, wie wir sofort erkennen, wenn wir diese Summe nach der Greenschen Formel <xref ref="courant-1928-I-eq-6" text="custom">(6)</xref> umformen. Das Verschwinden der Summe <xref ref="courant-1928-I-eq-7" text="custom">(7)</xref> zieht aber das Verschwinden von <m>\Delta u</m> in allen Punkten von <m>G_h'</m> nach sich, und das kann bei verschwindenden Randwerten nach dem oben Bewiesenen nur stattfinden, wenn die Funktion <m>u</m> überall den Wert Null annimmt. Damit ist aber unsere Behauptung bewiesen und die eindeutige Lösbarkeit der Randwertaufgabe des Differenzenausdruckes sichergestellt<fn xml:id="courant-1928-fn-5">Vergleiche für die wirkliche Durchführung der Lösung unserer Randwertprobleme durch iterierende Verfahren u. a. die Abhandlung: <articletitle>Über Randwertaufgaben bei partiellen Differenzengleichungen</articletitle> von R. Courant, <pubtitle>Zeitschr. f. angew. Mathematik u. Mechanik</pubtitle> 6 (1925), S. 322<ndash/>325. Im übrigen sei verwiesen auf den Bericht von H. Henky, <pubtitle>Zeitschr. f. angew. Math. u. Mech.</pubtitle> 2 (1922), S. 58 ff.</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="courant-1928-I-s2-2">
+    <title>Beziehungen zu Minimumproblemen</title>
+    <p xml:id="courant-1928-p39-minimum">
+        Die obige Randwertaufgabe steht in Zusammenhang mit dem folgenden Minimumproblem: Unter allen im Gittergebiet <m>G_h</m> definierten Funktionen <m>\varphi(x, y)</m>, welche in den Randpunkten vorgeschriebene Werte annehmen, ist eine solche <m>\varphi = u(x, y)</m> zu suchen, für welche die über das Gittergebiet erstreckte Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} B(\varphi, \varphi)</mrow>
+        </md>
+        einen möglichst kleinen Wert annimmt. Dabei setzen wir voraus, daß der quadratische Differenzenausdruck erster Ordnung <m>B(u, u)</m> in dem oben (vgl. <xref ref="courant-1928-p36-definit" text="custom">S. 36</xref>) genannten Sinne positiv-definit ist. Daß sich aus dieser Minimumforderung als Bedingung für die Lösung <m>\varphi = u(x, y)</m> die Differenzengleichung <m>L(\varphi) = 0</m> ergibt, wo <m>L(\varphi)</m> der in der obigen (vgl. <xref ref="courant-1928-I-eq-1" text="custom">S. 35 (1)</xref>) Weise aus <m>B(\varphi, \varphi)</m> abgeleitete Differenzenausdruck zweiter Ordnung ist, erkennt man entweder nach den Regeln der Differentialrechnung, indem man die Summe <m>h^2 \mathop{\sum\sum}_{G_h} B(\varphi, \varphi)</m> als Funktion der endlichen vielen Werte von <m>\varphi</m> in den Gitterpunkten ansieht oder analog dem üblichen Verfahren in der Variationsrechnung.
+    </p>
+    <p>
+        Beispielsweise ist das Randwertproblem, eine Lösung der Gleichung <m>\Delta\varphi = 0</m> zu finden, die vorgegebene Randwerte annimmt, mit der Aufgabe
+        <!-- page 40 (PDF 46) -->
+        gleichwertig, die Summe <m>h^2 \mathop{\sum\sum}_{G_h} (\varphi_x^2 + \varphi_y^2)</m> unter allen Funktionen, die die Randwerte annehmen, zum Minimum zu machen.
+    </p>
+    <p>
+        Ganz Ähnliches gilt für Differenzengleichungen vierter Ordnung, wobei wir uns wiederum auf das Beispiel von <m>\Delta\Delta\varphi = 0</m> beschränken. Die zu dieser Differenzengleichung gehörige Randwertaufgabe ist mit dem Problem gleichwertig, die Summe <m>h^2 \mathop{\sum\sum}_{G_h'} (\Delta\varphi)^2</m> unter allen Funktionen <m>\varphi(x, y)</m> zum Minimum zu machen, deren Werte in dem Randstreifen <m>\Gamma_h'</m> vorgegeben sind. Außer dieser Summe führen auch noch andere in den zweiten Ableitungen quadratische Ausdrücke durch die Forderung, sie zum Minimum zu machen, auf die Gleichung <m>\Delta\Delta u = 0</m>, so z. B. die Summe:
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} (u_{xx}^2 + 2u_{xy}^2 + u_{yy}^2),</mrow>
+        </md>
+        in der sämtliche in <m>G_h</m> auftretenden zweiten Differenzenquotienten vorkommen sollen.
+    </p>
+    <p>
+        Daß die gestellten Minimumprobleme immer eine Lösung besitzen, folgt aus dem Satz, daß eine stetige Funktion von endlichen vielen Veränderlichen (den Funktionswerten von <m>\varphi</m> in den Gitterpunkten) stets ein Minimum besitzen muß, wenn diese Funktion nach unten beschränkt ist und wenn sie gegen Unendlich strebt, sobald mindestens eine der unabhängigen Veränderlichen es tut<fn xml:id="courant-1928-fn-6">Daß die Voraussetzungen für die Anwendungen dieses Satzes gegeben sind, ist sehr leicht einzusehen.</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="courant-1928-I-s2-3">
+    <title>Die Greensche Funktion</title>
+    <p>
+        Ähnlich wie die Randwertaufgabe der homogenen Gleichung <m>L(u) = 0</m> kann man auch die Randwertaufgabe der unhomogenen Gleichung <m>L(u) = -f</m> behandeln. Es genügt, bei der unhomogenen Gleichung sich auf den Fall zu beschränken, daß die Randwerte von <m>u</m> überall verschwinden, da wir für andere Randwerte die Lösung durch Addition einer geeigneten Lösung der homogenen Gleichung erhalten. Um das lineare Gleichungssystem, welches durch die Randwertaufgabe von <m>L(u) = -f</m> repräsentiert ist, zu lösen, wählen wir zunächst die Funktion <m>f(x, y)</m> so, daß sie in einem Gitterpunkte mit den Koordinaten <m>x = \xi</m>, <m>y = \eta</m> den Wert <m>-\frac{1}{h^2}</m>, in allen andern Gitterpunkten den Wert Null annimmt. Ist <m>K(x, y; \xi, \eta)</m> die am Rande verschwindende Lösung der so entstehenden speziellen noch vom Parameterpunkt <m>(\xi, \eta)</m> abhängigen Differenzengleichung, so wird die zu
+        <!-- page 41 (PDF 47) -->
+        einer beliebigen Funktion gehörige Lösung durch die Summe
+        <md>
+            <mrow>u(x, y) = h^2 \mathop{\sum\sum}_{(\xi, \eta) \text{ in } G_h} K(x, y; \xi, \eta) f(\xi, \eta)</mrow>
+        </md>
+        dargestellt.
+    </p>
+    <p>
+        Die Funktion <m>K(x, y; \xi, \eta)</m> in ihrer Abhängigkeit von den Punkten <m>(x, y)</m> und <m>(\xi, \eta)</m> nennen wir die Greensche Funktion des Differentialausdruckes <m>L(u)</m>. Bezeichnen wir mit <m>\bar{K}(x, y; \xi, \eta)</m> die Greensche Funktion des adjungierten Ausdruckes <m>M(v)</m>, so gilt die Relation
+        <md>
+            <mrow>K(\bar{\xi}, \bar{\eta}; \xi, \eta) = \bar{K}(\xi, \eta; \bar{\xi}, \bar{\eta}),</mrow>
+        </md>
+        die man auch unmittelbar aus der Greenschen Formel <xref ref="courant-1928-I-eq-5" text="custom">(5)</xref> folgert, wenn man dort <m>u = K(x, y; \xi, \eta)</m> und <m>v = \bar{K}(x, y; \bar{\xi}, \bar{\eta})</m> setzt. Für einen selbstadjungierten Differenzenausdruck ergibt sich aus der obigen Beziehung die Symmetrierelation:
+        <md>
+            <mrow>K(\bar{\xi}, \bar{\eta}; \xi, \eta) = K(\xi, \eta; \bar{\xi}, \bar{\eta}).</mrow>
+        </md>
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="courant-1928-I-s2-4">
+    <title>Eigenwertprobleme</title>
+    <p>
+        Selbstadjungierte Differenzenausdrücke <m>L(u)</m> geben Anlaß zu Eigenwertproblemen von folgendem Typ: Es sind die Werte eines Parameters <m>\lambda</m> <mdash/> die Eigenwerte <mdash/> zu suchen, für die die Differenzengleichung
+        <md>
+            <mrow>L(u) + \lambda u = 0</mrow>
+        </md>
+        in <m>G_h</m> eine auf dem Rande <m>\Gamma_h</m> verschwindende Lösung <mdash/> die Eigenfunktion <mdash/> besitzt.
+    </p>
+    <p>
+        Das Eigenwertproblem ist äquivalent dem Hauptachsenproblem der quadratischen Form <m>B(u, u)</m>. Es gibt ebenso viele Eigenwerte <m>\lambda^{(1)}, \ldots, \lambda^{(N)}</m> wie innere Gitterpunkte im Gebiet <m>G_h</m> und ebenso viele zugehörige Eigenfunktionen <m>u^{(1)}, \ldots, u^{(N)}</m>. Das System der Eigenfunktionen und Eigenwerte und ihre Existenz ergibt sich aus dem Minimumproblem:
+    </p>
+    <p>
+        Unter allen am Rande verschwindenden Funktionen <m>\varphi(x, y)</m>, die den <m>m - 1</m> Orthogonalitätsbedingungen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} \varphi\, u^{(\nu)} = 0 \qquad (\nu = 1, \ldots, m - 1)</mrow>
+        </md>
+        und der Normierungsbedingung
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} \varphi^2 = 1</mrow>
+        </md>
+        genügen, ist diejenige <m>\varphi = u</m> gesucht, für die die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} B(\varphi, \varphi)</mrow>
+        </md>
+        <!-- page 42 (PDF 48) -->
+        den kleinsten Wert annimmt. Der Wert dieses Minimums ist der <m>m</m>-te Eigenwert und die Funktion, für die es angenommen wird, ist die <m>m</m>-te Eigenfunktion<fn xml:id="courant-1928-fn-7">Wegen der Orthogonalität <m>h^2 \mathop{\sum\sum}_{G_h} u^{(\nu)} u^{(\mu)} = 0</m> <m>(\nu \neq \mu)</m><!-- The page prints the old not-equal sign, an equals sign crossed by a vertical stroke. --> der Eigenfunktionen läßt sich jede am Rande verschwindende Funktion <m>g(x, y)</m> des Gitters nach den Eigenfunktionen in der Form <!-- This and the next two formulas are displays in the original; a footnote holds no display. --> <m>y = \sum_{\nu = 1}^{N} c^{(\nu)} u^{(\nu)}</m><!-- As printed: "y =" (zoomed at 600 dpi, PDF 48); the function expanded is g. --> entwickeln, wo die Koeffizienten <m>c^{(\nu)}</m> durch die Gleichung <m>c^{(\nu)} = \mathop{\sum\sum}_{G_h} g\, u^{(\nu)}</m> bestimmt sind. <!-- New paragraph in the original: --> Auf diese Weise erhalten wir insbesondere die folgende Darstellung der Greenschen Funktion: <m>K(x, y; \xi, \eta) = -\frac{1}{h^2} \sum_{\nu = 1}^{N} \frac{u^{(\nu)}(x, y) \cdot u^{(\nu)}(\xi, \eta)}{\lambda^{(\nu)}}</m>.</fn>.
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 3. (footnote 8 is attached to the heading) -->
+    <subsection xml:id="courant-1928-I-s3">
+    <title>Zusammenhänge mit dem Problem der Irrwege</title>
+    <p>
+        <!-- The mark of footnote 8 stands on the heading "§ 3."; a title holds no footnote, so it is hung on the first words of the section. -->Unser Thema<fn xml:id="courant-1928-fn-8">Für die Durchführung des Grenzüberganges in <xref ref="courant-1928-I-s4" text="custom">§ 4</xref> ist <xref ref="courant-1928-I-s3" text="custom">§ 3</xref> entbehrlich.</fn> steht in Beziehung zu einer Frage der Wahrscheinlichkeitsrechnung, nämlich dem Problem der Irrwege in einem begrenzten Gebiet<fn xml:id="courant-1928-fn-9">Gerade in der Art wie hier die Grenzen des Gebietes hineinspielen, liegt ein wesentlicher Unterschied der folgenden Betrachtung gegenüber bekannten Überlegungen, die z. B. im Zusammenhange mit der Brownschen Molekularbewegung durchgeführt worden sind.</fn>. Man stelle sich in einem Gittergebiet <m>G_h</m> die Gitterstrecken als Wege vor, längs deren ein Partikel von einem Gitterpunkt zu einem Nachbarpunkt wandern kann. In diesem Straßennetz möge nun unser Partikel ziellos herumirren, indem es an jeder Straßenecke unter den vier verfügbaren Richtungen eine nach dem Zufall auswählt <mdash/> alle vier seien gleich wahrscheinlich <mdash/>. Die Irrfahrt endet, sobald ein Randpunkt von <m>G_h</m> erreicht ist, wo unsere Partikel absorbiert werden mögen.
+    </p>
+    <p>
+        Wir fragen:
+    </p>
+    <p>
+        1. Welches ist die Wahrscheinlichkeit <m>w(P; R)</m> daß man bei der Irrfahrt von einem Punkte <m>P</m> ausgehend irgend einmal in dem Randpunkte <m>R</m> ankommt?
+    </p>
+    <p>
+        2. Welches ist die mathematische Hoffnung <m>v(P; Q)</m>, daß man bei einer solchen von <m>P</m> ausgehenden Irrfahrt, ohne den Rand zu treffen, einen Punkt <m>Q</m> von <m>G_h</m> berührt?
+    </p>
+    <!-- page 43 (PDF 49) -->
+    <p>
+        Diese Wahrscheinlichkeit bzw. mathematische Hoffnung wollen wir durch folgenden Prozeß genauer erklären. Wir denken uns im Punkte <m>P</m> die Einheit irgendeiner Substanzmenge vorhanden. Die Substanz möge sich in unserem Straßennetz mit einer konstanten Geschwindigkeit ausbreiten, etwa in der Zeiteinheit eine Gitterstrecke zurücklegen. In jedem Gitterpunkte soll nach jeder der vier Richtungen genau ein Viertel der dort ankommenden Substanz weiterströmen. Die Substanzmenge, die in einem Randpunkte ankommt, soll dort festgehalten werden. Ist der Ausgangspunkt <m>P</m> ein Randpunkt, so soll die Substanzmenge überhaupt dort bleiben.
+    </p>
+    <p>
+        Unter der Wahrscheinlichkeit <m>w(P; R)</m> überhaupt bei einer von <m>P</m> ausgehenden Irrfahrt an den Randpunkt <m>R</m> zu gelangen, ohne vorher den Rand berührt zu haben, verstehen wir die Substanzmenge, die sich nach unendlicher Zeit in diesem Randpunkte angesammelt hat.
+    </p>
+    <p>
+        Unter der Wahrscheinlichkeit <m>E_n(P; Q)</m> in genau <m>n</m> Schritten vom Punkte <m>P</m> zum Punkte <m>Q</m> zu gelangen, ohne den Rand zu berühren, verstehen wir die im Punkte <m>Q</m> nach <m>n</m> Zeiteinheiten befindliche Substanzmenge, falls <m>P</m> und <m>Q</m> innere Punkte sind. Ist <m>P</m> oder <m>Q</m> ein Randpunkt, so setzen wir sie gleich Null.
+    </p>
+    <p>
+        Die Größe <m>E_n(P; Q)</m> ist gerade die Anzahl der von <m>P</m> nach <m>Q</m> führenden den Rand nicht treffenden Wege von <m>n</m> Schritten, durch <m>4^n</m> dividiert; es ist also <m>E_n(P; Q) = E_n(Q; P)</m>.
+    </p>
+    <p>
+        Unter der mathematischen Hoffnung <m>v(P; Q)</m> bei einem oben gekennzeichneten Irrwege überhaupt einmal von <m>P</m> aus zum Punkte <m>Q</m> zu gelangen, verstehen wir die unendliche Summe aller dieser Wahrscheinlichkeiten
+        <md>
+            <mrow>v(P; Q) = \sum_{\nu = 0}^{\infty} E_\nu(P; Q),</mrow>
+        </md>
+        <!-- The mark of footnote 10 stands inside the display, after its comma. --><fn xml:id="courant-1928-fn-10">Ihre Konvergenz werden wir sogleich beweisen.</fn>
+        also für innere Punkte <m>P</m> und <m>Q</m> die Summe aller Substanzmengen, die in den verschiedenen Zeitmomenten den Punkt <m>Q</m> durchlaufen haben. Es wird also dem Erreichen des Punktes <m>Q</m> der Erwartungswert 1 zugeschrieben. Für Randpunkte ist diese Hoffnung gleich Null.
+    </p>
+    <p>
+        Bezeichnen wir die im Randpunkte <m>R</m> mit genau <m>n</m> Schritten ankommende Menge mit <m>F_n(P; R)</m>, so ist die Wahrscheinlichkeit <m>w(P; R)</m> durch die unendliche Reihe
+        <md>
+            <mrow>w(P; R) = \sum_{\nu = 0}^{\infty} F_\nu(P; R)</mrow>
+        </md>
+        dargestellt, deren sämtliche Glieder positiv sind, und deren Teilsummen nie größer als Eins sein können, weil die am Rande ankommende Substanz
+        <!-- page 44 (PDF 50) -->
+        nur einen Teil der ursprünglichen Substanzmenge ausmacht. Damit ist aber die Konvergenz dieser Reihe gesichert.
+    </p>
+    <p>
+        Man kann nun leicht einsehen, daß die Wahrscheinlichkeiten <m>E_n(P; Q)</m>, d. h. die nach genau <m>n</m> Schritten in einem Punkte <m>Q</m> anlangende Substanzmenge mit wachsendem <m>n</m> gegen Null strebt. Ist nämlich in irgendeinem Punkte <m>Q</m>, von dem aus ein Randpunkt <m>R</m> in <m>m</m> Schritten zu erreichen sei, <m>E_n(P; Q) > \alpha > 0</m>, so wird nach <m>m</m> Schritten in diesem Randpunkt <m>R</m> mindestens die Substanzmenge <m>\frac{\alpha}{4^m}</m> ankommen; da aber wegen der Konvergenz der Summe <m>\sum_{\nu = 0}^{\infty} F_\nu(P; R)</m> die an den Randpunkt <m>R</m> ankommende Substanzmenge mit der Zeit gegen Null strebt, so müssen auch die Größen <m>E_n(P; Q)</m> selber mit wachsendem <m>n</m> gegen Null streben; d. h. die Wahrscheinlichkeit bei einem unendlich langen Wege im Innern zu bleiben, ist Null.
+    </p>
+    <p>
+        Hieraus ergibt sich, daß die gesamte Substanzmenge schließlich an den Rand ankommen muß; mit anderen Worten, daß die über alle Randpunkte <m>R</m> erstreckte Summe
+        <md>
+            <mrow>\sum_{R} w(P; R) = 1</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Wir haben noch die Konvergenz der unendlichen Reihe für die mathematische Hoffnung <m>v(P; Q)</m>
+        <md>
+            <mrow>v(P; Q) = \sum_{\nu = 0}^{\infty} E_\nu(P; Q)</mrow>
+        </md>
+        zu beweisen.
+    </p>
+    <p>
+        Zu dem Zweck bemerken wir, daß die Größen <m>E_n(P; Q)</m> der folgenden Relation genügen
+        <md>
+            <mrow>E_{n+1}(P; Q) = \frac{1}{4}\{E_n(P; Q_1) + E_n(P; Q_2) + E_n(P; Q_3) + E_n(P; Q_4)\}</mrow>
+            <mrow>[n \geqq 1],</mrow>
+        </md>
+        wo <m>Q_1</m> bis <m>Q_4</m> die vier Nachbarpunkte des inneren Punktes <m>Q</m> sind. D. h. die nach <m>n + 1</m> Schritten im Punkte <m>Q</m> ankommende Substanzmenge besteht aus dem vierten Teil der nach <m>n</m> Schritten in den vier Nachbarpunkten von <m>Q</m> ankommenden Substanzmenge. Ist einer der Nachbarpunkte von <m>Q</m> z. B. <m>Q_1 = R</m> Randpunkt, so kommt die Tatsache, daß zum Punkte <m>Q</m> von diesem Randpunkte aus keine Substanzmenge weiter fließt, dadurch zum Ausdruck, daß wir <m>E_n(P; R)</m> gleich Null gesetzt haben. Ferner ist für einen inneren Punkt <m>E_0(P; P) = 1</m> und sonst <m>E_0(P; Q) = 0</m>.
+    </p>
+    <p>
+        Aus diesen Relationen ergeben sich für die Teilsummen
+        <md>
+            <mrow>v_n(P; Q) = \sum_{\nu = 0}^{n} E_\nu(P; Q)</mrow>
+        </md>
+        <!-- The opening bracket after E_ν is broken in the print and could be read as a brace; read as a parenthesis (PDF 50). -->
+        <!-- page 45 (PDF 51) -->
+        die Gleichungen
+        <md>
+            <mrow>v_{n+1}(P; Q) = \frac{1}{4}\{v_n(P; Q_1) + v_n(P; Q_2) + v_n(P; Q_3) + v_n(P; Q_4)\},</mrow>
+        </md>
+        wenn <m>P</m> nicht mit <m>Q</m> zusammenfällt; andernfalls ist
+        <md>
+            <mrow>v_{n+1}(P; P) = 1 + \frac{1}{4}\{v_n(P; P_1) + v_n(P; P_2) + v_n(P; P_3) + v_n(P; P_4)\},</mrow>
+        </md>
+        d. h. die Hoffnung, von einem Punkte zu sich selbst zurückzukommen, setzt sich zusammen aus der Hoffnung, auf einem nicht verschwindenden Wege den Punkt <m>P</m> wieder zu erreichen, nämlich <m>\frac{1}{4}\{v_n(P; P_1) + v_n(P; P_2) + v_n(P; P_3) + v_n(P; P_4)\}</m> und aus der Hoffnung Eins, die ausdrückt, daß ursprünglich die gesamte Substanz in diesem Punkte vorhanden war.
+    </p>
+    <p>
+        Es genügen also die Größen <m>v_n(P; Q)</m> der folgenden Differenzengleichung<fn xml:id="courant-1928-fn-11">Dabei bezieht sich die <m>\Delta</m>-Operation auf den variablen Punkt <m>Q</m>. <!-- New paragraph in the original: --> Diese Gleichung läßt sich als eine Gleichung vom Wärmeleitungstypus auffassen. Betrachtet man nämlich die Funktion <m>v_n(P; Q)</m> anstatt als Funktion des Index <m>n</m> unserer oben zugrunde gelegten Vorstellung gemäß als Funktion der Zeit <m>t</m>, die zu <m>n</m> proportional ist, indem man <m>t = n\tau</m> und <m>v_n(P; Q) = v(P; Q; t) = v(t)</m> setzt, so können wir die obigen Gleichungen in der folgenden Form schreiben; <!-- The next two formulas are displays in the original; a footnote holds no display. --> <m>\Delta v(t) = \frac{4\tau}{h^2} \cdot \frac{v(t + \tau) - v(t)}{\tau}</m> für <m>P \neq Q</m>, <m>\Delta v(t) = \frac{4\tau}{h^2}\Bigl(\frac{v(t + \tau) - v(t)}{\tau} - 1\Bigr)</m> für <m>P = Q</m>. <!-- New paragraph in the original: --> Über den Grenzübergang von einer ähnlichen Differenzengleichung zu einer parabolischen Differentialgleichung vgl. Teil II, <xref ref="courant-1928-II-s6" text="custom">§ 6, S. 67</xref>.</fn>
+        <md>
+            <mrow>\Delta v_n(P; Q) \amp = \frac{4}{h^2} E_n(P; Q), \amp\amp \text{wenn } P \neq Q \text{ ist,}</mrow>
+            <mrow>\Delta v_n(P; Q) \amp = \frac{4}{h^2}(E_n(P; Q) - 1), \amp\amp \text{wenn } P = Q \text{ ist.}</mrow>
+        </md>
+        <!-- Here and below, "P ≠ Q" is printed with the old not-equal sign, an equals sign crossed by a vertical stroke (PDF 51). -->
+        <m>v_n(P; Q)</m> ist gleich Null, wenn <m>Q</m> ein Randpunkt ist.
+    </p>
+    <p>
+        Die Lösung dieser Randwertaufgabe ist, wie schon früher auseinandergesetzt, für irgendwelche rechten Seiten eindeutig bestimmt (vgl. <xref ref="courant-1928-I-s2-1" text="custom">S. 38</xref>); sie hängt stetig von den rechten Seiten ab. Da nun die Größen <m>E_n(P; Q)</m> gegen Null streben, so konvergieren die Lösungen <m>v_n(P; Q)</m> gegen die Lösungen <m>v(P; Q)</m> der Differenzengleichung
+        <md>
+            <mrow>\Delta v(P; Q) \amp = 0, \amp\amp \text{wenn } P \neq Q \text{ ist,}</mrow>
+            <mrow>\Delta v(P; Q) \amp = -\frac{4}{h^2}, \amp\amp \text{wenn } P = Q \text{ ist,}</mrow>
+        </md>
+        mit den Randwerten <m>v(P; R) = 0</m>.
+    </p>
+    <!-- page 46 (PDF 52) -->
+    <p>
+        Wir sehen also, daß die mathematische Hoffnung <m>v(P; Q)</m> existiert und nichts anderes ist als die zur Differenzengleichung <m>\Delta u = 0</m> zugehörige Greensche Funktion <m>K(P; Q)</m> noch mit dem Faktor 4 versehen. Die Symmetrie der Greenschen Funktion <m>K(P; Q) = K(Q; P)</m> ist eine unmittelbare Folge der Symmetrie der Größen <m>E_n(P; Q)</m>, mit deren Hilfe sie definiert wurde.
+    </p>
+    <p>
+        Die Wahrscheinlichkeit <m>w(P; R)</m> genügt hinsichtlich <m>P</m> der Relation
+        <md>
+            <mrow>w(P; R) = \frac{1}{4}\{w(P_1; R) + w(P_2; R) + w(P_3; R) + w(P_4; R)\},</mrow>
+        </md>
+        also der Differenzengleichung
+        <md>
+            <mrow>\Delta w = 0.</mrow>
+        </md>
+        Sind nämlich <m>P_1, P_2, P_3, P_4</m> die vier Nachbarpunkte des inneren Punktes <m>P</m>, so muß jeder Weg von <m>P</m> nach <m>R</m> über einen dieser vier Wege führen, und jede der vier Wegrichtungen ist gleich wahrscheinlich. Ferner ist die Wahrscheinlichkeit, von einem Randpunkt <m>R</m> zu einem andern <m>R'</m> zu gelangen, <m>w(R, R') = 0</m>, außer wenn die beiden Punkte <m>R</m> und <m>R'</m> zusammenfallen, wo <m>w(R, R) = 1</m> gilt. Es ist also <m>w(P; R)</m> die Lösung der Randwertaufgabe <m>\Delta w = 0</m>, wobei im Randpunkte <m>R</m> der Randwert 1 in allen anderen Punkten der Randwert 0 vorgeschrieben ist. Die Lösung der Randwertaufgabe bei beliebig vorgegebenen Randwerten <m>u(R)</m> hat dann einfach die Gestalt <m>u(P) = \sum_{R} w(P; R)\, u(R)</m>, wobei über alle Randpunkte <m>R</m> zu summieren ist<fn xml:id="courant-1928-fn-12">Man erkennt übrigens leicht, daß die Wahrscheinlichkeit <m>w(P; R)</m>, an den Rand zu gelangen, der von der Greenschen Funktion <m>K(P; Q)</m> hinsichtlich <m>Q</m> gebildete Randausdruck <m>\mathfrak{R}(K(P, Q))</m> ist, indem man in der Greenschen Formel <xref ref="courant-1928-I-eq-5" text="custom">(5)</xref> <m>u(x, y)</m> mit <m>w(P, Q)</m>, <m>v(x, y)</m> mit <m>v(P, Q)</m> identifiziert.</fn>. Setzen wir hierin für <m>u</m> die Funktion <m>u \equiv 1</m> ein, so erhalten wir wieder die Relation <m>1 = \sum_{R} w(P; R)</m>.
+    </p>
+    <p>
+        Die hier gegebene Auffassung der Greenschen Funktion als Hoffnung läßt unmittelbar weitere Eigenschaften erkennen. Wir erwähnen nur die Tatsache, daß die Greensche Funktion wächst, wenn man von dem Gebiete <m>G</m> zu einem in <m>G</m> als Teilgebiet enthaltenen Teilgebiete <m>\bar{G}</m> übergeht; es wächst dann nämlich für jedes <m>n</m> die Anzahl der möglichen Gitterwege, von einem Punkte <m>P</m> zu einem anderen <m>Q</m> zu gelangen, ohne den Rand zu berühren.
+    </p>
+    <p>
+        Natürlich herrschen für mehr als zwei unabhängige Veränderliche entsprechende Beziehungen. Wir begnügen uns mit dem Hinweis, daß auch andere elliptische Differenzengleichungen eine ähnliche Wahrscheinlichkeitsauffassung zulassen.
+    </p>
+    <p>
+        Führt man den Grenzübergang zu verschwindender Maschenweite durch, was sich mit den Methoden des folgenden Paragraphen einfach ausführen
+        <!-- page 47 (PDF 53) -->
+        läßt, so geht die Greensche Funktion im Gitter bis auf einen Zahlenfaktor in die Greensche Funktion der Potentialgleichung über; eine ähnliche Beziehung besteht zwischen dem Ausdruck <m>\frac{w(P; R)}{h}</m> und der normalen Ableitung der Greenschen Funktion am Rande des Gebietes. Auf diese Weise ließe sich z. B. die Greensche Funktion der Potentialgleichung als die spezifische mathematische Hoffnung deuten, von einem Punkte zu einem anderen zu gelangen<fn xml:id="courant-1928-fn-13">Dabei ist dem Erreichen eines Flächenstücks als Erwartungswert sein Flächeninhalt zugeschrieben.</fn>, ohne den Rand zu berühren.
+    </p>
+    <p>
+        Nach dem Grenzübergang vom Gitter zum Kontinuum ist der Einfluß der bei den Irrwegen vorgeschriebenen Gitterrichtungen verschwunden. Dieser Tatsache Rechnung zu tragen, indem man den Grenzübergang mit einem allgemeineren Irrfahrtenproblem ohne Richtungsbeschränkung vornimmt, ist eine prinzipiell interessante Aufgabe, welche jedoch über den Rahmen dieser Abhandlung hinaus führt und auf die wir bei anderer Gelegenheit zurückzukommen hoffen.
+    </p>
+    </subsection>
+
+    <!-- Original: § 4. -->
+    <subsection xml:id="courant-1928-I-s4">
+    <title>Grenzübergang zur Lösung der Differentialgleichung</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="courant-1928-I-s4-1">
+    <title>Die Randwertaufgabe der Potentialtheorie</title>
+    <p xml:id="courant-1928-p47-assumptions">
+        Bei der Durchführung des Grenzüberganges von der Lösung der Differenzengleichungsprobleme zu der Lösung der entsprechenden Differentialgleichungen wollen wir hinsichtlich des Randes und der Randwerte auf die größtmögliche Allgemeinheit in der Formulierung verzichten, um das für unsere Methoden Charakteristische klarer hervortreten zu lassen<fn xml:id="courant-1928-fn-14">Es sei jedoch bemerkt, daß die Ausdehnung unserer Methoden auf allgemeinere Ränder und Randwerte keinerlei prinzipielle Schwierigkeiten bereitet.</fn>. Wir setzen demgemäß voraus, daß in der Ebene ein einfach zusammenhängendes Gebiet <m>G</m> vorgegeben ist, dessen Berandung aus endlich vielen mit stetiger Tangente versehenen Kurvenbögen gebildet wird. In einem <m>G</m> im Innern enthaltenden Gebiete sei eine stetige und mit stetigen partiellen Ableitungen erster und zweiter Ordnung versehene Funktion <m>f(x, y)</m> gegeben. Für das zu der Maschenweite <m>h</m> und zum Gebiete <m>G</m> gehörige Gittergebiet <m>G</m><!-- As printed: "Gittergebiet G" without the subscript h (PDF 53). --> sei die Randwertaufgabe der Differenzengleichung <m>\Delta u = 0</m> mit denjenigen Randwerten, welche von der Funktion <m>f(x, y)</m> in den Randpunkten von <m>G_h</m> angenommen werden, gelöst; die Lösung heiße <m>u_h(x, y)</m>. Wir wollen beweisen, daß die Gitterfunktion <m>u_h</m> mit verschwindender Maschenweite <m>h</m> gegen die Lösung <m>u</m> der Randwertaufgabe der partiellen
+        <!-- page 48 (PDF 54) -->
+        Differentialgleichung <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</m> für das Gebiet <m>G</m> konvergiert, wobei die Randwerte für das Gebiet <m>G</m> wiederum durch diejenigen Werte geliefert werden, welche die Funktion <m>f(x, y)</m> auf dem Rande von <m>G</m> annimmt. Weiter werden wir zeigen, daß für jedes ganz im Innern von <m>G</m> liegende Gebiet die Differenzenquotienten beliebiger Ordnung von <m>u_h</m> gleichmäßig gegen die entsprechenden partiellen Differentialquotienten der Grenzfunktion <m>u(x, y)</m> streben.
+    </p>
+    <p xml:id="courant-1928-p48-boundary">
+        Bei der Durchführung des Konvergenzbeweises ist es bequem, die Forderung, daß <m>u(x, y)</m> die Randwerte annimmt, durch die folgende schwächere Forderung zu ersetzen: Ist <m>S_r</m> derjenige Randstreifen des Gebietes <m>G</m>, dessen Punkte vom Rande eine Entfernung kleiner als <m>r</m> besitzen, so strebt das Integral
+        <md>
+            <mrow>\frac{1}{r} \iint_{S_r} (u - f)^2\, dx\, dy</mrow>
+        </md>
+        mit abnehmendem <m>r</m> gegen Null<fn xml:id="courant-1928-fn-15">Daß tatsächlich unsere schwächere Randwertforderung zur <em>eindeutigen</em> Kennzeichnung der Lösung genügt, folgt aus dem leicht zu beweisenden Satze: Wenn für eine im Innern von <m>G</m> der Differentialgleichung <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</m> genügende Funktion die obige Form der Randbedingung mit <m>f(x, y) = 0</m> erfüllt ist und <m>\iint_{G} \Bigl(\Bigl(\frac{\partial u}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial u}{\partial y}\Bigr)^2\Bigr)\, dx\, dy</m> existiert, so ist <m>u(x, y)</m> identisch Null. (Vgl. Courant, <q><articletitle>Über die Lösungen der Diff.-Gl. der Physik</articletitle></q>, <pubtitle>Math. Annalen</pubtitle> 85, insbesondere S. 296 ff.) <!-- New paragraph in the original: --> Im Falle von zwei unabhängigen Veränderlichen läßt sich aus unserer schwächeren Forderung die tatsächliche Annahme der Randwerte folgern; im Falle von mehr Variablen darf man das Entsprechende schon deswegen nicht allgemein erwarten, weil es dort bekanntlich Ausnahmepunkte am Rande geben kann, in denen die Randwerte nicht mehr angenommen zu werden brauchen, während jedoch für die schwächere Forderung stets eine Lösung existiert.</fn>.
+    </p>
+    <p>
+        Unser Konvergenzbeweis beruht auf der Tatsache, daß für jedes ganz im Innern des Gebietes <m>G</m> liegende Teilgebiet <m>G^*</m> die Funktion <m>u_h(x, y)</m> und jeder Differenzenquotient bei abnehmendem <m>h</m> beschränkt bleibt und <q>gleichartig stetig</q> ist in folgendem Sinne: Es gibt für jede dieser Funktionen <m>w_h(x, y)</m> eine nur von dem Gebiete und nicht von <m>h</m> abhängige Größe <m>\delta(\varepsilon)</m> derart, daß
+        <md>
+            <mrow>|w_h(P) - w_h(P_1)| \lt \varepsilon</mrow>
+        </md>
+        ist, sobald die beiden Gitterpunkte <m>P</m> und <m>P_1</m> des Gittergebietes <m>G_h</m> in dem gegebenen Teilgebiet liegen und voneinander einen kleineren Abstand als <m>\delta(\varepsilon)</m> besitzen.
+    </p>
+    <!-- page 49 (PDF 55) -->
+    <p>
+        Haben wir einmal die behauptete gleichartige Stetigkeit bewiesen, so können wir bekanntlich eine Teilfolge unserer Funktionen <m>u_h</m> so auswählen, daß sie mit ihren Differenzenquotienten jeder Ordnung in jedem Teilgebiet <m>G^*</m> gleichmäßig gegen eine Grenzfunktion <m>u(x, y)</m> bzw. deren Differentialquotienten strebt. Die Grenzfunktion besitzt dementsprechend Ableitungen beliebig hoher Ordnung in jedem inneren Teilgebiet <m>G^*</m> von <m>G</m> und genügt dort der partiellen Differentialgleichung <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0</m>. Wenn wir dann noch zeigen, daß sie die Randbedingung befriedigt, so erkennen wir in ihr die Lösung unseres Randwertproblems für das Gebiet <m>G</m>. Da diese Lösung eindeutig bestimmt ist, so zeigt sich nachträglich, daß nicht nur eine Teilfolge der Funktionen <m>u_h</m>, sondern diese Funktionenfolge selbst die ausgesprochene Konvergenzeigenschaft besitzt.
+    </p>
+    <p xml:id="courant-1928-p49-facts">
+        Die gleichartige Stetigkeit unserer Größen wird sich durch den Nachweis folgender Tatsachen ergeben:
+    </p>
+    <p>
+        1. Bei abnehmendem <m>h</m> bleiben die über das Gittergebiet <m>G_h</m> erstreckten Summen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} u^2 \quad \text{und} \quad h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2)</mrow>
+        </md>
+        beschränkt<fn xml:id="courant-1928-fn-16">Hier und gelegentlich im folgenden lassen wir bei Gitterfunktionen den Index <m>h</m> fort.</fn>.
+    </p>
+    <p>
+        2. Genügt <m>w = w_h</m> in einem Gitterpunkt <m>G_h</m> der Differenzengleichung <m>\Delta w = 0</m> und bleibt bei abnehmendem <m>h</m> die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h^*} w^2,</mrow>
+        </md>
+        erstreckt über ein zu einem Teilgebiet <m>G^*</m> von <m>G</m> gehöriges Gittergebiet <m>G_h^*</m>, beschränkt, so bleibt für jedes feste ganz im Innern von <m>G^*</m> liegende Teilgebiet <m>G^{**}</m> auch die über das zugehörige Gittergebiet <m>G_h^{**}</m> erstreckte Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h^{**}} (w_x^2 + w_y^2)</mrow>
+        </md>
+        bei abnehmendem <m>h</m> beschränkt.
+    </p>
+    <p>
+        Zusammen mit 1. folgt hieraus, da sämtliche Differenzenquotienten <m>w</m> der Funktion <m>u_h</m> wieder der Differenzengleichung <m>\Delta w = 0</m> genügen, daß jede der Summen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h^*} w^2</mrow>
+        </md>
+        beschränkt ist.
+    </p>
+    <p>
+        3. Aus der Beschränktheit dieser Summen folgt schließlich die Beschränktheit und gleichartige Stetigkeit aller Differenzenquotienten selbst.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="courant-1928-I-s4-2">
+    <title>Beweis der Hilfssätze</title>
+    <!-- page 50 (PDF 56) -->
+    <p>
+        Der Beweis der Tatsache 1 folgt daraus, daß die Funktionswerte <m>u_h</m> selbst beschränkt sind. Denn der größte und der kleinste Wert der Funktion wird am Rande angenommen<fn xml:id="courant-1928-fn-17">Ausdrücklich bemerken wir im Hinblick auf die Übertragung der Methode auf andere Differentialgleichungen, daß wir uns von dieser Eigenschaft unabhängig machen können. Dazu brauchen wir nur die Ungleichung <xref ref="courant-1928-fn-19" text="custom">(15)</xref> heranzuziehen oder die Schlußweise der Alternative anzuwenden (vgl. <xref ref="courant-1928-I-s4-4" text="custom">S. 55</xref>).</fn>, strebt also gegen vorgegebene endliche Werte. Die Beschränktheit der Summe <m>h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2)</m> ist eine unmittelbare Folge der im <xref ref="courant-1928-I-s2-2" text="custom">§ 2, 2.</xref> formulierten Minimumeigenschaft unserer Gitterfunktion, wonach sicherlich
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2) \leqq h^2 \mathop{\sum\sum}_{G_h} (f_x^2 + f_y^2)</mrow>
+        </md>
+        gilt. Die Summe rechts strebt aber mit abnehmender Maschenweite gegen das Integral <m>\iint_{G} \Bigl[\Bigl(\frac{\partial f}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial f}{\partial y}\Bigr)^2\Bigr]\, dx\, dy</m>, welches nach unseren Voraussetzungen existiert.
+    </p>
+    <p>
+        Um den unter 2. formulierten Hilfssatz zu beweisen, betrachten wir die Quadratsumme
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{Q_1} (w_x^2 + w_{\bar{x}}^2 + w_y^2 + w_{\bar{y}}^2),</mrow>
+        </md>
+        wobei die Summation sich auf alle inneren Punkte eines Quadrates <m>Q_1</m> bezieht (vgl. <xref ref="courant-1928-fig-1" text="custom">Fig. 1</xref>). Die Funktionswerte auf den äußeren Seiten <m>S_1</m> des Quadrates <m>Q_1</m> bezeichnen wir mit <m>w_1</m>, die auf der zweiten Randreihe <m>S_0</m> mit <m>w_0</m>. Dann liefert die Greensche Formel
+        <md>
+            <mrow xml:id="courant-1928-I-eq-8">h^2 \mathop{\sum\sum}_{Q_1} (w_x^2 + w_{\bar{x}}^2 + w_y^2 + w_{\bar{y}}^2) \amp \tag{8}</mrow>
+            <mrow>\amp = \sum_{S} (w_1^2 - w_0^2) \leqq \sum_{S_1} w^2 - \sum_{S_0} w^2,</mrow>
+        </md>
+        wobei die Summation rechts über die beiden äußeren Randreihen <m>S_1</m> und <m>S_0</m> zu erstrecken ist, und wo <m>w_1</m> und <m>w_0</m> sich auf benachbarte Punkte beziehen.
+    </p>
+    <!-- Fig. 1 stands at the left of formula (8) and the text around it in the original (PDF 56). -->
+    <figure xml:id="courant-1928-fig-1">
+        <caption/>
+        <image source="courant-1928-figure-1" width="30%">
+            <description><p>Three concentric squares, one inside the other. The innermost is labelled Q₀ at its centre and S₀ at its upper right corner; the next, close around it, is labelled S₁ at its upper right corner; the outermost, at a greater distance, is labelled Sₙ at its upper right corner.</p></description>
+        </image>
+    </figure>
+    <p>
+        Wir betrachten nun eine Reihe von konzentrischen Quadraten <m>Q_0, Q_1, Q_2, \ldots, Q_N</m> mit den Rändern <m>S_0, S_1, \ldots, S_N</m>, von denen jedes aus dem vorangehenden dadurch entsteht, daß der Kranz der nächsten Nachbarpunkte hinzukommen wird (vgl. <xref ref="courant-1928-fig-1" text="custom">Fig. 1</xref>). Auf jedes dieser Quadrate wenden wir die Abschätzung <xref ref="courant-1928-I-eq-8" text="custom">(8)</xref> an und beachten, daß stets
+        <md>
+            <mrow>2h^2 \mathop{\sum\sum}_{Q_0} (w_x^2 + w_y^2) \leqq h^2 \mathop{\sum\sum}_{Q_k} (w_x^2 + w_{\bar{x}}^2 + w_y^2 + w_{\bar{y}}^2)</mrow>
+        </md>
+        <!-- page 51 (PDF 57) -->
+        für <m>k \geqq 1</m> ist. Addieren wir der Reihe nach die <m>n</m> Ungleichungen
+        <md>
+            <mrow>2h^2 \mathop{\sum\sum}_{Q_0} (w_x^2 + w_y^2) \leqq \sum_{S_{k+1}} w^2 - \sum_{S_k} w^2 \qquad (0 \leqq k \lt n),</mrow>
+        </md>
+        so erhalten wir
+        <md>
+            <mrow>2nh^2 \mathop{\sum\sum}_{Q_0} (w_x^2 + w_y^2) \leqq \sum_{S_n} w^2 - \sum_{S_0} w^2 \leqq \sum_{S_n} w^2.</mrow>
+        </md>
+        Diese Ungleichung summieren wir von <m>n = 1</m> bis <m>n = N</m>. So ergibt sich
+        <md>
+            <mrow>N^2 h^2 \mathop{\sum\sum}_{Q_0} (w_x^2 + w_y^2) \leqq \sum\sum w^2,</mrow>
+        </md>
+        wobei wir die Summe rechts nur vergrößern, wenn wir sie über das ganze Quadrat <m>Q_N</m> erstrecken.
+    </p>
+    <p>
+        Lassen wir nun bei Verkleinerung der Maschenweite die Quadrate <m>Q_0</m> und <m>Q_N</m> gegen zwei feste im Innern von <m>G</m> liegende konzentrische Quadrate mit dem Abstande <m>a</m> streben, so konvergiert <m>Nh</m> gegen <m>a</m>, und wir finden, daß unabhängig von der Maschenweite
+        <md>
+            <mrow xml:id="courant-1928-I-eq-9">h^2 \mathop{\sum\sum}_{Q_0} (w_x^2 + w_y^2) \leqq \frac{1}{a^2} h^2 \mathop{\sum\sum}_{Q_N} w^2 \tag{9}</mrow>
+        </md>
+        bleibt.
+    </p>
+    <p>
+        Diese Ungleichung gilt <mdash/> bei hinreichend kleiner Maschenweite <mdash/> natürlich nicht nur für zwei Quadrate <m>Q_0</m> und <m>Q_N</m>, sondern mit einer anderen Konstanten <m>a</m> für irgend zwei Teilgebiete von <m>G</m>, von denen das eine ganz im Innern des anderen liegt. Damit ist die Behauptung von 2. bewiesen<fn xml:id="courant-1928-fn-18">Wenn wir nicht annehmen, daß <m>\Delta w = 0</m> ist, so erhalten wir an Stelle der Ungleichung <xref ref="courant-1928-I-eq-9" text="custom">(9)</xref> <!-- The next formula is a display labelled (10) in the original; a footnote holds no display, so it is set inline with its label, and references to (10) point at this footnote. --> (10) <m>h^2 \mathop{\sum\sum}_{G^{**}} (w_x^2 + w_y^2) \leqq c_1 h^2 \mathop{\sum\sum}_{G^*} w^2 + c_2 h^2 \mathop{\sum\sum}_{G^*} (\Delta w)^2</m> bei geeigneten von <m>h</m> unabhängigen Konstanten <m>c_1, c_2</m>, wobei <m>G^{**}</m> ganz im Innern des Gebietes <m>G^*</m> liegt, das seinerseits im Innern von <m>G</m> enthalten ist.</fn>.
+    </p>
+    <p>
+        Um nun drittens nachzuweisen, daß in jedem inneren Teilgebiet die Funktion <m>u_h</m> und ihre sämtlichen Differenzenquotienten <m>w_h</m> die Verfeinerung der Maschenweite beschränkt und gleichartig stetig bleiben, betrachten wir ein Rechteck <m>R</m> mit den Eckpunkten <m>P_0, Q_0, P, Q</m> (vgl. <xref ref="courant-1928-fig-2" text="custom">Fig. 2</xref>), dessen Seiten <m>P_0 Q_0</m> und <m>PQ</m> der <m>x</m>-Achse parallel sind und die Länge <m>a</m> haben.
+    </p>
+    <!-- Fig. 2 stands at the right of the preceding paragraph in the original (PDF 57). -->
+    <figure xml:id="courant-1928-fig-2">
+        <caption/>
+        <image source="courant-1928-figure-2" width="40%">
+            <description><p>A long rectangle divided by a vertical line into two equal rectangles. The top corners and the top end of the dividing line are labelled, from left to right, P₀, P₁, P₂; the bottom ones Q₀, Q₁, Q₂. The left side is marked a, each half of the bottom side b. A label (probably R₂) stands on the dividing line.</p></description>
+        </image>
+    </figure>
+    <p>
+        Wir gehen aus von der Darstellung
+        <md>
+            <mrow>w(Q_0) - w(P_0) = h \sum_{PQ} w_x + h^2 \mathop{\sum\sum}_{R} w_{xy}</mrow>
+        </md>
+        <!-- page 52 (PDF 58) -->
+        und der aus ihr folgenden Ungleichung
+        <md>
+            <mrow xml:id="courant-1928-I-eq-11">|w(Q_0) - w(P_0)| \leqq h \sum_{PQ} |w_x| + h^2 \mathop{\sum\sum}_{R} |w_{xy}|. \tag{11}</mrow>
+        </md>
+        Wir lassen nun die Rechtecksseite <m>PQ</m> zwischen einer Anfangslage <m>P_1 Q_1</m> im Abstande <m>b</m> von <m>P_0 Q_0</m> und einer Endlage <m>P_2 Q_2</m> im Abstande <m>2b</m> von <m>P_0 Q_0</m> laufen und summieren die <m>\frac{b}{h} + 1</m> zugehörigen Ungleichungen <xref ref="courant-1928-I-eq-11" text="custom">(11)</xref>. Wir erhalten so die Abschätzung
+        <md>
+            <mrow>|w(P_0) - w(Q_0)| \leqq \frac{1}{b + h} h^2 \mathop{\sum\sum}_{R_2} |w_x| + h^2 \mathop{\sum\sum}_{R_2} |w_{xy}|,</mrow>
+        </md>
+        indem wir die Summationsgebiete auf das ganze Rechteck <m>R_2 = P_0 Q_0 P_2 Q_2</m> ausdehnen. Nach der Schwarzschen Ungleichung folgt daraus:
+        <md>
+            <mrow xml:id="courant-1928-I-eq-12">|w(P_0) - w(Q_0)| \leqq \frac{1}{b} \sqrt{2ab} \sqrt{h^2 \mathop{\sum\sum}_{R_2} w_x^2} + \sqrt{2ab} \sqrt{h^2 \mathop{\sum\sum}_{R_2} w_{xy}^2}. \tag{12}</mrow>
+        </md>
+    </p>
+    <p>
+        Da die hier auftretenden mit <m>h^2</m> multiplizierten Summen nach Annahme beschränkt bleiben, so folgt, daß die Differenz <m>|w(P_0) - w(Q_0)|</m> zugleich mit ihrem Abstande <m>a</m> gegen Null strebt und zwar unabhängig von der Maschenweite, da wir für jedes Teilgebiet <m>G^*</m> von <m>G</m> die Größe <m>b</m> festhalten können. Damit ist die gleichartige Stetigkeit von <m>w = w_h</m> in der <m>x</m>-Richtung bewiesen. Entsprechend ergibt sie sich für die <m>y</m>-Richtung und damit für jedes innere Teilgebiet <m>G^*</m> von <m>G</m>. Die Beschränktheit der Funktion <m>w_h</m> in <m>G^*</m> folgt schließlich aus ihrer gleichartigen Stetigkeit und der Beschränktheit von <m>h^2 \mathop{\sum\sum}_{G^*} w_h^2</m>.
+    </p>
+    <p>
+        Mit diesem Nachweis ist die Existenz einer Teilfolge von Funktionen <m>u</m> gesichert, welche gegen eine Grenzfunktion <m>u(x, y)</m> konvergiert und zwar mit sämtlichen Differenzenquotienten in dem oben gekennzeichneten Sinne gleichmäßig für jedes innere Teilgebiet von <m>G</m>. Diese Grenzfunktion <m>u(x, y)</m> besitzt also in <m>G</m> überall stetige partielle Differentialquotienten beliebiger Ordnung und genügt der partiellen Differentialgleichung des Potentials
+        <md>
+            <mrow>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0.</mrow>
+        </md>
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="courant-1928-I-s4-3">
+    <title>Die Randbedingung</title>
+    <p>
+        Um zu beweisen, daß die Lösung die oben formulierte Randbedingung erfüllt, zeigen wir zunächst, daß für jede Gitterfunktion <m>v</m> die Ungleichung
+        <md>
+            <mrow xml:id="courant-1928-I-eq-13">h^2 \mathop{\sum\sum}_{S_{r,h}} v^2 \leqq A r^2 h^2 \mathop{\sum\sum}_{S_{r,h}} (v_x^2 + v_y^2) + B r h \sum_{\Gamma_h} v^2 \tag{13}</mrow>
+        </md>
+        <!-- page 53 (PDF 59) -->
+        besteht, wo <m>S_{r,h}</m> derjenige Teil des Gittergebietes <m>G</m> ist, der innerhalb des Randstreifens <m>S_r</m> liegt. Dieser Randstreifen <m>S_r</m> war (vgl. <xref ref="courant-1928-p48-boundary" text="custom">S. 48</xref>) aus allen Punkten von <m>G</m> gebildet, deren Abstand vom Rande kleiner als <m>r</m> ist; er wird außer von <m>\Gamma</m> noch von einer Kurve <m>\Gamma_r</m> begrenzt. Ferner bedeuten <m>A</m> und <m>B</m> nur vom Gebiet und nicht von der Funktion <m>v</m> oder von der Maschenweite <m>h</m> abhängige Konstanten.
+    </p>
+    <p>
+        Um die obige Ungleichung nachzuweisen, zerlegen wir den Rand <m>\Gamma</m> von <m>G</m> in eine endliche Anzahl von Stücken, für welche der Winkel der Tangente entweder mit der <m>x</m>-Achse oder mit der <m>y</m>-Achse oberhalb einer positiven Schranke (etwa <m>30^\circ</m>) bleibt. Es sei z. B. <m>\gamma</m> ein solches zur <m>x</m>-Achse hinreichend steil geneigtes Stück von <m>\Gamma</m> (vgl. <xref ref="courant-1928-fig-4" text="custom">Fig. 4</xref>). Die Parallelen zur <m>x</m>-Achse durch die Endpunkte des Stückes <m>\gamma</m> schneiden aus der Näherungskurve <m>\Gamma_r</m> ein Stück <m>\gamma_r</m> aus und begrenzen zusammen mit <m>\gamma</m> und <m>\gamma_r</m> ein Stück <m>s_r</m> des Randstreifens <m>S_r</m>. Der in dem Streifen <m>s_r</m> enthaltene Teil des Gittergebietes <m>G_h</m> heiße <m>s_{r,h}</m> und der zugehörige Teil des Randes <m>\Gamma_h</m> heiße <m>\gamma_h</m>.
+    </p>
+    <!-- Figs. 3 and 4 stand side by side between the lines "... Es sei z. B. γ ein solches zur" and "x-Achse hinreichend steil geneigtes ..." in the original (PDF 59). Fig. 3 is not cited in the text. -->
+    <figure xml:id="courant-1928-fig-3">
+        <caption/>
+        <image source="courant-1928-figure-3" width="30%">
+            <description><p>A closed, irregular oval curve and a second closed curve running parallel to it just inside, so that the two bound a narrow ring. At the right, the outer curve is labelled Γ, the inner one Γ_r, and the narrow strip between them s_r.</p></description>
+        </image>
+    </figure>
+    <figure xml:id="courant-1928-fig-4">
+        <caption/>
+        <image source="courant-1928-figure-4" width="25%">
+            <description><p>A piece of the boundary strip, enlarged. Two curved arcs rise side by side, bending to the right at the top: the left one is labelled γ and, at its top, Γ; the right one is labelled γ_r and, at its top, Γ_r. The region between them is labelled s_r. Horizontal segments join the two arcs at the top and lower down; on one of them two points are marked, P̄ on the left arc and P inside. A brace below a lower horizontal segment is labelled p_r. An arrow at the lower right, pointing to the right, is labelled x.</p></description>
+        </image>
+    </figure>
+    <p>
+        Wir denken uns durch einen Gitterpunkt <m>P_h</m> von <m>s_{r,h}</m> die Parallele zur <m>x</m>-Achse gezogen. Sie trifft den Rand <m>\gamma_h</m> in einem Punkte <m>\bar{P}_h</m>. Dasjenige Stück dieser Parallelen, das in <m>s_{r,h}</m> liegt, bezeichnen wir mit <m>p_{r,h}</m>. Seine Länge ist sicher kleiner als <m>cr</m>, da <m>r</m> der größte senkrechte Abstand eines Punktes aus <m>S_r</m> von <m>\Gamma</m> ist. Dabei hängt die Konstante <m>c</m> nur von dem kleinsten Neigungswinkel einer Tangente von <m>\gamma</m> mit der <m>x</m>-Achse ab.
+    </p>
+    <p>
+        Nun besteht zwischen dem Wert von <m>v</m> im Punkte <m>P_h</m> und ihrem Werte in <m>\bar{P}_h</m> die Beziehung
+        <md>
+            <mrow>v(P_h) = v(\bar{P}_h) \pm h \sum_{P_h \bar{P}_h} v_x,</mrow>
+        </md>
+        woraus sich durch Quadrieren und Anwendung der Schwarzschen Ungleichung
+        <md>
+            <mrow>v(P_h)^2 \leqq 2v(\bar{P}_h)^2 + 2cr \cdot h \sum_{p_{r,h}} v_x^2</mrow>
+        </md>
+        <!-- page 54 (PDF 60) -->
+        ergibt. Summieren wir hinsichtlich <m>P_h</m> in der <m>x</m>-Richtung, so erhalten wir
+        <md>
+            <mrow>h \sum_{p_r} v^2 \leqq 2cr\, v(\bar{P}_h)^2 + 2c^2 r^2 h \sum_{p_r} v_x^2.</mrow>
+        </md>
+        Summieren wir noch einmal in der <m>y</m>-Richtung, so entsteht die Relation
+        <md>
+            <mrow xml:id="courant-1928-I-eq-14">h \mathop{\sum\sum}_{S_r} v^2 \leqq 2cr \sum_{\Gamma_h} v(\bar{P}_h) + 2c^2 r^2 h \mathop{\sum\sum}_{S_r} v_x^2, \tag{14}</mrow>
+        </md>
+        <!-- As printed: "v(P̄_h)" with no square in (14), where the display before has v(P̄_h)² (zoomed at 600 dpi, PDF 60). -->
+        die wir nur noch für die anderen Stücke <m>\gamma</m> von <m>\Gamma</m> entsprechend aufzustellen und dann zu addieren haben, um leicht die gewünschte Ungleichung <xref ref="courant-1928-I-eq-13" text="custom">(13)</xref> zu erhalten<fn xml:id="courant-1928-fn-19">Durch dieselbe Betrachtungsweise, die zum Nachweis der Ungleichung <xref ref="courant-1928-I-eq-13" text="custom">(13)</xref> führt, läßt sich auch die Ungleichung <!-- The next formula is a display labelled (15) in the original; a footnote holds no display, so it is set inline with its label, and references to this (15) point at this footnote. --> (15) <m>h^2 \mathop{\sum\sum}_{G_h} v^2 \leqq c_1 h \sum_{\Gamma_h} v^2 + c_2 h^2 \mathop{\sum\sum}_{G_h} (v_x^2 + v_y^2)</m> ableiten, in der die Konstanten <m>c_1, c_2</m> nur vom Gebiet <m>G</m>, aber nicht von der Mascheneinteilung abhängen.</fn>.
+    </p>
+    <p>
+        Wir setzen nun
+        <md>
+            <mrow>v_h = u_h - f_h,</mrow>
+        </md>
+        sodaß <m>v_h</m> am Rande <m>\Gamma_h</m> verschwindet. Da dann <m>h^2 \mathop{\sum\sum}_{G_h} (v_x^2 + v_y^2)</m> bei abnehmendem <m>h</m> beschränkt bleibt, so erhalten wir aus <xref ref="courant-1928-I-eq-13" text="custom">(13)</xref>
+        <md>
+            <mrow xml:id="courant-1928-I-eq-16">\frac{h^2}{r} \mathop{\sum\sum}_{S_{r,h}} v^2 \leqq \kappa r, \tag{16}</mrow>
+        </md>
+        wo <m>\kappa</m> eine nicht von der Funktion <m>v</m> oder der Maschenweite abhängige Konstante ist. Erstrecken wir die Summe links nicht über den ganzen Randstreifen <m>S_{r,h}</m>, sondern nur über die Differenz von zwei solchen; <m>S_{r,h} - S_{\varrho,h}</m>, so bleibt die Ungleichung <xref ref="courant-1928-I-eq-16" text="custom">(16)</xref> mit der selben Konstanten <m>\kappa</m> gültig, und wir können den Grenzübergang zu verschwindender Maschenweite vollziehen. Aus der Ungleichung <xref ref="courant-1928-I-eq-16" text="custom">(16)</xref> entsteht dann
+        <md>
+            <mrow>\frac{1}{r} \iint_{S_r - S_\varrho} v^2\, dx\, dy \leqq \kappa r, \qquad v = u - f.</mrow>
+        </md>
+        Lassen wir nun den kleineren Randstreifen <m>S_\varrho</m> dem Rande zustreben, so erhalten wir die Ungleichung
+        <md>
+            <mrow>\frac{1}{r} \iint_{S_r} v^2\, dx\, dy = \frac{1}{r} \iint_{S_r} (u - f)^2\, dx\, dy \leqq \kappa r,</mrow>
+        </md>
+        die gerade ausdrückt, daß die Grenzfunktion <m>u</m> die von uns geforderte Randbedingung erfüllt.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="courant-1928-I-s4-4">
+    <title>Anwendbarkeit der Methode auf andere Probleme</title>
+    <!-- page 55 (PDF 61) -->
+    <p>
+        Unsere Methode stützt sich wesentlich auf die in dem obigen Hilfssatz ausgesprochene Ungleichheitsbeziehung <xref ref="courant-1928-fn-18" text="custom">(10)</xref><fn xml:id="courant-1928-fn-20">Hinsichtlich der Anwendung entsprechender Integralungleichungen vgl. K. Friedrichs, <articletitle>Die Rand- und Eigenwertprobleme aus der Theorie der elastischen Platten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 98, S. 222.</fn>, weil aus ihr die beiden letzten auf <xref ref="courant-1928-p49-facts" text="custom">S. 49</xref> genannten Hauptpunkte des Beweises folgen; sie macht keinerlei Gebrauch von speziellen Grundlösungen oder sonstigen speziellen Eigenschaften unserer Differenzenausdrücke und läßt sich daher unmittelbar sowohl auf den Fall von beliebig vielen unabhängigen Variablen als auf das Eigenwertproblem der Differentialgleichung <m>\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \lambda u = 0</m> übertragen und liefert dabei hinsichtlich der Konvergenzverhältnisse genau dieselben Resultate wie oben<fn xml:id="courant-1928-fn-21">Es ist dann zugleich bewiesen, daß jede Lösung eines solchen Differentialgleichungsproblems Ableitungen jeder Ordnung besitzt.</fn>. Auch eine Übertragung auf lineare Differentialgleichungen anderer Art, insbesondere solche mit nicht konstanten Koeffizienten, erfordert nur einige naheliegende Modifikationen. Der wesentliche <em>Unterschied</em> besteht immer nur im Nachweis der Beschränktheit von <m>h^2 \sum\sum u_h^2</m>, die allerdings nicht bei einem beliebigen solchen linearen Probleme vorliegt. Aber im Falle der Unbeschränktheit dieser Summe läßt sich zeigen, daß das allgemeine Randwertproblem der betreffenden Differentialgleichung auch wirklich keine Lösung besitzt, daß aber dafür in diesem Falle nicht verschwindende Lösungen des zugehörigen <em>homogenen</em> Problems, d. h. Eigenfunktionen, existieren<fn xml:id="courant-1928-fn-22">Vgl. Courant-Hilbert, <pubtitle>Methoden der mathematischen Physik</pubtitle>, 1, Kap. III, § 3, wo mit Hilfe einer entsprechenden Alternative die Theorie der Integralgleichungen behandelt wird. Vgl. auch die demnächst erscheinende Göttinger Dissertation von W. v. Koppenfels.</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="courant-1928-I-s4-5">
+    <title>Das Randwertproblem von <m>\Delta\Delta u = 0</m></title>
+    <p>
+        Um zu zeigen, daß sich die Methode auch auf den Fall von Differentialgleichungen höherer Ordnung übertragen läßt, behandeln wir im folgenden kurz das Randwertproblem der Differentialgleichung
+        <md>
+            <mrow>\frac{\partial^4 u}{\partial x^4} + 2\frac{\partial^4 u}{\partial x^2\, \partial y^2} + \frac{\partial^4 u}{\partial y^4} = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir suchen eine Lösung dieser partiellen Differentialgleichung in unserem Gebiete <m>G</m>, für welche die Funktionswerte und ihre ersten Ableitungen am Rande vorgegeben sind, und zwar durch diejenigen Werte, welche von einer vorgegebenen Funktion <m>f(x, y)</m> am Rande definiert werden.
+        <!-- page 56 (PDF 62) -->
+        Dabei setzen wir wie oben (<xref ref="courant-1928-p47-assumptions" text="custom">S. 47</xref>) voraus, daß <m>f(x, y)</m> in einem das Gebiet <m>G</m> enthaltenden Gebiete der Ebene mit den ersten und zweiten Ableitungen stetig ist.
+    </p>
+    <p>
+        Wir ersetzen unser Differentialgleichungsproblem durch die Aufgabe, die Differenzengleichung <m>\Delta\Delta u = 0</m> für das Gittergebiet <m>G</m> zu lösen, wobei in den Punkten des Randstreifens <m>\Gamma_h + \Gamma_h'</m> die Funktion <m>u</m> dieselben Werte wie die vorgegebene Funktion <m>f(x, y)</m> annehmen soll. Nach <xref ref="courant-1928-I-s2" text="custom">§ 2</xref> wissen wir, daß diese Randwertaufgabe für <m>G_h</m> auf eine und nur eine Weise lösbar ist. Wir werden zeigen, daß bei Verfeinerung der Maschenweite <m>h</m> diese Lösung in jedem inneren Teilgebiet von <m>G</m> mit allen Differenzenquotienten gegen die Lösung unserer Differentialgleichung bzw. gegen die entsprechenden Differentialquotienten konvergiert.
+    </p>
+    <p>
+        Zu diesem Zwecke bemerken wir erstens, daß für die Lösung <m>u = u_h</m> unseres Differenzenproblems die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} (u_{xx}^2 + 2u_{xy}^2 + u_{yy}^2)</mrow>
+        </md>
+        bei abnehmender Maschenweite beschränkt bleibt. Wegen der Minimumeigenschaft der Lösung unseres Differenzenproblems (vgl. <xref ref="courant-1928-p39-minimum" text="custom">S. 39</xref>) ist nämlich diese Summe nicht größer als die entsprechende Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} (f_{xx}^2 + 2f_{xy}^2 + f_{yy}^2)</mrow>
+        </md>
+        und diese konvergiert bei Verfeinerung der Maschenweite gegen das Integral
+        <md>
+            <mrow>\iint_{G} \Bigl(\frac{\partial^2 f}{\partial x^2} + 2\frac{\partial^2 f}{\partial x\, \partial y} + \frac{\partial^2 f}{\partial y^2}\Bigr)\, dx\, dy,</mrow>
+        </md>
+        <!-- As printed: the integrand has no squares (zoomed at 600 dpi, PDF 62), where the sum before it has f_{xx}^2 + 2f_{xy}^2 + f_{yy}^2. -->
+        welches nach unseren Voraussetzungen existiert.
+    </p>
+    <p>
+        Aus der Beschränktheit der Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} (u_{xx}^2 + 2u_{xy}^2 + u_{yy}^2)</mrow>
+        </md>
+        folgt unmittelbar die Beschränktheit von <m>h^2 \mathop{\sum\sum}_{G_h'} (\Delta u)^2</m>, weiterhin auch die von
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2) \quad \text{und} \quad h^2 \mathop{\sum\sum}_{G_h} u^2.</mrow>
+        </md>
+        Es besteht nämlich für beliebige <m>w</m> die Ungleichung
+        <md>
+            <mrow xml:id="courant-1928-I-eq-15-bis">h^2 \mathop{\sum\sum}_{G_h} w^2 \leqq c h^2 \mathop{\sum\sum}_{G_h} (w_x^2 + w_y^2) + c h \sum_{\Gamma_h} w^2 \tag{15}</mrow>
+        </md>
+        (vgl. <xref ref="courant-1928-fn-19" text="custom">(15), S. 54</xref>). Indem man in dieser Ungleichung die Funktion <m>w</m> durch die ersten Differenzenquotienten von <m>w</m> ersetzt und auf diejenigen Teilgebiete von <m>G_h</m> anwendet, für welche diese Differenzenquotienten
+        <!-- page 57 (PDF 63) -->
+        definiert sind, ergibt sich die weitere Ungleichung
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (w_x^2 + w_y^2) \leqq c h^2 \mathop{\sum\sum}_{G_h'} (w_{xx}^2 + 2w_{xy}^2 + w_{yy}^2) + c h \sum_{\Gamma_h + \Gamma_h'} (w_x^2 + w_y^2),</mrow>
+        </md>
+        wo die Konstanten <m>c</m> wieder nicht von der Funktion und der Maschenweite abhängen. Wir wenden diese Ungleichungen auf <m>w = u_h</m> an und beachten dabei die Beschränktheit der Summen über <m>\Gamma_h + \Gamma_h'</m> auf der rechten Seite <mdash/> diese Randsummen konvergieren ja definitionsgemäß gegen die entsprechenden mit <m>f(x, y)</m> gebildeten Integrale <mdash/>. Somit folgt aus der Beschränktheit von
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h'} (u_{xx}^2 + 2u_{xy}^2 + u_{yy}^2)</mrow>
+        </md>
+        die Beschränktheit von
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2) \quad \text{und} \quad h^2 \mathop{\sum\sum}_{G_h} u^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Drittens setzen wir in der Ungleichung
+        <md>
+            <mrow xml:id="courant-1928-I-eq-10-bis">h^2 \mathop{\sum\sum}_{G^{**}} (w_x^2 + w_y^2) \leqq c h^2 \mathop{\sum\sum}_{G^*} w^2 + c h^2 \mathop{\sum\sum}_{G^*} (\Delta w)^2 \tag{10}</mrow>
+        </md>
+        (vgl. <xref ref="courant-1928-fn-18" text="custom">S. 51</xref>), wo <m>G^*</m> ein <m>G^{**}</m> im Innern enthaltendes Teilgebiet von <m>G</m> ist, für <m>w</m> nacheinander die Ausdrücke <m>\Delta u, \Delta u_x, \Delta u_y, \Delta u_{xx}, \ldots</m> ein, die ja alle der Gleichung <m>\Delta w = 0</m> genügen. Es folgt dann sukzessive, daß für alle inneren Teilgebiete <m>G^*</m> von <m>G</m> die Summen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G^*} (w_x^2 + w_y^2),</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G^*} (\Delta u_x^2 + \Delta u_y^2), \qquad h^2 \mathop{\sum\sum}_{G^*} (\Delta u_{xx}^2 + \Delta u_{xy}^2), \ldots</mrow>
+        </md>
+        zugleich mit den schon als beschränkt bekannten Summen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} u^2, \quad h^2 \mathop{\sum\sum}_{G_h} (u_x^2 + u_y^2)</mrow>
+        </md>
+        und
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h} (\Delta u)^2</mrow>
+        </md>
+        beschränkt bleiben.
+    </p>
+    <p>
+        Schließlich setzen wir für <m>w</m> in die Ungleichung <xref ref="courant-1928-I-eq-10-bis" text="custom">(10)</xref> der Reihe nach die Funktionen <m>u_{xx}, u_{xy}, u_{yy}, u_{xxx}, \ldots</m> ein, für die nach dem eben Bewiesenen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h^*} (\Delta w)^2, \quad \text{d. h.} \quad h^2 \mathop{\sum\sum}_{G_h^*} (\Delta u_{xx})^2, \ldots</mrow>
+        </md>
+        beschränkt bleibt. Wir erkennen dann, daß für alle Teilgebiete auch die Summen
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{G_h^*} (u_{xxx}^2 + u_{xxy}^2), \qquad h^2 \mathop{\sum\sum}_{G_h^*} (u_{xyx}^2 + u_{xyy}^2), \ldots</mrow>
+        </md>
+        beschränkt bleiben.
+    </p>
+    <!-- page 58 (PDF 64) -->
+    <p>
+        Aus dieser Tatsache können wir nunmehr wie auf <xref ref="courant-1928-I-s4-2" text="custom">S. 51 ff.</xref> schließen, daß sich aus unserer Folge von Gitterfunktionen eine Teilfolge auswählen läßt, die in jedem inneren Teilgebiet von <m>G</m> mit sämtlichen Differenzenquotienten gleichmäßig gegen eine im Innern von <m>G</m> stetige Grenzfunktion bzw. gegen deren Differentialquotienten konvergiert.
+    </p>
+    <p>
+        Wir haben noch zu zeigen, daß diese Grenzfunktion, die offenbar der Differentialgleichung <m>\Delta\Delta u = 0</m> genügt, auch noch die vorgeschriebenen Randbedingungen erfüllt. Dabei begnügen wir uns analog wie oben damit, diese Randbedingungen in der Form
+        <md>
+            <mrow>\iint_{S_r} (u - f)^2\, dx\, dy \leqq c r^2, \qquad \iint_{S_r} \Bigl[\Bigl(\frac{\partial u}{\partial x} - \frac{\partial f}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial u}{\partial y} - \frac{\partial f}{\partial y}\Bigr)^2\Bigr]\, dx\, dy \leqq c r^2</mrow>
+        </md>
+        auszusprechen<fn xml:id="courant-1928-fn-23">Daß die Randwerte für Funktion und Ableitungen tatsächlich angenommen werden, läßt sich unschwer zeigen. Vgl. die entsprechenden Betrachtungen bei K. Friedrichs loc. cit.</fn>. Daß die Grenzfunktion diese Bedingungen erfüllt, ergibt sich aber, indem wir das Schlußverfahren von <xref ref="courant-1928-I-s4-3" text="custom">S. 53</xref> wörtlich auf die Funktion <m>u</m> und ihre ersten Differenzenquotienten anwenden.
+    </p>
+    <p>
+        Wegen der eindeutigen Bestimmtheit der Lösung unserer Randwertaufgabe erkennt man jetzt nachträglich, daß nicht nur eine ausgewählte Teilfolge, sondern die Funktionenfolge <m>u</m> selbst die angegebenen Konvergenzeigenschaften besitzt.
+    </p>
+    </subsubsection>
+    </subsection>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="courant-1928-II">
+    <title>Der hyperbolische Fall</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="courant-1928-II-s1">
+    <title>Die Gleichung der schwingenden Saite</title>
+    <p>
+        Im zweiten Teil dieser Arbeit beschäftigen wir uns mit Anfangswertproblemen von hyperbolischen linearen Differentialgleichungen und werden beweisen, daß unter gewissen Voraussetzungen die Lösungen entsprechender Differenzengleichungen bei Verfeinerung der Maschenweite des zugrunde gelegten Gitters gegen die Lösung der Differentialgleichung konvergieren.
+    </p>
+    <p>
+        Wir können die hier auftretenden Verhältnisse am einfachsten an dem naheliegenden Beispiel der Schwingungsgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-1">\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} = 0 \tag{1}</mrow>
+        </md>
+        darlegen. Dabei beschränken wir uns auf dasjenige Anfangswertproblem, in dem auf der Geraden <m>t = 0</m> die Werte der Lösung <m>u</m> und ihrer Ableitungen gegeben sind.
+    </p>
+    <!-- page 59 (PDF 65) -->
+    <p>
+        Um die entsprechende Differenzengleichung anzugeben, legen wir in der <m>x, t</m>-Ebene ein quadratisches achsenparalleles Gitter der Maschenweite <m>h</m>. Wir ersetzen die Differentialgleichung <xref ref="courant-1928-II-eq-1" text="custom">(1)</xref> durch die Differenzengleichung
+        <md>
+            <mrow>u_{t\bar{t}} - u_{x\bar{x}} = 0</mrow>
+        </md>
+        in den Bezeichnungen von <xref ref="courant-1928-I-s1-1" text="custom">S. 34</xref>. Greifen wir einen Gitterpunkt <m>P_0</m> heraus, so verbindet die zugehörige Differenzengleichung den Wert der Funktion <m>u</m> in diesem Punkte mit den Werten in den vier Nachbarpunkten. Kennzeichnen wir wieder die vier Nachbarwerte durch die vier Indizes <m>1, 2, 3, 4</m> (s. <xref ref="courant-1928-fig-5" text="custom">Fig. 5</xref>), so nimmt die Differenzengleichung die einfache Gestalt
+        <md>
+            <mrow xml:id="courant-1928-II-eq-2">u_1 + u_3 - u_2 - u_4 = 0 \tag{2}</mrow>
+        </md>
+        an. Hierbei geht der Wert der Funktion <m>u</m> im Punkte <m>P</m> selbst nicht in die Gleichung ein.
+    </p>
+    <p>
+        Wir denken uns das Gitter in zwei verschiedene Teilgitter zerlegt, wie in der <xref ref="courant-1928-fig-5" text="custom">Fig. 5</xref> durch Kreise und Kreuze angedeutet ist. Die Differenzengleichung verbindet dann nur die Werte der Funktion in jedem der Teilgitter untereinander. Wir wollen uns daher auf eines der beiden Teilgitter beschränken. Als Anfangsbedingungen haben wir hier die Werte der Funktion <m>u</m> auf den beiden Gitterreihen <m>t = 0</m> und <m>t = h</m> vorzugeben. Wir geben zunächst die Lösung dieses Anfangswertproblems explizite an; d. h. wir drücken den Wert der Lösung in irgendeinem Punkte <m>S</m> durch die vorgegebenen Werte auf den beiden Anfangsreihen aus. Man erkennt sofort, daß der Wert in einem Punkte der Reihe <m>t = 2h</m> eindeutig bestimmt ist lediglich durch die mit ihm verknüpften drei Werte auf den beiden ersten Reihen. Der Wert in einem Punkte auf der vierten Reihe ist eindeutig bestimmt durch die Werte der Lösung in gewissen drei Punkten der zweiten und dritten Reihe, also auch durch gewisse Werte auf den beiden ersten Reihen. Allgemein wird zu einem Punkte <m>S</m> ein gewisser Abhängigkeitsbereich auf den beiden ersten Reihen gehören; man erhält ihn, wenn man durch den Punkt <m>S</m> die Linien <m>x + t = \text{konst.}</m> und <m>x - t = \text{konst.}</m> zieht, bis sie die zweite Reihe in den Punkten <m>\alpha</m> und <m>\beta</m> treffen (vgl. <xref ref="courant-1928-fig-6" text="custom">Fig. 6</xref>).
+    </p>
+    <!-- Figs. 5 and 6 stand side by side in the middle of the preceding paragraph in the original (PDF 65). -->
+    <figure xml:id="courant-1928-fig-5">
+        <caption/>
+        <image source="courant-1928-figure-5" width="30%">
+            <description><p>Four rows of four lattice points each, marked alternately by small circles and crosses, so that each row and each column alternates circle, cross. In the second row, the second point (a circle) is labelled P₀; the cross above it is labelled 1, the cross to its right 2, the cross below it 3 and the cross to its left 4.</p></description>
+        </image>
+    </figure>
+    <figure xml:id="courant-1928-fig-6">
+        <caption/>
+        <image source="courant-1928-figure-6" width="30%">
+            <description><p>A triangle of dots: a single dot S at the top, and below it rows of two, three, four and five dots, each row offset by half a spacing from the one above, so that the dots lie on a checkerboard pattern. The first dot of the row of five is labelled α and its last β; below it is a last row of four dots.</p></description>
+        </image>
+    </figure>
+    <!-- page 60 (PDF 66) -->
+    <p>
+        Das Dreieck <m>S\alpha\beta</m> nennen wir dann das Bestimmtheitsdreieck, weil in ihm sämtliche <m>u</m>-Werte sich nicht ändern, sobald sie auf den ersten beiden Reihen festgehalten werden. Die Seitenlinien des Dreiecks nennen wir Bestimmtheitslinien.
+    </p>
+    <p>
+        Bezeichnet man nun die Differenzen von <m>u</m> in Richtung der Bestimmtheitslinien durch <m>u'</m> und <m>u^{\backprime}</m> oder genauer
+        <md>
+            <mrow>u_1' \amp = u_1 - u_4, \amp\qquad u_1^{\backprime} \amp = u_1 - u_2,</mrow>
+            <mrow>u_2' \amp = u_2 - u_3, \amp\qquad u_4^{\backprime} \amp = u_4 - u_3,</mrow>
+        </md>
+        <!-- The second difference is printed with a reversed prime (‵), here written \backprime, unlike the ordinary prime of the first (PDF 66, 69, 70). -->
+        so nimmt die Differenzengleichung etwa die Form
+        <md>
+            <mrow>u_1' = u_2'</mrow>
+        </md>
+        an. D. h. auf einer Bestimmtheitslinie sind die Differenzen nach der anderen Bestimmtheitsrichtung konstant, also gleich einer der <em>vorgegebenen</em> Differenzen zwischen zwei Punkten der ersten beiden Reihen. Andererseits ist die Differenz <m>u_S - u_\alpha</m> eine Summe über die Differenzen <m>u'</m> längs der Bestimmtheitslinie <m>S\alpha</m>, so daß wir unter Benutzung der eben gemachten Bemerkung als Schlußformel (in leicht verständlicher Bezeichnung)
+        <md>
+            <mrow xml:id="courant-1928-II-eq-3">u_S = u_\alpha + \sum_{\alpha_1}^{\beta_1} u' \tag{3}</mrow>
+        </md>
+        erhalten.
+    </p>
+    <p>
+        Wir lassen nun die Maschenweite <m>h</m> gegen Null streben, wobei die vorgegebenen Werte auf der zweiten oder ersten Reihe gegen eine zweimal stetig differenzierbare Funktion <m>f(x)</m> und die Differenzenquotienten <m>\frac{u'}{h\sqrt{2}}</m> gegen eine stetig differenzierbare Funktion <m>g(x)</m> gleichmäßig konvergieren mögen. Offenbar geht dabei die rechte Seite von <xref ref="courant-1928-II-eq-3" text="custom">(3)</xref> gleichmäßig in den Ausdruck
+        <md>
+            <mrow xml:id="courant-1928-II-eq-4">f(x - t) + \frac{1}{\sqrt{2}} \int_{x - t}^{x + t} g(\xi)\, d\xi \tag{4}</mrow>
+        </md>
+        über, wenn <m>S</m> gegen den Punkt <m>(t, x)</m> konvergiert. Dies ist der bekannte Ausdruck der Lösung der Schwingungsgleichung <xref ref="courant-1928-II-eq-1" text="custom">(1)</xref> mit den Anfangswerten <m>u(x, 0) = f(x)</m> und <m>\frac{\partial u}{\partial t}(x, 0) = f'(x) + \sqrt{2}\, g(x)</m>. Damit ist gezeigt, daß die Lösungen unseres Differenzengleichungsproblems bei abnehmender Maschenweite gegen die Lösung des Differentialgleichungsproblems konvergieren, wenn wir die Anfangswerte (in der oben angegebenen Weise) konvergieren lassen.
+    </p>
+    </subsection>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="courant-1928-II-s2">
+    <title>Über den Einfluß der Wahl des Gitters. Die Abhängigkeitsgebiete bei Differenzen- und Differentialgleichung</title>
+    <!-- page 61 (PDF 67) -->
+    <p>
+        Die im <xref ref="courant-1928-II-s1" text="custom">§ 1</xref> betrachteten Verhältnisse legen folgende Überlegungen nahe.
+    </p>
+    <p>
+        Ebenso wie für die Lösung einer linearen hyperbolischen Differentialgleichung im Punkte <m>S</m> nur ein gewisser Teil der Anfangswerte maßgebend ist, nämlich das von den Charakteristiken durch <m>S</m> ausgeschnittene <q>Abhängigkeitsgebiet</q>, besitzt auch die Lösung einer Differenzengleichung im Punkte <m>S</m> ein gewisses Abhängigkeitsgebiet, das man erhält, indem man die Bestimmtheitslinien vom Punkte <m>S</m> aus zieht. In <xref ref="courant-1928-II-s1" text="custom">§ 1</xref> fielen nun die Richtungen der Bestimmtheitslinien der Differenzengleichung mit den charakteristischen Richtungen der Differentialgleichung zusammen, wodurch auch die Abhängigkeitsgebiete in der Grenze übereinstimmten. Diese Tatsache hing aber wesentlich von der Orientierung des Gitters in der <m>(x, t)</m>-Ebene ab und beruhte ferner darauf, daß wir das Gitter quadratisch gewählt hatten. Wir legen jetzt allgemeiner ein rechteckiges achsenparalleles Gitter zugrunde, dessen Maschenweite in der <m>t</m>-Richtung (Zeitmasche) gleich <m>h</m> und diejenige der <m>x</m>-Richtung (Raummasche) gleich <m>\kappa h</m> mit konstantem <m>\kappa</m> ist. Das Abhängigkeitsgebiet der Differenzengleichung <m>u_{tt} - u_{x\bar{x}} = 0</m><!-- As printed: "u_{tt}" with no bar visible over the second t (zoomed at 800 dpi, PDF 67); on PDF 65 the same equation has u_{t t̄}. --> für dieses Gitter wird ganz im Innern des Abhängigkeitsgebietes der Differentialgleichung <m>\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} = 0</m> liegen oder wird es selbst in seinem Innern enthalten, je nachdem ob <m>\kappa \lt 1</m> oder <m>\kappa > 1</m> ist.
+    </p>
+    <p>
+        Hieraus ergibt sich eine merkwürdige Tatsache: Läßt man im Falle <m>\kappa \lt 1</m> die Maschenweite <m>h</m> gegen Null abnehmen, so kann die Lösung der Differenzengleichung im allgemeinen <em>nicht</em> gegen die Lösung der Differentialgleichung konvergieren. Ändert man nämlich etwa bei der Schwingungsgleichung <xref ref="courant-1928-II-eq-1" text="custom">(1)</xref> die Anfangswerte der Lösung der Differentialgleichung in der Umgebung der Endpunkte <m>\alpha</m> und <m>\beta</m> des Abhängigkeitsgebietes (vgl. <xref ref="courant-1928-fig-7" text="custom">Fig. 7</xref>), so zeigt die Formel <xref ref="courant-1928-II-eq-4" text="custom">(4)</xref>, daß sich auch die Lösung selbst im Punkte <m>(x, t)</m> ändert. Für die Lösungen der Differenzengleichungen im Punkte <m>S</m> sind aber die Vorgaben in den Punkten <m>\alpha</m> und <m>\beta</m> irrelevant, da diese außerhalb des Abhängigkeitsgebietes der Differenzengleichungen liegen. <mdash/> Daß im Falle <m>\kappa > 1</m> Konvergenz statthat, werden wir im <xref ref="courant-1928-II-s3" text="custom">§ 3</xref> beweisen. Vgl. hierzu <xref ref="courant-1928-fig-9" text="custom">Fig. 9, S. 62</xref>.
+    </p>
+    <!-- Fig. 7 stands at the right of the preceding paragraph in the original (PDF 67). -->
+    <figure xml:id="courant-1928-fig-7">
+        <caption/>
+        <image source="courant-1928-figure-7" width="40%">
+            <description><p>Two dashed lines run down from a point S at the top to the left and to the right, ending at points α and β; they form a wide triangle. Inside it, five rows of dots, centred under S, have three, five, seven, nine and seven dots; the dots stay well inside the dashed sides.</p></description>
+        </image>
+    </figure>
+    <!-- page 62 (PDF 68) -->
+    <p>
+        Betrachtet man dagegen z. B. die Differentialgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-5">2\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} - \frac{\partial^2 u}{\partial y^2} = 0 \tag{5}</mrow>
+        </md>
+        in den beiden räumlichen Variablen <m>x, y</m> und der zeitlichen <m>t</m>, und ersetzt sie durch entsprechende Differenzengleichungen in geradlinigen Gittern, so ist es im Gegensatz zum Falle von nur zwei unabhängigen Variablen unmöglich, die Mascheneinteilung so zu wählen, daß die Abhängigkeitsgebiete der Differenzen- und Differentialgleichung zusammenfallen; denn das Abhängigkeitsgebiet der Differenzengleichungen wird ein Viereck, während das der Differentialgleichung ein Kreis ist. Wir werden später (vgl. <xref ref="courant-1928-II-s4" text="custom">§ 4</xref>) die Mascheneinteilung so wählen, daß das Bestimmtheitsgebiet der Differenzengleichung das Bestimmtheitsgebiet der Differentialgleichung im Innern enthält, und zeigen, daß wieder Konvergenz stattfindet.
+    </p>
+    <p>
+        Überhaupt wird ein wesentliches Ergebnis dieses Teils sein, daß man bei jeder linearen hyperbolischen homogenen Differentialgleichung zweiter Ordnung das Gitter so wählen kann, daß die Lösung der Differenzengleichung gegen die Lösung der Differentialgleichung konvergiert, wenn man die Maschenweiten gegen Null streben läßt (vgl. hierzu §§ <xref ref="courant-1928-II-s3" text="custom">3</xref>, <xref ref="courant-1928-II-s4" text="custom">4</xref>, <xref ref="courant-1928-II-s7" text="custom">7</xref>, <xref ref="courant-1928-II-s8" text="custom">8</xref>).
+    </p>
+    </subsection>
+
+    <!-- Original: § 3. -->
+    <subsection xml:id="courant-1928-II-s3">
+    <title>Grenzübergang bei beliebigen rechteckigen Gittern</title>
+    <p>
+        Wir betrachten zunächst wieder die Schwingungsgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-1-bis">\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} = 0, \tag{1}</mrow>
+        </md>
+        legen aber nunmehr ein rechteckiges achsenparalleles Gitter zugrunde, dessen zeitliche Maschenweite <m>h</m>, dessen Raummasche <m>\kappa h</m> ist. Die zugehörige Differenzengleichung lautet:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-6">L(u) = \frac{1}{h^2}(u_1 - 2u_0 + u_3) - \frac{1}{\kappa^2 h^2}(u_2 - 2u_0 + u_4) = 0, \tag{6}</mrow>
+        </md>
+        wobei sich die Indizes auf den Mittelpunkt <m>P_0</m> und die Ecken <m>P_1, P_2, P_3, P_4</m> eines <q>Elementarrhombus</q> (vgl. <xref ref="courant-1928-fig-8" text="custom">Fig. 8</xref>) beziehen. Vermöge der Gleichung <m>L(u) = 0</m> können wir den Wert der Funktion <m>u</m> in einem Punkte <m>S</m> durch ihre Werte auf demjenigen Stück der beiden Anfangsreihen <m>t = 0</m> und <m>t = h</m> darstellen, das man erhält, wenn man vom Punkte <m>S</m> aus (vgl. <xref ref="courant-1928-fig-6" text="custom">Fig. 6, S. 59</xref>)
+        <!-- page 63 (PDF 69) -->
+        die zu den Seiten eines Elementarrhombus parallelen <q>Bestimmtheitslinien</q> zieht. Wir denken uns die Anfangswerte so vorgegeben, daß sie und die zwischen ihnen gebildeten ersten Differenzenquotienten bei abnehmender Maschenweite und bei festem <m>\kappa</m> gleichmäßig gegen stetige vorgegebene Funktionen auf der Geraden <m>t = 0</m> konvergieren. Für die Lösungen der Differenzengleichungen läßt sich wohl eine explizite Darstellung durch ihre Anfangswerte aufstellen (entsprechend <xref ref="courant-1928-II-eq-3" text="custom">(3)</xref> in <xref ref="courant-1928-II-s1" text="custom">§ 1</xref>); sie ist aber nicht so einfach, daß man unmittelbar den Grenzübergang zu verschwindender Maschenweite ausführen kann. Wir schlagen daher einen anderen Weg ein, der uns die Behandlung auch des allgemeinen Problem ermöglichen wird<fn xml:id="courant-1928-fn-24">Zum folgenden vgl. K. Friedrichs und H. Lewy, <articletitle>Über die Eindeutigkeit usw.</articletitle>, <pubtitle>Math. Annalen</pubtitle> (98 1928), S. 192 ff., wo analoge Umformungen für Integrale benutzt werden.</fn>.
+    </p>
+    <!-- Figs. 8 and 9 stand side by side between "Vermöge der Gleichung" and "L(u) = 0 können wir" in the original (PDF 68). -->
+    <figure xml:id="courant-1928-fig-8">
+        <caption/>
+        <image source="courant-1928-figure-8" width="20%">
+            <description><p>Nine dots in three rows of three. The centre dot is labelled 0, the dot above it 1, the dot to its right 2, the dot below it 3 and the dot to its left 4; the four corner dots are unlabelled.</p></description>
+        </image>
+    </figure>
+    <figure xml:id="courant-1928-fig-9">
+        <caption/>
+        <image source="courant-1928-figure-9" width="40%">
+            <description><p>A dot S at the top, with two dashed lines running down from it to the left and to the right to points α and β, more steeply than in Fig. 7. Rows of dots below S widen downwards faster than the dashed lines, so that the outer dots of each row lie outside the dashed triangle; the lowest rows reach beyond α and β.</p></description>
+        </image>
+    </figure>
+    <p>
+        Wir multiplizieren den Differenzenausdruck <m>L(u)</m> mit <m>(u_1 - u_3)</m> und formen das Produkt unter Beachtung der folgenden Indentitäten um:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-7">(u_1 - u_3)(u_1 - 2u_0 + u_3) \amp = (u_1 - u_0)^2 - (u_0 - u_3)^2, \tag{7}</mrow>
+            <mrow xml:id="courant-1928-II-eq-8">(u_1 - u_3)(u_2 - 2u_0 + u_4) \amp = (u_1 - u_0)^2 - (u_0 - u_3)^2 \tag{8}</mrow>
+            <mrow>\amp \qquad - \frac{1}{2}[(u_1 - u_2)^2 + (u_1 - u_4)^2 - (u_2 - u_3)^2 - (u_4 - u_3)^2].</mrow>
+        </md>
+        Wir erhalten so
+        <md>
+            <mrow xml:id="courant-1928-II-eq-9">2(u_1 - u_3) L(u) \amp = \frac{2}{h^2}\Bigl(1 - \frac{1}{\kappa^2}\Bigr)[(u_1 - u_0)^2 - (u_0 - u_3)^2] \tag{9}</mrow>
+            <mrow>\amp \qquad + \frac{1}{h^2 \kappa^2}[(u_1 - u_2)^2 + (u_1 - u_4)^2 - (u_2 - u_3)^2 - (u_4 - u_3)^2].</mrow>
+        </md>
+    </p>
+    <p>
+        Wir summieren nun das Produkt <xref ref="courant-1928-II-eq-9" text="custom">(9)</xref> über alle Elementarrhomben eines Bestimmtheitsdreiecks <m>S\alpha\beta</m>. Die auf der rechten Seite von <xref ref="courant-1928-II-eq-9" text="custom">(9)</xref> auftretenden Differenzenquadrate kommen stets in zwei benachbarten Elementarrhomben vor, mit verschiedenen Vorzeichen versehen. Sie heben sich bei der Summation fort, sobald beide Elementarrhomben zum Dreieck <m>S\alpha\beta</m> gehören; es bleibt also nur eine vom Rande des Dreiecks berührende Summe von Differenzenquadraten übrig. Wir erhalten so die Relation:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-10">h^2 \mathop{\sum\sum}_{S\alpha\beta} 2\frac{u_1 - u_3}{h} L(u) \amp \tag{10}</mrow>
+            <mrow>\amp = h \sum_{S\alpha} \Bigl[2\Bigl(1 - \frac{1}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{1}{\kappa^2}\Bigl(\frac{u'}{h}\Bigr)^2\Bigr]</mrow>
+            <mrow>\amp \quad + h \sum_{S\beta} \Bigl[2\Bigl(1 - \frac{1}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{1}{\kappa^2}\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr]</mrow>
+            <mrow>\amp \quad - h \sum_{\mathrm{I}\,\mathrm{II}} \Bigl[2\Bigl(1 - \frac{1}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{1}{\kappa^2}\Bigl(\frac{u'}{h}\Bigr)^2 + \frac{1}{\kappa^2}\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr].</mrow>
+        </md>
+        <!-- page 64 (PDF 70) -->
+        Hier bedeuten <m>u'</m> und <m>u^{\backprime}</m> Differenzen in Bestimmtheitsrichtungen wie in <xref ref="courant-1928-II-s1" text="custom">§ 1</xref>, während <m>\dot{u}</m> die Differenz der Funktionswerte in zwei Nachbarpunkten bezeichnet, deren Verbindungslinie zur <m>t</m>-Achse parallel ist. Die Summen sind über alle aus zwei Parallelreihen bestehenden Randstreifen zu erstrecken, so daß sämtliche vorkommenden Differenzen <m>u', u^{\backprime}, \dot{u}</m> einmal und nur einmal auftreten.
+    </p>
+    <p>
+        Für eine Lösung von <m>L(u) = 0</m> verschwindet also die rechte Seite von <xref ref="courant-1928-II-eq-10" text="custom">(10)</xref>. Die dort auftretende Summe über die Anfangsreihen I und II bleibt beschränkt, wenn wir die Maschenweite <m>h</m> (bei festgehaltenem <m>\kappa</m>) zu Null abnehmen lassen; sie geht nämlich in ein Integral über vorgegebene Funktionen auf der Anfangslinie über. Infolgedessen bleiben auch die in <xref ref="courant-1928-II-eq-10" text="custom">(10)</xref> über <m>S\alpha</m> und <m>S\beta</m> erstreckten Summen beschränkt. Ist nun, wie wir fordern müssen (vgl. <xref ref="courant-1928-II-s2" text="custom">S. 61</xref>), <m>\kappa \geqq 1</m>, also <m>1 - \frac{1}{\kappa^2}</m> nicht negativ, so folgt weiter die Beschränktheit der einzelnen Summen
+        <md>
+            <mrow>h \sum_{S\alpha} \Bigl(\frac{u'}{h}\Bigr)^2, \qquad h \sum_{S\beta} \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2,</mrow>
+        </md>
+        die wir über irgendwelche Bestimmtheitslinien erstreckt denken können.
+    </p>
+    <p>
+        Hieraus können wir die <q>gleichartige Stetigkeit</q> (vgl. 1. Teil <xref ref="courant-1928-I-s4" text="custom">§ 4</xref>) der Folge der Gitterfunktionen in allen Richtungen der Ebene ableiten<fn xml:id="courant-1928-fn-25">Sind <m>S_1</m> und <m>S_2</m> zwei Punkte im Abstand <m>\delta</m>, so verbinde man sie durch einen Streckenzug aus zwei Strecken <m>S_1 S</m> und <m>S S_2</m>, von denen die erste der einen, die zweite der anderen Bestimmtheitsrichtung parallel ist. Es gilt dann die Abschätzung <!-- The next formula is a display in the original; a footnote holds no display. --> <m>|u_{S_1} - u_S| \leqq |u_{S_1} - u_S| + |u_S - u_{S_2}| \leqq \sqrt{\delta} \sqrt{h \sum_{S_1 S} \Bigl(\frac{u'}{h}\Bigr)^2} + \sqrt{\delta} \sqrt{h \sum_{S S_2} \Bigl(\frac{u^{\backprime}}{\delta}\Bigr)^2}</m>.<!-- As printed (zoomed at 800 dpi, PDF 70): the left-hand side is "|u_{S_1} − u_S |", with a gap after the subscript S where S_2 would be expected; and the denominator of the last fraction is δ, where the other has h. --></fn>; da die Werte von <m>u</m> auf der Anfangslinie beschränkt sind, folgt die Existenz einer gleichmäßig gegen eine Grenzfunktion <m>u(x, t)</m> konvergierenden Teilfolge.
+    </p>
+    <p>
+        Zugleich mit der Funktion <m>u</m> genügen auch ihre ersten und zweiten Differenzenquotienten der Differenzengleichung <m>L(u) = 0</m>. Die Anfangswerte dieser Differenzenquotienten lassen sich vermittelst der Gleichung <m>L(u) = 0</m> durch solche erste, zweite und dritte Differenzenquotienten von <m>u</m> ausdrücken, in denen nur Punkte der beiden Anfangsreihen I und II auftreten. Wir verlangen von ihnen, daß sie gegen stetige Grenzfunktionen streben, d. h. daß etwa die vorgegebenen Anfangswerte <m>u(x, 0)</m>, <m>u_t(x, 0)</m> drei- bzw. zweimal stetig nach <m>x</m> differenzierbar sind.
+    </p>
+    <p>
+        Danach können wir unsere oben angestellte Konvergenzbetrachtung anstatt auf <m>u</m> auch auf seine ersten und zweiten Differenzenquotienten anwenden, also eine Teilfolge auswählen, so daß diese Differenzenquotienten gleichmäßig gegen Funktionen streben, die dann die ersten bzw. zweiten Ableitungen der Grenzfunktion <m>u(x, t)</m> sein müssen. Die Grenzfunktion <m>u</m>
+        <!-- page 65 (PDF 71) -->
+        genügt infolgedessen der Differentialgleichung <m>\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial t^2} = 0</m><!-- As printed: both denominators are ∂t² (zoomed at 900 dpi, PDF 71); the wave equation (1) has ∂x² in the second. -->, die in der Grenze aus der Differenzengleichung <m>L(u) = 0</m> entsteht; sie stellt also die Lösung des Anfangswertproblems dar. Da diese Lösung eindeutig bestimmt ist, konvergiert jede Teilfolge der Gitterfunktionen und damit die Folge selbst gegen die Grenzfunktion.
+    </p>
+    </subsection>
+
+    <!-- Original: § 4. -->
+    <subsection xml:id="courant-1928-II-s4">
+    <title>Die Schwingungsgleichung in drei Variablen</title>
+    <p>
+        Wir behandeln nun die Schwingungsgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-11">2\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} - \frac{\partial^2 u}{\partial y^2} = 0 \tag{11}</mrow>
+        </md>
+        und knüpfen an die im <xref ref="courant-1928-II-s2" text="custom">§ 2</xref> gemachten Bemerkungen über die Beziehung der Abhängigkeitsbereiche an. Das Abhängigkeitsgebiet der Differentialgleichung <xref ref="courant-1928-II-eq-11" text="custom">(11)</xref> ist der Kreiskegel mit einer zur <m>t</m>-Richtung parallelen Achse und dem Öffnungswinkel <m>\alpha</m>, mit <m>\mathrm{tg}\,\alpha = \frac{1}{\sqrt{2}}</m>. In irgendeinem rechtwinkligen achsenparallelen Gitter setzen wir entsprechend die Differenzengleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-12">2u_{t\bar{t}} - u_{x\bar{x}} - u_{y\bar{y}} = 0 \tag{12}</mrow>
+        </md>
+        an. Durch sie werden die Funktionswerte <m>u</m> in den Punkten eines <q>Elementaroktaeders</q> miteinander verknüpft. Sie gestattet, den Funktionswert in einem Punkte <m>S</m> eindeutig durch die Funktionswerte in gewissen Punkten der beiden Anfangsebenen <m>t = 0</m> und <m>t = h</m> auszudrücken. Wir erhalten zu jedem Punkte <m>S</m> eine Pyramide der Bestimmtheit, die aus den beiden Grundlinien als Abhängigkeitsgebiet zwei Rhomben ausschneidet.
+    </p>
+    <p>
+        Lassen wir die Maschenweiten etwa unter Festhaltung ihrer Verhältnisse gegen Null streben, so können wir eine Konvergenz der Folge der Gitterfunktionen gegen die Lösung der Differentialgleichung höchstens dann erwarten, wenn die Bestimmtheitspyramide den Bestimmtheitskegel der Differentialgleichung im Inneren enthält. Das einfachste Gitter dieser Eigenschaft wird dasjenige sein, das so liegt, daß die Bestimmungspyramide den Bestimmungskegel von außen berührt. Unsere Differentialgleichung ist gerade so gewählt, daß dies für ein <em>kubisches</em> achsenparalleles Gitter eintritt.
+    </p>
+    <p>
+        Die Differenzengleichung <xref ref="courant-1928-II-eq-12" text="custom">(12)</xref> nimmt in diesem Gitter in den Bezeichnungen der <xref ref="courant-1928-fig-10" text="custom">Figur 10</xref> die Gestalt an:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-13">L(u) = \frac{2}{h^2}(u_{\alpha'} - 2u_0 + u_\alpha) - \frac{1}{h^2}(u_1 - 2u_0 - u_3) - \frac{1}{h^2}(u_2 - 2u_0 - u_4), \tag{13}</mrow>
+        </md>
+        <!-- As printed (zoomed at 800 dpi, PDF 71): "− u_3" and "− u_4" in the last two brackets. The subscripts α', α are read as Greek after the labels α', α of Fig. 10; the small glyphs in the formula do not settle it. -->
+        <!-- page 66 (PDF 72) -->
+        in die der Funktionswert <m>u_0</m> im Mittelpunkt <m>P</m> übrigens nicht mehr eingeht. Die Werte der Lösung auf den beiden Anfangsebenen seien die Werte einer viermal stetig nach <m>x_1, y_2, t</m> differenzierbaren Funktion.
+    </p>
+    <!-- Fig. 10 stands at the left of the following paragraph in the original (PDF 72). -->
+    <figure xml:id="courant-1928-fig-10">
+        <caption/>
+        <image source="courant-1928-figure-10" width="30%">
+            <description><p>An octahedron drawn in perspective, standing on a vertex. Its top vertex α' lies on a vertical axis with an arrow labelled t, its bottom vertex is α. The four middle vertices form a slanted square, labelled 1 (front), 2 (right), 3 (back) and 4 (left); an arrow labelled x runs out through vertex 2. The centre point 0 is marked inside. Edges join α' and α to each of the four middle vertices.</p></description>
+        </image>
+    </figure>
+    <p>
+        Wir benutzen zum Konvergenzbeweise wieder die im <xref ref="courant-1928-II-s3" text="custom">§ 3</xref> entwickelte Methode, indem wir für die Lösung unserer Differenzengleichung die dreifache Summe
+        <md>
+            <mrow>h^3 \sum\sum\sum 2\frac{u_{\alpha'} - u_\alpha}{h} L(u) = 0</mrow>
+        </md>
+        bilden, die über alle Elementaroktaeder der vom Punkte <m>S</m> ausstrahlenden Bestimmtheitspyramide zu erstrecken ist. Auf Grund der fast wörtlich zu übernehmenden Schlußweise erkennen wir, daß die Werte der Funktion <m>u</m> in inneren Punkten der Bestimmtheitspyramide herausfallen und daß nur noch Flächensummen über die vier Seitendoppelflächen <m>F</m> und die beiden Grundflächen I II der Pyramide übrigbleiben.
+    </p>
+    <p>
+        Bezeichnen wir mit <m>u'</m> die Differenz der Funktionswerte in zwei Punkten, die durch eine Seitenlinie eines Elementaroktaeders verbunden wird, so lautet die entstehende Formel
+        <md>
+            <mrow xml:id="courant-1928-II-eq-14">\mathop{\sum\sum}_{F} (u')^2 - \sum_{\mathrm{I}} \sum_{\mathrm{II}} (u')^2 = 0, \tag{14}</mrow>
+        </md>
+        in der über sämtliche auf diesen Flächen enthaltenen Differenzen <m>u'</m> zu summieren ist, so daß jede solche Differenz nur einmal auftritt<fn xml:id="courant-1928-fn-26">Es ist das Gitter gerade so gewählt, daß die Differenzen von <m>u</m> zwischen den beiden Flächen <m>F</m> nicht mehr auftreten.</fn>. Da die Doppelsumme über die beiden Anfangsflächen beschränkt bleibt, weil sie ja in ein Integral über Anfangswerte übergeht, so bleibt auch die Summe über die <q>Bestimmtheitsflächen</q> <m>F</m> beschränkt.
+    </p>
+    <p>
+        Wir wenden unsere Betrachtung anstatt auf <m>u</m> selbst wieder auf ihre ersten, zweiten und dritten Differenzenquotienten, die ja selbst der Differenzengleichung <xref ref="courant-1928-II-eq-13" text="custom">(13)</xref> genügen und deren Anfangswerte vermittels <xref ref="courant-1928-II-eq-13" text="custom">(13)</xref> sich durch erste bis vierte Differenzenquotienten allein aus Werten auf den ersten beiden Anfangsebenen ausdrücken lassen. Ist <m>w = w_h</m> einer der Differenzenquotienten bis zur dritten Ordnung, so wissen wir, daß die über eine Bestimmtheitsfläche <m>F</m> erstreckte Summe <m>h^2 \sum\sum \bigl(\frac{w'}{h}\bigr)^2</m> beschränkt bleibt. Hieraus ergibt sich aber durch genau denselben Schluß, den wir im ersten Teil, <xref ref="courant-1928-I-s4" text="custom">§ 4</xref> angewandt haben, daß die Funktion <m>u</m> mit ihren ersten und
+        <!-- page 67 (PDF 73) -->
+        zweiten Differenzenquotienten gleichartig stetig ist. Es gibt also eine gegen Null abnehmende Folge von Maschenweiten, so daß diese Größen, die ja am Anfang beschränkt sind, gegen stetige Grenzfunktionen konvergieren, und zwar offenbar gegen die Lösung der Differentialgleichung einschließlich ihrer ersten und zweiten Ableitungen, was genau wie früher (<xref ref="courant-1928-II-s3" text="custom">§ 3</xref>) folgt.
+    </p>
+    <!-- The original sets "Anhang." and "Ergänzungen und Verallgemeinerungen." as a centred heading over §§ 5–8, which continue the numbering of Part II (and are cited as "Teil II, § 6"). So that §§ 5–8 keep their printed numbers, they stay subsections of Part II, and the heading is kept here as a titled paragraphs, between § 4 and § 5. -->
+    <paragraphs xml:id="courant-1928-II-anhang">
+        <title>Anhang. Ergänzungen und Verallgemeinerungen</title>
+        <p/>
+    </paragraphs>
+    </subsection>
+
+    <!-- Original: § 5. -->
+    <subsection xml:id="courant-1928-II-s5">
+    <title>Beispiel einer Differentialgleichung erster Ordnung</title>
+    <p>
+        Wir haben im <xref ref="courant-1928-II-s2" text="custom">§ 2</xref> gesehen, daß unter Umständen das Abhängigkeitsgebiet der Differentialgleichung nur einen Teil des Abhängigkeitsgebietes der Differenzengleichung ausmacht, und daß also der Einfluß des Restgebietes in der Grenze herausfällt. Dies Phänomen können wir an dem Beispiel der Differentialgleichung erster Ordnung <m>\frac{\partial u}{\partial t} = 0</m> explizite verfolgen, wenn wir sie durch die Differenzengleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-15">2u_t - u_x + u_{\bar{x}} = 0 \tag{15}</mrow>
+        </md>
+        ersetzen. Sie lautet ausgeschrieben in den Bezeichnungen der <xref ref="courant-1928-fig-5" text="custom">Fig. 5 (S. 59)</xref>
+        <md>
+            <mrow xml:id="courant-1928-II-eq-16">u_1 = \frac{u_2 + u_4}{2}. \tag{16}</mrow>
+        </md>
+        Die Differenzengleichung verbindet wieder nur Punkte eines Teilgitters untereinander. Das Anfangswertproblem besteht darin, daß man auf der Reihe <m>t = 0</m> der Funktion <m>u</m> in den Punkten <m>x = 2ih</m> diejenigen Werte <m>f_{2i}</m> vorschreibt, die dort eine stetige Funktion <m>f(x)</m> annimmt.
+    </p>
+    <p>
+        Wir betrachten etwa den Punkt <m>S</m> auf der <m>t</m>-Achse im Abstande <m>2nh</m>. Man verifiziert leicht die Darstellung der Lösung <m>u</m> in <m>S</m>:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-17">u_S = \sum_{i = -n}^{n} \frac{1}{2^{2n}} \binom{2n}{n + i} f_{2i}. \tag{17}</mrow>
+        </md>
+        Die Summe auf der rechten Seite strebt bei Verfeinerung der Maschenweite, d. h. bei <m>n \to \infty</m> einfach gegen den Wert <m>f_0</m>. Man entnimmt das aus der Stetigkeit von <m>f(x)</m> und dem Verhalten der Binomialkoeffizienten bei wachsendem <m>n</m>. (Vgl. <xref ref="courant-1928-II-s6" text="custom">den nächsten Paragraphen</xref>.)
+    </p>
+    </subsection>
+
+    <!-- Original: § 6. -->
+    <subsection xml:id="courant-1928-II-s6">
+    <title>Die Wärmeleitungsgleichung</title>
+    <p>
+        Die Differenzengleichung <xref ref="courant-1928-II-eq-16" text="custom">(16)</xref> des <xref ref="courant-1928-II-s5" text="custom">§ 5</xref> läßt sich auch als Analogon einer ganz anderen Differentialgleichung auffassen, nämlich der Wärme-
+        <!-- page 68 (PDF 74) -->
+        leitungsgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-18">2\frac{\partial u}{\partial t} - \frac{\partial^2 u}{\partial x^2} = 0. \tag{18}</mrow>
+        </md>
+        <!-- The full stop after (18) is blurred into a mark like a colon (PDF 74). -->
+    </p>
+    <p>
+        In irgendeinem rechteckigen achsenparallelen Gitter lautet die entsprechende Differenzengleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-19">2\Bigl(\frac{u_1 - u_0}{l}\Bigr) = \Bigl(\frac{u_2 + u_4 - 2u_0}{h^2}\Bigr). \tag{19}</mrow>
+        </md>
+        wo <m>l</m> die Zeit, <m>h</m> die Raummasche ist. Beim Grenzübergang zu verschwindender Maschenweite behält die Differenzengleichung nur dann ihre Form, wenn <m>l</m> proportional mit <m>h^2</m> abnimmt. Setzen wir insbesondere <m>l = h^2</m>, so fällt der Wert <m>u_0</m> aus der Gleichung heraus und es entsteht die Differenzengleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-16-bis">u_1 = \frac{u_2 + u_4}{2}, \tag{16}</mrow>
+        </md>
+        deren Auflösung durch die Formel <xref ref="courant-1928-II-eq-17" text="custom">(17)</xref> gegeben wird:
+        <md>
+            <mrow xml:id="courant-1928-II-eq-17-bis">u(0, t) = \sum_{i = -n}^{n} \frac{1}{2^{2n}} \binom{2n}{n - i} f_{2i}. \tag{17}</mrow>
+        </md>
+    </p>
+    <p>
+        Ein Punkt <m>\xi</m> der <m>x</m>-Achse ist bei abnehmender Maschenweite immer durch den Index
+        <md>
+            <mrow xml:id="courant-1928-II-eq-20">2i = \frac{\xi}{h} \tag{20}</mrow>
+        </md>
+        gekennzeichnet. Die Maschenweite <m>h</m> ist mit der Ordinate <m>t</m> des Aufpunktes <m>S</m> durch die Gleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-21">2nh^2 = t \tag{21}</mrow>
+        </md>
+        festgelegt.
+    </p>
+    <p>
+        Wir wollen untersuchen, was aus der Formel <xref ref="courant-1928-II-eq-17-bis" text="custom">(17)</xref> entsteht, wenn <m>h</m> gegen Null, d. h. <m>n</m> gegen unendlich strebt. Unter Benutzung der Formel <xref ref="courant-1928-II-eq-21" text="custom">(21)</xref> schreiben wir die Gleichung <xref ref="courant-1928-II-eq-17-bis" text="custom">(17)</xref> in die Gestalt
+        <md>
+            <mrow xml:id="courant-1928-II-eq-22">u(0, t) = \sum_{i = -n}^{n} \frac{\sqrt{2n}}{2 \cdot 2^{2n} \sqrt{t}} \binom{2n}{n + i} f_{2i} \cdot 2h. \tag{22}</mrow>
+        </md>
+    </p>
+    <p>
+        Für den Koeffizienten von <m>2hf_{2i} = 2hf(\xi)</m> verwenden wir die Abkürzung
+        <md>
+            <mrow>\frac{1}{2\sqrt{t}} g_{2n}(\xi) = \frac{\sqrt{2n}}{2 \cdot 2^{2n} \sqrt{t}} \binom{2n}{n + \frac{\xi}{\sqrt{2t}} \sqrt{n}}.</mrow>
+        </md>
+        Den Grenzwert dieses Koeffizienten, den man gewöhnlich mit Hilfe der Stirlingschen Formel bestimmt, wollen wir hier berechnen, indem wir die
+        <!-- page 69 (PDF 75) -->
+        Funktion <m>g_{2n}(\xi)</m> als Lösung einer gewöhnlichen Differenzengleichung auffassen und den Grenzübergang zu verschwindender Maschenweite <m>h</m> und damit zur Differentialgleichung ausführen. Als diese Differenzengleichung findet man
+        <md>
+            <mrow>\frac{1}{2h}(g_h(\xi + 2h) - g_h(\xi)) = -\frac{1}{2h} g_h(\xi) \frac{2i + 1}{n + i + 1}</mrow>
+        </md>
+        (indem wir <m>g_h(\xi)</m> anstatt <m>g_{2n}(\xi)</m> schreiben). Oder
+        <md>
+            <mrow>\frac{1}{2h}(g_h(\xi + 2h) - g_h(\xi)) = -g_h(\xi) \frac{\xi + h}{t + h\xi + 2h^2}.</mrow>
+        </md>
+        <m>g_h(\xi)</m> genügt außerdem der Normierungsbedingung
+        <md>
+            <mrow>\sum_{i = -n}^{n} g_h(\xi) \cdot 2h = 2\sqrt{t}.</mrow>
+        </md>
+        Diese Summe ist über das Abhängigkeitsgebiet der Differenzengleichung zu erstrecken, das, wenn <m>h \to 0</m> strebt, in der Grenze die ganze <m>x</m>-Achse erfüllt.
+    </p>
+    <p>
+        Durch einfache Überlegungen erkennt man, daß <m>g_h(\xi)</m> gleichmäßig gegen die Lösung <m>g(x)</m> der Differentialgleichung
+        <md>
+            <mrow>g'(x) = -g(x) \frac{x}{t}</mrow>
+        </md>
+        mit der Nebenbedingung
+        <md>
+            <mrow>\int_{-\infty}^{+\infty} g(x)\, dx = 2\sqrt{t}</mrow>
+        </md>
+        konvergiert. Aus der Formel (23)<!-- As printed: "(23)"; no formula (23) precedes this place (the next labelled display, in § 7, is (23)). Probably (22) is meant; left unlinked. --> entsteht dann durch Grenzübergang
+        <md>
+            <mrow>u(0, t) = \int_{-\infty}^{+\infty} \frac{1}{\sqrt{2\pi t}} e^{-\frac{\xi^2}{2t}} f(\xi)\, d\xi,</mrow>
+        </md>
+        die bekannte Lösung der Wärmeleitungsgleichung.
+    </p>
+    <p>
+        Die Betrachtungen dieses Paragraphen übertragen sich ohne weiteres auf den Fall von Differentialgleichungen
+        <md>
+            <mrow>4\frac{\partial u}{\partial t} - \frac{\partial^2 u}{\partial x^2} - \frac{\partial^2 u}{\partial y^2} = 0</mrow>
+        </md>
+        usw. bei mehr unabhängigen Veränderlichen.
+    </p>
+    </subsection>
+
+    <!-- Original: § 7. -->
+    <subsection xml:id="courant-1928-II-s7">
+    <title>Die allgemeine lineare homogene Differentialgleichung zweiter Ordnung in der Ebene</title>
+    <p>
+        Wir behandeln die Differentialgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-23">\frac{\partial^2 u}{\partial t^2} - k^2 \frac{\partial^2 u}{\partial x^2} + \alpha \frac{\partial u}{\partial t} + \beta \frac{\partial u}{\partial x} + \gamma u = 0. \tag{23}</mrow>
+        </md>
+        <!-- page 70 (PDF 76) -->
+        Die Koeffizienten sind zweimal stetig nach <m>x, t</m> differenzierbar, während die Anfangswerte auf der Geraden <m>t = 0</m> dreimalig stetig nach <m>x</m> differenzierbar sind. Wir ersetzen die Differentialgleichung in einem Gitter mit der Zeitmaschenweite <m>h</m> und der Raummaschenweite <m>\kappa h</m>, so daß in einer Umgebung des zu betrachtenden Stückes der Anfangsgeraden <m>1 - \frac{k^2}{\kappa^2} > \varepsilon > 0</m> für unser konstantes <m>\kappa</m> gilt, durch die Differenzengleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-24">L(u) = u_{t\bar{t}}(x, t) - k^2 u_{x\bar{x}}(x, t) + \alpha u_t + \beta u_x + \gamma u = 0 \tag{24}</mrow>
+        </md>
+        und wählen die Anfangswerte wie in <xref ref="courant-1928-II-s3" text="custom">§ 3</xref> (vgl. <xref ref="courant-1928-II-s3" text="custom">S. 63</xref>).
+    </p>
+    <p>
+        Zum Konvergenzbeweis formen wir wieder die Summe
+        <md>
+            <mrow>h^2 \mathop{\sum\sum}_{S\alpha\beta} 2\frac{u_1 - u_3}{h} L(u)</mrow>
+        </md>
+        unter Verwendung der Identitäten <xref ref="courant-1928-II-eq-7" text="custom">(7)</xref>, <xref ref="courant-1928-II-eq-8" text="custom">(8)</xref> um. Außer einer Summe (vgl. <xref ref="courant-1928-II-eq-10" text="custom">(10)</xref>) über den Rand des Dreiecks <m>S\alpha\beta</m> (vgl. <xref ref="courant-1928-fig-6" text="custom">Fig. 6</xref>) tritt dann noch eine über das ganze Dreieck <m>S\alpha\beta</m> erstreckte Summe auf, deren absoluter Betrag sich nach oben mit Hilfe der Schwarzschen Ungleichung durch
+        <md>
+            <mrow>C h^2 \mathop{\sum\sum}_{S\alpha\beta} \Bigl[\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2 + \Bigl(\frac{u'}{h}\Bigr)^2 + \Bigl(\frac{\dot{u}}{h}\Bigr)^2 + u^2\Bigr]</mrow>
+        </md>
+        abschätzen läßt, wo die Konstante <m>C</m> nicht von der Funktion <m>u</m>, der Maschenweite <m>h</m> und in einer gewissen Umgebung der Anfangslinie auch nicht vom Punkte <m>S</m> abhängt.
+    </p>
+    <p>
+        Hier können wir weiter <m>h^2 \mathop{\sum\sum}_{S\alpha\beta} u^2</m> nach oben durch
+        <md>
+            <mrow>C_1 h^2 \mathop{\sum\sum}_{S\alpha\beta} \Bigl(\frac{\dot{u}}{h}\Bigr)^2 + C_2 h \sum_{\mathrm{I}\,\mathrm{II}} u^2</mrow>
+        </md>
+        abschätzen<fn xml:id="courant-1928-fn-27">Vgl. zum Beweise die verwandte Ungleichung <xref ref="courant-1928-fn-25" text="custom">S. 64</xref> unten.</fn>, wo für die Konstanten <m>C_1</m>, <m>C_2</m> dasselbe gilt, was für <m>C</m> gesagt wurde.
+    </p>
+    <p>
+        Wir erhalten so eine Ungleichung von der Form
+        <md>
+            <mrow xml:id="courant-1928-II-eq-25">\amp h \sum_{S\alpha} \Bigl[2\Bigl(1 - \frac{k^2}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{k^2}{\kappa^2}\Bigl(\frac{u'}{h}\Bigr)^2\Bigr] \tag{25}</mrow>
+            <mrow>\amp \qquad + h \sum_{S\beta} \Bigl[2\Bigl(1 - \frac{k^2}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{k^2}{\kappa^2}\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr]</mrow>
+            <mrow>\amp \qquad \leqq C_3 h^2 \mathop{\sum\sum}_{S\alpha\beta} \Bigl[\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \Bigl(\frac{u'}{h}\Bigr)^2 + \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr] + D,</mrow>
+        </md>
+        wo <m>D</m> eine für alle Punkte <m>S</m> und Maschenweiten <m>h</m> feste Schranke für die auftretenden Summen über die Anfangsgerade ist.
+    </p>
+    <!-- page 71 (PDF 77) -->
+    <p>
+        Als Spitzen <m>S</m> unserer Dreiecke wählen wir nun von der Anfangsgeraden ausgehend der Reihe nach die Punkte <m>S_0, S_1, \ldots, S_n = S</m> auf einer Parallelen zur <m>t</m>-Achse. Durch Summation der zugehörigen Ungleichungen <xref ref="courant-1928-II-eq-25" text="custom">(25)</xref> können wir die Ungleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-26">\amp h^2 \mathop{\sum\sum}_{SS_0\alpha} \Bigl[2\Bigl(1 - \frac{k^2}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{k^2}{\kappa^2}\Bigl(\frac{u'}{h}\Bigr)^2\Bigr] \tag{26}</mrow>
+            <mrow>\amp \qquad + h^2 \mathop{\sum\sum}_{SS_0\beta} \Bigl[2\Bigl(1 - \frac{k^2}{\kappa^2}\Bigr)\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \frac{k^2}{\kappa^2}\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr]</mrow>
+            <mrow>\amp \qquad \leqq nh C_3 \mathop{\sum\sum}_{S\alpha\beta} \Bigl[\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \Bigl(\frac{u'}{h}\Bigr)^2 + \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr] + nhD</mrow>
+        </md>
+        erhalten. Beachten wir nun, daß man eine Differenz <m>u'</m> bzw. <m>u^{\backprime}</m> durch zwei Differenzen <m>\dot{u}</m> und eine Differenz <m>u^{\backprime}</m> bzw. <m>u'</m> ausdrücken kann, so ergibt sich, daß wir die linke Seite von <xref ref="courant-1928-II-eq-26" text="custom">(26)</xref> höchstens verkleinern, wenn wir sie durch
+        <md>
+            <mrow>C_4 h^2 \mathop{\sum\sum}_{S\alpha\beta} \Bigl[\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \Bigl(\frac{u'}{h}\Bigr)^2 + \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr]</mrow>
+        </md>
+        ersetzen. Beschränken wir uns nun auf eine solche Umgebung <m>t \leqq nh</m> der Anfangsgeraden, in der
+        <md>
+            <mrow>C_4 - nh C_3 = C_5 > 0</mrow>
+        </md>
+        ist, so erhalten wir aus <xref ref="courant-1928-II-eq-26" text="custom">(26)</xref>
+        <md>
+            <mrow xml:id="courant-1928-II-eq-27">C_5 h^2 \mathop{\sum\sum}_{S\alpha\beta} \Bigl[\Bigl(\frac{\dot{u}}{h}\Bigr)^2 + \Bigl(\frac{u'}{h}\Bigr)^2 + \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2\Bigr] \leqq \frac{C_4}{C_3} D. \tag{27}</mrow>
+        </md>
+        <!-- The subscript of the denominator C in (27) is small and blurred (zoomed at 900-1200 dpi, PDF 77); it is read as 3, closer to the C_3 of the line above than to its C_5, but 5 is not excluded. -->
+    </p>
+    <p>
+        Aus der in <xref ref="courant-1928-II-eq-27" text="custom">(27)</xref> ausgedrückten Beschränktheit der linken Seite ergibt sich nach <xref ref="courant-1928-II-eq-25" text="custom">(25)</xref> die Beschränktheit von
+        <md>
+            <mrow>h \sum_{S\alpha} \Bigl(\frac{u'}{h}\Bigr)^2 + h \sum_{S\beta} \Bigl(\frac{u^{\backprime}}{h}\Bigr)^2,</mrow>
+        </md>
+        woraus sich wie in <xref ref="courant-1928-II-s3" text="custom">§ 3</xref> die gleichartige Stetigkeit von <m>u</m> ergibt.
+    </p>
+    <p>
+        Wir wenden die Ungleichung <xref ref="courant-1928-II-eq-25" text="custom">(25)</xref> anstatt auf die Funktion <m>u</m> selbst auf deren erste und zweite Differenzenquotienten <m>w</m> an, die auch Differenzengleichungen genügen, deren Glieder zweiter Ordnung wie in <xref ref="courant-1928-II-eq-24" text="custom">(24)</xref> lauten. In den Zusatzgliedern können zwar noch Ableitungen von <m>u</m> auftreten, die sich nicht durch <m>w</m> ausdrücken lassen, aber deren mit <m>h^2</m> multiplizierte Flächenquadratsumme schon als beschränkt angenommen werden kann. Das aber genügt, um auf diese Differenzengleichung für <m>w</m> denselben Schluß anzuwenden, den wir oben auf <m>u</m> angewandt haben. Wir können somit die gleichartige Stetigkeit und Beschränktheit der Funktionen <m>u</m> und ihrer ersten und zweiten Ableitungen folgern, die infolgedessen eine Teilfolge besitzen, die gleichmäßig gegen die Lösung des
+        <!-- page 72 (PDF 78) -->
+        Anfangswertproblems der Differentialgleichung konvergiert. Aus deren Eindeutigkeit folgt wieder, daß die Funktionenfolge selber konvergiert.
+    </p>
+    <p>
+        Wir müssen dabei allerdings voraussetzen, daß die Differenzenquotienten bis zur dritten Ordnung auf und zwischen den beiden Anfangsreihen gleichmäßig gegen stetige Grenzfunktionen konvergieren<fn xml:id="courant-1928-fn-28">Diese Voraussetzung und die über die Differenzierbarkeit der Koeffizienten der Differentialgleichung und ferner die Beschränkung auf eine genügend kleine Umgebung der Anfangsgeraden lassen sich in Sonderfällen mildern.</fn>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 8. -->
+    <subsection xml:id="courant-1928-II-s8">
+    <title>Das Anfangswertproblem einer beliebigen hyperbolischen linearen Differentialgleichung zweiter Ordnung</title>
+    <p>
+        Wir wollen nun zeigen, daß die bisher entwickelten Methoden dazu ausreichen, das Anfangswertproblem einer beliebigen linearen homogenen hyperbolischen Differentialgleichung zweiter Ordnung zu lösen. Es genügt dabei, sich auf den Fall von drei Variablen zu beschränken. Der Gedankengang läßt sich unmittelbar auf mehr Variable übertragen. Man kann leicht einsehen, daß das allgemeinste derartige Problem durch eine Variablentransformation auf folgendes zurückgeführt werden kann: Eine Funktion <m>u(x, y, t)</m> zu finden, die der Differentialgleichung
+        <md>
+            <mrow xml:id="courant-1928-II-eq-28">u_{tt} - (a u_{xx} + 2b u_{xy} + c u_{yy}) + \alpha u_t + \beta u_x + \gamma u_y + \delta u = 0 \tag{28}</mrow>
+        </md>
+        genügt und die mit ihren ersten Ableitungen auf der Fläche <m>t = 0</m> vorgegebene Werte annimmt. Dabei sollen die Koeffizienten Funktionen der Variablen <m>x, y, t</m> sein und den Bedingungen
+        <md>
+            <mrow>a > 0, \quad c > 0, \quad ac - b^2 > 0</mrow>
+        </md>
+        genügen.
+    </p>
+    <p>
+        Die Koeffizienten setzen wir dabei als dreimal nach <m>x, y, t</m>, und die Anfangswerte <m>u</m> als viermal bzw. <m>u_t</m> als dreimal nach <m>x, y</m> stetig differenzierbar voraus.
+    </p>
+    <p>
+        Wir denken uns ferner die Koordinaten <m>x</m> und <m>y</m> um einen Punkt der Anfangsebene so gedreht, daß in ihm <m>b = 0</m> ist. Dann ist in einer gewissen Umgebung <m>G</m> dieses Punktes sicher die Bedingung
+        <md>
+            <mrow>a - |b| > 0, \quad c - |b| > 0</mrow>
+        </md>
+        erfüllt. Auf diese Umgebung beschränken wir unsere Betrachtungen. Wir können dann eine dreimal stetig differenzierbare Funktion <m>d > 0</m> so wählen, daß
+        <md>
+            <mrow xml:id="courant-1928-II-eq-29">\left.\begin{array}{l} a - d \\ c - d \\ d - |b| \end{array}\right\} > \varepsilon > 0 \tag{29}</mrow>
+        </md>
+        <!-- page 73 (PDF 79) -->
+        mit konstantem <m>\varepsilon</m> gilt. Dann setzen wir die Differentialgleichung in die Form
+        <md>
+            <mrow xml:id="courant-1928-II-eq-30">u_{tt} \amp - (a - d) u_{xx} - (c - d) u_{yy} - \frac{1}{2}(d + b)(u_{xx} + 2u_{xy} + u_{yy}) \tag{30}</mrow>
+            <mrow>\amp - \frac{1}{2}(d - b)(u_{xx} - 2u_{xy} + u_{yy}) + \alpha u_t + \beta u_x + \gamma u_y + \delta u = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir legen nun in den Raum das Gitter der Punkte
+        <md>
+            <mrow>t = lh, \quad x + y = m\kappa h, \quad x - y = n\kappa h \qquad (l, m, n = \ldots -1, 0, 1, 2, \ldots)</mrow>
+        </md>
+        und ersetzen die Gleichung <xref ref="courant-1928-II-eq-30" text="custom">(30)</xref> durch eine Differenzengleichung <m>L(u) = 0</m> in diesem Gitter. Wir ordnen zu dem Zweck jedem Gitterpunkt <m>P_0</m> folgende Nachbarpunkte zu: Die Punkte <m>P_{\alpha'}</m> bzw. <m>P_\alpha</m>, die aus <m>P_0</m> durch Verschiebung um <m>h</m> bzw. <m>-h</m> in Richtung der <m>t</m>-Achse entstehen; ferner die Punkte <m>P_1, \ldots, P_8</m>, die mit <m>P_0</m> in derselben Parallelebene zur <m>(x, y)</m>-Ebene liegen; vgl. <xref ref="courant-1928-fig-11" text="custom">Fig. 11</xref>. Diese Punkte bilden ein <q>Elementaroktaeder</q> mit den Eckpunkten <m>P_{\alpha'}, P_\alpha, P_1, P_2, P_3, P_4</m>.
+    </p>
+    <!-- Fig. 11 stands at the right of the preceding paragraph in the original (PDF 79). -->
+    <figure xml:id="courant-1928-fig-11">
+        <caption/>
+        <image source="courant-1928-figure-11" width="30%">
+            <description><p>Nine lattice points in a plane: a centre point 0; the points 1 above, 2 to the right, 3 below and 4 to the left of it, at equal distances; and, nearer to the centre, the points 5 (upper right), 6 (lower right), 7 (lower left) and 8 (upper left). An arrow labelled y points up from above point 1, and an arrow labelled x points right from beyond point 2.</p></description>
+        </image>
+    </figure>
+    <p>
+        Für jeden Gitterpunkt <m>P_0</m>, der innerhalb von <m>G</m> liegt, ersetzen wir die in <xref ref="courant-1928-II-eq-30" text="custom">(30)</xref> auftretenden zweiten Differentialquotienten folgendermaßen durch Differenzenquotienten aus dem zu <m>P_0</m> gehörigen Elementaroktaeder.
+    </p>
+    <p>
+        Wir ersetzen
+        <md>
+            <mrow>u_{tt} \amp \quad \text{durch} \quad \frac{1}{h^2}(u_{\alpha'} - 2u_0 + u_\alpha)</mrow>
+            <mrow>u_{xx} \amp \quad \text{durch} \quad \frac{1}{\kappa^2 h^2}(u_2 - 2u_0 + u_4)</mrow>
+            <mrow>u_{yy} \amp \quad \text{durch} \quad \frac{1}{\kappa^2 h^2}(u_1 - 2u_0 + u_3)</mrow>
+            <mrow>u_{xx} + 2u_{xy} + u_{yy} \amp \quad \text{durch} \quad \frac{4}{\kappa^2 h^2}(u_6 - 2u_0 + u_8)</mrow>
+            <mrow>u_{xx} - 2u_{xy} + u_{yy} \amp \quad \text{durch} \quad \frac{4}{\kappa^2 h^2}(u_5 - 2u_0 + u_7).</mrow>
+        </md>
+    </p>
+    <p>
+        Die in <xref ref="courant-1928-II-eq-30" text="custom">(30)</xref> auftretenden ersten Differentialquotienten ersetzen wir durch irgendwelche entsprechende Differenzenquotienten in dem Elementaroktaeder. Den Koeffizienten in der Differenzengleichung geben wir die Werte, die die Koeffizienten der Differentialgleichung im Punkte <m>P_0</m> annehmen.
+    </p>
+    <p>
+        Auf den ersten beiden Anfangsebenen <m>t = 0</m> und <m>t = h</m> denken wir uns die Funktionswerte so vorgegeben, daß sie bei Verfeinerung der Maschenweiten unter Festhaltung des Verhältnisses <m>\kappa</m> der Raum- zur Zeit-
+        <!-- page 74 (PDF 80) -->
+        maschenweite gegen die vorgegebenen Anfangswerte auf <m>t = 0</m> streben, wobei die zwischen den beiden Ebenen <m>t = 0</m> und <m>t = h</m> gebildeten Differenzenquotienten bis zur vierten Ordnung gegen die entsprechenden vorgegebenen Differentialquotienten gleichmäßig konvergieren sollen.
+    </p>
+    <p>
+        Die Lösung der Differenzengleichung <m>L(u) = 0</m> in einem Punkte ist eindeutig durch die Werte auf den beiden Grundflächen der durch ihn gehenden Bestimmtheitspyramide bestimmt.
+    </p>
+    <p>
+        Für den Konvergenzbeweis bilden wir die über alle Elementaroktaeder einer Bestimmtheitspyramide erstreckte Summe
+        <md>
+            <mrow>h^3 \sum\sum\sum 2\frac{u_{\alpha'} - u_\alpha}{h} L(u)</mrow>
+        </md>
+        und formen sie vermittels der Identitäten <xref ref="courant-1928-II-eq-7" text="custom">(7)</xref>, <xref ref="courant-1928-II-eq-8" text="custom">(8)</xref> um. Dadurch entsteht einmal eine mit <m>h^3</m> multiplizierte Raumsumme, die in den ersten Differenzenquotienten quadratisch ist, und ferner eine mit <m>h^2</m> multiplizierte Summe über die Seitendoppelflächen, in denen die Quadrate <em>aller</em> auf und zwischen den Doppelflächen vorkommenden Differenzenquotienten vom Typus <m>u_\alpha - u_0, u_\alpha - u_1, \ldots, u_\alpha - u_8</m> auftreten, wobei ihre Koeffizienten wegen <xref ref="courant-1928-II-eq-29" text="custom">(29)</xref> größer als eine feste positive Konstante sind, wenn wir überdies noch das Verhältnis <m>\frac{1}{\kappa}</m> von Zeit- zu Raummaschenweite genügend klein wählen.
+    </p>
+    <p>
+        Von hier aus können wir ganz ebenso vorgehen wie in den §§ <xref ref="courant-1928-II-s7" text="custom">7</xref>, <xref ref="courant-1928-II-s4" text="custom">4</xref> und nachweisen, daß die Lösungen unserer Differenzengleichung gegen die Lösung der Differentialgleichung konvergieren.
+    </p>
+    <p>
+        (Eingegangen am 1. 9. 1927.)
+    </p>
+    </subsection>
+    </section>
 </chapter>
