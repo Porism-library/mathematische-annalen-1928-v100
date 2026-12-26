@@ -1,8 +1,531 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="trefftz-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 503 (PDF 509) -->
     <title>Konvergenz und Fehlerschätzung beim Ritzschen Verfahren</title>
+    <!-- Byline as printed: "Von E. Trefftz in Dresden." -->
     <author>E. Trefftz</author>
+
+    <!-- Original: 1. -->
+    <section xml:id="trefftz-1928-s1">
+    <title>Einleitung</title>
     <p>
-        Not yet transcribed (printed pages 503-521).
+        Wenn man die direkten Methoden der Variationsrechnung in der Form des Ritzschen Verfahrens zur numerischen Lösung von Randwertaufgaben partieller Differentialgleichungen anwendet, so begegnet man dem Übelstande, daß eine befriedigende Fehlerschätzung so gut wie unmöglich ist. Der Ausgangspunkt der folgenden Betrachtungen war der Wunsch, hier einen Fortschritt zu erzielen. Die Betrachtungen sind im wesentlichen Übertragungen von Gedanken, die bei den Minimalaufgaben für endlich viele Parameter, d. h. in der Statik der statisch unbestimmten Fachwerke, seit Maxwell bekannt sind. Den Zusammenhang im einzelnen aufzuweisen, will ich mir der Kürze wegen versagen; ebenso will ich nur an dieser Stelle auf die für die direkten Methoden der Variationsrechnung wichtigen Arbeiten von Courant hinweisen, die ich für die Ergebnisse der letzten Abschnitte benutzt habe. [<articletitle>Über direkte Methoden der Variationsrechnung und über verwandte Fragen</articletitle>, <pubtitle>Math. Annalen</pubtitle><!-- The page shows "Math. A nalen": the first n of "Annalen" is broken out of the print (PDF 509). --> 97 (1927), S. 711; <articletitle>Über ein konvergenzerzeugendes Prinzip in der Variationsrechnung</articletitle>, <pubtitle>Gött. Nachr.</pubtitle> 1922; <articletitle>Über die Eigenwerte bei den Differentialgleichungen der mathematischen Physik</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 7 (1920), S. 1.]
     </p>
+    <p>
+        Meine Ergebnisse beziehen sich zunächst auf die Lösung der ersten Randwertaufgabe der linearen partiellen Differentialgleichungen vom elliptischen Typus, für welche bei den Gleichungen zweiter Ordnung die Randwerte der gesuchten Funktion, bei denen vierter Ordnung die Randwerte der Funktion und ihrer Normalableitung vorgeschrieben sind. Für eine Reihe praktisch wichtiger Fälle ist auch eine Ausdehnung auf gemischte Randwertaufgaben möglich.
+    </p>
+    <!-- page 504 (PDF 510) -->
+    <p>
+        Um die Darstellung zu vereinfachen, rede ich hauptsächlich von den Differentialgleichungen <m>\Delta u = 0</m> und <m>\Delta\Delta u = 0</m>; die Übertragung auf Differentialgleichungen von mehr als zwei unabhängigen Variabeln und von allgemeinerer Form bedarf keiner Erläuterung.
+    </p>
+    <p>
+        <!-- Spaced type in the original. -->
+        <em>Das Verfahren von Ritz.</em> Wir betrachten Aufgaben der folgenden Art: Es sei in einer <m>xy</m>-Ebene ein einfach oder mehrfach zusammenhängendes Gebiet <m>\Omega</m> gegeben, das von stückweise analytischen doppelpunktslosen Randkurven <m>R</m> begrenzt ist. Gesucht wird die Funktion <m>u(x, y)</m>, welche einer linearen partiellen Differentialgleichung <m>L(u) = 0</m> im Innern von <m>\Omega</m> genügt, auf dem Rande <m>R</m> vorgeschriebene Randbedingungen erfüllt, und außerdem gewissen Stetigkeits- und Differenzierbarkeitsbedingungen genügt.
+    </p>
+    <p>
+        Diese Randwertaufgabe sei mit dem Variationsproblem identisch: Unter allen Funktionen einer gegebenen Klasse <m>K</m> diejenige zu suchen, für welche ein <q>Minimalausdruck</q> <m>D(u)</m> ein Minimum wird. Dabei gehört eine Funktion <q>zur Klasse <m>K</m></q>, wenn sie den geforderten Stetigkeits- und Differenzierbarkeitsbedingungen genügt, und gewisse Randbedingungen erfüllt. (NB. Die Randbedingungen für die Differentialgleichung und für das Variationsproblem brauchen nicht notwendig die gleichen zu sein.)
+    </p>
+    <p>
+        Beim Ritzschen Verfahren konstruiert man Näherungslösungen für dieses Variationsproblem von der Form:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-1" number="yes">v_n(x, y) = q_0(x, y) + \sum_1^n c_\varrho q_\varrho(x, y).</mrow>
+        </md>
+        Die Funktionen <m>q_\varrho(x, y)</m> werden dabei so gewählt, daß die für das Variationsproblem vorgeschriebenen Randbedingungen bei beliebigen Koeffizienten <m>c_\varrho</m> erfüllt sind (z. B. bei gegebenen Randwerten so, daß <m>q_0(x, y)</m> die gegebenen Randwerte annimmt, und daß alle übrigen <m>q_\varrho(x, y)</m> <m>(\varrho \geqq 1)</m> auf dem Rande verschwinden.) Außerdem müssen die Funktionen <m>q_\varrho(x, y)</m> stetig, hinreichend oft differenzierbar und von solcher Allgemeinheit sein, daß jede konkurrenzfähige Funktion mit den erforderlichen Differentialquotienten beliebig genau approximiert werden kann.
+    </p>
+    <p>
+        Die Koeffizienten <m>c_\varrho</m> in dem Ansatz <xref ref="trefftz-1928-eq-1" text="custom">(1)</xref> werden dann so bestimmt, daß der Minimalausdruck <m>D(v_n)</m> möglichst klein wird. Man erhält auf diese Weise eine Folge von Näherungsfunktionen, von der zu zeigen ist, daß sie mit wachsendem <m>n</m> gegen die Lösung <m>u(x, y)</m> des Variationsproblems konvergiert.
+    </p>
+    <p>
+        Wir beschäftigen uns im folgenden mit der Frage der Konvergenz und der Fehlerschätzung für dieses Verfahren. Der Einfachheit wegen setzen wir die Existenz einer Lösung für das gegebene Variationsproblem voraus; es würde nicht schwierig sein, die Betrachtungen zu einem Existenzbeweis
+        <!-- page 505 (PDF 511) -->
+        zu erweitern, es würde aber nichts wesentlich Neues dabei herauskommen, höchstens eine Vereinfachung bekannter Beweise.
+    </p>
+    <p>
+        Zur Abkürzung will ich noch einige Bezeichnungen einführen. Für die Anwendung des Ritzschen Verfahrens denken wir uns das System der approximierenden Funktionen fest gegeben. Eine Funktion der Form <m>q_0(x, y) + \sum_1^n c_\varrho q_\varrho(x, y)</m>, die mit beliebigen Koeffizienten <m>c_\varrho</m> gebildet ist, werde eine <q>Funktion der Klasse <m>K_n</m></q> genannt. Durch die Gleichung
+        <md>
+            <mrow xml:id="trefftz-1928-eq-2" number="yes">\lim_{n \to \infty} K_n = K</mrow>
+        </md>
+        wollen wir ausdrücken, daß irgendeine konkurrenzfähige Funktion bei hinreichend hohem <m>n</m> mit beliebiger Genauigkeit angenähert werden kann, insbesondere auch, daß die untere Grenze des Minimalausdruckes für die Funktionen der Klasse <m>K_n</m> mit wachsendem <m>n</m> gegen die untere Grenze des Minimalausdruckes aller konkurrenzfähigen Funktionen konvergiert. Das Ritzsche Verfahren liefert dann für jedes <m>n</m> eine strenge Lösung des Variationsproblems, wenn der Bereich der zulässigen Funktionen auf die Klasse <m>K_n</m> beschränkt wird.
+    </p>
+    <p>
+        Was nun die Konvergenz des Verfahrens angeht, so steht zunächst nur fest, daß der Minimalausdruck selbst gegen seine untere Grenze konvergiert, wenn <m>\lim K_n = K</m> ist. Um auch die Konvergenz der Funktionswerte selbst zu untersuchen, werde ich jeden einzelnen Wert der Lösung an irgendeiner Stelle <m>\xi, \eta</m> durch die Minimalwerte (d. h. untere Grenze eines Minimalausdruckes) für gewisse abgeänderte Variationsprobleme <mdash/> die sogenannten <q>Nebenprobleme</q> <mdash/> darstellen. Daraus wird sich als Ergebnis des ersten Abschnittes ein Konvergenzkriterium ergeben. Ich zeige dann noch, wie für die gegebenen Variationsprobleme der Fehler des Minimalwertes (<m>=</m> Abweichung des Minimalausdruckes der <m>n</m>-ten Näherungslösung von dem wahren unteren Grenzwert) abgeschätzt werden kann. <mdash/> Stellt man dann die Funktionswerte durch die Minimalwerte geeigneter <q>Nebenprobleme</q> dar und schätzt die letzteren ab, so ist die Fehlerabschätzung für die Funktionswerte geleistet.
+    </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="trefftz-1928-s2">
+    <title>Der Grundgedanke des Konvergenzbeweises</title>
+    <p>
+        Mechanische Betrachtung. <mdash/> Wenn man eine am Rande eingespannte Platte durch Kräfte senkrecht zu ihrer Ebene auf Biegung beansprucht, so entspricht jeder Durchbiegung <m>u(x, y)</m> eine bestimmte Verzerrungsenergie <m>A</m> (Formänderungsarbeit). Die Durchbiegung <m>u(x, y)</m> der Gleichgewichtslage ist dadurch ausgezeichnet, daß bei einer Variation (virtuellen Verschiebung), welche die Einspannungsbedingungen nicht verletzt, die
+        <!-- page 506 (PDF 512) -->
+        Erhöhung der Verzerrungsenergie gerade von der Arbeit der äußeren Kräfte bestritten wird, so daß in Summa keine Arbeit erforderlich ist, um aus der Gleichgewichtslage heraus eine virtuelle Verschiebung vorzunehmen. Ist die Belastung pro Flächeneinheit der Platte <m>p(x, y)</m>, so ist ihre Arbeit bei der Verschiebung <m>\delta u</m> gleich <m>\iint p\, \delta u\, dx\, dy</m>, so daß also für die Gleichgewichtslage bei jedem <m>\delta u</m>
+        <md>
+            <mrow>\delta A = \iint p\, \delta u\, dx\, dy</mrow>
+        </md>
+        oder
+        <md>
+            <mrow xml:id="trefftz-1928-eq-3" number="yes">A - \iint p u\, dx\, dy = \text{Minimum}</mrow>
+        </md>
+        werden muß. Mit den gegebenen Randbedingungen (Einspannung) legt dieses Variationsproblem die Gleichgewichtslage fest. Der zum Minimum zu machende Ausdruck wird die potentielle Energie des Systems genannt. Fragen wir nun nach dem Wert der potentiellen Energie im Gleichgewichtszustande, so bemerken wir (durch partielle Integrationen oder gleichwertige mechanische Betrachtungen), daß im Gleichgewichtsfalle die sogenannte <q>Arbeit der äußeren Kräfte</q> <m>\iint p u\, dx\, dy</m> gerade doppelt so groß ist wie die Formänderungsarbeit, so daß der Minimalwert der potentiellen Energie beim Gleichgewicht bis auf das Vorzeichen mit der Formänderungsarbeit übereinstimmt.
+    </p>
+    <p>
+        Um nun bei einer gegebenen Belastung <m>p(x, y)</m> die Durchbiegung an einer bestimmten Stelle <m>\xi, \eta</m> zu untersuchen, rufen wir eine besondere virtuelle Verschiebung dadurch hervor, daß wir am Punkte <m>\xi, \eta</m> eine zusätzliche Einzelkraft von der Größe <m>\varepsilon</m> anbringen. Die neue Gleichgewichtslage <m>v(x, y)</m> ist dann durch das Minimum des Ausdrucks
+        <md>
+            <mrow xml:id="trefftz-1928-eq-4" number="yes">A - \iint p v\, dx\, dy - \varepsilon v(\xi, \eta)</mrow>
+        </md>
+        bestimmt; es ist einfach zur Arbeit der äußeren Kräfte der von der Zusatzkraft herrührende Teil <m>\varepsilon v(\xi, \eta)</m> hinzugekommen. Wir können nun den Minimalwert der potentiellen Energie für das dergestalt modifizierte Problem in einer einfachen Weise ausdrücken. Da die Differentialgleichung linear ist, so superponiert sich die von der Zusatzkraft hervorgerufene Zusatzdurchbiegung einfach über die von der Belastung <m>p(x, y)</m> herrührende ursprüngliche Durchbiegung. Die gesamte Formänderungsarbeit können wir dann in folgender Weise berechnen. Wir bringen zunächst die Zusatzkraft <m>\varepsilon</m> auf <mdash/> es kommt auf die Reihenfolge der Belastung ja nicht an <mdash/>; sie ruft eine Durchbiegung <m>\varepsilon G(xy, \xi\eta)</m> hervor, und leistet bei allmählichem Aufbringen die Arbeit <m>\frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta)</m>. <m>G(xy, \xi\eta)</m> ist dabei die Durchbiegung, die eine im Punkte <m>\xi, \eta</m> wirkende Kraft von der Größe eins hervorrufen würde, oder mathematisch gesprochen, die Greensche Funktion unseres Randwertproblems. Bringen wir jetzt die gegebene Belastung
+        <!-- page 507 (PDF 513) -->
+        <m>p(x, y)</m> auf, so ruft sie die eigentlich gesuchte Durchbiegung <m>u(x, y)</m> hervor, und leistet dabei selbst die Arbeit <m>\frac{1}{2} \iint p u\, dx\, dy</m>, die genau so groß ist, wie wenn die Zusatzkraft nicht vorhanden wäre. Außerdem leistet aber die vorher angebrachte Zusatzkraft <m>\varepsilon</m> noch die Arbeit <m>\varepsilon u(\xi, \eta)</m>, weil ihr Angriffspunkt sich um das Stück <m>u(\xi, \eta)</m> senkt. Es wird somit die gesamte Formänderungsarbeit
+        <md>
+            <mrow xml:id="trefftz-1928-eq-5" number="yes">A = \frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta) + \varepsilon u(\xi, \eta) + \frac{1}{2} \iint p u\, dx\, dy,</mrow>
+        </md>
+        welche bis auf das Vorzeichen den Minimalwert der potentiellen Energie angibt.
+    </p>
+    <p>
+        Wir können nun den gesuchten Funktionswert <m>u(\xi, \eta)</m> durch solche Minimalwerte darstellen, wenn wir einmal die Kraft <m>+\varepsilon</m>, dann die Kraft <m>-\varepsilon</m> als Zusatzbelastung anbringen, also einmal belasten, und dann entlasten. Die Formänderungsarbeit wird dann
+        <md>
+            <mrow>\amp\text{bei Belastung} \amp A(+\varepsilon) \amp = \frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta) + \varepsilon u(\xi, \eta) + \frac{1}{2} \iint p u\, dx\, dy,</mrow>
+            <mrow>\amp\text{bei Entlastung} \amp A(-\varepsilon) \amp = \frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta) - \varepsilon u(\xi, \eta) + \frac{1}{2} \iint p u\, dx\, dy.</mrow>
+        </md>
+        Der gesuchte Funktionswert
+        <md>
+            <mrow>u(\xi, \eta) = \frac{1}{2\varepsilon} \{A(+\varepsilon) - A(-\varepsilon)\}</mrow>
+        </md>
+        erscheint somit durch die Minimalwerte der <q>Nebenprobleme</q> ausgedrückt, wobei wir unter dem <q>Nebenproblem</q> das Variationsproblem verstehen, welches die Gleichgewichtslage unter Wirkung der ursprünglichen Last <m>p(x, y)</m> und der Zusatzlasten <m>+\varepsilon</m> bzw. <m>-\varepsilon</m> charakterisiert.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="trefftz-1928-s3">
+    <title>Mathematische Formulierung des mechanischen Gedankens</title>
+    <p>
+        Um die Tragweite des eben entwickelten Gedankens übersehen zu können, will ich ihn in rein mathematischer Form darstellen. Dabei will ich den Gültigkeitsbereich nicht im einzelnen abgrenzen, da ich die Betrachtungen weiterhin vor allem als heuristisches Hilfsmittel benutze. In den hier interessierenden Fällen kann ihre Gültigkeit ohne Schwierigkeit durch unmittelbare Rechnung bestätigt werden.
+    </p>
+    <p>
+        Es sei die Aufgabe gegeben, aus einer durch Randbedingungen oder dergleichen festgelegten Klasse <m>K</m> von Funktionen die Funktion <m>u(x, y)</m> herauszusuchen, welche einen Ausdruck <m>D(u)</m> zum Minimum macht. Die Existenz der Lösung werde vorausgesetzt. Die klassische Methode der Variationsrechnung besteht dann darin, daß man neben der Lösung <m>u</m> eine einparametrige Schar <m>v(x, y, \varepsilon)</m> von Funktionen der Klasse <m>K</m> betrachtet,
+        <!-- page 508 (PDF 514) -->
+        die so beschaffen ist, daß
+        <!-- The printed numbering passes from (5) to (7): no display is labelled (6). -->
+        <md>
+            <mrow xml:id="trefftz-1928-eq-7">\text{für } \varepsilon = 0 \quad v(x, y, 0) = u(x, y) \tag{7}</mrow>
+        </md>
+        ist. Vergleicht man nun den Wert des Minimalausdruckes für die Funktionen <m>v</m> mit dem von der wahren Lösung <m>u</m> erreichten Minimalwert <m>D(u)</m>, so lautet die Minimalbedingung:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-8">\text{für } \varepsilon = 0 \qquad \frac{\partial D}{\partial \varepsilon} = 0. \tag{8}</mrow>
+        </md>
+        Man erhält die zu dem Variationsproblem gehörige Differentialgleichung, wenn man die Funktionen <m>v</m> in der Form
+        <md>
+            <mrow>v = u + \varepsilon\, \delta u</mrow>
+        </md>
+        ansetzt. In den mechanischen Anwendungen, wo <m>u</m> eine Verschiebungsgröße ist, kommt das darauf hinaus, daß man eine Schar von virtuellen Verrückungen betrachtet, die sämtlich einer gegebenen Funktion proportional sind. Hier wollen wir die Vergleichsfunktionen dadurch erzeugen, daß wir an irgendeinem Punkte <m>\xi, \eta</m> eine Einzellast <m>\varepsilon</m> anbringen, durch welche die Gleichgewichtsverschiebung variiert wird. Das stellt sich mathematisch in folgender Form dar:
+    </p>
+    <p>
+        Wird von der Lösung unseres Variationsproblems der Ausdruck <m>D(u)</m> zum Minimum gemacht, und wollen wir den Funktionswert <m>u(\xi, \eta)</m> an einer bestimmten Stelle <m>\xi, \eta</m> berechnen, so betrachten wir außer dem gegebenen Variationsproblem das <q>Nebenproblem</q>, unter den Funktionen der Klasse <m>K</m> diejenige zu bestimmen, welche den Ausdruck
+        <md>
+            <mrow xml:id="trefftz-1928-eq-9">N(v) = D(v) + \varepsilon v(\xi, \eta) \tag{9}</mrow>
+        </md>
+        zum Minimum macht. Die Lösungen des Nebenproblems <m>v(x, y, \varepsilon)</m>, die noch von dem Parameter <m>\varepsilon</m> abhängen, seien die Vergleichsfunktionen für das ursprüngliche Variationsproblem. Die Bedingung, daß die Vergleichsfunktion <m>v</m> für den Wert <m>\varepsilon = 0</m> mit <m>u</m> übereinstimmen soll, ist erfüllt. Nun ist
+        <md>
+            <mrow xml:id="trefftz-1928-eq-10">\frac{\partial N}{\partial \varepsilon} = \frac{\partial D}{\partial \varepsilon} + \varepsilon \frac{\partial v(\xi, \eta)}{\partial \varepsilon} + v(\xi, \eta). \tag{10}</mrow>
+        </md>
+        Wegen der Minimaleigenschaft von <m>u</m> wird für <m>\varepsilon = 0</m>, <m>v = u</m>, <m>\frac{\partial D}{\partial \varepsilon} = 0</m>
+        <md>
+            <mrow xml:id="trefftz-1928-eq-11">\text{also } \varepsilon = 0, \qquad \frac{\partial N}{\partial \varepsilon} = u(\xi, \eta). \tag{11}</mrow>
+        </md>
+        Wir erhalten also den gesuchten Funktionswert von <m>u</m>, indem wir den Minimalwert des Nebenproblems an der Stelle <m>\varepsilon = 0</m> nach <m>\varepsilon</m> differenzieren. Voraussetzung ist natürlich, daß das Nebenproblem auch wirklich eine Lösung hat und daß diese zur Klasse <m>K</m> der für das ursprüngliche Problem zugelassenen Funktionen gehört.
+    </p>
+    <!-- page 509 (PDF 515) -->
+    <p>
+        Wir richten unser Augenmerk vor allem auf diejenigen Fälle, in welchen der Minimalausdruck einen quadratischen Differentialausdruck enthält, und demgemäß die Differentialgleichungen linear sind. Für diese setzt sich die Lösung <m>v(x, y, \varepsilon)</m> des Nebenproblems aus der Lösung <m>u</m> des ursprünglichen Problems und der durch einen passenden Faktor normierten Greenschen Funktion <m>G(xy, \xi\eta)</m> in der Form
+        <md>
+            <mrow xml:id="trefftz-1928-eq-12">v(x, y, \varepsilon) = u(x, y) - \varepsilon G(xy, \xi\eta) \tag{12}</mrow>
+        </md>
+        zusammen. Der Minimalausdruck <m>N</m> wird infolgedessen eine quadratische Funktion von <m>\varepsilon</m>:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-13">N(\varepsilon) = D(u) + \varepsilon u(\xi, \eta) - \frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta), \tag{13}</mrow>
+        </md>
+        so daß wir den Differentialquotienten <m>\frac{\partial N}{\partial \varepsilon}</m> durch den Differenzenquotienten
+        <md>
+            <mrow>u(\xi, \eta) = \frac{1}{2\varepsilon} \{N(\varepsilon) - N(-\varepsilon)\}</mrow>
+        </md>
+        ersetzen können.
+    </p>
+    <p>
+        Damit erhalten wir zur Bestimmung des Funktionswertes <m>u(x, y)</m> folgende Regel: Wir betrachten außer dem Hauptproblem
+        <md>
+            <mrow>D(u) = \text{Min.}</mrow>
+        </md>
+        die beiden Nebenprobleme
+        <md>
+            <mrow>N(v) = D(v) + v(\xi, \eta) = \text{Min.}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>N(v) = D(v) - v(\xi, \eta) = \text{Min.}</mrow>
+        </md>
+        Sind die Minimalwerte der Nebenprobleme <m>N(+1)</m> und <m>N(-1)</m>, so ist
+        <md>
+            <mrow xml:id="trefftz-1928-eq-14">u(\xi, \eta) = \frac{1}{2} \{N(+1) - N(-1)\}. \tag{14}</mrow>
+        </md>
+    </p>
+    <p>
+        Der Vorteil dieser Darstellung, wo der Funktionswert durch die Minimalwerte der Nebenprobleme ausgedrückt erscheint, ist vor allem, daß die Frage nach der Konvergenz der Ritzschen Minimalfolge damit auf die viel einfachere Frage nach der Konvergenz der Minimalwerte selbst zurückgeführt werden kann. An dem Beispiel der Gleichung <m>\Delta\Delta u = 0</m> wollen wir jetzt zeigen, daß die Lösbarkeit des Nebenproblems gesichert ist, wenn die Greensche Funktion im singulären Punkte endlich bleibt, und daß dies auch für die Konvergenz des Ritzschen Verfahrens hinreicht. Der allgemeine Beweis erfolgt nur mit mehr Schreibarbeit so genau analog, daß sich seine besondere Darstellung erübrigt.
+    </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="trefftz-1928-s4">
+    <title>Variationsprobleme mit lösbarem Nebenproblem. <m>\Delta\Delta u = 0</m></title>
+    <p>
+        Als Beispiel einer Randwertaufgabe, für welche das zugehörige Variationsproblem ein lösbares Nebenproblem besitzt, betrachten wir die Randwertaufgabe
+        <!-- page 510 (PDF 516) -->
+        der Gleichung
+        <md>
+            <mrow xml:id="trefftz-1928-eq-15">\Delta\Delta u = 0. \tag{15}</mrow>
+        </md>
+        Wir suchen eine Funktion, welche im Innern eines gegebenen Gebietes <m>\Omega</m> dieser Differentialgleichung genügt und auf der Randkurve die vorgeschriebenen Randwerte
+        <md>
+            <mrow xml:id="trefftz-1928-eq-16">u = f(s), \qquad \frac{\partial u}{\partial \nu} = g(s) \tag{16}</mrow>
+        </md>
+        annimmt. Das zugehörige Variationsproblem verlangt, bei den gleichen Randwerten das Integral
+        <md>
+            <mrow xml:id="trefftz-1928-eq-17">\frac{1}{2} \iint \Delta u^2\, dx\, dy \tag{17}</mrow>
+        </md>
+        zum Minimum zu machen. Den Punkt, für den wir den Funktionswert bestimmen wollen, wählen wir zum Koordinatenanfang, und bezeichnen die Funktionswerte an diesem Punkte einfach durch den Index 0. Die zu diesem Punkte als singulärem gehörige Greensche Funktion sei <m>G(x, y)</m>; sie genügt als Funktion von <m>x</m> und <m>y</m> der Differentialgleichung <m>\Delta\Delta G = 0</m> und hat im Nullpunkte eine Singularität
+        <md>
+            <mrow xml:id="trefftz-1928-eq-18">G = \frac{1}{8\pi} r^2 \ln r + \text{reg. F.} \tag{18}</mrow>
+        </md>
+        und die Randwerte
+        <md>
+            <mrow xml:id="trefftz-1928-eq-19">G = \frac{\partial G}{\partial \nu} = 0. \tag{19}</mrow>
+        </md>
+        Zu dem Variationsproblem gehört das Nebenproblem: bei den gleichen Randwerten wie oben den Ausdruck
+        <md>
+            <mrow xml:id="trefftz-1928-eq-20">N = \frac{1}{2} \iint \Delta v^2\, dx\, dy + \varepsilon v_0 \tag{20}</mrow>
+        </md>
+        zum Minimum zu machen.
+    </p>
+    <p>
+        Wir zeigen nun zunächst, daß die Lösung des Nebenproblems
+        <md>
+            <mrow xml:id="trefftz-1928-eq-21">v(x, y) = u(x, y) - \varepsilon G(x, y) \tag{21}</mrow>
+        </md>
+        ist, wo <m>u(x, y)</m> die Lösung der ursprünglichen Randwertaufgabe ist. Das rechnen wir einfach aus, indem wir in üblicher Weise den Nullpunkt durch einen Kreis von verschwindendem Radius ausschließen. Betrachten wir außer der Lösung <m>v</m> irgendeine andere Funktion
+        <md>
+            <mrow xml:id="trefftz-1928-eq-22">w = v + \delta v, \tag{22}</mrow>
+        </md>
+        welche die gleichen Randbedingungen erfüllt, so daß am Rande
+        <md>
+            <mrow xml:id="trefftz-1928-eq-23">\delta v = \frac{\partial \delta v}{\partial \nu} = 0 \tag{23}</mrow>
+        </md>
+        ist, welche überall stetige Differentialquotienten besitzt, und deren zweite
+        <!-- page 511 (PDF 517) -->
+        Differentialquotienten höchstens so unendlich werden, daß das Integral <m>\iint \{\Delta\delta v\}^2\, dx\, dy</m> existiert, so ist:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-24">\frac{1}{2} \iint \Delta w^2\, dx\, dy \amp = \frac{1}{2} \iint \Delta v^2\, dx\, dy + \iint \Delta v\, \Delta\delta v\, dx\, dy \tag{24}</mrow>
+            <mrow>\amp \qquad + \frac{1}{2} \iint \Delta\delta v^2\, dx\, dy.</mrow>
+        </md>
+        Mit der bekannten partiellen Integration wird das mittlere Integral umgeformt
+        <md>
+            <mrow xml:id="trefftz-1928-eq-25">\iint \Delta v\, \Delta\delta v\, dx\, dy = \iint \delta v\, \Delta\Delta v\, dx\, dy + \int \Delta v \frac{\partial \delta v}{\partial \nu}\, ds - \int \delta v \frac{\partial \Delta v}{\partial \nu}\, ds. \tag{25}</mrow>
+        </md>
+        Das Flächenintegral fällt wegen <m>\Delta\Delta v = 0</m> fort. Die Randintegrale liefern wegen <xref ref="trefftz-1928-eq-23" text="custom">(23)</xref> keinen Beitrag, soweit sie vom eigentlichen Rande herrühren. Der<!-- The page shows a dot after "Der", a speck rather than a full stop (PDF 517). --> kleine Kreis um den Nullpunkt liefert wegen der Singularität der Greenschen Funktion den Beitrag
+        <md>
+            <mrow>-\delta v_0 \int \frac{\partial \Delta v}{\partial \nu}\, ds = -\varepsilon\, \delta v_0 = -\varepsilon (w_0 - v_0).</mrow>
+        </md>
+        Setzen wir dies in <xref ref="trefftz-1928-eq-24" text="custom">(24)</xref> ein, so ergibt sich
+        <md>
+            <mrow xml:id="trefftz-1928-eq-26">\frac{1}{2} \iint \Delta w^2\, dx\, dy + \varepsilon w_0 = \frac{1}{2} \iint \Delta v^2\, dx\, dy + \varepsilon v_0 + \frac{1}{2} \iint \Delta\delta v^2\, dx\, dy. \tag{26}</mrow>
+        </md>
+        D. h. für die Funktion <m>w</m> ist der Minimalausdruck
+        <md>
+            <mrow>N = \frac{1}{2} \iint \Delta w^2\, dx\, dy + \varepsilon w_0</mrow>
+        </md>
+        tatsächlich größer als für <m>v</m>. Da <m>w</m> eine beliebige konkurrenzfähige<!-- The i of "konkurrenzfähige" is broken in the print (PDF 517). --> Funktion ist, ist also gezeigt, daß <m>v</m> das Nebenproblem tatsächlich löst. Berechnen wir den Wert des Minimalausdrucks für die Lösung <m>v</m>, so erhalten wir durch die gleichen partiellen Integrationen
+        <md>
+            <mrow xml:id="trefftz-1928-eq-27">N(\varepsilon) = \frac{1}{2} \iint \Delta u^2\, dx\, dy + \varepsilon u_0 - \frac{\varepsilon^2}{2} G_0. \tag{27}</mrow>
+        </md>
+    </p>
+    <p>
+        Damit das Nebenproblem wirklich eine Lösung hat, d. h. der Minimalausdruck eine endliche untere Grenze, ist offenbar erforderlich, daß die Greensche Funktion im singulären Punkte endlich bleibt.
+    </p>
+    <p>
+        In Übereinstimmung mit den Ergebnissen der früheren Abschnitte erhalten wir zur Ermittelung des gesuchten Funktionswertes
+        <md>
+            <mrow xml:id="trefftz-1928-eq-28">u(0) = \frac{1}{2} \{N(+1) - N(-1)\}, \tag{28}</mrow>
+        </md>
+        d. h. wir bilden einmal für <m>\varepsilon = +1</m>, dann für <m>\varepsilon = -1</m> die Minimalwerte der Nebenprobleme und bekommen den Funktionswert in der halben Differenz.
+    </p>
+    </section>
+
+    <!-- page 512 (PDF 518) -->
+    <!-- Original: 5. -->
+    <section xml:id="trefftz-1928-s5">
+    <title>Konvergenz des Ritzschen Verfahrens</title>
+    <p>
+        Wir bleiben bei dem Beispiel der Randwertaufgabe für <m>\Delta\Delta u = 0</m>, mit den gegebenen Randwerten <m>u = f(s)</m>, <m>\frac{\partial u}{\partial \nu} = g(s)</m> und dem zugehörigen Minimalproblem <m>\frac{1}{2} \iint \Delta u^2\, dx\, dy = \text{Min.}</m> Gegeben sei ein hinreichend allgemeines Funktionensystem <m>q_0(x, y)</m>, <m>q_1(x, y)</m>, <m>q_2(x, y)</m> usw., wo <m>q_0(x, y)</m> mit seiner Ableitung die vorgeschriebenen Randwerte annimmt und die übrigen <m>q(x, y)</m> mit ihren Normalableitungen auf dem Rande verschwinden, so daß jede Funktion der Klasse <m>K_n</m> d. h. jede Funktion der Form
+        <md>
+            <mrow xml:id="trefftz-1928-eq-29">v_n(x, y) = q_0(x, y) + \sum_1^n c_\varrho q_\varrho(x, y) \tag{29}</mrow>
+        </md>
+        die Randbedingungen erfüllt, also zur Klasse <m>K</m> der konkurrenzfähigen Funktionen gehört. Das Ritzsche Verfahren konstruiert die <m>n</m>-te Näherungslösung in der Weise, daß innerhalb der Klasse <m>K_n</m> das Variationsproblem streng gelöst wird; d. h. die Koeffizienten werden so bestimmt, daß das Integral <m>\iint \Delta v_n^2\, dx\, dy</m> möglichst klein wird.
+    </p>
+    <p>
+        Nun setzten die Betrachtungen des dritten Abschnitts nichts über die zulässigen Funktionen voraus, sie sind also unmittelbar auf unseren Fall anwendbar; auch alle Existenzfragen fallen fort, da es sich hier nur um eine Minimumsaufgabe endlich vieler Parameter handelt.
+    </p>
+    <p>
+        So erhalten wir, wie man auch durch direkte Rechnung ohne weiteres bestätigen kann, das folgende Resultat:
+    </p>
+    <p>
+        Bezeichnen wir die Minimalwerte des Nebenproblems mit <m>N_n(+1)</m> und <m>N_n(-1)</m>, wenn wir nur die Ritzschen Näherungsfunktionen bis zum Index <m>n</m>, also die Klasse <m>K_n</m> zulassen, so wird der <m>n</m>-te Näherungswert
+        <md>
+            <mrow xml:id="trefftz-1928-eq-30">v_n(\xi, \eta) = \frac{1}{2} \{N_n(+1) - N_n(-1)\}. \tag{30}</mrow>
+        </md>
+        Andererseits haben wir im vorigen Abschnitt bewiesen, daß
+        <md>
+            <mrow xml:id="trefftz-1928-eq-31">u(\xi, \eta) = \frac{1}{2} \{N(+1) - N(-1)\} \tag{31}</mrow>
+        </md>
+        ist, wo <m>N(+1)</m><!-- This N is printed upright, the next one italic (PDF 518). --> und <m>N(-1)</m> die Minimalwerte der Nebenprobleme sind, wenn alle zulässigen Funktionen zum Vergleich herangezogen werden. Aus diesen beiden Darstellungen folgt die Konvergenz des Ritzschen Verfahrens sofort. Bezüglich der approximierenden Funktionen ist nämlich vorauszusetzen, daß
+        <md>
+            <mrow>\lim_{n \to \infty} K_n = K,</mrow>
+        </md>
+        also
+        <md>
+            <mrow xml:id="trefftz-1928-eq-32">\lim_{n \to \infty} N_n = N \quad \text{ist.} \tag{32}</mrow>
+        </md>
+        <!-- page 513 (PDF 519) -->
+        Haben die Funktionen <m>q</m> diesen Grad der Vollständigkeit, so ist
+        <md>
+            <mrow xml:id="trefftz-1928-eq-33">\lim_{n \to \infty} v_n(\xi, \eta) = u(\xi, \eta). \tag{33}</mrow>
+        </md>
+        Das Ritzsche Verfahren konvergiert also. Wir können sogar zeigen, daß es gleichmäßig konvergiert. Die Minimalwerte der Nebenprobleme sind nämlich als Funktion von <m>\xi</m> und <m>\eta</m> stetige Funktionen, die durch die ebenfalls stetigen Funktionen <m>N_n(+1)</m> und <m>N_n(-1)</m> monoton approximiert werden. Nun ist aber nach einem Satze von Dini eine Folge von stetigen Funktionen gleichmäßig konvergent, wenn sie eine stetige Funktion monoton approximiert. (Ich verdanke Herrn Kowalewski den Hinweis darauf, daß sein Beweis dieses Satzes auch für mehrere Veränderliche gültig bleibt.) Damit ist die gleichmäßige Konvergenz des Ritzschen Verfahrens bewiesen.
+    </p>
+    <p>
+        Ich bemerke noch, daß unsere Betrachtungen auch für gemischte Randwertaufgaben und ihre Variationsprobleme unverändert ihre Gültigkeit behalten. Nur tritt im Minimalausdruck im allgemeinen noch ein Randintegral auf, und mit den Randbedingungen für die gesuchte Funktion ändern sich auch diejenigen für die Greensche Funktion. Es gilt ganz allgemein der folgende Satz:
+    </p>
+    <!-- Original: unnumbered; the statement is set in italics with no heading. -->
+    <theorem xml:id="trefftz-1928-thm-1">
+        <statement>
+            <p>
+                Das Ritzsche Verfahren konvergiert bei hinreichender Vollständigkeit der approximierenden Funktionen immer dann gleichmäßig, wenn die Greensche Funktion im singulären Punkte <m>G(\xi\eta, \xi\eta)</m> endlich bleibt und eine stetige Funktion von <m>\xi</m> und <m>\eta</m> ist.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="trefftz-1928-s6">
+    <title>Variationsprobleme mit nicht lösbarem Nebenproblem. <m>\Delta u = 0</m></title>
+    <p>
+        Wenn man die oben für die Gleichung <m>\Delta\Delta u = 0</m> angestellten Betrachtungen auf den klassischen Fall der Gleichung <m>\Delta u = 0</m> übertragen will, so stößt man auf die Schwierigkeit, daß die Greensche Funktion im singulären Punkte logarithmisch unendlich wird, d. h. daß das Nebenproblem keine Lösung mehr hat. Man verdankt Courant einen Vorschlag, der diese Schwierigkeit behebt. Anstatt nämlich in der klassischen Weise bei gegebenen Randwerten das Dirichletsche Integral
+        <md>
+            <mrow xml:id="trefftz-1928-eq-34">D(u) = \frac{1}{2} \iint \operatorname{grad}^2 u\, dx\, dy \tag{34}</mrow>
+        </md>
+        zum Minimum zu machen, sucht man diejenige Funktion, welche bei den gleichen Randbedingungen den Ausdruck
+        <md>
+            <mrow xml:id="trefftz-1928-eq-35">D(u) + \lambda \iint \Delta u^2\, dx\, dy \tag{35}</mrow>
+        </md>
+        zum Minimum macht. Da die Lösung des ersten Problems <m>\Delta u = 0</m> ergibt, so muß dieselbe auch das erweiterte Problem bei beliebigem <m>\lambda</m> lösen. In der erweiterten Gestalt entspricht dem Variationsproblem aber eine Differentialgleichung
+        <!-- page 514 (PDF 520) -->
+        vierter Ordnung vom Typus der Gleichung <m>\Delta\Delta u = 0</m>, für welche die Greensche Funktion im singulären Punkte endlich bleibt, so daß die Konvergenz des Ritzschen Verfahrens gesichert ist. <mdash/> Die Methode hat den Nachteil, in der numerischen Rechnung komplizierter zu werden. Es sei deshalb hier auf eine Methode hingewiesen, die im Grunde genommen auf die Courantschen <q>Glättungsverfahren</q> hinausläuft, und die es gestattet, die Funktionswerte auch dann noch zu bestimmen, wenn das Ritzsche Verfahren nicht konvergieren sollte. Ich zeige zu diesem Zwecke, daß beim Ritzschen Verfahren jedenfalls das über ein beliebiges Kurvenstück <m>C</m> genommene Integral <m>\int_C v_n\, ds</m> konvergiert. Nimmt man einen Kreis, so erhält man den Mittelwert auf demselben, also den Funktionswert im Mittelpunkt. Um die Konvergenz nachzuweisen, betrachtet man <mdash/> stets bei den gegebenen Randbedingungen <mdash/> neben dem eigentlichen Variationsproblem:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-36">D(u) = \frac{1}{2} \iint \operatorname{grad}^2 u\, dx\, dy = \text{Min.} \tag{36}</mrow>
+        </md>
+        das Nebenproblem
+        <md>
+            <mrow xml:id="trefftz-1928-eq-37">N(v) = D(v) + \varepsilon \int_C v\, ds = \text{Min.} \tag{37}</mrow>
+        </md>
+        Ist <m>N(\varepsilon)</m> für ein gegebenes <m>\varepsilon</m> der Minimalwert des Nebenproblems, so zeigt man genau, wie es im dritten Abschnitt für den Funktionswert gezeigt wurde, daß
+        <md>
+            <mrow xml:id="trefftz-1928-eq-38">\int_C u\, ds = \frac{\partial N}{\partial \varepsilon} \quad \text{bei } \varepsilon = 0 \tag{38}</mrow>
+        </md>
+        ist, oder da es sich wieder um lineare Probleme handelt, so daß <m>N</m> eine quadratische Funktion in <m>\varepsilon</m> wird,
+        <md>
+            <mrow xml:id="trefftz-1928-eq-39">\int_C u\, ds = \frac{1}{2} \{N(+1) - N(-1)\}. \tag{39}</mrow>
+        </md>
+        Da hier nichts spezielles über die Klasse der zugelassenen Funktionen ausgesagt ist, gilt diese Formel auch für den eingeschränkten Funktionsbereich der Klasse <m>K_n</m>, d. h. es ist für die <m>n</m>-te Ritzsche Näherungslösung
+        <md>
+            <mrow xml:id="trefftz-1928-eq-40">\int_C v_n\, ds = \frac{1}{2} \{N_n(+1) - N_n(-1)\}. \tag{40}</mrow>
+        </md>
+        Nun hat in diesem Falle das Nebenproblem eine Lösung; ich will das nicht beweisen, die Lösung des Nebenproblems liefert bei gegebener Randverschiebung die Deformation einer Membran, welche längs der Kurve <m>C</m> durch eine Last eins pro Längeneinheit belastet ist, und es ist bekannt,
+        <!-- page 515 (PDF 521) -->
+        daß das eine endliche Durchbiegung ergibt. Es folgt also genau wie früher
+        <md>
+            <mrow xml:id="trefftz-1928-eq-41">\lim_{n \to \infty} N_n = N \tag{41}</mrow>
+        </md>
+        und somit
+        <md>
+            <mrow xml:id="trefftz-1928-eq-42">\lim_{n \to \infty} \int_C v_n\, ds = \int_C u\, ds. \tag{42}</mrow>
+        </md>
+    </p>
+    <p>
+        Schließlich sei noch auf eine Methode hingewiesen, die zwar nicht unmittelbar zum Ritzschen Verfahren in Beziehung steht, die aber nützlich wird, wenn man durch irgendein zeichnerisches oder rechnerisches Verfahren eine Näherungslösung kennt und nun einzelne Werte der Funktion oder ihrer Ableitung auf ihre Genauigkeit prüfen will, insbesondere dann, wenn es wesentlich auf einzelne Funktions- oder Ableitungswerte ankommt, wie z. B. in der Potentialtheorie ebener Flüssigkeitsströmungen.
+    </p>
+    <p>
+        Betrachtet man den Ausdruck <xref ref="trefftz-1928-eq-13" text="custom">(13)</xref> für den Minimalwert des Nebenproblems
+        <md>
+            <mrow>N(\varepsilon) = D(u) + \varepsilon u(\xi, \eta) - \frac{\varepsilon^2}{2} G(\xi\eta, \xi\eta)</mrow>
+        </md>
+        und die daraus entnommene Formel <xref ref="trefftz-1928-eq-14" text="custom">(14)</xref>
+        <md>
+            <mrow>u(\xi, \eta) = \frac{1}{2} \{N(+1) - N(-1)\},</mrow>
+        </md>
+        so sieht man, daß sich der unendlich werdende Teil <m>G(\xi\eta, \xi\eta)</m> forthebt, und der Gedanke liegt nahe, diese Singularität von vornherein abzuziehen. Man erhält das folgende Ergebnis, das ich der Kürze wegen auf dem einfachsten Wege ableite.
+    </p>
+    <p>
+        Es werde wieder die Funktion <m>u</m> gesucht, welche bei gegebenen Randwerten die Gleichung <m>\Delta u = 0</m> befriedigt. Insbesondere soll der Funktionswert an einem bestimmten Punkte <m>\xi, \eta</m> gefunden werden. Stellen wir diesen Funktionswert in der üblichen Weise durch die Randintegrale dar,
+        <md>
+            <mrow xml:id="trefftz-1928-eq-43">2\pi u(\xi, \eta) = \int u \frac{\partial \ln r}{\partial \nu}\, ds - \int \ln r \frac{\partial u}{\partial \nu}\, ds, \tag{43}</mrow>
+        </md>
+        so kann bei gegebenen Randwerten das erste Integral rechts ausgewertet werden. Nun bezeichnen wir durch <m>\gamma(x, y)</m> diejenige zunächst unbekannte Potentialfunktion, welche am Rande die Werte
+        <md>
+            <mrow xml:id="trefftz-1928-eq-44">\gamma = -\ln r \tag{44}</mrow>
+        </md>
+        annimmt. Dann wird das zweite Integral, wegen <m>\Delta u = 0</m>,
+        <md>
+            <mrow xml:id="trefftz-1928-eq-45">-\int \ln r \frac{\partial u}{\partial \nu}\, ds \amp = \int \gamma \frac{\partial u}{\partial \nu}\, ds = \iint \operatorname{grad} u \operatorname{grad} \gamma\, dx\, dy \tag{45}</mrow>
+            <mrow>\amp = \frac{1}{4} \iint \operatorname{grad}^2 (u + \gamma)\, dx\, dy - \frac{1}{4} \iint \operatorname{grad}^2 (u - \gamma)\, dx\, dy.</mrow>
+        </md>
+        <!-- page 516 (PDF 522) -->
+        Diese beiden Integrale lassen sich nun aber durch die Minimalwerte der folgenden Variationsprobleme darstellen, nämlich: den Ausdruck
+        <md>
+            <mrow xml:id="trefftz-1928-eq-46">\iint \operatorname{grad}^2 w\, dx\, dy \tag{46}</mrow>
+        </md>
+        zum Minimum zu machen, wenn die Funktion <m>w</m> am Rande die Werte
+        <md>
+            <mrow xml:id="trefftz-1928-eq-47">w = u \pm \ln r \tag{47}</mrow>
+        </md>
+        annimmt. Es ist damit auch hier der unbekannte Teil des Funktionswertes durch die Minimalwerte geeigneter <q>Nebenprobleme</q> ausgedrückt, und die Abschätzung der Genauigkeit des Funktionswertes auf die Abschätzung von Minimalwerten zurückgeführt. Diese Methode ist weniger einfach als die frühere, dafür läßt sie auch die Bestimmung der Ableitungen zu. Schreiben wir z. B. für
+        <md>
+            <mrow xml:id="trefftz-1928-eq-48">2\pi \frac{\partial u}{\partial \xi} = \frac{\partial}{\partial \xi} \int u \frac{\partial \ln r}{\partial \nu}\, ds - \int \frac{\partial u}{\partial \nu} \frac{\partial \ln r}{\partial \xi}\, ds, \tag{48}</mrow>
+        </md>
+        so erhalten wir das unbekannte zweite Integral auf die gleiche Weise wie oben, wenn wir jetzt für <m>\gamma</m> die Potentialfunktion nehmen, welche auf dem Rand die Werte
+        <md>
+            <mrow xml:id="trefftz-1928-eq-49">\gamma = -\frac{\partial \ln r}{\partial \xi} \tag{49}</mrow>
+        </md>
+        annimmt. Die gleiche Betrachtung ist auch auf alle höheren Ableitungen anwendbar.
+    </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="trefftz-1928-s7">
+    <title>Die Abschätzung der Minimalwerte</title>
+    <p>
+        Wir haben in den vorhergehenden Abschnitten dargelegt, in welcher Weise die Funktionswerte für die Lösung eines Minimalproblems durch die Minimalwerte geeigneter Nebenprobleme dargestellt werden können. Der Minimalwert eines Variationsproblems ist dabei die von der Lösung gelieferte untere Grenze für die Werte des Minimalausdrucks. Damit ist,<!-- The mark after "ist" looks like a full stop with a faint tail; read as a comma (PDF 522). --> abgesehen von der Vereinfachung der Konvergenzbeweise, die Möglichkeit der Fehlerschätzung zunächst für die erste Randwertaufgabe und im beschränkten Umfang auch für gemischte Randwertaufgaben gegeben. Denn durch die genannte Darstellung ist die Abschätzung der Funktionswerte auf die Abschätzung der Minimalwerte zurückgeführt. Mit dieser wollen wir uns jetzt beschäftigen.
+    </p>
+    <p>
+        Ich lege den Grundgedanken wieder an dem Beispiel der ersten Randwertaufgabe der Gleichung <m>\Delta u = 0</m> dar. Wenn wir das zugehörige Variationsproblem: Bei den gegebenen Randwerten das Integral <m>\frac{1}{2} \iint \operatorname{grad}^2 u\, dx\, dy</m> zum Minimum zu machen, nach Ritz behandeln, so ist es klar, daß die Minimalausdrücke der Näherungslösungen zu groß ausfallen, denn die Ritzschen Näherungslösungen sind konkurrenzfähige Funktionen, so daß das
+        <!-- page 517 (PDF 523) -->
+        Minimalintegral nicht unter den für diese kleinstmöglichen Wert sinken kann. Wenn wir also eine Funktion <m>w</m> finden wollen, welche ein <m>D(w) \lt D(u)</m> hat, so dürfen wir sie nicht aus der Klasse <m>K</m> der konkurrenzfähigen Funktionen nehmen.
+    </p>
+    <p>
+        Wir bedienen uns nun eines Gedankens von Courant, wonach der Minimalwert eines Variationsproblems sinkt, wenn durch eine Milderung der den Konkurrenzfunktionen auferlegten Bedingungen der Kreis der zulässigen Funktionen erweitert wird. Wir werden demgemäß das vorliegende Variationsproblem durch Milderung der Randbedingungen abändern, und zwar so, daß das geänderte Problem exakt lösbar wird. Dann kann der errechnete Minimalwert nicht oberhalb von <m>D(u)</m> liegen. Wir ersetzen also für die Näherungslösung <m>w</m> die Randbedingung <m>u = f(s)</m> durch <m>n</m> Bedingungen der Form
+        <md>
+            <mrow xml:id="trefftz-1928-eq-50">\int \{w - f(s)\}\, g_\varrho(s)\, ds = 0. \tag{50}</mrow>
+        </md>
+        Über die zunächst beliebigen Funktionen <m>g_\varrho(s)</m> werden wir dann so verfügen, daß das Problem streng lösbar wird. Soll mit diesen Nebenbedingungen der Ausdruck <m>\frac{1}{2} \iint \operatorname{grad}^2 w\, dx\, dy</m> ein Minimum werden, so muß für irgendein <m>\delta w</m>, wenn wir mit <m>\lambda_1</m> bis <m>\lambda_n</m> die Lagrangeschen Faktoren der Nebenbedingungen bezeichnen,
+        <md>
+            <mrow xml:id="trefftz-1928-eq-51">\iint \operatorname{grad} w \operatorname{grad} \delta w\, dx\, dy = \sum_1^n \lambda_\varrho \int g_\varrho(s)\, \delta w\, ds \tag{51}</mrow>
+        </md>
+        sein, oder mit der üblichen partiellen Integration:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-52">-\iint \delta w\, \Delta w\, dx\, dy + \int \delta w \frac{\partial w}{\partial \nu}\, ds = \int \delta w \left\{\sum_1^n \lambda_\varrho g_\varrho(s)\right\} ds. \tag{52}</mrow>
+        </md>
+        Soll dies für beliebiges <m>\delta w</m> gelten, so muß
+        <md>
+            <mrow xml:id="trefftz-1928-eq-53">\amp\text{im Innern des Gebietes } \Omega \amp \amp \Delta w = 0 \tag{53}</mrow>
+            <mrow xml:id="trefftz-1928-eq-54">\amp\text{auf dem Rande } R \amp \amp \frac{\partial w}{\partial \nu} = \sum_1^n \lambda_\varrho g_\varrho(s) \tag{54}</mrow>
+        </md>
+        sein. Wählen wir nun die <m>g_\varrho(s)</m> so, daß sie mit den Normalableitungen eines Systems von Potentialfunktionen übereinstimmen:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-55">g_\varrho(s) = \frac{\partial p_\varrho(x, y)}{\partial \nu}, \tag{55}</mrow>
+        </md>
+        so sind die beiden Minimalbedingungen durch den Ansatz
+        <md>
+            <mrow xml:id="trefftz-1928-eq-56">w_n = c_0 + \sum_1^n \lambda_\varrho p_\varrho(x, y) \tag{56}</mrow>
+        </md>
+        erfüllt, und die Lagrangeschen Faktoren sind so zu bestimmen, daß den Gleichungen <xref ref="trefftz-1928-eq-50" text="custom">(50)</xref> Genüge getan wird. Das sind gerade <m>n</m> Gleichungen für
+        <!-- page 518 (PDF 524) -->
+        die <m>n</m> Faktoren. Die Integrationskonstante <m>c_0</m>, die aus der Minimalbedingung nicht folgt, bestimmt man durch die Forderung, daß der Mittelwert des Randfehlers
+        <md>
+            <mrow xml:id="trefftz-1928-eq-57">\int \{w - f(s)\}\, ds = 0 \tag{57}</mrow>
+        </md>
+        wird. Damit ist das gemilderte Variationsproblem streng gelöst, und nach dem Courantschen Prinzip wird
+        <md>
+            <mrow xml:id="trefftz-1928-eq-58">D(w) \leqq D(u), \tag{58}</mrow>
+        </md>
+        was man auch durch direkte Rechnung leicht bestätigen kann.
+    </p>
+    <p>
+        Diese Methode, die ein Gegenstück zum Ritzschen Verfahren darstellt, ist eine Verallgemeinerung der klassischen Reihenentwicklungen nach Partikularlösungen. In der Tat sind die durch Orthogonalitätseigenschaften ausgezeichneten bekannten Reihenentwicklungen sämtlich als Spezialfälle darin enthalten. Ein Vorzug dieser Methode vor der Ritzschen ist, daß man die Randbedingungen nicht zu erfüllen braucht, auch ist der Konvergenzbeweis besonders einfach, wenn man die Existenz der Lösung voraussetzt und die approximierenden Funktionen so auswählt, daß sie in dem gegebenen Gebiete jede reguläre Potentialfunktion beliebig genau zu approximieren vermögen. (Nach einem Satz von Runge genügen hierzu in einem einfach zusammenhängenden, schlichten Gebiete die rationalen Potentialpolynome.) Betrachten wir nämlich das Integral über das Quadrat des Fehlergradienten
+        <md>
+            <mrow xml:id="trefftz-1928-eq-59">F_n = \iint \operatorname{grad}^2 (w_n - u)\, dx\, dy, \tag{59}</mrow>
+        </md>
+        so läuft unsere Methode der Koeffizientenbestimmung darauf hinaus, daß unter allen Funktionen der Form <xref ref="trefftz-1928-eq-56" text="custom">(56)</xref> dieses Fehlerintegral möglichst klein wird. In der Tat ist unter Anwendung der üblichen partiellen Integrationen
+        <md>
+            <mrow xml:id="trefftz-1928-eq-60">\delta F_n \amp = 2 \iint \operatorname{grad} (w_n - u) \operatorname{grad} \delta w\, dx\, dy = 2 \int \{w_n - f(s)\} \frac{\partial \delta w}{\partial \nu}\, ds \tag{60}</mrow>
+            <mrow>\amp = 2 \sum_1^n \delta c_\varrho \int \{w_n - f(s)\} \frac{\partial p_\varrho}{\partial \nu}\, ds,</mrow>
+        </md>
+        und dies verschwindet, wenn die Koeffizienten <m>c_\varrho</m> nach Gleichung <xref ref="trefftz-1928-eq-50" text="custom">(50)</xref> bestimmt werden. Da nun bei der vorausgesetzten Vollständigkeit des Approximationssystems das Fehlerintegral beliebig klein gemacht werden kann, muß es auch in unserem Falle gegen Null gehen. Es ist also
+        <md>
+            <mrow xml:id="trefftz-1928-eq-61">\lim_{n \to \infty} F_n = \lim_{n \to \infty} \iint \operatorname{grad}^2 (w_n - u)\, dx\, dy = 0. \tag{61}</mrow>
+        </md>
+        Haben wir nun ein Gebiet <m>\Omega^*</m>, das ganz innerhalb <m>\Omega</m> liegt, so können wir jeden Punkt mit einem Kreise vom Radius <m>a</m> umgeben. Für den
+        <!-- page 519 (PDF 525) -->
+        Mittelpunkt dieses Kreises ist nach den bekannten Mittelwertsätzen:
+        <md>
+            <mrow xml:id="trefftz-1928-eq-62">\operatorname{grad} (w_n - u) = \frac{1}{\pi a^2} \iint \operatorname{grad} (w_n - u)\, dx\, dy, \tag{62}</mrow>
+        </md>
+        und nach der Schwarzschen Ungleichung
+        <md>
+            <mrow xml:id="trefftz-1928-eq-63">|\operatorname{grad} (w_n - u)| \leqq \frac{1}{a \sqrt{\pi}} \sqrt{\iint \operatorname{grad}^2 (w_n - u)\, dx\, dy} \leqq \frac{1}{a} \sqrt{\frac{F_n}{\pi}}, \tag{63}</mrow>
+        </md>
+        woraus die in <m>\Omega^*</m> gleichmäßige Konvergenz der ersten Ableitungen, und damit nach bekannten Sätzen auch aller übrigen Ableitungen folgt.
+    </p>
+    <p>
+        Analoge Betrachtungen lassen sich für die Differentialgleichungen höherer Ordnung anstellen. Setzt man z. B. für die Gleichung <m>\Delta\Delta u = 0</m> bei gegebenen Randwerten <m>u = f(s)</m>, <m>\frac{\partial u}{\partial \nu} = g(s)</m><!-- The equals sign carries a speck that makes it look like ∓ (PDF 525). --> eine Näherungslösung in der Form <m>v(x, y) = \sum c_\varrho p_\varrho(x, y)</m> an, wo die <m>p_\varrho(x, y)</m> Partikularlösungen der biharmonischen Gleichung sind, so erhält man für den zum Minimum zu machenden Ausdruck <m>\iint \Delta u^2\, dx\, dy</m> sicher einen zu kleinen Wert, wenn man die Koeffizienten aus den Gleichungen
+        <md>
+            <mrow xml:id="trefftz-1928-eq-64">\int \{v_n - f(s)\} \frac{\partial \Delta p_\varrho}{\partial \nu}\, ds - \int \left\{\frac{\partial v_n}{\partial \nu} - g(s)\right\} \Delta p_\varrho\, ds = 0 \tag{64}</mrow>
+        </md>
+        bestimmt, während der zu große Wert durch das Ritzsche Verfahren geliefert wird. <mdash/>
+    </p>
+    <p>
+        Die Abschätzung nach unten geschieht immer durch Partikularlösungen, d. h. durch Funktionen, welche der Differentialgleichung genügen, oder mechanisch gedeutet, den Gleichgewichtsbedingungen im Innern. Dazu gehört auch bei den Minimalproblemen der Form
+        <md>
+            <mrow>\frac{1}{2} \iint \Delta u^2\, dx\, dy + \varepsilon u(\xi, \eta) = \text{Min,}</mrow>
+        </md>
+        daß die Lösung an der Stelle <m>\xi, \eta</m> die richtige Singularität hat, also in dem hier genannten Falle <m>-\frac{\varepsilon}{8\pi} r^2 \ln r</m>.
+    </p>
+    <p>
+        Eine Erweiterung für die Abschätzung der Minimalwerte habe ich in den <pubtitle>Verhandlungen des zweiten internationalen Kongresses für technische Mechanik, Zürich 1926</pubtitle>, angegeben. (E. Trefftz, <q><articletitle>Ein Gegenstück zum Ritzschen Verfaren</articletitle></q><!-- "Verfaren" (for "Verfahren") is printed so (PDF 525). -->, S. 131.) Man kann nämlich eine Milderung des Variationsproblemes auch dadurch erreichen, daß man im Innern des gegebenen Gebietes auf die geforderte Stetigkeit oder Differenzierbarkeit verzichtet. Das ist besonders bei zusammengesetzten Gebieten von praktischer Bedeutung, wie ich dort an einem Beispiele gezeigt habe.
+    </p>
+    <p>
+        <!-- Spaced type in the original. -->
+        <em>Gemischte Randbedingungen.</em> Die bisherigen Betrachtungen über die Abschätzung der Minimalwerte bezogen sich auf die erste Randwertaufgabe, für welche bei den Differentialgleichungen zweiter Ordnung die
+        <!-- page 520 (PDF 526) -->
+        Randwerte der Funktion, bei denen vierter Ordnung die der Funktion und ihrer Normalableitung gegeben sind. Die Schwierigkeiten bei gemischten Randwertaufgaben will ich hier an einem Beispiel erläutern, an dem zugleich deutlich wird, wieweit die angegebenen Methoden auf diesen Fall übertragen werden können. Es sei ein Gebiet <m>\Omega</m> in der <m>xy</m>-Ebene gegeben, und es werde die Funktion gesucht, welche der Differentialgleichung <m>\Delta u = 0</m> genügt, und folgende Randbedingungen befriedigt: Der Rand bestehe aus zwei Teilen, Teil I und Teil II. Längs I sollen die Funktionswerte <m>u = f(s)</m>, längs II die Werte der Normalableitung <m>\frac{\partial u}{\partial \nu} = g(s)</m> vorgeschrieben sein. Dem entspricht das Variationsproblem, unter allen Funktionen, welche auf I die Werte <m>f(s)</m> annehmen, diejenige zu suchen, welche den Ausdruck
+        <md>
+            <mrow xml:id="trefftz-1928-eq-65">\frac{1}{2} \iint \operatorname{grad}^2 u\, dx\, dy - \int_{\mathrm{II}} u g(s)\, ds \tag{65}</mrow>
+        </md>
+        zum Minimum macht. Wir sehen, daß für die zum Variationsproblem konkurrierenden Funktionen die Erfüllung der Randbedingung II <m>\frac{\partial u}{\partial \nu} = g(s)</m> nicht mehr gefordert zu werden braucht; dafür ist im Minimalausdruck das Randintegral <m>\int_{\mathrm{II}} u g(s)\, ds</m> hinzugetreten. Das Ritzsche Verfahren liefert zu große Werte für den Minimalausdruck. Wenn wir nun genau wie oben eine Funktion konstruieren, die sicher einen zu kleinen Wert ergibt, indem wir nach Milderung der Randbedingungen das Variationsproblem streng lösen, so ist es offenbar, daß eine Milderung der Randbedingungen nur da vorgenommen werden kann, wo dieselben gegeben sind. Längs II, wo für das Variationsproblem keine Randbedingungen gegeben sind, kann sich nichts ändern, infolgedessen muß auch die strenge Lösung des gemilderten Variationsproblems hier die Randbedingung erfüllen, weil diese sich aus dem Variationsproblem selbst ergibt. <mdash/> Das ist die oben angekündigte Schwierigkeit. Wir müssen zur Unterschreitung des Minimalwertes eine Näherungslösung mit Partikularlösungen ansetzen, welche auf dem Randstück II die Bedingung <m>\frac{\partial v}{\partial \nu} = g(s)</m> erfüllt. Das ist nur in besonderen Fällen auf einfache Weise möglich, wenn etwa der Teil II aus einem geradlinigen oder kreisförmigen Stück der Begrenzung besteht, <mdash/> immerhin sind darin eine Reihe praktisch wichtiger Fälle enthalten.
+    </p>
+    <p>
+        Für das angegebene Beispiel würde sich die Rechnung folgendermaßen gestalten. Man macht einen Ansatz
+        <md>
+            <!-- The subscript of the last p shows no descender on the page and looks like a small o; read as ϱ like the c beside it (PDF 526). See the notes. -->
+            <mrow xml:id="trefftz-1928-eq-66">v_n(x, y) = c_0 + p_0(x, y) + \sum_1^n c_\varrho p_\varrho(x, y), \tag{66}</mrow>
+        </md>
+        <!-- page 521 (PDF 527) -->
+        in dem die <m>p_\varrho(x, y)</m> Potentialfunktionen sind, von denen <m>p_0(x, y)</m> auf Randteil II die Bedingung <m>\frac{\partial p_0}{\partial \nu} = g(s)</m> erfüllt, während für die übrigen <m>p_\varrho(x, y)</m> dort die Normalableitung verschwindet. Dann ist die Randbedingung hier für alle Werte der Koeffizienten sicher erfüllt. Diese werden so bestimmt, daß
+        <md>
+            <mrow xml:id="trefftz-1928-eq-67">\int_{\mathrm{I}} \{v_n - f(s)\} \frac{\partial p_\varrho}{\partial \nu}\, ds = 0 \qquad (0 \leqq \varrho \leqq n) \tag{67}</mrow>
+        </md>
+        ist. Geht man von diesen Gleichungen aus, indem man sie als gemilderte Randbedingungen längs des Randstücks I betrachtet, so erkennt man, daß das so gemilderte Variationsproblem durch den Ansatz <xref ref="trefftz-1928-eq-66" text="custom">(66)</xref> streng gelöst wird. Also wird der Minimalausdruck sicher zu klein, wie man auch durch direkte Rechnung bestätigen kann.
+    </p>
+    <p>
+        Damit ist, soweit es mit unseren elementaren Mitteln möglich ist, die Abschätzung der Fehler bei den direkten Methoden der Variationsrechnung ermöglicht. Hoffentlich ist dieser erste Schritt geeignet, auch die praktische Rechnung an einem kritischen Punkte zu fördern.
+    </p>
+    <p>
+        (Eingegangen am 24. 11. 1927.)
+    </p>
+    </section>
 </chapter>
