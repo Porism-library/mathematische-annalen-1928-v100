@@ -1,8 +1,1237 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gruss-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Gewebe auf Flächen in dreidimensionalen allgemeinen metrischen Räumen</title>
+    <!-- Byline as printed: "Von Gerhard Grüß in Berlin." -->
     <author>Gerhard Grüß</author>
+
+    <introduction>
+    <!-- page 1 (PDF 7) -->
     <p>
-        Not yet transcribed (printed pages 1-31).
+        Die Theorie der Kurven und Flächen in allgemeinen metrischen Räumen ist in den Grundzügen ausführlich von Herrn Finsler<fn xml:id="gruss-1928-fn-1">Paul Finsler, <pubtitle>Über Kurven und Flächen in allgemeinen Räumen</pubtitle>, Inaugural-Dissertation, Göttingen 1918.</fn> und auf anderem Wege von Herrn Berwald<fn xml:id="gruss-1928-fn-2">L. Berwald, <articletitle>Über Parallelübertragung in Räumen mit allgemeiner Maßbestimmung</articletitle>, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 34, Heft 9<ndash/>12, S. 213 ff. <articletitle>Untersuchung der Krümmung allgemeiner metrischer Räume auf Grund des in ihnen herrschenden Parallelismus</articletitle>, <pubtitle>Math. Zeitschrift</pubtitle> 25 (1926), S. 40 ff. <articletitle>Über zweidimensionale allgemeine metrische Räume</articletitle>, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3, II. Teil ebenda Heft 4.</fn> entwickelt worden, während die ersten Ansätze dazu sich schon bei Bliss, Landsberg und Synge<fn xml:id="gruss-1928-fn-3">G. A. Bliss, <articletitle>A generalization of the notion of angle</articletitle>, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 7 (1906). G. Landsberg, <articletitle>Über die Totalkrümmung</articletitle>, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 16 (1907), S. 36 und: <articletitle>Krümmungstheorie und Variationsrechnung</articletitle>, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 313 ff. J. L. Synge, <articletitle>A generalization of the Riemannian line-element</articletitle>, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 27 (1925), S. 61 ff. <!-- New paragraph in the original: --> Vgl. auch L. Berwald, <articletitle>Über die erste Krümmung der Kurven bei allgemeiner Maßbestimmung</articletitle>, <pubtitle>Lotos</pubtitle>, Prag, 67/68, S. 52 ff. P. Funk und L. Berwald: <articletitle>Flächeninhalt und Winkel in der Variationsrechnung</articletitle>, ebenda S. 45 ff.</fn> finden. Die Untersuchungen von Herrn Berwald und Finsler sind indessen so allgemeiner Natur, daß die Anwendung der dort entwickelten Methoden auf ein spezielles differentialgeometrisches Problem als Ergänzung der allgemeinen Theorie Interesse zu verdienen scheint. Einen solchen Beitrag liefert die vorliegende Arbeit, und zwar beschäftigt sie sich mit den <q>Geweben</q> oder <q>Kurvennetzen ohne Umwege</q> auf Flächen im dreidimensionalen allgemeinen metrischen Raum. Ihre Untersuchung eignet sich deshalb besonders als ein erstes Beispiel zur allgemeinen Theorie, weil man zunächst nur die elementarsten Begriffe, Bogenlänge und Winkel, benutzt
+        <!-- page 2 (PDF 8) -->
+        und so die Wirksamkeit der Theorie an einer Grundaufgabe prüft, andererseits aber auch kompliziertere Fragen anknüpfen kann. Die Arbeit bedient sich der Finslerschen Theorie, die sich für das vorliegende Problem als wirksam erweist: es zeigt sich, daß in ihrem Rahmen die Sätze über Gewebe auf Flächen im Euklidischen Raum beim Übergang zu einer allgemeinen Maßbestimmung im großen und ganzen erhalten bleiben, soweit sie nichts über die Krümmung der Gewebekurven aussagen.
     </p>
+    <p>
+        Ob sich dasselbe mit Hilfe der Berwaldschen Theorie erreichen läßt, möge einstweilen dahingestellt bleiben; gewisse Gründe scheinen mir dagegen zu sprechen, daß eine Verallgemeinerung der Gewebetheorie in so einfacher Weise möglich ist wie im Anschluß an die Theorie von Herrn Finsler.
+    </p>
+    <p>
+        Dagegen scheinen sich die Krümmungseigenschaften der Gewebe nicht ohne weiteres übertragen zu lassen.
+    </p>
+    <p>
+        Die Einordnung der Sätze über <q>Gewebe</q> bei Riemannscher Maßbestimmung in den allgemeinen Rahmen, der hier gegeben wird, deckt einige vielleicht nicht uninteressante Zusammenhänge auf.
+    </p>
+    </introduction>
+
+    <!-- Original: I. -->
+    <section xml:id="gruss-1928-sec-I">
+    <title/>
+    <p>
+        Im Raum <m>\{x, y, z\}</m> wird durch das Grundintegral eines einfachsten regulären Variationsproblems eine Maßbestimmung eingeführt: das Bogenelement der Kurve <m>\{x(t), y(t), z(t)\}</m> ist
+        <md>
+            <mrow xml:id="gruss-1928-eq-1" number="yes">ds = F\Bigl(x(t), y(t), z(t), \frac{dx}{dt}, \frac{dy}{dt}, \frac{dz}{dt}\Bigr)\, dt;</mrow>
+        </md>
+        die Bogenlänge einer Kurve <m>\{u(t), v(t)\}</m> auf der Fläche
+        <md>
+            <mrow xml:id="gruss-1928-eq-2" number="yes">x = x(u, v), \quad y = y(u, v), \quad z = z(u, v)</mrow>
+        </md>
+        wird durch das Integral
+        <md>
+            <mrow xml:id="gruss-1928-eq-3" number="yes">s \amp = \int_{t_1}^{t_2} F\Bigl(x(u, v), \ldots, \frac{\partial x}{\partial u}\frac{du}{dt} + \frac{\partial x}{\partial v}\frac{dv}{dt}, \ldots\Bigr)\, dt</mrow>
+            <mrow number="no">\amp = \int_{t_1}^{t_2} f\Bigl(u, v, \frac{du}{dt}, \frac{dv}{dt}\Bigr)\, dt</mrow>
+        </md>
+        gemessen.
+    </p>
+    <p>
+        Beim Übergang von den Parametern <m>u, v</m> zu anderen Parametern <m>\bar{u}, \bar{v}</m> durch die in einem Bereich <m>\mathfrak{B}(u, v)</m> reguläre Transformation
+        <md>
+            <mrow xml:id="gruss-1928-eq-4" number="yes">\begin{cases} u = u(\bar{u}, \bar{v}) \\ v = v(\bar{u}, \bar{v}) \end{cases}, \quad \frac{\partial(u, v)}{\partial(\bar{u}, \bar{v})} \neq 0</mrow>
+        </md>
+        <!-- page 3 (PDF 9) -->
+        geht das Bogenelement der Flächenkurve über in
+        <md>
+            <mrow>ds = \bar{f}\Bigl(\bar{u}(\tau), \bar{v}(\tau), \frac{d\bar{u}}{d\tau}, \frac{d\bar{v}}{d\tau}\Bigr)\, d\tau.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Funktion <m>f\bigl(u, v, \frac{du}{dt}, \frac{dv}{dt}\bigr)</m> und alle aus ihr durch eine reguläre Substitution <xref ref="gruss-1928-eq-4"/> hervorgehenden Funktionen sind hinsichtlich der Längenmessung auf der Fläche gleichwertig; da auch die anderen geometrischen Größen (Winkel, Krümmung usf.) invariant gegenüber der Substitution <xref ref="gruss-1928-eq-4"/> definiert werden, kann man <m>f\bigl(u, v, \frac{du}{dt}, \frac{dv}{dt}\bigr)</m> die <q>Maßbestimmung</q> der Fläche nennen.
+    </p>
+    <p>
+        Die Funktion <m>f\bigl(u, v, \frac{du}{dt}, \frac{dv}{dt}\bigr)</m> möge folgende Voraussetzungen erfüllen:
+    </p>
+    <p>
+        Sie sei definiert für alle <m>u, v</m> eines Bereiches, auf dessen Untersuchung wir uns beschränken, und für alle <m>u' = \frac{du}{dt}</m>, <m>v' = \frac{dv}{dt}</m> mit Ausnahme des Wertepaares <m>u' = 0</m>, <m>v' = 0</m>.
+    </p>
+    <p>
+        Sie sei definit und speziell <m>\neq 0</m> in dem Bereich.
+    </p>
+    <p>
+        Sie sei positiv homogen erster Ordnung in bezug auf <m>u', v'</m>.
+    </p>
+    <p>
+        Sie besitze stetige partielle Ableitungen genügend hoher Ordnung nach allen Variablen.
+    </p>
+    <p>
+        Der dritten Voraussetzung zufolge gelten die Gleichungen
+        <md>
+            <mrow xml:id="gruss-1928-eq-5" number="yes">\left\{\begin{array}{l} \left.\begin{array}{l} f(u, v, ku', kv') = k f(u, v, u', v') \\ \dfrac{\partial f}{\partial \alpha}(u, v, ku', kv') = \dfrac{\partial f}{\partial \alpha}(u, v, u', v') \qquad (\alpha = u', v') \\ \dfrac{\partial^2 f}{\partial \alpha\, \partial \beta}(u, v, ku', kv') = \dfrac{1}{k}\, \dfrac{\partial^2 f}{\partial \alpha\, \partial \beta}(u, v, u', v') \qquad (\alpha, \beta = u', v') \end{array}\right\} k > 0 \\ u' \dfrac{\partial f}{\partial u'} + v' \dfrac{\partial f}{\partial v'} = f; \;\; \dfrac{1}{v'^2}\, \dfrac{\partial^2 f}{\partial u'^2} = -\dfrac{1}{u' v'}\, \dfrac{\partial^2 f}{\partial u'\, \partial v'} = \dfrac{1}{u'^2}\, \dfrac{\partial^2 f}{\partial v'^2} = f_1(u, v, u', v'). \end{array}\right.</mrow>
+        </md>
+    </p>
+    <p>
+        Sämtliche über <m>f(u, v, u', v')</m> gemachten Voraussetzungen sind auch für die aus <m>f</m> durch Anwendung von <xref ref="gruss-1928-eq-4"/> erzeugten Funktionen erfüllt.
+    </p>
+    <p>
+        Durch die Gleichung
+        <md>
+            <mrow xml:id="gruss-1928-eq-6" number="yes">d\bar{u}\, \frac{\partial f}{\partial u'}(u, v, u', v') + d\bar{v}\, \frac{\partial f}{\partial v'}(u, v, u', v') = 0</mrow>
+        </md>
+        wird dem gerichteten Linienelement <m>\{u, v, u'dt, v'dt\}</m> das transversale Linienelement zugeordnet: <m>\{\bar{u} = u, \bar{v} = v, d\bar{u}, d\bar{v}\}</m>. Sind <m>u'</m> und <m>v'</m> durch die Differentialgleichungen <m>u' = u'(u, v)</m>, <m>v' = v'(u, v)</m> einer einparametrigen Kurvenschar als Funktionen des Ortes auf der Fläche gegeben, dann stellt Gleichung <xref ref="gruss-1928-eq-6"/> die Differentialgleichung der Transversalen der ersten Kurvenschar dar; ist diese speziell eine Schar von Extremalen des Variationsproblems
+        <md>
+            <mrow>\delta \int_{t_1}^{t_2} f(u, v, u', v')\, dt = 0,</mrow>
+        </md>
+        <!-- page 4 (PDF 10) -->
+        also eine Schar von <m>\infty^1</m> Integralkurven der Euler-Weierstraßschen Differentialgleichung
+        <md>
+            <mrow xml:id="gruss-1928-eq-7" number="yes">G(u, v, u', v', u'', v'') \equiv (u'v'' - v'u'') f_1 + \frac{\partial^2 f}{\partial v'\, \partial u} - \frac{\partial^2 f}{\partial u'\, \partial v} = 0,</mrow>
+        </md>
+        dann schneiden die Integralkurven der Gleichung <xref ref="gruss-1928-eq-6"/> auf den Extremalen Kurvenstücke ab, für die das Integral
+        <md>
+            <mrow>\int f(u, v, u', v')\, dt</mrow>
+        </md>
+        denselben Wert hat. Mit anderen Worten: die Transversalen einer Schar geodätischer Linien (im Sinne der Maßbestimmung <m>f</m>) sind geodätische Äquidistante<fn xml:id="gruss-1928-fn-4">Vgl. z. B. A. Kneser, <pubtitle>Lehrbuch der Variationsrechnung</pubtitle>, 2. Aufl. 1925, S. 138 ff., sowie C. Carathéodory, <pubtitle>Acta Math.</pubtitle> 47 (1925), Heft 3.</fn>.
+    </p>
+    <p>
+        Den Winkelbegriff hat Herr Finsler<fn xml:id="gruss-1928-fn-5">Finsler, a. a. O. S. 38 ff.</fn> der allgemeinen Maßbestimmung folgendermaßen angepaßt: Der Cosinus des Schnittwinkels <m>\varphi</m> der Kurven <m>C</m> und <m>\Gamma</m> ist gleich dem Grenzwert des Verhältnisses der transversalen Projektion auf <m>C</m> einer auf <m>\Gamma</m> abgetragenen Bogenlänge zu dieser Bogenlänge selbst, für den Fall, daß die projizierte Bogenlänge gegen Null konvergiert. <q>Transversale Projektion</q> soll heißen, daß die projizierende Kurve Transversale von <m>C</m> ist. Aus <m>\cos\varphi</m> folgt <m>\varphi</m> durch die Bestimmung, daß <m>|\varphi|</m> möglichst klein und <m>\operatorname{sign}\varphi</m> willkürlich ist. Herr Finsler zeigt, daß <m>\cos\widehat{C\Gamma} = \cos\widehat{\Gamma C}</m> nur für den Fall der Riemannschen Maßbestimmung <m>f = \sqrt{Eu'^2 + 2Fu'v' + Gv'^2}</m> gilt, oder wenn sich die Kurven <m>C</m> und <m>\Gamma</m> berühren: dann ist <m>\cos\widehat{C\Gamma} = \cos\widehat{\Gamma C} = 1</m>. Da wir es hier mit einer allgemeinen Maßbestimmung zu tun haben, und auch von Null verschiedene Winkel auftreten werden, muß eine Verabredung getroffen werden, aus der hervorgeht, welcher von den beiden Schenkeln eines Winkels jeweils zu bevorzugen ist. In den folgenden Untersuchungen spielen meist nur Paare von Winkeln eine Rolle, die einen Schenkel gemeinsam haben. Demgemäß verabreden wir, daß bei solchen benachbarten Winkeln der gemeinsame Schenkel bevorzugt sein soll: seine Transversale soll die projizierende Kurve sein, auf den anderen Schenkeln werden die zu projizierenden Längen abgetragen. Wir wollen dafür kurz sagen: <q>Die Winkel werden zum gemeinsamen Schenkel hin gemessen.</q> Wenn ausnahmsweise auch einzelne Winkel auftreten, wird die Abhängigkeit von der Reihenfolge der Schenkel beachtet werden.
+    </p>
+    <p>
+        Sind die Gleichungen der sich schneidenden Kurven
+        <md>
+            <mrow>(C)\colon \qquad u = u_0(t), \quad v = v_0(t)</mrow>
+        </md>
+        <!-- page 5 (PDF 11) -->
+        und
+        <md>
+            <mrow>(\Gamma)\colon \qquad u = u_1(\tau), \quad v = v_1(\tau),</mrow>
+        </md>
+        und ist <m>\varphi</m> der von der Kurve <m>(\Gamma)</m> zur Kurve <m>(C)</m> hin gemessene Winkel, dann ist nach der Finslerschen Definition<fn xml:id="gruss-1928-fn-6">Die Größe <m>\cos\varphi</m> läßt sich an der Eichkurve der <m>f</m>-Geometrie, d. h. der Indikatrix des zugehörigen Variationsproblems, geometrisch deuten. Ihre Gleichung ist bei <m>u' = \lambda\xi</m>, <m>v' = \lambda\eta</m> in kartesischen Koordinaten <m>f(u, v, \xi, \eta) = 1</m>, wobei <m>\lambda > 0</m> aus dieser Gleichung folgt, oder in Polarkoordinaten <m>(\varrho\cos\vartheta = \xi,\ \varrho\sin\vartheta = \eta)</m> <m>f(u, v, \cos\vartheta, \sin\vartheta) = 1, \varrho</m><!-- As printed: "1, ϱ" here and "1, ϱ(ξ₀, η₀)" below; the sense calls for 1/ϱ (PDF 11). -->; <m>u</m> und <m>v</m> sind Parameter. Der Cosinus des von der Richtung <m>(u', v')</m> zur Richtung <m>(u_0', v_0')</m> gemessenen Winkels <m>\varphi</m> ist bei (s. Figur<!-- The figure (Fig. 1) is set beside this footnote in the original; it follows the paragraph here, since a footnote holds no figure. -->) <!-- The next four lines are displays in the original; a footnote holds no display, so they are set inline. --> <m>u' = \lambda\xi = \lambda\varrho\cos\vartheta, \quad v' = \lambda\eta = \lambda\varrho\sin\vartheta,</m> <m>u_0' = \lambda_0\xi_0 = \lambda_0\varrho_0\cos\vartheta_0, \quad v_0' = \lambda_0\eta_0 = \lambda_0\varrho_0\sin\vartheta_0,</m> <m>\cos\varphi = \xi\cdot f_\xi(\xi_0, \eta_0) + \eta\cdot f_\eta(\xi_0, \eta_0),</m> <m>\cos\varphi = \sqrt{f_\xi^2(\xi_0, \eta_0) + f_\eta^2(\xi_0, \eta_0)}\cdot\varrho(\xi, \eta)\cos\alpha.</m> Wegen <m>\xi\cdot f_\xi + \eta\cdot f_\eta = 1</m> ist <m>\sqrt{f_\xi^2(\xi_0, \eta_0) + f_\eta^2(\xi_0, \eta_0)} = 1, \varrho(\xi_0, \eta_0)\cos\varepsilon</m><!-- As printed: "cos ε" here, where the line above has "cos α" (PDF 11). --> und endlich <m>\cos\varphi = QO : Q_0O</m>. Wenn die Indikatrix überall konvex ist, folgt aus <m>\varphi = 0</m> <m>Q = Q_0</m> und <m>P = P_0</m>: Zwei Linienelemente sind identisch, wenn sie den Winkel Null bilden. Ist die Indikatrix nicht durchweg konvex, dann gilt dies nur bei Beschränkung auf eine genügend kleine Umgebung der einen Richtung. Herr Finsler macht diese Einschränkung nicht. Die Konstruktion der Transversalenrichtung ist eindeutig; die Konstruktion zweier Richtungen, die mit einer gegebenen Richtung einen vorgeschriebenen Winkel bilden, nur dann, wenn die Indikatrix konvex ist; Entsprechendes gilt für die Konstruktion der Winkelhalbierenden zweier Richtungen.</fn>
+        <md>
+            <mrow xml:id="gruss-1928-eq-8" number="yes">\cos\varphi = \frac{u_1' f_{u'}(u, v, u_0', v_0') + v_1' f_{v'}(u, v, u_0', v_0')}{f(u, v, u_1', v_1')} \qquad \Bigl(f_{u'} = \frac{\partial f}{\partial u'},\ f_{v'} = \frac{\partial f}{\partial v'}\Bigr).</mrow>
+        </md>
+    </p>
+    <!-- Fig. 1 stands beside footnote 6 in the original (PDF 11). -->
+    <figure xml:id="gruss-1928-fig-1">
+        <caption/>
+        <image source="gruss-1928-figure-1" width="45%">
+            <description><p>The indicatrix, a closed oval, with centre O. From O, a ray runs through the point Q and the point Q₀ on the oval and beyond, ending in an arrow; a segment marked ϱ₀ runs to the point P₀(ξ₀, η₀) on the oval, and a segment marked ϱ to the point P(ξ, η) on the oval. The tangent to the oval at P₀ crosses the ray beyond Q₀; a line from P, nearly parallel to that tangent, meets the ray at Q. The angle φ lies at O between the ray and OP₀, the angle α between OP₀ and OP.</p></description>
+        </image>
+    </figure>
+    <p>
+        Man bemerke, daß der Winkel zwischen zwei Richtungen derselbe ist, wenn man ihn im Sinne der Maßbestimmung <m>f</m> und in dem der Maßbebestimmung<!-- As printed: "Maßbe-" at the line end, "bestimmung" on the next line (PDF 11). --> <m>P(u, v)\cdot f</m> <m>(P \neq 0)</m> mißt. Im folgenden wird verschiedentlich ein solcher <q>Multiplikator</q> <m>P</m> benutzt werden, der eine Funktion allein des Ortes auf der Fläche ist. Er soll durch die Forderung bestimmt werden, daß eine beliebig vorgegebene Schar von <m>\infty^1</m> Kurven eine Schar geodätischer Linien ist im Sinne der Maßbestimmung <m>P(u, v)\cdot f(u, v, u', v')</m>. Die Frage nach diesem Multiplikator <m>P(u, v)</m> ist also ein spezieller Fall des von Darboux<fn xml:id="gruss-1928-fn-7">Darboux, <pubtitle>Théorie des surfaces</pubtitle> 3, Nr. 604, 605. O. Bolza, <pubtitle>Vorlesungen über die Variationsrechnung</pubtitle>, S. 37.</fn> allgemein gelösten <q>inversen Problems der Variationsrechnung</q>. Sei die Kurvenschar durch ihre Differentialgleichungen
+        <!-- page 6 (PDF 12) -->
+        <md>
+            <mrow xml:id="gruss-1928-eq-9" number="yes">\begin{cases} \dfrac{du}{dt} = u'(u, v) \\[1ex] \dfrac{dv}{dt} = v'(u, v) \end{cases}</mrow>
+        </md>
+        gegeben, wobei <m>t</m> einen beliebigen Parameter auf den Kurven bedeute. Die Integralkurven dieser Gleichung sind dann und nur dann geodätische Linien im Sinne der Maßbestimmung <m>P\cdot f</m>, wenn ihre Gleichungen die Euler-Weierstraßsche Differentialgleichung <xref ref="gruss-1928-eq-7"/> <m>G = 0</m> befriedigen, in der <m>f</m> durch <m>P\cdot f</m> zu ersetzen ist. Sie stellt folgende partielle Differentialgleichung für <m>P</m> dar:
+        <md>
+            <mrow>\amp P(u, v)\cdot\Bigl\{f_1\Bigl[u'^2\frac{\partial v'}{\partial u} + u'v'\Bigl(\frac{\partial v'}{\partial v} - \frac{\partial u'}{\partial u}\Bigr) - v'^2\frac{\partial u'}{\partial v}\Bigr] + \frac{\partial^2 f}{\partial v'\, \partial u} - \frac{\partial^2 f}{\partial u'\, \partial v}\Bigr\}</mrow>
+            <mrow>\amp \qquad + \frac{\partial P}{\partial u}\cdot\frac{\partial f}{\partial v'} - \frac{\partial P}{\partial v}\cdot\frac{\partial f}{\partial u'} = 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow xml:id="gruss-1928-eq-10" number="yes">G\cdot P(u, v) + \frac{\partial P}{\partial u}\cdot f_{v'} - \frac{\partial P}{\partial v}\cdot f_{u'} = 0,</mrow>
+        </md>
+        wobei in <m>G</m> die Funktion <m>f</m> einzusetzen ist. Sind die Integralkurven der Gleichung <xref ref="gruss-1928-eq-9"/> Extremalen im Sinne der Maßbestimmung <m>f</m>, dann folgt aus <xref ref="gruss-1928-eq-10"/> und <xref ref="gruss-1928-eq-6"/>
+        <md>
+            <mrow>\frac{\partial P}{\partial u}\, d\bar{u} + \frac{\partial P}{\partial v}\, d\bar{v} = dP = 0</mrow>
+        </md>
+        längs der Transversalen der Kurvenschar, d. h. die Kurven <m>P = \text{konst.}</m> sind Äquidistanten im <m>f</m>-Sinne, was unmittelbar einleuchtet.
+    </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="gruss-1928-sec-II">
+    <title/>
+    <p>
+        Entsprechend der Definition der Kurvennetze ohne Umwege auf Flächen im Euklidischen Raum<fn xml:id="gruss-1928-fn-8">Ausführliche Literatur vgl. G. Scheffers, <pubtitle>Einführung in die Theorie der Kurven in der Ebene und im Raum</pubtitle>, 2. Aufl., 1 (1921), S. 181. Der Name <q>Kurvennetz ohne Umwege</q> zuerst bei G. Scheffers, <articletitle>Ebene Kurvennetze ohne Umwege</articletitle>, <pubtitle>Berichte über die Verh. d. Kgl. Sächs. Ges. d. Wissensch. zu Leipzig, math.-phys. Kl.</pubtitle>, 57 (1905), S. 353. Die charakteristische Eigenschaft dieser Netze kommt schon vor bei R. Rothe, <articletitle>Bemerkungen über ein spezielles krummliniges Koordinatensystem</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 1 (1902), S. 47.</fn> wird der Begriff der Gewebe beim Übergang zur allgemeinen Maßbestimmung <xref ref="gruss-1928-eq-3"/> folgendermaßen gefaßt: Ein Kurvennetz heißt <q>ohne Umwege im Sinne der Maßbestimmung <m>f</m></q> oder kurz ein <m>f</m>-Gewebe, wenn die im <m>f</m>-Sinne gemessene Bogenlänge eines beliebigen geschlossenen nur aus Netzkurven bestehenden Weges null ist, oder, was offenbar dasselbe ist, wenn die auf Kurven des Netzes gemessene Entfernung irgend zweier Punkte unabhängig ist von der speziellen Wahl des
+        <!-- page 7 (PDF 13) -->
+        verbindenden Weges. Voraussetzung ist dabei, daß die Netzkurven in bestimmter Weise orientiert sind: beim Durchlaufen der Kurven im einen oder anderen Sinne ist die Bogenlänge positiv bzw. negativ zu zählen, was stets möglich ist, da <m>f(u, v, u', v')</m> definit ist. Das Netz
+        <md>
+            <mrow xml:id="gruss-1928-eq-11" number="yes">\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta), \end{cases} \quad \frac{\partial(u, v)}{\partial(\alpha, \beta)} \neq 0</mrow>
+        </md>
+        ist also dann und nur dann ein Gewebe, wenn für jeden geschlossenen Weg aus Kurven <m>\alpha = \text{konst.}</m> bzw. <m>\beta = \text{konst.}</m>
+        <md>
+            <mrow>\oint ds_{\alpha, \beta} \equiv \oint \Bigl[f\Bigl(u, v, \frac{\partial u}{\partial \alpha}, \frac{\partial v}{\partial \alpha}\Bigr)\, d\alpha + f\Bigl(u, v, \frac{\partial u}{\partial \beta}, \frac{\partial v}{\partial \beta}\Bigr)\, d\beta\Bigr] = 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow xml:id="gruss-1928-eq-12" number="yes">J \equiv \frac{\partial}{\partial \alpha} f\Bigl(u, v, \frac{\partial u}{\partial \beta}, \frac{\partial v}{\partial \beta}\Bigr) - \frac{\partial}{\partial \beta} f\Bigl(u, v, \frac{\partial u}{\partial \alpha}, \frac{\partial v}{\partial \alpha}\Bigr) = 0</mrow>
+        </md>
+        gilt. Eine leichte Rechnung zeigt, daß diese Bedingung mit der von Herrn Rothe<fn xml:id="gruss-1928-fn-9">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetz ohne Umwege</q>)</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle>, VII. Jahrg. (1907), 1. Stück, S. 15.</fn> angegebenen übereinstimmt, wenn
+        <md>
+            <mrow>f(u, v, u', v') = \sqrt{Eu'^2 + 2Fu'v' + Gv'^2}</mrow>
+        </md>
+        ist. Die Integrabilitätsbedingung läßt sich durch Einführung der Winkelhalbierenden
+        <md>
+            <mrow xml:id="gruss-1928-eq-13" number="yes">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases}</mrow>
+        </md>
+        der Netzkurven auf eine für die Untersuchung der Gewebeeigenschaft brauchbarere Form bringen. Dabei hat man unter den Kurven <xref ref="gruss-1928-eq-13"/> entsprechend der Finslerschen Winkeldefinition und der Verabredung, die Winkelpaare zum gemeinsamen Schenkel hin zu messen, die Integralkurven folgender Differentialgleichung zu verstehen:
+        <md>
+            <mrow xml:id="gruss-1928-eq-14" number="yes">\frac{u_\alpha f_{u'}(u, v, u_0', v_0') + v_\alpha f_{v'}(u, v, u_0', v_0')}{f(u, v, u_\alpha, v_\alpha)} = \frac{u_\beta f_{u'}(u, v, u_0', v_0') + v_\beta f_{v'}(u, v, u_0', v_0')}{f(u, v, u_\beta, v_\beta)},</mrow>
+        </md>
+        in der
+        <md>
+            <mrow>u_\alpha = \frac{\partial u}{\partial \alpha}, \quad v_\alpha = \frac{\partial v}{\partial \alpha}, \quad u_\beta = \frac{\partial u}{\partial \beta}, \quad v_\beta = \frac{\partial v}{\partial \beta}</mrow>
+        </md>
+        den Gleichungen <xref ref="gruss-1928-eq-11"/> zufolge Funktionen von <m>u</m> und <m>v</m> sind. Wegen der positiven Homogenität nullter Ordnung von <m>f_{u'}, f_{v'}</m> hinsichtlich <m>u', v'</m> erhält man aus <xref ref="gruss-1928-eq-14"/>
+        <md>
+            <mrow>\frac{du_0}{dv_0} = \lambda(u, v),</mrow>
+        </md>
+        <!-- page 8 (PDF 14) -->
+        wo <m>\lambda(u, v)</m> eine i. a. mehrdeutige Funktion des Ortes <m>(u, v)</m> bedeutet; der Grad der Mehrdeutigkeit ist, wenn die Maßbestimmung in den Variablen <m>u'</m> und <m>v'</m> algebraisch ist, die von Landsberg<fn xml:id="gruss-1928-fn-10">G. Landsberg, <articletitle>Über die Krümmung in der Variationsrechnung</articletitle>, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 321.</fn> eingeführte charakteristische Zahl des Feldes. In dem vorliegenden Falle genügt es, einen eindeutigen Zweig <m>\lambda_0(u, v)</m> von <m>\lambda(u, v)</m> herauszugreifen und durch Integration der Gleichung
+        <md>
+            <mrow xml:id="gruss-1928-eq-lambda0">\frac{du_0}{dv_0} = \lambda_0(u, v)</mrow>
+        </md>
+        in einem Bereich der <m>u</m>-<m>v</m>-Ebene, in dem <m>\lambda(u, v)</m> keinen Verzweigungspunkt besitzt, eine Schar von Winkelhalbierenden des Netzes zu konstruieren, die durch Gleichung <xref ref="gruss-1928-eq-13"/> dargestellt sein möge. Der Winkel <m>\omega</m> zwischen den Kurven <xref ref="gruss-1928-eq-13"/> und den Netzkurven, der der <q>halbe Maschenwinkel</q> des Netzes heißen soll, ist eine durch die Gleichung <xref ref="gruss-1928-eq-14"/> wohlbestimmte Funktion von <m>u</m> und <m>v</m>:
+        <md>
+            <mrow xml:id="gruss-1928-eq-15" number="yes">\cos\omega = \frac{u_\alpha f_{u'}(u, v, u_0', v_0') + \ldots}{f(u, v, u_\alpha, v_\alpha)} = \frac{u_\beta f_{u'}(u, v, u_0', v_0') + \ldots}{f(u, v, u_\beta, v_\beta)}.</mrow>
+        </md>
+        Man führe nun in die Integrabilitätsbedingung <xref ref="gruss-1928-eq-12"/> aus Gleichung <xref ref="gruss-1928-eq-15"/>
+        <md>
+            <mrow>f(u, v, u_\alpha, v_\alpha) \amp = \frac{1}{\cos\omega}\, [u_\alpha f_{u'}(u, v, u_0', v_0') + v_\alpha f_{v'}(u, v, u_0', v_0')],</mrow>
+            <mrow>f(u, v, u_\beta, v_\beta) \amp = \frac{1}{\cos\omega}\, [u_\beta f_{u'}(u, v, u_0', v_0') + v_\beta f_{v'}(u, v, u_0', v_0')]</mrow>
+        </md>
+        ein; so erhält man nach leichter Zwischenrechnung
+        <md>
+            <mrow xml:id="gruss-1928-eq-16" number="yes">J = \frac{\partial(u, v)}{\partial(\alpha, \beta)} \Bigl[\frac{G(u_0, v_0)}{\cos\omega} + \Bigl(\frac{\partial \omega}{\partial u} f_{v'}(u, v, u_0', v_0') - \frac{\partial \omega}{\partial v} f_{u'}(u, v, u_0', v_0')\Bigr) \frac{d}{d\omega}\Bigl(\frac{1}{\cos\omega}\Bigr)\Bigr],</mrow>
+        </md>
+        worin <m>G(u_0, v_0)</m> die linke Seite der Gleichung <xref ref="gruss-1928-eq-7"/> ist, genommen für die Funktionen <m>u = u_0(t, A)</m>, <m>v = v_0(t, A)</m>, d. h. für die Winkelhalbierenden. Wegen
+        <md>
+            <mrow>\frac{\partial(u, v)}{\partial(\alpha, \beta)} \neq 0</mrow>
+        </md>
+        geht, wenn noch
+        <md>
+            <mrow>\frac{1}{\cos\omega} = p(u, v)</mrow>
+        </md>
+        gesetzt wird, die Integrabilitätsbedingung <xref ref="gruss-1928-eq-12"/> über in
+        <md>
+            <mrow xml:id="gruss-1928-eq-17" number="yes">p\cdot G(u_0, v_0) + \frac{\partial p}{\partial u} f_{v'}(u, v, u_0', v_0') - \frac{\partial p}{\partial v} f_{u'}(u, v, u_0', v_0') = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Für die eben durchgeführte Umformung der Gleichung <xref ref="gruss-1928-eq-12"/> ist <m>\cos\omega \neq 0</m>
+        <!-- page 9 (PDF 15) -->
+        in dem ganzen Bereich erforderlich. Dies ist indessen sicherlich erfüllt, da aus <m>\cos\omega = 0</m>
+        <md>
+            <mrow>u_\alpha f_{u'}(\ldots u_0', v_0') + v_\alpha f_{v'}(\ldots u_0', v_0') = 0,</mrow>
+            <mrow>u_\beta f_{u'}(\ldots u_0', v_0') + v_\beta f_{v'}(\ldots u_0', v_0') = 0</mrow>
+        </md>
+        und weiter
+        <md>
+            <mrow>\frac{\partial(u, v)}{\partial(\alpha, \beta)} = 0</mrow>
+        </md>
+        folgen würde, weil <m>f_{u'}</m> und <m>f_{v'}</m> wegen <m>f \neq 0</m> nicht zugleich verschwinden können.
+    </p>
+    <p>
+        Die vorbereitenden Betrachtungen mögen durch die Einführung einiger neuer Bezeichnungen abgeschlossen werden, die eine kürzere Formulierung der Resultate gestatten.
+    </p>
+    <p>
+        1. In ihrem Schnittpunkt schließen je eine <m>\alpha</m>-Kurve und eine <m>\beta</m>-Kurve des Netzes <xref ref="gruss-1928-eq-11"/> den gleichen Winkel <m>\omega</m> mit der durch den Schnittpunkt gehenden Kurve der Schar <xref ref="gruss-1928-eq-13"/> ein. In seiner Nähe sind die <m>\alpha</m>- und <m>\beta</m>-Kurven also <q>Spiegelbilder</q> voneinander bezüglich der Integralkurve <m>\{u_0, v_0\}</m> von <xref ref="gruss-1928-eq-14"/>. Dafür werde kurz gesagt: Das <m>\alpha</m>-<m>\beta</m>-Netz ist <em>spiegelbildlich</em><fn xml:id="gruss-1928-fn-11">Vgl. R. v. Lilienthal, <pubtitle>Vorlesungen über Differentialgeometrie</pubtitle> 2, S. 245.</fn> bezüglich der Schar <m>\{u_0, v_0\}</m> der Winkelhalbierenden.
+    </p>
+    <p>
+        2. Weiter soll ein Netz <xref ref="gruss-1928-eq-11"/>, das zu der Schar
+        <md>
+            <mrow>u = u_0(t, A), \quad v = v_0(t, A)</mrow>
+        </md>
+        spiegelbildlich ist, bezüglich der Schar
+        <md>
+            <mrow>u = u_1(\tau, B), \quad v = v_1(\tau, B)</mrow>
+        </md>
+        <em>gestreift</em><fn xml:id="gruss-1928-fn-12">Vgl. R. Rothe, <articletitle>Über die Bekleidung einer Oberfläche mit einem biegsamen unausdehnbaren Netz</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 5 (1906), 1. Stück, S. 9.</fn> heißen, wenn der Winkel <m>\omega</m> längs der Kurven <m>B = \text{konst.}</m> konstant ist.
+    </p>
+    <p>
+        3. Endlich denke man sich zu einer vorgegebenen Schar von <m>\infty^1</m> Kurven eine zweite Schar so konstruiert, daß ihre Elemente auf denen der ersten Schar gleiche Stücke im Sinne der Maßbestimmung <m>f</m> abschneiden; etwa dadurch, daß man die erste Schar durch eine beliebige Kurve schneidet, so daß der Cosinus des Winkels stets <m>\neq 0</m>, <m>\neq 1</m> ist, und von der Schnittkurve aus auf den Kurven der ersten Schar gleiche Längen abträgt und dann entsprechende Punkte verbindet. Dann sollen die Kurven der zweiten Schar schiefwinklige Äquidistante oder kürzer <em>schiefe Äquidistante</em> der ersten Schar heißen, wenn sie nicht zugleich Transversalen sind, andernfalls schlechthin Äquidistante. Das Adjektiv <q>schiefwinklig</q> soll darauf
+        <!-- page 10 (PDF 16) -->
+        hinweisen, daß die Gleichung <xref ref="gruss-1928-eq-6"/> nicht erfüllt ist für die Linienelemente der ersten und zweiten Schar, d. h. daß <m>\cos\omega \neq 0</m> ist, und ferner, daß <m>\cos\omega \neq 1</m> ist.
+    </p>
+    <p>
+        Nach diesen Vorbereitungen lassen sich folgende Sätze über gestreifte Kurvennetze ohne Umwege aussprechen.
+    </p>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="gruss-1928-sec-III">
+    <title/>
+    <!-- Original: Satz Ia -->
+    <theorem xml:id="gruss-1928-satz-Ia">
+        <title>Ia</title>
+        <statement>
+            <p>
+                Ein zu einer einparametrigen Extremalenschar
+                <md>
+                    <mrow xml:id="gruss-1928-eq-18" number="yes">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases}</mrow>
+                </md>
+                spiegelbildliches Netz
+                <md>
+                    <mrow xml:id="gruss-1928-eq-19" number="yes">\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta) \end{cases}</mrow>
+                </md>
+                ist ein Gewebe, wenn es bezüglich der Transversalen
+                <md>
+                    <mrow xml:id="gruss-1928-eq-20" number="yes">\begin{cases} u = u_1(\tau, B) \\ v = v_1(\tau, B) \end{cases}</mrow>
+                </md>
+                gestreift ist.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz Ib -->
+    <theorem xml:id="gruss-1928-satz-Ib">
+        <title>Ib</title>
+        <statement>
+            <p>
+                Wenn ein Gewebe <xref ref="gruss-1928-eq-19"/> zur Extremalenschar <xref ref="gruss-1928-eq-18"/> spiegelbildlich ist, dann ist es bezüglich der zu <xref ref="gruss-1928-eq-18"/> transversalen Schar <xref ref="gruss-1928-eq-20"/> gestreift.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz Ic -->
+    <theorem xml:id="gruss-1928-satz-Ic">
+        <title>Ic</title>
+        <statement>
+            <p>
+                Wenn ein Gewebe bezüglich der Transversalen seiner Winkelhalbierenden gestreift ist, dann sind die Winkelhalbierenden Extremalen.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Beweise folgen sofort aus den Gleichungen
+        <md>
+            <mrow xml:id="gruss-1928-eq-6-bis">du_1 f_{u'}(u, v, u_0', v_0') + dv_1 f_{v'}(u, v, u_0', v_0') = 0 \tag{6}</mrow>
+        </md>
+        und
+        <md>
+            <mrow xml:id="gruss-1928-eq-17-bis">J = \frac{G(u_0, v_0)}{\cos\omega} + \frac{\partial}{\partial u}\Bigl(\frac{1}{\cos\omega}\Bigr) f_{v'}(u, v, u_0', v_0') - \frac{\partial}{\partial v}\Bigl(\frac{1}{\cos\omega}\Bigr) f_{u'}(u, v, u_0', v_0') = 0; \tag{17}</mrow>
+        </md>
+        denn aus
+        <md>
+            <mrow xml:id="gruss-1928-eq-21" number="yes">G(u_0, v_0) = 0</mrow>
+        </md>
+        und
+        <md>
+            <mrow xml:id="gruss-1928-eq-22" number="yes">\frac{\partial}{\partial u}\Bigl(\frac{1}{\cos\omega}\Bigr) du_1 + \frac{\partial}{\partial v}\Bigl(\frac{1}{\cos\omega}\Bigr) dv_1 = 0</mrow>
+        </md>
+        folgt <xref ref="gruss-1928-eq-17-bis" text="custom">(17)</xref>, (Beweis von Satz <xref ref="gruss-1928-satz-Ia" text="custom">Ia</xref>).
+    </p>
+    <p>
+        Aus <xref ref="gruss-1928-eq-17-bis" text="custom">(17)</xref> und <xref ref="gruss-1928-eq-21"/> folgt <xref ref="gruss-1928-eq-22"/>, (Beweis von Satz <xref ref="gruss-1928-satz-Ib" text="custom">Ib</xref>).
+    </p>
+    <p>
+        Aus <xref ref="gruss-1928-eq-17-bis" text="custom">(17)</xref> und <xref ref="gruss-1928-eq-22"/> folgt <xref ref="gruss-1928-eq-21"/>, weil
+        <md>
+            <mrow>\frac{1}{\cos\omega} = \frac{f(u, v, u_\alpha, v_\alpha)}{u_\alpha f_{u'}(\ldots u_0', v_0') + v_\alpha f_{v'}(\ldots u_0', v_0')} \neq 0</mrow>
+        </md>
+        <!-- The page shows "u₀'. v₀'" in the first term of the denominator, a faint mark where the second term has a comma (PDF 16). -->
+        ist (Beweis von Satz <xref ref="gruss-1928-satz-Ic" text="custom">Ic</xref>).
+    </p>
+    <!-- page 11 (PDF 17) -->
+    <p>
+        Der Inhalt des Satzes <xref ref="gruss-1928-satz-Ia" text="custom">I</xref> kann durch einen geometrischen Beweis unmittelbar veranschaulicht werden, indem man die ursprüngliche Definition des Cosinus als Limes des Verhältnisses zweier (verallgemeinerter) Bogenlängen <m>\int ds = \int f\, dt</m> benutzt.
+    </p>
+    <p>
+        Um Satz <xref ref="gruss-1928-satz-Ia" text="custom">Ia</xref> auf diesem Wege zu beweisen, zeigt man zunächst, daß folgender Hilfssatz gilt:
+    </p>
+    <!-- Original: Hilfssatz (unnumbered; the statement is set in upright type after the word "Hilfssatz" in the preceding sentence) -->
+    <lemma xml:id="gruss-1928-hilfssatz">
+        <statement>
+            <p>
+                Die Transversalen einer Extremalenschar schneiden auf den beiden Kurvenscharen eines Netzes, das zur Extremalenschar spiegelbildlich und bezüglich der Transversalenschar gestreift ist, gleiche Längen ab, d. h. sie sind schiefe Äquidistante <q>des Netzes</q>.
+            </p>
+        </statement>
+    </lemma>
+    <proof>
+        <p>
+            <m>\{u_1(\tau, B), v_1(\tau, B)\}</m> und <m>\{u_1(\tau, B + dB), v_1(\tau, B + dB)\}</m> seien zwei benachbarte Transversalen, <m>B</m> bedeute den auf den Extremalen gemessenen Abstand der ersten Transversale von einer willkürlichen <m>0</m>-Transversalen. Die beiden Kurven schneiden auf zwei beliebigen Kurven <m>\beta = \beta_1</m> und <m>\alpha = \alpha_1</m> des Netzes <m>u = u(\alpha, \beta)</m>, <m>v = v(\alpha, \beta)</m> Bogenlängen <m>\int f\, dt</m> ab, deren Differentiale sind:
+            <md>
+                <mrow>ds_\alpha \amp = ds_{\beta = \beta_1} = \frac{d}{dB}\Bigl[\int f\Bigl(u(\alpha, \beta_1), v(\alpha, \beta_1), \frac{\partial u}{\partial \alpha}, \frac{\partial v}{\partial \alpha}\Bigr)\, d\alpha\Bigr]\, dB,</mrow>
+                <mrow>ds_\beta \amp = ds_{\alpha = \alpha_1} = \frac{d}{dB}\Bigl[\int f\Bigl(u(\alpha_1, \beta), v(\alpha_1, \beta), \frac{\partial u}{\partial \beta}, \frac{\partial v}{\partial \beta}\Bigr)\, d\beta\Bigr]\, dB,</mrow>
+            </md>
+            wo die Integrale über die den Schnittpunkten der Transversalen mit den Netzkurven entsprechenden <m>\alpha</m>- bzw. <m>\beta</m>-Bereiche zu erstrecken sind. Hinsichtlich der Winkel <m>\omega_\alpha</m> und <m>\omega_\beta</m> gilt
+            <md>
+                <mrow>\cos\omega_\alpha = \frac{dB}{ds_\alpha}, \quad \cos\omega_\beta = \frac{dB}{ds_\beta}.</mrow>
+            </md>
+        </p>
+        <figure xml:id="gruss-1928-fig-2">
+            <caption/>
+            <image source="gruss-1928-figure-2" width="50%">
+                <description><p>Two neighbouring transversals, curved and running left to right, the lower one B and the upper one marked (B + dB), are crossed by two nearly vertical extremals, each cutting off a segment marked dB. A net curve marked β = β₁ runs from the lower left crossing up to the upper transversal, making the angle ω_α with the left extremal; a net curve marked α = α₁ runs from the lower right crossing up to the upper transversal, making the angle ω_β with the right extremal.</p></description>
+            </image>
+        </figure>
+        <p>
+            Aus der Voraussetzung <m>\omega_\alpha = \omega_\beta</m> folgt
+            <md>
+                <mrow>\int_{B_1}^{B_2} \frac{d}{dB}\Bigl[\int f(u, v, u_\alpha, v_\alpha)\, d\alpha\Bigr]\, dB = \int_{B_1}^{B_2} \frac{d}{dB}\Bigl[\int f(u, v, u_\beta, v_\beta)\, d\beta\Bigr]\, dB,</mrow>
+            </md>
+            w. z. b. w.
+        </p>
+    </proof>
+    <p>
+        Ebenso schließt man, daß die Transversalen auf zwei Kurven <m>\alpha = \alpha_1</m> und <m>\alpha = \alpha_2</m> des Netzes gleiche Längen abschneiden. Daraus folgt offensichtlich sofort, daß das betrachtete Netz ein Gewebe ist, also der Satz <xref ref="gruss-1928-satz-Ia" text="custom">Ia</xref>. Denn es ist <m>s_1 + s_2 = s_3 + s_4</m> für jedes einfache Netzviereck.
+    </p>
+    <figure xml:id="gruss-1928-fig-3">
+        <caption/>
+        <image source="gruss-1928-figure-3" width="35%">
+            <description><p>A simple quadrilateral of a net: four sides, two rising to the right and two to the left, meet in four vertices; the sides are marked s₄ and s₂ (upper left and upper right) and s₃ and s₁ (lower left and lower right). Four transversals, slightly curved and running left to right, pass through the vertices and through the middle of the sides.</p></description>
+        </image>
+    </figure>
+    <!-- page 12 (PDF 18) -->
+    <p>
+        Um auch (<xref ref="gruss-1928-satz-Ib" text="custom">Ib</xref>) und (<xref ref="gruss-1928-satz-Ic" text="custom">Ic</xref>) geometrisch zu beweisen, scheint man einen Satz benutzen zu müssen, der insofern zu allgemein ist, als er von allgemeinen, nicht notwendig gestreiften Geweben handelt. Es liegt dies daran, daß die Voraussetzungen von (<xref ref="gruss-1928-satz-Ib" text="custom">Ib</xref>): Das Gewebe ist spiegelbildlich zu einer Extremalenschar, und (<xref ref="gruss-1928-satz-Ic" text="custom">Ic</xref>): Das Gewebe ist zur Transversalenschar seiner Winkelhalbierenden gestreift <mdash/> nicht geometrisch-anschaulich interpretiert werden können. Man benutzt also den
+    </p>
+    <!-- Original: Satz II -->
+    <theorem xml:id="gruss-1928-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Die Transversalen der Winkelhalbierenden eines Gewebes sind schiefe Äquidistante dieses Netzes.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Die Winkelhalbierenden eines Gewebes genügen der Gleichung <xref ref="gruss-1928-eq-17"/>, sie sind also, der Gleichung <xref ref="gruss-1928-eq-10"/> zufolge, Extremalen des Variationsproblems
+            <md>
+                <mrow>\int_{t_1}^{t_2} f(u, v, u', v')\cdot p(u, v)\, dt = \int_{t_1}^{t_2} \frac{f(u, v, u', v')}{\cos\omega}\, dt = \text{Extr.},</mrow>
+            </md>
+            und ihre Transversalen sind geodätische Äquidistante im Sinne der Maßbestimmung <m>\frac{f}{\cos\omega}</m>; also ist längs irgendeiner Transversalen, die wie oben durch den Parameter <m>B</m> bestimmt sein möge,
+            <md>
+                <mrow>\frac{d}{dB}\Bigl(\int_{t(B_0)}^{t(B)} \frac{f(u, v, u_0', v_0')}{\cos\omega}\, dt\Bigr) = \frac{f(u, v, u_0', v_0')}{\cos\omega}\, \frac{dt}{dB}</mrow>
+            </md>
+            konstant, wobei <m>\omega</m> der wohlbestimmte halbe Maschenwinkel des gegebenen Netzes ist. Nach seiner Definition ist nun
+            <md>
+                <mrow>\cos\omega = \frac{f(u_0, v_0, u_0', v_0')\, \dfrac{dt}{dB}}{f(u, v, u_\alpha, v_\alpha)\, \dfrac{d\alpha}{dB}}</mrow>
+            </md>
+            und auch
+            <md>
+                <mrow>\cos\omega = \frac{f(u_0, v_0, u_0', v_0')\, \dfrac{dt}{dB}}{f(u, v, u_\beta, v_\beta)\, \dfrac{d\beta}{dB}}.</mrow>
+            </md>
+            Also folgt, daß <m>f(u, v, u_\alpha, v_\alpha)\frac{d\alpha}{dB}</m> und <m>f(u, v, u_\beta, v_\beta)\frac{d\beta}{dB}</m> längs jeder Transversalen konstant sind, d. h. aber, die Transversalen sind schiefe Äquidistante des Netzes. Sind die Winkelhalbierenden nun Extremalen (Voraussetzung des Satzes <xref ref="gruss-1928-satz-Ib" text="custom">Ib</xref>), dann gilt außer
+            <md>
+                <mrow>f(u, v, u_\alpha, v_\alpha)\frac{d\alpha}{dB}, \quad f(u, v, u_\beta, v_\beta)\frac{d\beta}{dB} = \text{konst.}</mrow>
+            </md>
+            <!-- page 13 (PDF 19) -->
+            auch
+            <md>
+                <mrow>f(u_0, v_0, u_0', v_0')\, \frac{dt}{dB} = \text{konst.}</mrow>
+            </md>
+            längs der Transversalen, also ist <m>\omega</m> längs dieser Kurven konstant, d. h. das Gewebe ist gestreift. (<xref ref="gruss-1928-satz-Ib" text="custom">Ib.</xref>)
+        </p>
+        <p>
+            Endlich Satz <xref ref="gruss-1928-satz-Ic" text="custom">Ic</xref>. Die Transversalen sind geodätische Äquidistante im Sinne der Maßbestimmung <m>\frac{1}{\cos\omega}\cdot f(u, v, u', v')</m>, d. h. es ist
+            <md>
+                <mrow>\frac{f(u_0(t_1, A_1), v_0(t_1, A_1), u_0', v_0')}{\cos\omega_1}\, \frac{dt_1}{dB} = \frac{f(u_0(t_2, A_2), v_0(t_2, A_2), u_0', v_0')}{\cos\omega_2}\, \frac{dt_2}{dB}.</mrow>
+            </md>
+            Da das Gewebe gestreift ist <m>(\omega_1 = \omega_2 = \ldots)</m>, sind die Transversalen im Sinne der Maßbestimmung <m>f</m> selbst äquidistant und also sind ihre Gefällkurven, nämlich die Winkelhalbierenden des Gewebes, Extremalen<fn xml:id="gruss-1928-fn-13">C. Carathéodory, <articletitle>Die Methode der geodätischen Äquidistanten und das Problem von Lagrange</articletitle>, <pubtitle>Acta Mathem.</pubtitle> 47 (1925), Heft 3.</fn>.
+        </p>
+    </proof>
+    </section>
+
+    <!-- Original: IV. -->
+    <section xml:id="gruss-1928-sec-IV">
+    <title/>
+    <p>
+        Satz <xref ref="gruss-1928-satz-Ia" text="custom">I</xref> beschäftigte sich nur mit gestreiften Geweben: die Integrabilitätsbedingnng<!-- As printed (PDF 19). --> zerfiel in zwei Gleichungen. Sieht man von dieser Möglichkeit ab, dann erhält man als Zusammenfassung der Integrabilitätsbedingung <xref ref="gruss-1928-eq-17"/> und der Gleichung <xref ref="gruss-1928-eq-10"/> folgendes Merkmal für allgemeine Gewebe:
+    </p>
+    <!-- Original: unnumbered and unheaded; a criterion ("Merkmal") set in upright type as a paragraph of its own -->
+    <proposition xml:id="gruss-1928-merkmal">
+        <statement>
+            <p>
+                Ein Netz ist dann und nur dann ein Gewebe, wenn seine Winkelhalbierenden geodätische Linien im Sinne der Maßbestimmung <m>\frac{1}{\cos\omega}\cdot f(u, v, u', v')</m> sind, wobei <m>\omega(u, v)</m> den halben Maschenwinkel des Netzes bedeutet.
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Satz <xref ref="gruss-1928-satz-II" text="custom">II</xref> ist die geometrische Interpretation der im vorhergehenden enthaltenen notwendigen Bedingung. Die hinreichende Bedingung läßt sich folgendermaßen als Konstruktionsvorschrift für beliebige Gewebe geometrisch formulieren.
+    </p>
+    <!-- Original: Satz III -->
+    <theorem xml:id="gruss-1928-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Man konstruiere zu einer beliebig gegebenen einparametrigen Kurvenschar
+                <md>
+                    <mrow xml:id="gruss-1928-eq-23a">\begin{cases} u = U(\alpha, C) \\ v = V(\alpha, C) \end{cases} \qquad \begin{array}{c} (C \text{ Scharparameter, } \alpha \text{ Parameter} \\ \text{auf den Kurven der Schar}) \end{array} \tag{23a}</mrow>
+                </md>
+                eine beliebige Schar schiefwinkliger Äquidistanten
+                <md>
+                    <mrow xml:id="gruss-1928-eq-24">\tag{24}\begin{cases} u = u_1(\tau, B) \\ v = v_1(\tau, B), \end{cases}</mrow>
+                </md>
+                bestimme mit Hilfe der Differentialgleichung
+                <md>
+                    <mrow xml:id="gruss-1928-eq-6-ter">\frac{du_1}{d\tau}(u, v) f_{u'}(u, v, u_0', v_0') + \frac{dv_1}{d\tau}(u, v) f_{v'}(u, v, u_0', v_0') = 0 \tag{6}</mrow>
+                </md>
+                <!-- page 14 (PDF 20) -->
+                irgendeine Schar<fn xml:id="gruss-1928-fn-14">Hinsichtlich der Mehrdeutigkeit gilt dasselbe, was auf <xref ref="gruss-1928-eq-lambda0" text="custom">S. 8</xref> über die Konstruktion der Halbierenden eines <em>beliebigen</em> Winkels gesagt wurde.</fn>
+                <md>
+                    <mrow xml:id="gruss-1928-eq-25">\tag{25}\begin{cases} u = u_0(t, A) \\ v = v_0(t, A), \end{cases}</mrow>
+                </md>
+                deren Transversalen also die Kurven <xref ref="gruss-1928-eq-24" text="custom">(24)</xref> sind, und suche die Kurvenschar
+                <md>
+                    <mrow xml:id="gruss-1928-eq-23b">\begin{cases} u = \bar{U}(\beta, D) \\ v = \bar{V}(\beta, D), \end{cases} \tag{23b}</mrow>
+                </md>
+                die mit <xref ref="gruss-1928-eq-23a" text="custom">(23a)</xref> zusammen spiegelbildlich zu <xref ref="gruss-1928-eq-25" text="custom">(25)</xref> ist. Dann bildet das Netz (<xref ref="gruss-1928-eq-23a" text="custom">23a</xref>, <xref ref="gruss-1928-eq-23b" text="custom">23b</xref>) ein Gewebe.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Zunächst bilden die Scharen (<xref ref="gruss-1928-eq-23a" text="custom">23a</xref>, <xref ref="gruss-1928-eq-23b" text="custom">23b</xref>) wirklich ein Kurvennetz; denn da die Kurvenscharen <xref ref="gruss-1928-eq-23a" text="custom">(23a)</xref> und <xref ref="gruss-1928-eq-23b" text="custom">(23b)</xref> bezüglich der Schar <xref ref="gruss-1928-eq-25" text="custom">(25)</xref> spiegelbildlich sind, ist <m>\frac{\partial \bar{n}}{\partial \beta} : \frac{\partial \bar{v}}{\partial \beta}</m><!-- As printed: the first numerator shows a barred n, probably a turned ū (PDF 20). --> eine von <m>\frac{\partial U}{\partial \alpha} : \frac{\partial V}{\partial \alpha}</m> verschiedene Lösung der Gleichung
+            <md>
+                <mrow>\frac{U' f_{u'}(u_0, v_0, u_0', v_0') + V' f_{v'}(u_0 \ldots)}{f(u, v, U', V')} = \frac{\dfrac{\partial U}{\partial \alpha} f_{u'}(u_0, v_0, u_0' v_0') + \dfrac{\partial V}{\partial \alpha} f_{v'}(u_0 \ldots)}{f\Bigl(u, v, \dfrac{\partial U}{\partial \alpha}, \dfrac{\partial V}{\partial \alpha}\Bigr)};</mrow>
+            </md>
+            <!-- As printed: "u₀' v₀'" without a comma in the right-hand numerator; in the left-hand numerator a speck after u₀ looks like a semicolon, read as a comma (PDF 20). -->
+            eine solche Lösung <m>U' : V'</m> wird es, von speziellen Funktionen <m>f</m> abgesehen, nur dann nicht geben, wenn
+            <md>
+                <mrow>\frac{\partial U}{\partial \alpha} f_{u'}(u_0, v_0, u_0', v_0') + \frac{\partial V}{\partial \alpha} f_{v'}(u_0, v_0, u_0', v_0') = 0</mrow>
+            </md>
+            ist, was durch die andere Voraussetzung, daß die Transversalen der Kurven <m>\{u_0, v_0\}</m> schiefe Äquidistante der Schar <xref ref="gruss-1928-eq-23a" text="custom">(23a)</xref> sind, ausgeschlossen ist. Also ist
+            <md>
+                <mrow>\delta = \frac{\partial U}{\partial \alpha}\frac{\partial \bar{V}}{\partial \beta} - \frac{\partial V}{\partial \alpha}\frac{\partial \bar{U}}{\partial \beta} \neq 0,</mrow>
+            </md>
+            und man kann daher das Kurvennetz (<xref ref="gruss-1928-eq-23a" text="custom">23a</xref>, <xref ref="gruss-1928-eq-23b" text="custom">23b</xref>) so darstellen:
+            <md>
+                <mrow xml:id="gruss-1928-eq-26">\tag{26}\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta). \end{cases}</mrow>
+            </md>
+        </p>
+        <p>
+            Um die Gewebeeigenschaft dieses Netzes zu beweisen, geht man so vor. Auf den schiefen Äquidistanten <m>u = u_1(\tau, B)</m>, <m>v = v_1(\tau, B)</m> der Kurven <m>u = u(\alpha, \beta = \text{konst.})</m>, <m>v = v(\alpha, \beta = \text{konst.})</m> führe man als den die einzelne Kurve charakterisierenden Parameter <m>B</m> den Kurvenparameter <m>\alpha</m> der Kurven <m>\beta = \text{konst.}</m> ein, und als Parameter <m>\tau</m> auf der einzelnen <m>B = \alpha = \text{konst.}</m>-Kurve den Scharparameter <m>\beta</m> der anderen Schar. Das geschieht durch Elimination von <m>\alpha</m> aus <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> und <m>\tau</m> aus <xref ref="gruss-1928-eq-24" text="custom">(24)</xref>, wodurch man <m>\beta = \beta(u, v)</m>,
+            <!-- page 15 (PDF 21) -->
+            <m>B = B(u, v)</m> erhält. Die Auflösung dieser Gleichungen nach <m>u, v</m> ist wegen
+            <md>
+                <mrow>\frac{\partial u_1}{\partial \tau}\frac{\partial v}{\partial \alpha} - \frac{\partial v_1}{\partial \tau}\frac{\partial u}{\partial \alpha} \neq 0</mrow>
+            </md>
+            möglich und ergibt, wenn man noch <m>B</m> durch <m>\alpha</m> ersetzt, die Gleichung
+            <md>
+                <mrow xml:id="gruss-1928-eq-27">\tag{27}\begin{cases} u = U(\alpha, \beta) \\ v = V(\alpha, \beta) \end{cases}</mrow>
+            </md>
+            für die Schar <m>\beta = \text{konst.}</m> und ihre schiefen Äquidistanten <m>\alpha = \text{konst.}</m>
+        </p>
+        <p>
+            Die Bedingung der schiefen Äquidistanz ist:
+            <md>
+                <mrow>\int_{\alpha_1}^{\alpha} f\Bigl(U, V, \frac{\partial U}{\partial \alpha}, \frac{\partial V}{\partial \alpha}\Bigr)\, d\alpha\,\Bigr|_{\beta = \beta_1} = \int_{\alpha_1}^{\alpha} f\Bigl(U, V, \frac{\partial U}{\partial \alpha}\ \frac{\partial V}{\partial \alpha}\Bigr)\, d\alpha\,\Bigr|_{\beta = \beta_2}</mrow>
+            </md>
+            <!-- The lower limit of the first integral is blurred in the scan: α₁ (as in the second integral) or α₂; written α₁. The second integral has no comma between ∂U/∂α and ∂V/∂α, as printed (PDF 21). -->
+            für jedes <m>\alpha</m>, <m>\beta_1</m> und <m>\beta_2</m>; also gilt
+            <md>
+                <mrow xml:id="gruss-1928-eq-28">\tag{28}\frac{\partial}{\partial \beta} f\Bigl(U(\alpha, \beta), V(\alpha, \beta), \frac{\partial U}{\partial \alpha}(\alpha, \beta), \frac{\partial V}{\partial \alpha}(\alpha, \beta)\Bigr) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Um zu zeigen, daß die Scharen <m>\alpha = \text{konst.}</m> auf den Integralkurven
+            <md>
+                <mrow>u = u_0(t, A), \qquad v = v_0(t, A)</mrow>
+            </md>
+            der Differentialgleichung
+            <md>
+                <mrow>\frac{\partial U}{\partial \beta} f_{u'}(u, v, u_0', v_0') + \frac{\partial V}{\partial \beta} f_{v'}(u, v, u_0', v_0') = 0</mrow>
+            </md>
+            gleiche Längen <m>\int \frac{f}{\cos\omega}\, dt</m> abschneiden, muß die Relation
+            <md>
+                <mrow>\frac{\partial}{\partial \beta} \int_{t_1}^{t_2} \frac{f(u_0, v_0, u_0', v_0')}{\cos\omega}\, dt = 0</mrow>
+            </md>
+            bewiesen werden, worin die obere und untere Grenze Funktionen von <m>\beta, \alpha_1, \alpha</m> sind. Führt man unter dem Integral
+            <md>
+                <mrow>f(u_0, v_0, u_0', v_0') = u_0' f_{u'}(u_0 \ldots) + v_0' f_{v'}(u_0 \ldots)</mrow>
+            </md>
+            ein und setzt
+            <md>
+                <mrow>\int_{(t_1)}^{(t_2)} \Bigl\{\frac{f_{u'}(u_0, v_0, u_0', v_0')}{\cos\omega}\, du_0 + \frac{f_{v'}(u_0, v_0, u_0', v_0')}{\cos\omega}\, dv_0\Bigr\} = \mathfrak{J}(\beta, \alpha_1, \alpha),</mrow>
+            </md>
+            dann ist zu zeigen, daß
+            <md>
+                <mrow>\frac{\partial}{\partial \beta} \mathfrak{J}(\beta, \alpha_1, \alpha) = 0</mrow>
+            </md>
+        </p>
+        <!-- Fig. 4 stands at the right of the preceding paragraph in the original (PDF 21). -->
+        <figure xml:id="gruss-1928-fig-4">
+            <caption/>
+            <image source="gruss-1928-figure-4" width="35%">
+                <description><p>A curve rising almost vertically from the point marked (u₀, v₀) crosses two nearly horizontal curves, the lower marked (α₁) and the upper marked (α); the crossing points are marked t = t₁ and t = t₂. Through each crossing point runs a straight line rising to the right; the lower one is marked (β).</p></description>
+            </image>
+        </figure>
+        <p>
+            <!-- page 16 (PDF 22) -->
+            ist für jedes <m>\alpha</m>. Dafür ist
+            <md>
+                <mrow xml:id="gruss-1928-eq-29">\tag{29}\frac{\partial^2}{\partial \alpha\, \partial \beta} \mathfrak{J} = 0</mrow>
+            </md>
+            notwendig und hinreichend. Denn daraus folgt
+            <md>
+                <mrow>\frac{\partial \mathfrak{J}}{\partial \beta} = a(\beta, \alpha_1),</mrow>
+            </md>
+            und da <m>\mathfrak{J}(\beta, \alpha_1, \alpha_1) = 0</m> ist für jedes <m>\beta</m>, also auch
+            <md>
+                <mrow>\frac{\partial}{\partial \beta} \mathfrak{J}(\beta, \alpha_1, \alpha_1) = 0,</mrow>
+            </md>
+            und da <m>\alpha</m> in <m>a(\beta, \alpha_1)</m> nicht vorkommt, ist <m>\frac{\partial \mathfrak{J}}{\partial \beta} = a(\beta, \alpha_1) = 0</m> für jedes <m>\alpha</m>. Die Differentiation des Integrals ergibt wegen <m>u_0(t, A) = U(\alpha, \beta)</m>, <m>v_0(t, A) = V(\alpha, \beta)</m>
+            <md>
+                <mrow>\frac{\partial \mathfrak{J}}{\partial \alpha} = \frac{f_{u'}(u_0, v_0, u_0', v_0')}{\cos\omega}\, \frac{\partial U}{\partial \alpha} + \frac{f_{v'}(u_0, v_0, u_0', v_0')}{\cos\omega}\, \frac{\partial V}{\partial \alpha},</mrow>
+            </md>
+            und da
+            <md>
+                <mrow>\cos\omega = \frac{\dfrac{\partial U}{\partial \alpha} f_{u'}(u_0, v_0, u_0', v_0') + \dfrac{\partial V}{\partial \alpha} f_{v'}(u_0, v_0, u_0', v_0')}{f\Bigl(U, V, \dfrac{\partial U}{\partial \alpha}, \dfrac{\partial V}{\partial \alpha}\Bigr)}</mrow>
+            </md>
+            ist,
+            <md>
+                <mrow>\frac{\partial \mathfrak{J}}{\partial \alpha} = f\Bigl(U, V, \frac{\partial U}{\partial \alpha}, \frac{\partial V}{\partial \alpha}\Bigr).</mrow>
+            </md>
+            Wegen Gleichung <xref ref="gruss-1928-eq-28" text="custom">(28)</xref> ist Gleichung <xref ref="gruss-1928-eq-29" text="custom">(29)</xref> erfüllt. Also sind die schiefen Äquidistanten <xref ref="gruss-1928-eq-24" text="custom">(24)</xref> geodätische Äquidistante im Sinne der Maßbestimmung <m>\frac{f}{\cos\omega}</m>. Als Gefällkurven der Schar geodätischer Äquidistanten sind die Kurven
+            <md>
+                <mrow xml:id="gruss-1928-eq-25-bis">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases} \tag{25}</mrow>
+            </md>
+            geodätische Linien der Maßbestimmung <m>\frac{f}{\cos\omega}</m> und befriedigen daher die Gleichung
+            <md>
+                <mrow xml:id="gruss-1928-eq-10-bis">G\cdot P(u, v) + \frac{\partial P}{\partial u} f_{v'} - \frac{\partial P}{\partial v} f_{u'} = 0 \tag{10}</mrow>
+            </md>
+            für
+            <md>
+                <mrow>P = \frac{1}{\cos\omega} = p(u, v), \qquad u = u_0(t, A), \qquad v = v_0(t, A),</mrow>
+            </md>
+            d. h. die Gleichung <xref ref="gruss-1928-eq-17"/>. Also ist die Integrabilitätsbedingung erfüllt und das Netz ist ein Gewebe.
+        </p>
+    </proof>
+    <p>
+        An die ursprüngliche Integrabilitätsbedingung <xref ref="gruss-1928-eq-12"/> läßt sich eine Bemerkung über den auf Gewerbekurven<!-- As printed: "Gewerbekurven" (PDF 22). --> gemessenen Abstand zweier Punkte
+        <!-- page 17 (PDF 23) -->
+        knüpfen. Aus Gleichung <xref ref="gruss-1928-eq-12"/> folgt, daß eine Funktion <m>\Psi(\alpha, \beta) = \Phi(u, v)</m> existiert, für die
+        <md>
+            <mrow>\frac{\partial \Psi}{\partial \alpha} = f\Bigl(u, v, \frac{\partial u}{\partial \alpha}, \frac{\partial v}{\partial \alpha}\Bigr), \qquad \frac{\partial \Psi}{\partial \beta} = f\Bigl(u, v, \frac{\partial u}{\partial \beta}, \frac{\partial v}{\partial \beta}\Bigr)</mrow>
+        </md>
+        gilt. Benutzt man die Gleichung <xref ref="gruss-1928-eq-15"/>, so findet man aus
+        <md>
+            <mrow>\frac{\partial u}{\partial \alpha}\Bigl(p f_{u'}(u_0 \ldots) - \frac{\partial \Phi}{\partial u}\Bigr) + \frac{\partial v}{\partial \alpha}\Bigl(p f_{v'}(u_0 \ldots) - \frac{\partial \Phi}{\partial v}\Bigr) = 0,</mrow>
+            <mrow>\frac{\partial u}{\partial \beta}\Bigl(p f_{u'}(u_0 \ldots) - \frac{\partial \Phi}{\partial u}\Bigr) + \frac{\partial v}{\partial \beta}\Bigl(p f_{v'}(u_0 \ldots) - \frac{\partial \Phi}{\partial v}\Bigr) = 0</mrow>
+        </md>
+        wegen
+        <md>
+            <mrow>\frac{\partial(u, v)}{\partial(\alpha, \beta)} \neq 0</mrow>
+        </md>
+        <md>
+            <mrow xml:id="gruss-1928-eq-30">\tag{30}\frac{\partial \Phi}{\partial u} = p\cdot f_{u'}(u_0 \ldots), \qquad \frac{\partial \Phi}{\partial v} = p\cdot f_{v'}(u_0 \ldots),</mrow>
+        </md>
+        woraus man durch Integration die Funktion <m>\Phi(u, v)</m> findet, die bis auf eine willkürliche Konstante die auf dem Gewebe gemessene Bogenlänge darstellt. Es ist
+        <md>
+            <mrow>\frac{\partial^2 \Phi}{\partial u\, \partial v} - \frac{\partial^2 \Phi}{\partial v\, \partial u} \equiv p\cdot G + \frac{\partial p}{\partial u} f_{v'}(u_0 \ldots) - \frac{\partial p}{\partial v} f_{u'}(u_0 \ldots).</mrow>
+        </md>
+        Für ein gestreiftes Gewebe gilt
+        <md>
+            <mrow>f_{u'}(u_0 \ldots) = \lambda(u, v)\frac{\partial p}{\partial u}, \qquad f_{v'}(u_0 \ldots) = \lambda(u, v)\frac{\partial p}{\partial v},</mrow>
+        </md>
+        und wegen
+        <md>
+            <mrow>0 = G(u_0. v_0) \equiv \frac{d}{du} f_{v'}(u_0 \ldots)\Bigr|_{v = \text{konst.}} - \frac{d}{dv} f_{u'}(u_0 \ldots)\Bigr|_{u = \text{konst.}}</mrow>
+        </md>
+        <!-- As printed: "G(u₀. v₀)", a point where a comma belongs (PDF 23). -->
+        ist weiter
+        <md>
+            <mrow>\lambda = \mu(p),</mrow>
+        </md>
+        so daß aus Gleichung <xref ref="gruss-1928-eq-30" text="custom">(30)</xref> <m>d\Phi = \mu(p)\, p\, dp</m>
+        <md>
+            <mrow xml:id="gruss-1928-eq-31">\tag{31}\Phi(u, v) = \mathsf{M}(p) + C</mrow>
+        </md>
+        folgt bei
+        <md>
+            <mrow>\frac{d\mathsf{M}}{dp} = \frac{p f_{u'}(u_0 \ldots)}{\dfrac{\partial p}{\partial u}} = \frac{p f_{v'}(u_0 \ldots)}{\dfrac{\partial p}{\partial v}} = \lambda p.</mrow>
+        </md>
+        <em>Für gestreifte Gewebe ist also die auf den Netzkurven gemessene Bogenlänge eine Funktion von <m>\omega</m> allein. Es gilt auch die Umkehrung</em>: Aus
+        <md>
+            <mrow>\Phi(u, v) = \mathsf{M}(p) + C</mrow>
+        </md>
+        und Gleichung <xref ref="gruss-1928-eq-30" text="custom">(30)</xref> folgt nämlich
+        <md>
+            <mrow>p f_{u'}(u_0 \ldots) - \frac{d\mathsf{M}}{dp}\cdot\frac{\partial p}{\partial u} = 0,</mrow>
+            <mrow>p f_{v'}(u_0 \ldots) - \frac{d\mathsf{M}}{dp}\cdot\frac{\partial p}{\partial v} = 0,</mrow>
+        </md>
+        <!-- page 18 (PDF 24) -->
+        also wegen <m>p \neq 0</m>, <m>\frac{d\mathsf{M}}{dp} \neq 0</m>
+        <md>
+            <mrow>\frac{\partial p}{\partial v} f_{u'}(u_0 \ldots) - \frac{\partial p}{\partial u} f_{v'}(u_0 \ldots) = 0,</mrow>
+        </md>
+        d. h. <m>p = \text{konst.}</m> längs der Transversalen der Winkelhalbierenden.
+    </p>
+    <p>
+        Aus <xref ref="gruss-1928-eq-31" text="custom">(31)</xref> folgt, daß sämtliche Punkte des gestreiften Gewebes, die auf einer und derselben Äquidistanten liegen, den auf dem Gewebe gemessenen <q>Abstand</q> null haben, weil ja längs dieser Kurven <m>p = \text{konst.}</m> ist. Die Gleichung <xref ref="gruss-1928-eq-31" text="custom">(31)</xref> gilt nicht, wenn <m>p</m> im ganzen Bereich konstant ist. Ein solches gestreiftes Gewebe mit überall konstantem Maschenwinkel <m>2\omega = 2\arccos\frac{1}{p}</m> bilden z. B. für <m>f = \sqrt{u'^2 + v'^2}</m> in einer Ebene die beiden Scharen logarithmischer Spiralen, deren Gleichungen in Polarkoordinaten <m>r = e^{\pm a\varphi}</m> sind. Die Winkelhalbierenden dieses gestreiften Gewebes sind Extremalen, nämlich die Geraden durch den Nullpunkt.
+    </p>
+    </section>
+
+    <!-- Original: V. -->
+    <section xml:id="gruss-1928-sec-V">
+    <title/>
+    <p>
+        Zwischen den eben bewiesenen Sätzen und dem Hilbertschen Unabhängigkeitstheorem besteht ein Zusammenhang, der die Wirksamkeit der Finslerschen Erweiterung des Winkelbegriffes erklärlich erscheinen läßt. Zu den Sätzen <xref ref="gruss-1928-satz-II" text="custom">II</xref> und <xref ref="gruss-1928-satz-III" text="custom">III</xref> über allgemeine Gewebe führten zwei wesentliche Schritte: erstens die Umformung der Integrabilitätsbedingung <xref ref="gruss-1928-eq-12"/> in die Euler-Weierstraßsche Differentialgleichung <xref ref="gruss-1928-eq-17"/> <m>G(p\cdot f) = 0</m>; zweitens der Nachweis, daß schiefe Äquidistante eines Netzes mit dem halben Maschenwinkel <m>\omega</m> geodätische Äquidistante im <m>p\cdot f</m>-Sinne darstellen, daß also die Winkelhalbierenden <m>\frac{f}{\cos\omega}</m>-Extremalen sind, wenn ihre Transversalen schiefe Äquidistante des Netzes darstellen. Der erste Schritt wurde hier dem eigentlichen Beweis als eine identische Transformation der Integrabilitätsbedingung vorangeschickt, die sich zwar unschwer durchführen läßt, deren Nutzen aber von vornherein nicht einzusehen ist, so daß sie als ein erst nachträglich gerechtfertigter Kunstgriff erscheint. Während der zweite Teil des Beweises nicht entbehrlich ist, erspart man sich die Aufstellung der Integrabilitätsbedingung und ihre Diskussion durch Anwendung des Hilbertschen Satzes, der für ein Weierstraßsches Variationsproblem
+        <md>
+            <mrow xml:id="gruss-1928-eq-32">\tag{32}\delta \int_{t_0}^{t_1} \varphi(u, v, u', v')\, dt = 0</mrow>
+        </md>
+        bekanntlich folgendermaßen lautet:
+    </p>
+    <p>
+        Sind <m>\frac{du_0}{dt} = u_0'(u, v)</m>, <m>\frac{dv_0}{dt} = v_0'(u, v)</m> die Differentialgleichungen der <m>\infty^1</m> Extremalen eines Feldes, dann ist das Integral
+        <!-- page 19 (PDF 25) -->
+        <md>
+            <mrow>\int_{(C)} \Bigl\{u' \frac{\partial}{\partial u'}\varphi(u, v, u_0', v_0') + v' \frac{\partial}{\partial v'}\varphi(u, v, u_0', v_0')\Bigr\}\, dt</mrow>
+        </md>
+        von dem ganz im Felde liegenden Integrationsweg <m>C = (u(t), v(t))</m> unabhängig, also eine Funktion allein von dem Anfangs- und Endpunkt des Integrationsweges. Dabei muß der Weg <m>(u(t), v(t))</m> stetig sein und bis auf endlich viele Ecken in jedem Punkte eine Tangente besitzen.
+    </p>
+    <p>
+        Man setze nun
+        <md>
+            <mrow>\varphi(u, v, u', v')\, dt = \underset{(\varphi)}{ds}</mrow>
+        </md>
+        und führe den von der Kurve <m>(u(t), v(t))</m> zu der durch den Punkt gehenden Extremalen <m>(u_0(t), v_0(t))</m> des Problems <xref ref="gruss-1928-eq-32" text="custom">(32)</xref> gemessenen Winkel <m>\omega</m> durch
+        <md>
+            <mrow>\underset{(\varphi)}{\cos\omega} = \frac{u'\varphi_{u'}(u_0, v_0, u_0', v_0') + v'\varphi_{v'}(u_0, v_0, u_0', v_0')}{\varphi(u, v, u', v')} = \frac{1}{\pi(u, v)}</mrow>
+        </md>
+        ein; dann geht das Hilbertsche unabhängige Integral, längs eines geschlossenen Weges erstreckt, über in
+        <md>
+            <mrow xml:id="gruss-1928-eq-33">\tag{33}\oint \underset{(\varphi)}{\cos\omega}\, \underset{(\varphi)}{ds} = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Nun sei nach dem Verfahren des Satzes <xref ref="gruss-1928-satz-III" text="custom">III</xref> ein Netz
+        <md>
+            <mrow xml:id="gruss-1928-eq-26-bis">\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta) \end{cases} \tag{26}</mrow>
+        </md>
+        konstruiert, dessen Winkelhalbierende (im <m>f</m>-Sinne)
+        <md>
+            <mrow xml:id="gruss-1928-eq-25-ter">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases} \tag{25}</mrow>
+        </md>
+        Extremalen im Sinne der Maßbestimmung <m>\frac{f}{\cos\omega}</m> sind, unter <m>\omega</m> der im <m>f</m>-Sinne von den Netzkurven zu der Winkelhalbierenden gemessene Winkel verstanden. Dies wird genau wie oben bewiesen. Die Konstruktion des Netzes <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> wird wieder auf einen Bereich beschränkt, in dem die Differentialgleichung der Schar <xref ref="gruss-1928-eq-25" text="custom">(25)</xref> keinen Verzweigungspunkt hat, so daß dieser Bereich ein Feld im Sinne des Variationsproblems <xref ref="gruss-1928-eq-32" text="custom">(32)</xref> darstellt, wenn man
+        <md>
+            <mrow>\varphi(u, v, u', v') \equiv \frac{f(u, v, u', v')}{\cos\omega} \qquad (\cos\omega \neq 0)</mrow>
+        </md>
+        setzt. Man beachte, daß
+        <md>
+            <mrow>\underset{(\varphi)}{\cos\omega} = \cos\omega</mrow>
+        </md>
+        ist, und wende auf einen aus Netzkurven gebildeten geschlossenen Weg den Hilbertschen Unabhängigkeitssatz in der Form der Gleichung <xref ref="gruss-1928-eq-33" text="custom">(33)</xref> an:
+        <!-- page 20 (PDF 26) -->
+        <md>
+            <mrow>\oint \underset{(\varphi)}{\cos\omega}\, \underset{(\varphi)}{ds} = \oint \cos\omega\, \frac{f}{\cos\omega}\, dt = \oint ds = 0,</mrow>
+        </md>
+        womit Satz <xref ref="gruss-1928-satz-III" text="custom">III</xref> schon bewiesen ist.
+    </p>
+    <p>
+        Es ist einleuchtend, daß die Sätze <xref ref="gruss-1928-satz-Ib" text="custom">Ib</xref>, <xref ref="gruss-1928-satz-Ic" text="custom">Ic</xref> und <xref ref="gruss-1928-satz-II" text="custom">II</xref> sich nicht mit Hilfe des Hilbertschen Unabhängigkeitssatzes beweisen lassen, dagegen wohl Satz <xref ref="gruss-1928-satz-Ia" text="custom">Ia</xref> und der <xref ref="gruss-1928-hilfssatz" text="custom">Hilfssatz</xref>.
+    </p>
+    <!-- Original: "Beweis für Satz Ia." (spaced type) -->
+    <proof ref="gruss-1928-satz-Ia">
+        <p>
+            Wenn das Netz spiegelbildlich zu Extremalen im <m>f</m>-Sinne und gestreift bezüglich ihrer Äquidistanten ist, kann man außer wie beim Beweis von Satz <xref ref="gruss-1928-satz-III" text="custom">III</xref> so vorgehen: Die Anwendung des Hilbertschen Integralsatzes für <m>\varphi \equiv f</m> auf eine geschlossene Kurve, die aus zwei Ädiquistanten<!-- As printed (PDF 26). --> und den von ihnen herausgeschnittenen Stücken der Netzkurven besteht, liefert, da längs der Äquidistanten <m>\cos\omega = 0</m> ist, die Gleichung
+            <md>
+                <mrow>\int_{(1)}^{(2)} \cos\omega_\alpha\, ds_\alpha + \int_{(3)}^{(4)} \cos\omega_\beta\, ds_\beta = 0,</mrow>
+            </md>
+            in der
+            <md>
+                <mrow>ds_\alpha \amp = f(u, v, u_\alpha, v_\alpha)\, d\alpha\,|_{\beta = \text{konst.}},</mrow>
+                <mrow>ds_\beta \amp = f(u, v, u_\beta, v_\beta)\, d\beta\,|_{\alpha = \text{konst.}}</mrow>
+            </md>
+            gesetzt ist, oder, wenn die Äquidistanten die Kurven <m>\beta = \beta_1</m> und <m>\beta = \beta_2</m> treffen:
+            <md>
+                <mrow>\int_{(1)}^{(2} \cos\omega_{\alpha_1}\, ds_{\alpha_1} + \int_{(3)}^{(4)} \cos\omega_{\alpha_2}\, ds_{\alpha_2} = 0</mrow>
+            </md>
+            <!-- As printed: the upper limit of the first integral is "(2", with no closing parenthesis (PDF 26). -->
+            bei
+            <md>
+                <mrow>ds_{\alpha_1} = f(u, v, u_\alpha, v_\alpha)\, d\alpha\,|_{\beta = \beta_1}, \qquad ds_{\alpha_2} = f(u, v, u_\alpha, v_\alpha)\, d\alpha\,|_{\beta = \beta_2}.</mrow>
+            </md>
+            Da <m>\omega_\alpha = \omega_\beta</m> längs der Äquidistanten konstant und <m>\cos\omega_\alpha \neq 0</m> ist, folgt durch Grenzübergang
+            <md>
+                <mrow>ds_\alpha + ds_\beta = 0, \qquad ds_{\alpha_1} + ds_{\alpha_2} = 0.</mrow>
+            </md>
+            Integriert man diese Gleichungen über Kurvenstücke des Netzes, die zwischen gleichen Äquidistanten liegen, dann erhält man den Inhalt des <xref ref="gruss-1928-hilfssatz" text="custom">Hilfssatzes</xref>; durch Integration über ein ganzes Netzviereck dagegen den des Satzes <xref ref="gruss-1928-satz-Ia" text="custom">Ia</xref>.
+        </p>
+        <!-- Fig. 5 stands at the left of the first two displays of this proof in the original (PDF 26). -->
+        <figure xml:id="gruss-1928-fig-5">
+            <caption/>
+            <image source="gruss-1928-figure-5" width="50%">
+                <description><p>Two equidistants, arcs curving downward at the ends, the upper long and the lower short, are joined by two net curves: one marked β = konst. runs from the point (3) on the upper arc down to the point (4) on the lower arc, the other marked α = konst. from the point (1) on the lower arc up to the point (2) on the upper arc. At (4) and (1) short curves rise from the lower arc, making angles with the net curves; each angle is marked ω with a subscript (α or β) too blurred in the scan to read.</p></description>
+            </image>
+        </figure>
+    </proof>
+    <p>
+        Der Hilfssatz läßt sich hier noch etwas allgemeiner aussprechen, als er oben gebraucht wurde:
+    </p>
+    <!-- Original: unnumbered and unheaded; the more general form of the Hilfssatz, set in upright type -->
+    <lemma xml:id="gruss-1928-hilfssatz-allg">
+        <statement>
+            <p>
+                Die Transversalen einer Extremalenschar im Sinne <m>p\cdot f = \frac{f}{\cos\omega}</m> schneiden auf den Kurven des zur Extremalenschar mit dem Winkel <m>\omega = \arccos\frac{1}{p}</m> spiegelbildlichen Netzes gleiche Längen <m>\int f\, dt</m> aus.
+            </p>
+        </statement>
+    </lemma>
+    <!-- page 21 (PDF 27) -->
+    <proof>
+        <p>
+            Die Gleichung <xref ref="gruss-1928-eq-33" text="custom">(33)</xref> erhält für <m>\varphi = \frac{f}{\cos\omega}</m> die Form
+            <md>
+                <mrow>\oint \frac{f}{\cos\omega}\cos\omega'\, dt = 0,</mrow>
+            </md>
+            wobei <m>\omega'</m> der Winkel zwischen dem Integrationsweg und der Extremalen ist, <m>\omega</m> der halbe Maschenwinkel. Der Integrationsweg sei derselbe wie oben.
+        </p>
+        <p>
+            Längs der Transversalen ist
+            <md>
+                <mrow>\cos\omega' = 0,</mrow>
+            </md>
+            längs der Netzkurven
+            <md>
+                <mrow>\cos\omega' = \cos\omega;</mrow>
+            </md>
+            also folgt
+            <md>
+                <mrow>\int_{(1)}^{(2)} f\, dt + \int_{(3)}^{(4)} f\, dt = 0.</mrow>
+            </md>
+        </p>
+    </proof>
+    <p>
+        Offenbar enthält dieser Hilfssatz den früheren; denn <m>f</m>-Extremalen sind auch <m>p\cdot f</m>-Extremalen, wenn <m>p = p(u, v)</m> längs der Transversalen konstant ist. Andererseits liefert er mit den Gleichungen <xref ref="gruss-1928-eq-17"/> und <xref ref="gruss-1928-eq-10"/> zusammen den Satz <xref ref="gruss-1928-satz-II" text="custom">II</xref>.
+    </p>
+    </section>
+
+    <!-- Original: VI. -->
+    <section xml:id="gruss-1928-sec-VI">
+    <title/>
+    <p>
+        Die im vorhergehenden bewiesenen Sätze sind dank der Finslerschen Terminologie eine fast wörtliche Verallgemeinerung derjenigen, die Herr Rothe<fn xml:id="gruss-1928-fn-15">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 17.</fn> für den speziellen Fall der Riemannschen Maßbestimmung bewiesen hat. Nur an einer Stelle müssen die Sätze wesentlich anders formuliert werden, und das läßt hinsichtlich der Gewebe auf Flächen im Euklidischen Raum auf eine Eigenschaft schließen, die, wie sich zeigen wird, zwar nicht auf den Fall der allgemeinen Maßbestimmung übertragbar, aber auch nicht für die Riemannsche Maßbestimmung charakteristisch ist.
+    </p>
+    <p>
+        Im vorhergehenden spielt mehrmals folgende Konstruktion eine Rolle: Ein Netz ist spiegelbildlich zu der Kurvenschar, deren Transversalen schiefe Äquidistante der Netzkurven sind. An den entsprechenden Stellen der Untersuchungen von Herrn Rothe wird verlangt, das Netz soll zu den schiefen Äquidistanten selbst spiegelbildlich sein, nicht zu der Schar, deren Transversalen die Äquidistanten sind. Für die Riemannsche Maßbestimmung ist dieser Unterschied tatsächlich belanglos, denn auf Flächen im Euklidischen Raum ist ein zu einer Kurvenschar spiegelbildliches Netz auch zur Transversalenschar spiegelbildlich, wenn man nur die eine Schar der Netzkurven entgegengesetzt orientiert.
+    </p>
+    <!-- page 22 (PDF 28) -->
+    <p>
+        Bei einer beliebigen Maßbestimmung trifft dies durchaus nicht zu; andernfalls müßte ja aus
+        <md>
+            <mrow>\frac{u_\alpha f_{u'}(u, v, u_0', v_0') + v_\alpha f_{v'}(u, v, u_0', v_0')}{f(u, v, u_\alpha, v_\alpha)} = \frac{u_\beta f_{u'}(u, v, u_0', v_0') + v_\beta f_{v'}(u, v, u_0', v_0')}{f(u, v, u_\beta, v_\beta)}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>u_1' f_{u'}(u, v, u_0', v_0') + v_1' f_{v'}(u, v, u_0', v_0') = 0</mrow>
+        </md>
+        stets
+        <md>
+            <mrow>\frac{u_\alpha f_{u'}(u, v, u_1', v_1') + v_\alpha f_{v'}(u, v, u_1', v_1')}{f(u, v, u_\alpha, v_\alpha)} = -\frac{u_\beta f_{u'}(u, v, u_1', v_1') + v_\beta f_{v'}(u, v, u_1', v_1')}{f(u, v, u_\beta, v_\beta)}</mrow>
+        </md>
+        folgen, was z. B. für <m>f = \sqrt[4]{u'^4 + v'^4}</m> nicht der Fall ist.
+    </p>
+    <p>
+        Aus der eben bemerkten Eigenschaft der Netze der Flächen im Euklidischen Raum ergibt sich:
+    </p>
+    <!-- Original: unnumbered and unheaded; a statement set in upright type as a paragraph of its own -->
+    <proposition xml:id="gruss-1928-diagonalnetz">
+        <statement>
+            <p>
+                Das Netz
+                <md>
+                    <mrow xml:id="gruss-1928-eq-26-ter">\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta) \end{cases} \tag{26}</mrow>
+                </md>
+                ist das Diagonalnetz des Netzes der Winkelhalbierenden (im Sinne der Riemannschen Maßbestimmung)
+                <md>
+                    <mrow xml:id="gruss-1928-eq-25-quater">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases} \tag{25}</mrow>
+                </md>
+                und ihrer Transversalen
+                <md>
+                    <mrow xml:id="gruss-1928-eq-24-bis">\begin{cases} u = u_1(\tau, B) \\ v = v_1(\tau, B) \end{cases} \tag{24}</mrow>
+                </md>
+                und umgekehrt.
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Dabei sind Diagonalnetze folgendermaßen definiert: <em>Zwei Netze sind Diagonalnetze zueinander, wenn gegenüberliegende Ecken eines einfachen Netzviereckes des einen Netzes auf einer und derselben Kurve des anderen Netzes liegen, für den Fall, daß sämtliche Seitenlängen des Netzvierecks gegen Null streben.</em>
+    </p>
+    <p>
+        Die notwendige und hinreichende Bedingung für die Diagonaleigenschaft der Netze <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> und (<xref ref="gruss-1928-eq-24" text="custom">24</xref>, <xref ref="gruss-1928-eq-25" text="custom">25</xref>) ist
+        <md>
+            <mrow>D \equiv \begin{vmatrix} u_\alpha v_0' - v_\alpha u_0' \amp -(u_\alpha v_1' - v_\alpha u_1') \\ u_\beta v_0' - v_\beta u_0' \amp u_\beta v_1' - v_\beta u_1' \end{vmatrix} = 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\frac{\Bigl(\dfrac{du}{dv}\Bigr)_\alpha - \Bigl(\dfrac{du}{dv}\Bigr)_0}{\Bigl(\dfrac{du}{dv}\Bigr)_\beta - \Bigl(\dfrac{du}{dv}\Bigr)_0} : \frac{\Bigl(\dfrac{du}{dv}\Bigr)_\alpha - \Bigl(\dfrac{du}{dv}\Bigr)_1}{\Bigl(\dfrac{du}{dv}\Bigr)_\beta - \Bigl(\dfrac{du}{dv}\Bigr)_1} = -1.</mrow>
+        </md>
+    </p>
+    <p>
+        Da im Sinne Riemannscher Maßbestimmung die Kurvenscharen <xref ref="gruss-1928-eq-25" text="custom">(25)</xref> und <xref ref="gruss-1928-eq-24" text="custom">(24)</xref> orthogonal sind und mit dem Netz <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> der obigen Bemerkung
+        <!-- page 23 (PDF 29) -->
+        zufolge gleiche Winkel einschließen, ist das Doppelverhältnis der vier Richtungen tatsächlich gleich <m>-1</m>, und die Netze (<xref ref="gruss-1928-eq-24" text="custom">24</xref>, <xref ref="gruss-1928-eq-25" text="custom">25</xref>) und <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> sind Diagonalnetze, wie behauptet wurde.
+    </p>
+    <p>
+        Nun ist der Begriff des Diagonalnetzes rein lagegeometrisch, andrerseits entspricht der Orthogonalität die Transversalität der allgemeinen Maßbestimmung. Daher möchte man vermuten, daß allgemein ein Kurvennetz <xref ref="gruss-1928-eq-26" text="custom">(26)</xref> Diagonalnetz ist zu dem Netz der Kurven <xref ref="gruss-1928-eq-25" text="custom">(25)</xref> und ihrer Transversalen <xref ref="gruss-1928-eq-24" text="custom">(24)</xref>, wenn nur das ursprüngliche Kurvennetz spiegelbildlich ist sowohl zu der Schar <m>(u_0, v_0)</m>, als auch zu der Schar <m>(u_1, v_1)</m>. Diese Vermutung bestätigt sich indessen nur bei Beschränkung auf Maßbestimmungen <m>f(u, v, u', v')</m> mit symmetrischer Transversalitätsbedingung, für die also die Gleichungen
+        <md>
+            <mrow xml:id="gruss-1928-eq-34">\tag{34}\begin{cases} u_1' f_{u'}(\ldots u_0', v_0') + v_1' f_{v'}(\ldots u_0', v_0') = 0 \\ u_0' f_{u'}(\ldots u_1', v_1') + v_0' f_{v'}(\ldots u_1', v_1') = 0 \end{cases}</mrow>
+        </md>
+        zugleich befriedigt sind.
+    </p>
+    <p>
+        Die Indikatrix des entsprechenden Variationsproblems ist eine Eilinie, deren Halbmesser sich zu Paaren konjugierter zusammenfassen lassen. Herr Radon<fn xml:id="gruss-1928-fn-16">J. Radon, <articletitle>Über eine besondere Art ebener konvexer Kurven</articletitle>.<pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle> 68 (1916), S. 123 ff. Vgl. auch: P. Funk, <articletitle>Über den Begriff <q>extremale Krümmung</q> und eine kennzeichnende Eigenschaft der Ellipse</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 3 (1919), S. 87 ff.</fn> hat, von diesem kurvengeometrischen Problem ausgehend, sämtliche Funktionen <m>f</m> bestimmt, die den Gleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> genügen. Da ich von der oben charakterisierten Fragestellung <mdash/> Übertragbarkeit der Diagonaleigenschaften von Netzen auf den Fall allgemeiner Maßbestimmungen <mdash/> ausging, gelangte ich zu den Funktionalgleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> und habe aus ihnen unmittelbar die Funktionen <m>f</m> bestimmt. Man geht etwa so vor: Wenn zunächst <m>v_0' > 0</m>, <m>v_1' > 0</m> ist, wird
+        <md>
+            <mrow>\frac{u_0'}{v_0'} = z, \quad \frac{u_1'}{v_1'} = w</mrow>
+        </md>
+        gesetzt. Dann folgt aus <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> wegen <m>u' f_{u'} + v' f_{v'} = f</m>
+        <md>
+            <mrow>w \amp = z - \frac{f(u, v, z, 1)}{f_{u'}(u, v, z, 1)},</mrow>
+            <mrow>z \amp = w - \frac{f(u, v, w, 1)}{f_{u'}(u, v, w, 1)}.</mrow>
+        </md>
+        <m>u</m> und <m>v</m> treten nur als Parameter auf und werden im folgenden fortgelassen; man setzt noch
+        <md>
+            <mrow>f(z, 1) \amp = f(z),</mrow>
+            <mrow>f_{u'}(z, 1) \amp = f'(z) = \frac{df}{dz}</mrow>
+        </md>
+        <!-- page 24 (PDF 30) -->
+        und erhält
+        <md>
+            <mrow xml:id="gruss-1928-eq-35">\tag{35}\begin{cases} w = z - \dfrac{f(z)}{f'(z)} \\[2ex] z = w - \dfrac{f(w)}{f'(w)}. \end{cases}</mrow>
+        </md>
+        Die Bedingungen <m>f'(z) \neq 0</m>, <m>f'(w) \neq 0</m> sind wegen der Voraussetzung
+        <md>
+            <mrow>v_0' > 0, \quad v_1' > 0</mrow>
+        </md>
+        sicher erfüllt. Aus <xref ref="gruss-1928-eq-35" text="custom">(35)</xref> folgt mit <m>\frac{f(z)}{f'(z)} = \psi(z)</m>:
+        <md>
+            <mrow>\psi(z) + \psi(z - \psi(z)) = 0,</mrow>
+        </md>
+        und wenn man noch
+        <md>
+            <mrow>z - \psi(z) = \varphi(z)</mrow>
+        </md>
+        setzt:
+        <md>
+            <mrow>z - \varphi(z) + \varphi(z) - \varphi(\varphi(z)) = 0,</mrow>
+        </md>
+        also
+        <md>
+            <mrow xml:id="gruss-1928-eq-36a">\varphi(\varphi(z)) = z. \tag{36a}</mrow>
+        </md>
+    </p>
+    <p>
+        Man wählt also irgendeine Funktion <m>\varphi(z)</m>, die mit ihrer Umkehrungsfunktion identisch ist; ihr geometrisches Bild in einer <m>z</m>-<m>\varphi</m>-Ebene ist eine zur Geraden <m>z = \varphi</m> symmetrische Kurve. Durch Integration erhält man:
+        <md>
+            <mrow>f(z) = C e^{\int \frac{dz}{z - \varphi(z)}},</mrow>
+        </md>
+        muß<!-- As printed: the sentence has no subject ("man"); PDF 30. --> also zu <xref ref="gruss-1928-eq-36a" text="custom">(36a)</xref> noch die Bedingung
+        <md>
+            <mrow xml:id="gruss-1928-eq-36b">\varphi(z) - z \neq 0 \tag{36b}</mrow>
+        </md>
+        hinzufügen. <m>C</m> ist eine willkürliche Funktion von <m>u</m> und <m>v</m>. Aus
+        <md>
+            <mrow>f(z) = f\Bigl(\frac{u'}{v'}, 1\Bigr)</mrow>
+        </md>
+        folgt
+        <md>
+            <mrow xml:id="gruss-1928-eq-37a">f(u', v') = v' C e^{\int \frac{dz}{z - \varphi(z)}}, \quad z = \frac{u'}{v'}, \ v' > 0. \tag{37a}</mrow>
+        </md>
+    </p>
+    <p>
+        Da die Gleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> für jedes beliebige Verhältnis <m>\frac{u_0'}{v_0'}</m> und das z. B. aus der ersten der Gleichungen berechnete Verhältnis <m>\frac{u_1'}{v_1'}</m> erfüllt sein sollen, bedeutet die oben benutzte Voraussetzung <m>v_0' > 0</m>, <m>v_1' > 0</m> keine Einschränkung. Die Form <xref ref="gruss-1928-eq-37a" text="custom">(37a)</xref> versagt aber für <m>v' \leqq 0</m>. In diesem Fall führt man eine entsprechende Betrachtung durch; insbesondere ersetzt man, wenn <m>v'</m> verschwindet, da ja nicht zugleich auch <m>u' = 0</m> ist, <m>z</m> durch <m>\zeta = \frac{1}{z}</m>. Man erhält dann
+        <!-- page 25 (PDF 31) -->
+        <md>
+            <mrow xml:id="gruss-1928-eq-37b">f(u', v') = u' C e^{\int \frac{d\zeta}{\zeta - \bar{\varphi}(\zeta)}}, \quad \zeta = \frac{v'}{u'}, \quad \bar{\varphi}(\bar{\varphi}(\zeta)) = \zeta, \quad u' > 0. \tag{37b}</mrow>
+        </md>
+        <m>\varphi(z)</m> und <m>\bar{\varphi}(\zeta)</m> sind nicht unabhängig: für <m>u' > 0</m>, <m>v' > 0</m> ist
+        <md>
+            <mrow>\varphi(z)\cdot\bar{\varphi}(\zeta) = 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Man verifiziert leicht, daß umgekehrt jede Funktion <xref ref="gruss-1928-eq-37a" text="custom">(37a)</xref> oder <xref ref="gruss-1928-eq-37b" text="custom">(37b)</xref> zu einer symmetrischen Transversalitätsbedingung führt. Also stellt <xref ref="gruss-1928-eq-37a" text="custom">(37a)</xref>, <xref ref="gruss-1928-eq-37b" text="custom">(37b)</xref> die allgemeine Lösung der Funktionalgleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> dar. Speziell ist die Riemannsche Maßbestimmung
+        <md>
+            <mrow>f = \sqrt{Eu'^2 + 2Fu'v' + Gv'^2}</mrow>
+        </md>
+        durch die Hyperbel
+        <md>
+            <mrow>\varphi(z) = -\frac{F\cdot z + G}{E\cdot z + F}</mrow>
+        </md>
+        charakterisiert. Die Mannigfaltigkeit der eindeutigen Funktionen <m>\varphi(z)</m>, die den Bedingungen <xref ref="gruss-1928-eq-36a" text="custom">(36a)</xref> und <xref ref="gruss-1928-eq-36b" text="custom">(36b)</xref> genügen, ist indessen sehr viel größer, es gibt also außer der Riemannschen noch sehr viel Maßbestimmungen mit symmetrischer Transversalitätsbedingung im Gegensatz zu dem Ergebnis bei dem räumlichen Problem<fn xml:id="gruss-1928-fn-17">Vgl. W. Blaschke, <articletitle>Räumliche Variationsprobleme mit symmetrischer Transversalitätsbedingung</articletitle>, <pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle>, S. 50 ff.</fn>.
+    </p>
+    <p>
+        Um von einer <em>Maßbestimmung</em> mit vertauschbarer Transversalitätsbedingung zu reden, muß noch bewiesen werden, daß die genannte Eigenschaft der Funktion <m>f(u, v, u', v')</m> gegenüber der regulären Punkttransformation
+        <md>
+            <mrow xml:id="gruss-1928-eq-38">\tag{38}\begin{cases} u = u(\bar{u}, \bar{v}) \\ v = v(\bar{u}, \bar{v}) \end{cases} \quad \frac{\partial(u, v)}{\partial(\bar{u}, \bar{v})} \neq 0</mrow>
+        </md>
+        invariant ist. Das ist tatsächlich der Fall. Denn wenn durch die Transformation <xref ref="gruss-1928-eq-38" text="custom">(38)</xref> <m>f(u, v, u', v')</m> in
+        <md>
+            <mrow>g(\bar{u}, \bar{v}, \bar{u}', \bar{v}') \equiv f\Bigl(u(\bar{u}, \bar{v}), v(\bar{u}, \bar{v}), \frac{\partial u}{\partial \bar{u}}\bar{u}' + \frac{\partial u}{\partial \bar{v}}\bar{v}', \frac{\partial v}{\partial \bar{u}}\bar{u}' + \frac{\partial v}{\partial \bar{v}}\bar{v}'\Bigr)</mrow>
+        </md>
+        übergeht, ist
+        <md>
+            <mrow>\amp \bar{u}_1' g_{\bar{u}'}(\bar{u}, \bar{v}, \bar{u}_0', \bar{v}_0') + \bar{v}_1' g_{\bar{v}'}(\bar{u}, \bar{v}, \bar{u}_0', \bar{v}_0')</mrow>
+            <mrow>\amp \qquad = u_1' f_{u'}(u, v, u_0', v_0') + v_1' f_{v'}(u, v, u_0', v_0'),</mrow>
+            <mrow>\amp \bar{u}_0' g_{\bar{u}'}(\bar{u}, \bar{v}, \bar{u}_1', \bar{v}_1') + \bar{v}_0' g_{\bar{v}'}(\bar{u}, \bar{v}, \bar{u}_1', \bar{v}_1')</mrow>
+            <mrow>\amp \qquad = u_0' f_{u'}(u, v, u_1', v_1') + v_0' f_{v'}(u, v, u_1', v_1').</mrow>
+        </md>
+        <!-- The footnote mark 18 stands at the end of the display in the original (PDF 31). -->
+        <fn xml:id="gruss-1928-fn-18">Vgl. z. B. O. Bolza, a. a. O. S. 347.</fn>
+    </p>
+    <p>
+        Die durch die Gleichungen (<xref ref="gruss-1928-eq-37a" text="custom">37a</xref>, <xref ref="gruss-1928-eq-37b" text="custom">b</xref>) charakterisierten Maßbestimmungen
+        <!-- page 26 (PDF 32) -->
+        nehmen insofern eine Mittelstellung zwischen der Riemannschen Maßbestimmung und einer ganz beliebigen ein, als bei der Riemannschen Maßbestimmung (und nur bei ihr) <em>jeder</em> Winkel von der Reihenfolge der Schenkel unabhängig ist, bei der eben betrachteten nur der <em>rechte</em> Winkel, und bei einer beliebigen Maßbestimmung <em>gar kein</em> Winkel. Darauf beruht auch der schon oben angedeutete Zusammenhang mit der Diagonaleigenschaft von Kurvennetzen, der sich so formulieren läßt:
+    </p>
+    <!-- Original: Satz IV. Its displays are labelled (26), (27), (25) on the page, labels that were used before for other displays; they are kept as printed. -->
+    <theorem xml:id="gruss-1928-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Die Kurven
+                <md>
+                    <mrow xml:id="gruss-1928-satz-IV-eq-26">\begin{cases} u = u_0(t, A) \\ v = v_0(t, A) \end{cases} \tag{26}</mrow>
+                </md>
+                mögen die Winkelhalbierenden (im <m>f</m>-Sinne) des Netzes
+                <md>
+                    <mrow xml:id="gruss-1928-satz-IV-eq-27">\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta) \end{cases} \tag{27}</mrow>
+                </md>
+                sein, und die Kurven
+                <md>
+                    <mrow xml:id="gruss-1928-satz-IV-eq-25">\begin{cases} u = u_1(\tau, B) \\ v = v_1(\tau, B) \end{cases} \tag{25}</mrow>
+                </md>
+                die Transversalen der Kurven <xref ref="gruss-1928-satz-IV-eq-26" text="custom">(26)</xref>.
+            </p>
+            <p>
+                Dann ist von den drei Tatsachen:
+                <ol marker="1.">
+                    <li>Die Transversalitätsbedingung von <m>f(u, v, u', v')</m> ist symmetrisch;</li>
+                    <li>Die Kurven <xref ref="gruss-1928-satz-IV-eq-25" text="custom">(25)</xref> halbieren den Außenwinkel des Netzes;</li>
+                    <li>Die Kurvennetze <xref ref="gruss-1928-satz-IV-eq-27" text="custom">(27)</xref> und (<xref ref="gruss-1928-satz-IV-eq-25" text="custom">25</xref>, <xref ref="gruss-1928-satz-IV-eq-26" text="custom">26</xref>) sind Diagonalnetze;</li>
+                </ol>
+                eine jede die Folge der beiden anderen.
+            </p>
+        </statement>
+    </theorem>
+    <proof>
+        <p>
+            Die allgemeinen Voraussetzungen des Satzes sind:
+            <md>
+                <mrow xml:id="gruss-1928-eq-39">\tag{39}\frac{u_\alpha f_{u'}(u_0, v_0, u_0', v_0') + v_\alpha f_{v'}(u_0, v_0, u_0', v_0')}{f(u, v, u_\alpha, v_\alpha)} = \cos\omega = \frac{u_\beta f_{u'}(u_0, v_0, u_0', v_0') + v_\beta f_{v'}(u_0, v_0, u_0', v_0')}{f(u, v, u_\beta, v_\beta)},</mrow>
+            </md>
+            <md>
+                <mrow xml:id="gruss-1928-eq-40">\tag{40}u_1' f_{u'}(u_0, v_0, u_0', v_0') + v_1' f_{v'}(u_0, v_0, u_0', v_0') = 0.</mrow>
+            </md>
+            Die erste der drei Zusatzbedingungen ist
+            <md>
+                <mrow xml:id="gruss-1928-eq-41">\tag{41}u_0' f_{u'}(u_1, v_1, u_1', v_1') + v_0' f_{v'}(u_1, v_1, u_1', v_1') = 0,</mrow>
+            </md>
+            die zweite
+            <md>
+                <mrow xml:id="gruss-1928-eq-42">\tag{42}\cos\omega_\alpha' \amp = \frac{u_\alpha f_{u'}(u_1, v_1, u_1', v_1') + v_\alpha f_{v'}(u_1, v_1, u_1', v_1')}{f(u, v, u_\alpha, v_\alpha)} = \cos\omega'</mrow>
+                <mrow number="no">\amp = -\frac{u_\beta f_{u'}(u_1, v_1, u_1', v_1') + v_\beta f_{v'}(u_1, v_1, u_1', v_1')}{f(u, v, u_\beta, v_\beta)} = \cos\omega_\beta',</mrow>
+            </md>
+            die dritte
+            <md>
+                <mrow xml:id="gruss-1928-eq-43">\tag{43}D = (u_\alpha v_0' - v_\alpha u_0')(u_\beta v_1' - v_\beta u_1') + (u_\beta v_0' - v_\beta u_0')(u_\alpha v_1' - v_\alpha u_1') = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 27 (PDF 33) -->
+            a) Aus <xref ref="gruss-1928-eq-39" text="custom">(39)</xref>, <xref ref="gruss-1928-eq-40" text="custom">(40)</xref>, <xref ref="gruss-1928-eq-41" text="custom">(41)</xref>, <xref ref="gruss-1928-eq-42" text="custom">(42)</xref> folgt
+            <md>
+                <mrow xml:id="gruss-1928-eq-44">\tag{44}\begin{cases} u_1' = -\lambda f_{v'}(u_0, v_0, u_0', v_0'), \quad v_1' = \lambda f_{u'}(u_0, v_0, u_0', v_0') \quad (\lambda \neq 0) \\ u_0' = -\kappa f_{v'}(u_1, v_1, u_1', v_1'), \quad v_0' = \kappa f_{u'}(u_1, v_1, u_1', v_1') \quad (\kappa \neq 0), \end{cases}</mrow>
+            </md>
+            <md>
+                <mrow>D \amp = \kappa f(u, v, u_\alpha, v_\alpha) \cos\omega'\, \lambda f(u, v, u_\beta, v_\beta) \cos\omega</mrow>
+                <mrow>\amp \quad - \kappa f(u, v, u_\beta, v_\beta) \cos\omega'\, \lambda f(u, v, u_\alpha, v_\alpha) \cos\omega,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>D = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            b) Aus <xref ref="gruss-1928-eq-39" text="custom">(39)</xref>, <xref ref="gruss-1928-eq-40" text="custom">(40)</xref>, <xref ref="gruss-1928-eq-43" text="custom">(43)</xref> folgt
+            <md>
+                <mrow>0 = (u_\alpha v_0' - v_\alpha u_0')\lambda\cos\omega\, f(u, v, u_\beta, v_\beta) + (u_\beta v_0' - v_\beta u_0')\lambda\cos\omega\, f(u, v, u_\alpha, v_\alpha),</mrow>
+            </md>
+            und wegen <m>\lambda\cos\omega \neq 0</m>, <m>f(u, v, u_\alpha, v_\alpha) \neq 0</m>, <m>f(u, v, u_\beta, v_\beta) \neq 0</m>
+            <md>
+                <mrow>0 = v_0'\Bigl(\frac{u_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{u_\beta}{f(u, v, u_\beta, v_\beta)}\Bigr) - u_0'\Bigl(\frac{v_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{v_\beta}{f(u, v, u_\beta, v_\beta)}\Bigr),</mrow>
+            </md>
+            dazu die Gleichung <xref ref="gruss-1928-eq-42" text="custom">(42)</xref>
+            <md>
+                <mrow>0 \amp = f_{u'}(u_1, v_1, u_1', v_1')\Bigl(\frac{u_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{u_\beta}{f(u, v, u_\beta, v_\beta)}\Bigr)</mrow>
+                <mrow>\amp \quad + f_{v'}(u_1, v_1, u_1', v_1')\Bigl(\frac{v_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{v_\beta}{f(u, v, u_\beta, v_\beta)}\Bigr).</mrow>
+            </md>
+            <!-- In the second line the first denominator shows a mark after f like a prime, read as a speck (PDF 33). -->
+            Also ist
+            <md>
+                <mrow>v_0' f_{v'}(u_1, v_1, u_1', v_1') + u_0' f_{u'}(u_1, v_1, u_1', v_1') = 0,</mrow>
+            </md>
+            denn
+            <md>
+                <mrow>\frac{u_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{u_\beta}{f(u, v, u_\beta, v_\beta)} \amp = 0,</mrow>
+                <mrow>\frac{v_\alpha}{f(u, v, u_\alpha, v_\alpha)} + \frac{v_\beta}{f(u, v, u_\beta, v_\beta)} \amp = 0</mrow>
+            </md>
+            ist wegen <m>\frac{\partial(u, v)}{\partial(\alpha, \beta)} \neq 0</m> ausgeschlossen.
+        </p>
+        <p>
+            c) Endlich folgt durch Elimination von <m>u_0', v_0', u_1', v_1'</m> aus Gleichung <xref ref="gruss-1928-eq-43" text="custom">(43)</xref> mit Hilfe von <xref ref="gruss-1928-eq-40" text="custom">(40)</xref> und <xref ref="gruss-1928-eq-41" text="custom">(41)</xref>
+            <md>
+                <mrow>\frac{u_\alpha f_{u'}(u_1, v_1, u_1', v_1') + v_\alpha f_{v'}(u_1, v_1, u_1', v_1')}{f(u, v, u_\alpha, v_\alpha)} + \frac{u_\beta f_{u'}(u_1, v_1, u_1', v_1') + v_\beta f_{v'}(u_1, v_1, u_1', v_1')}{f(u, v, u_\beta, v_\beta)} = 0,</mrow>
+            </md>
+            d. h.
+            <md>
+                <mrow>\cos\omega_\alpha' = \cos\omega_\beta'.</mrow>
+            </md>
+        </p>
+        <p>
+            Damit ist der Satz bewiesen.
+        </p>
+    </proof>
+    </section>
+
+    <!-- Original: VII. -->
+    <section xml:id="gruss-1928-sec-VII">
+    <title/>
+    <p>
+        Die Gewebe auf Flächen im Euklidischen Raum weisen, obwohl sie durch Merkmale definiert sind, die nur den Begriff der Bogenlänge benutzen, einige charakteristische Krümmungseigenschaften auf, die in der folgenden
+        <!-- page 28 (PDF 34) -->
+        von Herrn Rothe<fn xml:id="gruss-1928-fn-19">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetze ohne Umwege</q>)</articletitle>, <pubtitle>Sitz.-Ber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 12 ff.</fn> bewiesenen Relation ihren Ausdruck finden:
+        <md>
+            <mrow xml:id="gruss-1928-eq-45">\tag{45}(g_\alpha - g_\beta)\frac{\partial \Phi}{\partial \alpha}\frac{\partial \Phi}{\partial \beta} = \frac{\partial(2\omega, \Phi)}{\partial(\alpha, \beta)};</mrow>
+        </md>
+        darin bedeuten <m>g_\alpha</m> bzw. <m>g_\beta</m> die geodätische Krümmung der Gewebekurve <m>\alpha = \text{konst.}</m> bzw. <m>\beta = \text{konst.}</m>, <m>\Phi(\alpha, \beta)</m> den auf dem Gewebe gemessenen Abstand des Punktes <m>(\alpha, \beta)</m> von einem festen Punkt, <m>2\omega</m> den <em>ganzen</em> Maschenwinkel des Gewebes. Im Gegensatz zu dem oben Untersuchten scheint sich dieser Satz nicht auf den Fall der allgemeinen Maßbestimmung übertragen zu lassen, wenigstens nicht in so einfacher Form. Das soll zum Schluß kurz dargetan werden.
+    </p>
+    <p>
+        Für eine Kurve im zweidimensionalen Raum hat man als geodätische Krümmung im Sinne der Maßbestimmung <m>f(u, v, u', v')</m> die von Herrn Finsler<fn xml:id="gruss-1928-fn-20">P. Finsler, a. a. O. S. 59 ff.</fn> als <q>erste Krümmung</q> bezeichnete Invariante gegen Punkt- und Parametertransformation
+        <md>
+            <mrow xml:id="gruss-1928-eq-46">\tag{46}k = \frac{G(u, v)}{\pm\sqrt{f_1 f^3}} = \frac{1}{\pm\sqrt{f_1 f^3}}\cdot\Bigl[(u'v'' - v'u'') f_1 + \frac{\partial^2 f}{\partial v'\, \partial u} - \frac{\partial^2 f}{\partial u'\, \partial v}\Bigr]</mrow>
+        </md>
+        anzusehen, die schon von Landsberg<fn xml:id="gruss-1928-fn-21">O. Bolza, a. a. O. S. 346.</fn> als <q>extremale Krümmung</q> in die Variationsrechnung eingeführt wurde.
+    </p>
+    <p>
+        Um eine der Gleichung <xref ref="gruss-1928-eq-45" text="custom">(45)</xref> analoge Relation zu finden, wird man für die Kurven <m>\alpha = \text{konst.}</m> bzw. <m>\beta = \text{konst.}</m> des Netzes
+        <md>
+            <mrow xml:id="gruss-1928-eq-47">\tag{47}\begin{cases} u = u(\alpha, \beta) \\ v = v(\alpha, \beta) \end{cases}</mrow>
+        </md>
+        gemäß der Gleichung <xref ref="gruss-1928-eq-46" text="custom">(46)</xref> die Funktionen <m>k(\alpha)_{\beta = \text{konst.}}</m> und <m>k(\beta)_{\alpha = \text{konst.}}</m> bilden und zwischen ihnen eine aus dem Gewebecharakter des Netzes folgende Verbindung herzustellen suchen. Um die Formeln zu vereinfachen, wähle man als Netz der Parameterlinien das Gewebe selbst, eine offenbar unwesentliche Einschränkung, von der auch bei der Rotheschen Gleichung <xref ref="gruss-1928-eq-45" text="custom">(45)</xref> Gebrauch gemacht ist. Durch die Transformation <xref ref="gruss-1928-eq-47" text="custom">(47)</xref> wird
+        <md>
+            <mrow>f(u, v, u', v') = g(\alpha, \beta, \alpha', \beta'),</mrow>
+        </md>
+        und wenn man auf den Netzkurven noch <m>\alpha</m> bzw. <m>\beta</m> selbst als Parameter einführt, wird für
+        <md>
+            <mrow xml:id="gruss-1928-eq-48">\tag{48}\begin{cases} \alpha = \text{konst.}, \quad \alpha' = 0,\ \alpha'' = 0,\ \beta' = 1,\ \beta'' = 0, \quad g_\alpha = g(\alpha, \beta, 0, 1) \\ \beta = \text{konst.}, \quad \alpha' = 1,\ \alpha'' = 0,\ \beta' = 0,\ \beta'' = 0, \quad g_\beta = g(\alpha, \beta, 1, 0). \end{cases}</mrow>
+        </md>
+        <!-- page 29 (PDF 35) -->
+        Die Gleichung der Winkelhalbierenden des Netzes ist jetzt
+        <md>
+            <mrow xml:id="gruss-1928-eq-49">\tag{49}\begin{cases} \alpha = \alpha_0(t, A) \\ \beta = \beta_0(t, A), \end{cases}</mrow>
+        </md>
+        und für den halben Maschenwinkel <m>\omega = \omega(\alpha, \beta)</m> des Netzes gilt
+        <md>
+            <mrow xml:id="gruss-1928-eq-50">\tag{50}\cos\omega = \frac{g_{\alpha'}(\alpha, \beta, \alpha_0', \beta_0')}{g(\alpha, \beta, 1, 0)} = \frac{g_{\beta'}(\alpha, \beta, \alpha_0', \beta_0')}{g(\alpha, \beta, 0, 1)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die geodätischen Krümmungen der Netzkurven sind
+        <md>
+            <mrow xml:id="gruss-1928-eq-51">\tag{51}\left\{\begin{aligned} k(\alpha) = k_\beta \amp = \frac{\dfrac{\partial^2}{\partial \alpha\, \partial \beta'} g(\alpha, \beta, 1, 0) - \dfrac{\partial^2}{\partial \beta\, \partial \alpha'} g(\alpha, \beta, 1, 0)}{\sqrt{g_1(\alpha, \beta, 1, 0)\cdot g^3(\alpha, \beta, 1, 0)}}, \quad g_1 = \frac{1}{\alpha'^2}\, \frac{\partial^2 g}{\partial \beta'^2} = g_{\beta'\beta'}, \\ k(\beta) = k_\alpha \amp = \frac{\dfrac{\partial^2}{\partial \alpha\, \partial \beta'} g(\alpha, \beta, 0, 1) - \dfrac{\partial^2}{\partial \beta\, \partial \alpha'} g(\alpha, \beta, 0, 1)}{\sqrt{g_1(\alpha, \beta, 0, 1)\cdot g^3(\alpha, \beta, 0, 1)}}, \quad g_1 = \frac{1}{\beta'^2}\, \frac{\partial^2 g}{\partial \alpha'^2} = g_{\alpha'\alpha'}. \end{aligned}\right.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Homogenitätsbedingung für <m>g</m> liefert die Gleichungen
+        <md>
+            <mrow xml:id="gruss-1928-eq-52">\tag{52}\begin{cases} g(\alpha, \beta, 1, 0) = g_{\alpha'}(\alpha, \beta, 1, 0), \\ g(\alpha, \beta, 0, 1) = g_{\beta'}(\alpha, \beta, 0, 1). \end{cases}</mrow>
+        </md>
+        Für das Folgende empfiehlt es sich, einen von Herrn Berwald<fn xml:id="gruss-1928-fn-22">L. Berwald, <articletitle>Über zweidimensionale allgemeine metrische Räume</articletitle>, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3.</fn> in die Differentialgeometrie allgemeiner Räume eingeführten Begriff zu benutzen. Er definiert den Flächeninhalt <m>\psi</m> des von den Vektoren <m>(\xi_1, \eta_1)</m> und <m>(\xi_2, \eta_2)</m> aufgespannten Parallelogrammes in bezug auf das Linienelement <m>(\alpha, \beta, \alpha', \beta')</m> durch die Gleichung
+        <md>
+            <mrow>\psi(\xi_1, \eta_1; \xi_2, \eta_2; \alpha, \beta, \alpha', \beta') = \sqrt{g_1(\alpha, \beta, \alpha', \beta')\cdot g^3(\alpha, \beta, \alpha', \beta')}\, (\xi_1\eta_2 - \xi_2\eta_1).</mrow>
+        </md>
+    </p>
+    <p>
+        Danach hat das von den Tangential-Einheitsvektoren <m>(1, 0)</m> und <m>(0, 1)</m> der Kurven <m>\alpha = \text{konst.}</m>, <m>\beta = \text{konst.}</m> gebildete Parallelogramm den Inhalt
+        <md>
+            <mrow xml:id="gruss-1928-eq-53">\tag{53}\psi(\alpha) = \sqrt{g_1(\alpha, \beta, 1, 0)\cdot g^3(\alpha, \beta, 1, 0)}</mrow>
+        </md>
+        bezüglich der Tangente der Kurve <m>\beta = \text{konst.}</m> als Linienelement, und den Inhalt
+        <md>
+            <mrow xml:id="gruss-1928-eq-54">\tag{54}\psi(\beta) = \sqrt{g_1(\alpha, \beta, 0, 1)\cdot g^3(\alpha, \beta, 0, 1)}</mrow>
+        </md>
+        bezüglich der Tangente der Kurve <m>\alpha = \text{konst.}</m>
+    </p>
+    <p>
+        Nur im Sinne der Riemannschen Metrik ist
+        <md>
+            <mrow>\frac{\partial}{\partial \alpha'}\sqrt{g_1\cdot g^3} = 0 = \frac{\partial}{\partial \beta'}\sqrt{g_1\cdot g^3},</mrow>
+        </md>
+        wie man leicht zeigt<fn xml:id="gruss-1928-fn-23">P. Funk und L. Berwald, <articletitle>Flächeninhalt und Winkel in der Variationsrechnung</articletitle>, <pubtitle>Lotos</pubtitle>, Prag, 67/68 (1919/20), S. 47.</fn>.
+    </p>
+    <!-- page 30 (PDF 36) -->
+    <p>
+        Endlich muß man noch neben dem bisher betrachteten halben Maschenwinkel, der von den Netzkurven zur Winkelhalbierenden gemessen wurde, die Netzwinkel <m>2\omega_\alpha</m> und <m>2\omega_\beta</m> einführen: <m>2\omega_\alpha</m> wird von der Kurve <m>\beta = \text{konst.}</m> zur Kurve <m>\alpha = \text{konst.}</m> gemessen, <m>2\omega_\beta</m> im entgegengesetzten Sinne.
+    </p>
+    <p>
+        Im allgemeinen ist
+        <md>
+            <mrow>2\omega_\alpha \neq 2\omega_\beta,</mrow>
+            <mrow>2\omega_\alpha \neq 2\omega \neq 2\omega_\beta.</mrow>
+        </md>
+    </p>
+    <p>
+        Für die Cosinus dieser Winkel findet man
+        <md>
+            <mrow>\cos 2\omega_\alpha = \frac{g_{\alpha'}(\alpha, \beta, 0, 1)}{g(\alpha, \beta, 1, 0)}, \quad \cos 2\omega_\beta = \frac{g_{\beta'}(\alpha, \beta, 1, 0)}{g(\alpha, \beta, 0, 1)},</mrow>
+        </md>
+        und wegen Gleichung <xref ref="gruss-1928-eq-52" text="custom">(52)</xref>
+        <md>
+            <mrow xml:id="gruss-1928-eq-55">\tag{55}\begin{cases} g_{\alpha'}(\alpha, \beta, 1, 0)\cdot\cos 2\omega_\alpha = g_{\alpha'}(\alpha, \beta, 0, 1) \\ g_{\beta'}(\alpha, \beta, 0, 1)\cdot\cos 2\omega_\beta = g_{\beta'}(\alpha, \beta, 1, 0). \end{cases}</mrow>
+        </md>
+        Bei Anwendung der Gleichungen <xref ref="gruss-1928-eq-53" text="custom">(53)</xref>, <xref ref="gruss-1928-eq-54" text="custom">(54)</xref> und <xref ref="gruss-1928-eq-55" text="custom">(55)</xref> folgt aus <xref ref="gruss-1928-eq-51" text="custom">(51)</xref>
+        <md>
+            <mrow xml:id="gruss-1928-eq-56">\tag{56}\begin{cases} k(\alpha)\cdot\psi(\alpha) = \dfrac{\partial}{\partial \alpha}[g_{\beta'}(\alpha, \beta, 0, 1)\cos 2\omega_\beta] - \dfrac{\partial}{\partial \beta} g_{\alpha'}(\alpha, \beta, 1, 0) \\[2ex] k(\beta)\cdot\psi(\beta) = -\dfrac{\partial}{\partial \beta}[g_{\alpha'}(\alpha, \beta, 1, 0)\cos 2\omega_\alpha] + \dfrac{\partial}{\partial \alpha} g_{\beta'}(\alpha, \beta, 0, 1). \end{cases}</mrow>
+        </md>
+    </p>
+    <p>
+        Jetzt wird die Voraussetzung benutzt, daß die Kurven <m>\alpha = \text{konst.}</m>, <m>\beta = \text{konst.}</m> ein Gewebe bilden: es existiert eine Funktion <m>\Phi(\alpha, \beta)</m>, für die
+        <md>
+            <mrow xml:id="gruss-1928-eq-57">\tag{57}\begin{cases} g(\alpha, \beta, 1, 0) = \dfrac{\partial \Phi}{\partial \alpha} \\[2ex] g(\alpha, \beta, 0, 1) = \dfrac{\partial \Phi}{\partial \beta} \end{cases}</mrow>
+        </md>
+        ist. Aus <xref ref="gruss-1928-eq-57" text="custom">(57)</xref> und <xref ref="gruss-1928-eq-52" text="custom">(52)</xref> folgt durch Addition der beiden Gleichungen <xref ref="gruss-1928-eq-56" text="custom">(56)</xref>
+        <md>
+            <mrow number="no">k(\alpha)\cdot\psi(\alpha) + k(\beta)\cdot\psi(\beta) = \frac{\partial}{\partial \alpha}\Bigl[\frac{\partial \Phi}{\partial \beta}\cos 2\omega_\beta\Bigr] - \frac{\partial}{\partial \beta}\Bigl[\frac{\partial \Phi}{\partial \alpha}\cos 2\omega_\alpha\Bigr],</mrow>
+            <mrow number="no">k(\alpha)\cdot\psi(\alpha) + k(\beta)\cdot\psi(\beta)</mrow>
+            <mrow xml:id="gruss-1928-eq-58">\tag{58}= \frac{\partial^2 \Phi}{\partial \alpha\, \partial \beta}(\cos 2\omega_\beta - \cos 2\omega_\alpha) + \frac{\partial \Phi}{\partial \beta}\, \frac{\partial}{\partial \alpha}\cos 2\omega_\beta - \frac{\partial \Phi}{\partial \alpha}\, \frac{\partial}{\partial \beta}\cos 2\omega_\alpha.</mrow>
+        </md>
+        <!-- The label (58) stands between the second and the third line of this display in the original (PDF 36). -->
+    </p>
+    <p>
+        Diese Gleichung stellt die Verallgemeinerung der Rotheschen Relation <xref ref="gruss-1928-eq-45" text="custom">(45)</xref> dar, einen Zusammenhang zwischen Krümmung, Bogenlänge, Winkel und Fläche des von den Tangential-Einheitsvektoren gebildeten Parallelogramms eines Gewebes. Im allgemeinen scheint diese Beziehung sich nicht vereinfachen zu lassen. Setzt man
+        <md>
+            <mrow>2\omega_\alpha = 2\omega = 2\omega_\beta</mrow>
+        </md>
+        voraus, so beschränkt man sich schon auf die Riemannsche Maßbestimmung
+        <md>
+            <mrow>g = \sqrt{E\alpha'^2 + 2F\alpha'\beta' + G\beta'^2},</mrow>
+        </md>
+        <!-- page 31 (PDF 37) -->
+        ebenso durch die Annahme
+        <md>
+            <mrow>\psi(\alpha, \beta, 1, 0) = \psi(\alpha, \beta, 0, 1) = \psi(\alpha, \beta).</mrow>
+        </md>
+        Dann erhält man
+        <md>
+            <mrow>\psi(\alpha, \beta)\cdot[k(\alpha) + k(\beta)] = -\sin 2\omega\cdot\frac{\partial(2\omega, \Phi)}{\partial(\alpha, \beta)},</mrow>
+        </md>
+        worin nach Gleichungen <xref ref="gruss-1928-eq-53" text="custom">(53)</xref>, <xref ref="gruss-1928-eq-54" text="custom">(54)</xref>, <xref ref="gruss-1928-eq-55" text="custom">(55)</xref> und <xref ref="gruss-1928-eq-57" text="custom">(57)</xref>
+        <md>
+            <mrow>\psi(\alpha, \beta) = +\sqrt{EG - F^2}, \qquad \cos 2\omega = \frac{F}{+\sqrt{EG}}, \qquad \sqrt{E} = \frac{\partial \Phi}{\partial \alpha}, \quad \sqrt{G} = \frac{\partial \Phi}{\partial \beta}</mrow>
+        </md>
+        ist; also
+        <md>
+            <mrow>-(k(\alpha) + k(\beta))\cdot\frac{\partial \Phi}{\partial \alpha}\cdot\frac{\partial \Phi}{\partial \beta} = \frac{\partial(2\omega, \Phi)}{\partial(\alpha, \beta)}.</mrow>
+        </md>
+        Dies ist tatsächlich die Formel <xref ref="gruss-1928-eq-45" text="custom">(45)</xref>, da
+        <md>
+            <mrow>k(\alpha) \amp = k_\beta = g_{\beta = \text{konst.}},</mrow>
+            <mrow>k(\beta) \amp = k_\alpha = -g_{\alpha = \text{konst.}}</mrow>
+        </md>
+        zu setzen ist, um über das Vorzeichen der geodätischen Krümmung, das Herr Finsler offen läßt, der klassischen Differentialgeometrie gemäß zu verfügen<fn xml:id="gruss-1928-fn-24">Vgl. z. B. J. Knoblauch, <pubtitle>Einleitung in die allgemeine Theorie der krummen Flächen</pubtitle>, S. 248.</fn>.
+    </p>
+    <p>
+        (Eingegangen am 20. 11. 1927.)
+    </p>
+    </section>
 </chapter>
