@@ -1,8 +1,1271 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="szego-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der schlichten Abbildungen</title>
+    <!-- Byline as printed: "Von G. Szegö in Königsberg." -->
     <author>G. Szegö</author>
+
+    <introduction>
+    <!-- page 188 (PDF 194) -->
     <p>
-        Not yet transcribed (printed pages 188-211).
+        Die vorliegende Arbeit enthält einige Bemerkungen über die Abschnitte von schlichten Potenzreihen.
     </p>
+    <p>
+        Wir betrachten im folgenden drei Unterklassen der im Einheitskreis <m>|z| \lt 1</m> regulären Funktionen
+        <md>
+            <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots.</mrow>
+        </md>
+    </p>
+    <p>
+        <m>(S)</m>: Das Bild des Kreises <m>|z| \lt 1</m> bei der Abbildung <m>w = f(z)</m> ist <em>schlicht</em>.
+    </p>
+    <p>
+        <m>(S_0)</m>: Das Bild des Kreises <m>|z| \lt 1</m> bei der Abbildung <m>w = f(z)</m> ist <em>schlicht</em> und in bezug auf den Punkt <m>w = c_0</m> <em>sternförmig</em><!-- Original: footnote 1 --><fn xml:id="szego-1928-fn-1">Dies bedeutet, daß mit jedem Punkte <m>w</m> auch die geradlinige Verbindungsstrecke <m>\overline{c_0 w}</m> zum Bildgebiet gehört.</fn>.
+    </p>
+    <p>
+        <m>(E^*)</m>: <m>f(z)</m> ist <em>schlicht</em> und <em>beschränkt</em>, und zwar <m>|f(z)| \leqq 1</m> für <m>|z| \lt 1</m>.
+    </p>
+    <p>
+        In Zusammenhang mit <m>(S_0)</m> wird auch die folgende Unterklasse erwähnt:
+    </p>
+    <p>
+        <m>(K)</m>: Das Bild des Kreises <m>|z| \lt 1</m> bei der Abbildung <m>w = f(z)</m> ist <em>schlicht</em> und <em>konvex</em>.
+    </p>
+    <p>
+        In <xref ref="szego-1928-sec-2" text="custom">§ 2</xref> beweisen wir den folgenden Satz:
+    </p>
+    <!-- Original: I. (unnamed theorem) -->
+    <theorem xml:id="szego-1928-thm-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Die Funktion
+                <md>
+                    <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+                </md>
+                sei regulär und schlicht im Kreise <m>|z| \lt 1</m>. Dann sind sämtliche Abschnitte
+                <md>
+                    <mrow>c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n \qquad (n = 1, 2, 3, \ldots)</mrow>
+                </md>
+                schlicht im Kreise <m>|z| \lt \frac{1}{4}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 189 (PDF 195) -->
+    <p>
+        Der Beweis dieses Satzes ist leicht für <m>n = 2</m> und <m>n \geqq 5</m>, jedoch nicht ganz einfach für <m>n = 3</m> und <m>n = 4</m>. Im letzteren Falle benutze ich eine Bemerkung von Herrn W. Rogosinski. Die Konstante <m>\frac{1}{4}</m> kann durch keine größere Zahl ersetzt werden, weil bei der Funktion
+        <md>
+            <mrow>\frac{z}{(1-z)^2} = z + 2z^2 + 3z^3 + \ldots + nz^n + \ldots</mrow>
+        </md>
+        der Abschnitt <m>z + 2z^2</m> eine in <m>z = -\frac{1}{4}</m> verschwindende Ableitung besitzt. Der Beweis liefert zugleich, daß die fraglichen Abschnitte für <m>n \gt 2</m> sogar in einem (nur von <m>n</m> abhängigen) Kreise <m>|z| \lt r_n</m>, wo <m>r_n \gt \frac{1}{4}</m> ist, schlicht bleiben. Die genaue Bestimmung des größten Kreises <m>|z| \lt r_n</m> dieser Art dürfte nicht leicht sein.
+    </p>
+    <p>
+        Die Fragestellung, welche durch den obigen Satz erledigt wird, erinnert an eine analoge Frage bezüglich der Klasse der beschränkten Funktionen, bzw. der Funktionen mit positivem Realteil, welche von den Herren W. Rogosinski und L. Fejér behandelt worden ist<!-- Original: footnote 2 --><fn xml:id="szego-1928-fn-2">Vgl. die Literaturzusammenstellung bei L. Fejér, a. a. O. <xref ref="szego-1928-fn-3" text="custom">3)</xref>, Fußnote 2)<!-- The digit of this footnote mark (a footnote of Fejér's paper) is small and blurred in the scan; it reads most like 2 (PDF 195). --> auf S. 185.</fn>.
+    </p>
+    <p>
+        Die entsprechende Aufgabe bei der Klasse <m>(S_0)</m> wird erledigt durch den in <xref ref="szego-1928-sec-3" text="custom">§ 3</xref> zu beweisenden Satz:
+    </p>
+    <!-- Original: II. (unnamed theorem) -->
+    <theorem xml:id="szego-1928-thm-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Die Funktion
+                <md>
+                    <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+                </md>
+                sei regulär und schlicht im Kreise <m>|z| \lt 1</m> und bilde denselben auf ein bezüglich <m>w = c_0</m> sternförmiges Gebiet ab. Dann sind sämtliche Abschnitte
+                <md>
+                    <mrow>c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n \qquad (n = 1, 2, 3, \ldots)</mrow>
+                </md>
+                schlicht und <q>sternförmig</q> bezüglich <m>w = c_0</m> im Kreise <m>|z| \lt \frac{1}{4}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Konstante <m>\frac{1}{4}</m> kann auch hier durch keine größere ersetzt werden. Der Beweis dieses Satzes ist leicht für <m>n = 2</m> und <m>n \geqq 4</m>, dagegen etwas umständlich für <m>n = 3</m>.
+    </p>
+    <p>
+        Mit den Funktionen der Klasse <m>(E^*)</m> hat sich Herr L. Fejér beschäftigt. Er zeigte, daß die Abschnitte derselben der Ungleichung
+        <md>
+            <mrow>|c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n| \leqq 1 + \frac{1}{\sqrt{2}} = 1{,}7071\ldots \qquad (|z| \leqq 1)</mrow>
+        </md>
+        genügen<!-- Original: footnote 3 --><fn xml:id="szego-1928-fn-3">L. Fejér, <articletitle>Über die Koeffizientensumme einer beschränkten und schlichten Potenzreihe</articletitle>, <pubtitle>Acta Mathematica</pubtitle> 49 (1926), S. 183<ndash/>190.</fn>. Wir bezeichnen bei festem <m>n</m> mit <m>\sigma_n</m> die obere Grenze von
+        <md>
+            <mrow>|c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n|</mrow>
+        </md>
+        <!-- page 190 (PDF 196) -->
+        für <m>|z| \leqq 1</m> und für alle Funktionen von <m>(E^*)</m>; ferner sei <m>\sigma</m> die obere Grenze von <m>\sigma_1, \sigma_2, \ldots, \sigma_n, \ldots</m>. Dann ist nach L. Fejér
+        <md>
+            <mrow>\sigma_1 = 1{,}25 \leqq \sigma \leqq 1{,}7071\ldots.</mrow>
+        </md>
+    </p>
+    <p>
+        In <xref ref="szego-1928-sec-4" text="custom">§ 4</xref> zeigen wir, daß man die obere Schranke von <m>\sigma</m> etwas herabdrücken kann. Es gilt
+    </p>
+    <!-- Original: III. (unnamed theorem; its statement is the formula alone) -->
+    <theorem xml:id="szego-1928-thm-III">
+        <title>III</title>
+        <statement>
+            <p>
+                <md>
+                    <mrow>\sigma \leqq 1{,}6160\ldots.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Weiter führt in <xref ref="szego-1928-sec-5" text="custom">§ 5</xref> eine nicht ganz leichte Rechnung auf
+    </p>
+    <!-- Original: IV. (unnamed theorem; its statement is the formula alone) -->
+    <theorem xml:id="szego-1928-thm-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                <md>
+                    <mrow>\sigma_2 = \frac{22}{3} - 4\sqrt{\frac{7}{3}} = 1{,}2232\ldots.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es ist bemerkenswert, daß <m>\sigma_2 \lt \sigma_1</m> ausfällt.
+    </p>
+    <p>
+        In <xref ref="szego-1928-sec-2" text="custom">§ 2</xref> wird zum Teil die K. Löwnersche Theorie der Schlitzabbildungen<!-- Original: footnote 4 --><fn xml:id="szego-1928-fn-4">K. Löwner, <articletitle>Untersuchungen über schlichte konforme Abbildungen des Einheitskreises I</articletitle>, <pubtitle>Math. Annalen</pubtitle> 89 (1923), S. 103<ndash/>121.</fn> benutzt.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. Hilfssätze. -->
+    <section xml:id="szego-1928-sec-1">
+    <title>Hilfssätze</title>
+    <!-- Original: article 1 -->
+    <paragraphs xml:id="szego-1928-sec-1-art-1">
+    <title>1</title>
+    <!-- Original: Hilfssatz I -->
+    <lemma xml:id="szego-1928-lemma-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Es sei <m>f(z)</m> eine Funktion der Klasse <m>(S)</m>. Dann gilt für <m>|z_1| \lt 1</m>, <m>|z_2| \lt 1</m> die Ungleichung
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="szego-1928-eq-1" number="yes">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \geqq |f'(z_2)|\,(1 - |z_2|^2)\, \frac{|1 - \bar{z}_2 z_1|}{(|z_1 - z_2| + |1 - \bar{z}_2 z_1|)^2}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Für den Spezialfall <m>z_2 = 0</m> geht diese Ungleichung in
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="szego-1928-eq-2" number="yes">\left|\frac{f(z_1) - f(0)}{z_1}\right| \geqq \frac{|f'(0)|}{(1 + |z_1|)^2}</mrow>
+        </md>
+        über, was einen Teil des Verzerrungssatzes (in der scharfen Fassung) bildet. Auf diesen Spezialfall kann aber <xref ref="szego-1928-eq-1"/> durch eine Abbildung des Einheitskreises auf sich leicht zurückgeführt werden<!-- Original: footnote 5 --><fn xml:id="szego-1928-fn-5">Den Hinweis auf diesen Kunstgriff verdanke ich Herrn K. Löwner.</fn>.
+    </p>
+    <p>
+        Wir setzen
+        <md>
+            <mrow>\frac{z - z_2}{1 - \bar{z}_2 z} = w, \quad \frac{z_1 - z_2}{1 - \bar{z}_2 z_1} = w_1.</mrow>
+        </md>
+        Es sei ferner <m>f(z) = g(w)</m>. Nach <xref ref="szego-1928-eq-2"/> gilt
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="szego-1928-eq-3" number="yes">\left|\frac{g(w_1) - g(0)}{w_1}\right| \geqq \frac{|g'(0)|}{(1 + |w_1|)^2}.</mrow>
+        </md>
+        Nun ist <m>g(w_1) = f(z_1)</m>, <m>g(0) = f(z_2)</m> und
+        <md>
+            <mrow>g'(w) = f'(z)\, \frac{dz}{dw} = \frac{f'(z)\,(1 - \bar{z}_2 z)^2}{1 - |z_2|^2},</mrow>
+        </md>
+        <!-- page 191 (PDF 197) -->
+        folglich
+        <md>
+            <mrow>g'(0) = f'(z_2)\,(1 - |z_2|^2),</mrow>
+        </md>
+        woraus die Behauptung folgt<!-- Original: footnote 6 --><fn xml:id="szego-1928-fn-6">Wendet man auf <m>g(w)</m> anstatt <xref ref="szego-1928-eq-3"/> die in dem Verzerrungssatze enthaltene <em>obere</em> Abschätzung an, so ergibt sich das folgende Gegenstück zu <xref ref="szego-1928-eq-1"/>: Es sei <m>f(z)</m> eine Funktion der Klasse <m>(S)</m>. Dann gilt für <m>|z_1| \lt 1</m>, <m>|z_2| \lt 1</m> <!-- The next formula, labelled (1*), and the one after "folgen:" are displays in the original; a footnote holds no display, so they are set inline. --> <m>(1^*)</m> <m>\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \leqq |f'(z_2)|\,(1 - |z_2|^2)\, \frac{|1 - \bar{z}_2 z_1|}{(|z_1 - z_2| - |1 - \bar{z}_2 z_1|)^2}</m>. <!-- New paragraph in the original: --> Herr W. Rogosinski hat mich auf die folgenden Ungleichungen aufmerksam gemacht, die aus <xref ref="szego-1928-eq-1"/> und <m>(1^*)</m> für <m>z_1 = 0</m>, <m>z_2 = z</m> folgen: <m>\frac{1 - |z|}{1 + |z|} \leqq \left|\frac{z f'(z)}{f(z) - f(0)}\right| \leqq \frac{1 + |z|}{1 - |z|}</m>. Durch die obere Abschätzung wird u. a. eine Fragestellung von Herrn J. E. Littlewood (a. a. O. <xref ref="szego-1928-fn-7" text="custom">7)</xref>, S. 508, Theorem 26) beantwortet.</fn>.
+    </p>
+    <p>
+        Weiter ist nach dem Verzerrungssatze
+        <md>
+            <mrow>|f'(z_2)| \geqq \frac{1 - |z_2|}{(1 + |z_2|)^3}\, |f'(0)|,</mrow>
+        </md>
+        so daß wir aus <xref ref="szego-1928-eq-1"/>
+        <md>
+            <!-- Original: (1') -->
+            <mrow xml:id="szego-1928-eq-1p">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \geqq |f'(0)|\, \left(\frac{1 - |z_2|}{1 + |z_2|}\right)^2 \frac{1 - \bar{z}_2 z_1}{(\ z_1 - z_2\ + |1 - \bar{z}_2 z_1|)^2} \qquad (|z_1| \lt 1,\ |z_2| \lt 1) \tag{1'}</mrow>
+        </md>
+        <!-- As printed: no absolute-value bars round 1 - z̄₂z₁ in the numerator nor round z₁ - z₂ in the denominator of (1'); the page shows gaps where the bars of the denominator would stand (PDF 197). -->
+        erhalten. Es ergibt sich schließlich für <m>|z_1| \lt \frac{1}{4}</m>, <m>|z_2| \lt \frac{1}{4}</m>
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="szego-1928-eq-4" number="yes">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \gt \left(\frac{1 - \frac{1}{4}}{1 + \frac{1}{4}}\right)^2 \frac{1 - \frac{1}{16}}{\left(\frac{1}{2} + 1 + \frac{1}{16}\right)^2}\, |f'(0)| = \frac{432}{3125}\, |f'(0)|.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 2 -->
+    <paragraphs xml:id="szego-1928-sec-1-art-2">
+    <title>2</title>
+    <!-- Original: Hilfssatz II -->
+    <lemma xml:id="szego-1928-lemma-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Es sei
+                <md>
+                    <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+                </md>
+                eine Funktion der Klasse <m>(S)</m> und <m>c_1 = 1</m>. Dann ist für <m>n \geqq 2</m>
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="szego-1928-eq-5" number="yes">|c_n| \lt en,</mrow>
+                </md>
+                <md>
+                    <!-- Original: (5') -->
+                    <mrow xml:id="szego-1928-eq-5p">|c_n| \lt \frac{n^n}{(n-1)^{n-1}}, \tag{5'}</mrow>
+                </md>
+                ferner
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="szego-1928-eq-6" number="yes">|c_5| \lt 8.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Die Abschätzungen <xref ref="szego-1928-eq-5"/> und <xref ref="szego-1928-eq-5p" text="custom">(5')</xref> (<xref ref="szego-1928-eq-5"/> ist eine Folge von <xref ref="szego-1928-eq-5p" text="custom">(5')</xref>) stammen von Herrn J. E. Littlewood<!-- Original: footnote 7 --><fn xml:id="szego-1928-fn-7">J. E. Littlewood, <articletitle>On inequalities in the theory of functions</articletitle>, <pubtitle>Proc. of the London Math. Soc.</pubtitle> (2) 23 (1924), S. 481<ndash/>519 (Theorem 20).</fn>. Um <xref ref="szego-1928-eq-6"/> zu beweisen, verfahre ich in
+        <!-- page 192 (PDF 198) -->
+        Anlehnung an eine briefliche Bemerkung von Herrn K. Grandjot folgendermaßen. Für die Funktion
+        <md>
+            <mrow>g(z) = (f(z^{-2}) - c_0)^{-\frac{1}{2}} = z + \frac{b_1}{z} + \frac{b_3}{z^3} + \ldots</mrow>
+        </md>
+        besagt der <q>Flächensatz</q><!-- Original: footnote 8 --><fn xml:id="szego-1928-fn-8">Vgl. L. Bieberbach, <pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, Band II, S. 84<ndash/>85. Leipzig: B. G. Teubner, 1927.</fn>, daß
+        <md>
+            <mrow>|b_1|^2 + 3|b_3|^2 + 5|b_5|^2 + \ldots \leqq 1</mrow>
+        </md>
+        ist. Aus <m>f(z) - c_0 = \bigl(g(z^{-\frac{1}{2}})\bigr)^{-2}</m> folgt aber
+        <md>
+            <mrow>c_5 = -2b_7 + 6b_1 b_5 + 3b_3^2 - 12b_1^2 b_3 + 5b_1^4,</mrow>
+        </md>
+        so daß mit <m>|b_n| = \beta_n</m>
+        <md>
+            <mrow>|c_5| \leqq 2\beta_7 + 6\beta_1\beta_5 + 3\beta_3^2 + 12\beta_1^2\beta_3 + 5\beta_1^4</mrow>
+        </md>
+        gilt, wobei
+        <md>
+            <mrow>\beta_1^2 + 3\beta_3^2 + 5\beta_5^2 + 7\beta_7^2 \leqq 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Nun ist
+        <md>
+            <mrow>6\beta_1\beta_5 \leqq \frac{3}{\sqrt{5}}(\beta_1^2 + 5\beta_5^2) \leqq \frac{3}{\sqrt{5}}(1 - 7\beta_7^2),</mrow>
+        </md>
+        folglich
+        <md>
+            <mrow>2\beta_7 + 6\beta_1\beta_5 \leqq \frac{3}{\sqrt{5}} + 2\beta_7 - \frac{21}{\sqrt{5}}\beta_7^2.</mrow>
+        </md>
+        Die quadratische Funktion rechts erreicht für <m>\beta_7 = \frac{\sqrt{5}}{21}</m> ihr Maximum, so daß
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="szego-1928-eq-7" number="yes">2\beta_7 + 6\beta_1\beta_5 \leqq \frac{3}{\sqrt{5}} + \frac{2\sqrt{5}}{21} - \frac{\sqrt{5}}{21} = \frac{68}{21\sqrt{5}} \lt \frac{34}{21} \lt \frac{5}{3}.</mrow>
+        </md>
+    </p>
+    <p>
+        Andererseits hat man
+        <md>
+            <mrow>3\beta_3^2 + 12\beta_1^2\beta_3 + 5\beta_1^4 \amp \leqq 3\beta_3^2 + 12(1 - 3\beta_3^2)\beta_3 + 5(1 - 3\beta_3^2)^2</mrow>
+            <mrow>\amp \leqq 45\beta_3^4 - 36\beta_3^3 - 27\beta_3^2 + 12\beta_3 + 5</mrow>
+            <mrow>\amp \leqq \phantom{45\beta_3^4 - 36\beta_3^3} - 27\beta_3^2 + 12\beta_3 + 5,</mrow>
+        </md>
+        weil doch <m>45\beta_3^4 - 36\beta_3^3 = 45\beta_3^3\left(\beta_3 - \frac{4}{5}\right) \leqq 0</m> für <m>0 \leqq \beta_3 \leqq \frac{1}{\sqrt{3}} \lt \frac{4}{5}</m> ist. Die quadratische Funktion auf der rechten Seite erreicht für <m>\beta_3 = \frac{2}{9}</m> ihr Maximum, so daß
+        <md>
+            <!-- Original: (8) -->
+            <mrow xml:id="szego-1928-eq-8" number="yes">3\beta_3^2 + 12\beta_1^2\beta_3 + 5\beta_1^4 \leqq -\frac{4}{3} + \frac{8}{3} + 5 = \frac{19}{3}</mrow>
+        </md>
+        und also wegen <xref ref="szego-1928-eq-7"/> und <xref ref="szego-1928-eq-8"/>
+        <md>
+            <mrow>|c_5| \lt \frac{5}{3} + \frac{19}{3} = 8</mrow>
+        </md>
+        ist.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- page 193 (PDF 199) -->
+    <!-- Original: § 2. Über die Klasse (S). -->
+    <section xml:id="szego-1928-sec-2">
+    <title>Über die Klasse <m>(S)</m></title>
+    <p>
+        Wir dürfen annehmen, daß <m>c_1 = 1</m> ist.
+    </p>
+    <!-- Original: article 1 -->
+    <paragraphs xml:id="szego-1928-sec-2-art-1">
+    <title>1</title>
+    <p>
+        Wir beweisen den Satz <xref ref="szego-1928-thm-I" text="custom">I</xref> zunächst für <m>n \geqq 6</m>, indem wir zeigen, daß
+        <md>
+            <!-- Original: (9) -->
+            <mrow xml:id="szego-1928-eq-9" number="yes">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \gt \left|\sum_{\nu=n+1}^{\infty} c_\nu \frac{z_1^\nu - z_2^\nu}{z_1 - z_2}\right| \qquad \left(|z_1| \lt \frac{1}{4},\ |z_2| \lt \frac{1}{4};\ n \geqq 6\right)</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Wegen der Ungleichungen <xref ref="szego-1928-eq-4"/> und <xref ref="szego-1928-eq-5"/> genügt es
+        <md>
+            <!-- Original: (10) -->
+            <mrow xml:id="szego-1928-eq-10" number="yes">e\sum_{\nu=n+1}^{\infty} \frac{\nu^2}{4^{\nu-1}} \lt \frac{432}{3125}</mrow>
+        </md>
+        nachzuweisen. Gilt diese Ungleichung für <m>n = 6</m>, so gilt sie auch für <m>n \geqq 6</m>. Nun ist
+        <md>
+            <!-- Original: (11) -->
+            <mrow xml:id="szego-1928-eq-11" number="yes">\sum_{\nu=m}^{\infty} \nu^2 x^\nu = x^m\, \frac{m^2(1-x)^2 + (2m+1)\,x(1-x) + 2x^2}{(1-x)^3} \quad (m = 0, 1, 2, \ldots),</mrow>
+        </md>
+        so daß
+        <md>
+            <mrow>\sum_{\nu=n+1}^{\infty} \frac{\nu^2}{4^{\nu-1}} = \frac{1}{4^n}\, \frac{\frac{9}{16}(n+1)^2 + \frac{3}{16}(2n+3) + \frac{1}{8}}{\left(1 - \frac{1}{4}\right)^3} = \frac{9n^2 + 24n + 20}{27\cdot 4^{n-1}}</mrow>
+        </md>
+        ist. Wir haben also nur zu zeigen, daß
+        <md>
+            <mrow>\frac{61}{27\cdot 128}\, e \lt \frac{432}{3125}</mrow>
+        </md>
+        besteht. Dies ist aber richtig, weil
+        <md>
+            <mrow>\frac{61}{27\cdot 128}\, e \lt \frac{64\cdot 3}{27\cdot 128} = \frac{1}{18} \lt \frac{432}{3125}.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 2 -->
+    <paragraphs xml:id="szego-1928-sec-2-art-2">
+    <title>2</title>
+    <p>
+        Für <m>n = 5</m> versagt die vorige Methode. Sie führt nämlich dann auf die Ungleichung
+        <md>
+            <!-- Original: (12) -->
+            <mrow xml:id="szego-1928-eq-12" number="yes">\frac{365}{27\cdot 256}\, e \lt \frac{432}{3125},</mrow>
+        </md>
+        was wegen
+        <md>
+            <mrow>\frac{365}{27\cdot 256}\, e \gt \frac{365\cdot 2{,}7}{27\cdot 256} = \frac{73}{512} = \frac{438}{3072} \gt \frac{432}{3125}</mrow>
+        </md>
+        falsch ist.
+    </p>
+    <p>
+        Mit Rücksicht auf <xref ref="szego-1928-eq-5p" text="custom">(5')</xref> genügt es aber anstatt <xref ref="szego-1928-eq-12"/>
+        <md>
+            <mrow>\frac{365}{27\cdot 256}\, e - \frac{6^2}{4^5}\, e + \frac{6}{4^5}\, \frac{6^6}{5^5} \lt \frac{432}{3125},</mrow>
+        </md>
+        <!-- page 194 (PDF 200) -->
+        oder
+        <md>
+            <!-- Original: (12') -->
+            <mrow xml:id="szego-1928-eq-12p">\frac{122}{27}\, e + 9\cdot 1{,}2^5 \lt \frac{432\cdot 256}{3125} \tag{12'}</mrow>
+        </md>
+        zu beweisen. Nun ist
+        <md>
+            <mrow>\frac{122}{27}\, e + 9\cdot 1{,}2^5 \amp \lt \frac{12{,}2\cdot 27{,}2}{27} + 10{,}8\cdot 1{,}44^2 \lt 12{,}2 + 0{,}1 + 10{,}8\cdot 2{,}1</mrow>
+            <mrow>\amp = 34{,}98 \lt 35</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\frac{432\cdot 256}{3125} \gt \frac{430\cdot 255}{3125} = \frac{86\cdot 51}{125} \gt \frac{86\cdot 50}{125} + \frac{75}{125} = 34{,}4 + 0{,}6 = 35.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 3 -->
+    <paragraphs xml:id="szego-1928-sec-2-art-3">
+    <title>3</title>
+    <p>
+        Für <m>n = 4</m> führt die bisher befolgte Methode selbst im Besitze der (bis heute unbewiesenen) Ungleichungen
+        <md>
+            <!-- Original: (5'') -->
+            <mrow xml:id="szego-1928-eq-5pp">|c_n| \leqq n \qquad (n = 4, 5, 6, \ldots) \tag{5''}</mrow>
+        </md>
+        nicht zum Ziele. Diese liefern nämlich als obere Schranke für die rechte Seite von <xref ref="szego-1928-eq-9"/>
+        <md>
+            <mrow>\left(\frac{9n^2 + 24n + 20}{27\cdot 4^{n-1}}\right)_{n=4} = \frac{65}{27\cdot 16} \gt \frac{4}{27} \gt \frac{432}{3125}.</mrow>
+        </md>
+    </p>
+    <p>
+        Ich benutze daher eine Verschärfung der vorigen Methode, auf welche ich von Herrn W. Rogosinski aufmerksam gemacht worden bin. Es wird dabei die Abschätzung <xref ref="szego-1928-eq-6"/> eine Rolle spielen.
+    </p>
+    <p>
+        Es genügt offenbar die Ungleichung <xref ref="szego-1928-eq-9"/> für <m>z_1 = \frac{1}{4}</m>, <m>z_2 = \frac{x}{4}</m> mit <m>|x| = 1</m> zu beweisen, was wegen <xref ref="szego-1928-eq-1p" text="custom">(1')</xref> eine Folge von
+        <md>
+            <mrow>\left(\frac{1 - \frac{1}{4}}{1 + \frac{1}{4}}\right)^2 \frac{\left|1 - \frac{x}{16}\right|}{\left(\frac{|1-x|}{4} + \left|1 - \frac{x}{16}\right|\right)^2} \amp = \frac{9}{25}\, \frac{1}{\left|1 - \frac{x}{16}\right| + \frac{1}{2}|1-x| + \frac{1}{16}\left|\dfrac{(1-x)^2}{1 - \frac{x}{16}}\right|}</mrow>
+            <mrow>\amp \gt \sum_{\nu=5}^{\infty} \frac{|c_\nu|}{4^{\nu-1}} \left|\frac{1 - x^\nu}{1 - x}\right|</mrow>
+        </md>
+        ist. Wir unterscheiden zwei Fälle:
+    </p>
+    <p>
+        a) <m>|1 - x| \geqq 0{,}4</m>. Man hat mit Rücksicht auf <xref ref="szego-1928-eq-6"/>, <xref ref="szego-1928-eq-5"/> (vgl. <xref ref="szego-1928-eq-23"/>)
+        <md>
+            <mrow>\sum_{\nu=5}^{\infty} \frac{|c_\nu|}{4^{\nu-1}} \left|\frac{1 - x^\nu}{1 - x}\right| \amp \leqq \frac{8}{|1-x|} \sum_{\nu=5}^{\infty} \frac{|c_\nu|}{4^\nu} \lt \frac{8}{|1-x|} \left(\frac{8}{4^5} + e\sum_{\nu=6}^{\infty} \frac{\nu}{4^\nu}\right)</mrow>
+            <mrow>\amp \lt \frac{8}{|1-x|} \left(\frac{8}{4^5} + \frac{19e}{9\cdot 4^5}\right) = \frac{1}{|1-x|}\, \frac{72 + 19e}{9\cdot 128}</mrow>
+            <mrow>\amp \lt \frac{1}{|1-x|}\, \frac{72 + 19(3 - 0{,}1)}{9\cdot 128} \lt \frac{1}{9}\, \frac{1}{|1-x|},</mrow>
+        </md>
+        <!-- The 3 in "19(3 - 0,1)" has the flat top of this type's 3, with a speck above it (PDF 200). -->
+        <!-- page 195 (PDF 201) -->
+        so daß wir folgendes zu beweisen haben:
+        <md>
+            <mrow>\left|\frac{1 - \frac{x}{16}}{1 - x}\right| + \frac{1}{2} + \frac{1}{16}\left|\frac{1 - x}{1 - \frac{x}{16}}\right| \lt \frac{81}{25} = 3{,}24.</mrow>
+        </md>
+        Nun ist das erste Glied der linken Seite monoton abnehmend, wenn <m>\operatorname{arc} x</m> von 0 bis <m>\pi</m> läuft; es ist ferner <m>\left|1 - \frac{x}{16}\right| \lt 1</m> für <m>|1 - x| = 0{,}4</m>, <m>|x| = 1</m>. Man hat also
+        <md>
+            <mrow>\left|\frac{1 - \frac{x}{16}}{1 - x}\right| \lt \frac{1}{0{,}4} = 2{,}5</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\frac{1}{16}\left|\frac{1 - x}{1 - \frac{x}{16}}\right| \leqq \frac{1}{16}\, \frac{2}{1 + \frac{1}{16}} = \frac{2}{17} \lt 0{,}2.</mrow>
+        </md>
+        Es ist aber
+        <md>
+            <mrow>2{,}5 + 0{,}5 + 0{,}2 = 3{,}2 \lt 3{,}24.</mrow>
+        </md>
+    </p>
+    <p>
+        b) <m>|1 - x| \lt 0{,}4</m>. Man hat mit Rücksicht auf <xref ref="szego-1928-eq-5p" text="custom">(5')</xref> und <xref ref="szego-1928-eq-12"/>
+        <md>
+            <mrow>\sum_{\nu=5}^{\infty} \frac{|c_\nu|}{4^{\nu-1}} \left|\frac{1 - x^\nu}{1 - x}\right| \amp \lt \frac{8\cdot 5}{4^4} + e\sum_{\nu=6}^{\infty} \frac{\nu^2}{4^{\nu-1}} \lt \frac{5}{32} + \frac{365}{27\cdot 256}\, e \lt \frac{5}{32} + \frac{365\cdot 2{,}72}{27\cdot 256}</mrow>
+            <mrow>\amp = \frac{5}{32} + \frac{36{,}5}{256} + \frac{7{,}3}{27\cdot 256} \lt \frac{76{,}5}{256} + \frac{0{,}3}{256} = \frac{76{,}8}{256} = 0{,}3,</mrow>
+        </md>
+        so daß die zu beweisende Ungleichung folgendermaßen lautet:
+        <!-- As printed: denominator 1 - 1/16 in the last term; the display on PDF 200 and the estimate below have 1 - x/16 (PDF 201). -->
+        <md>
+            <mrow>\left|1 - \frac{x}{16}\right| + \frac{1}{2}|1 - x| + \frac{1}{16}\left|\frac{(1-x)^2}{1 - \frac{1}{16}}\right| \lt \frac{9}{25}\, \frac{1}{0{,}3} = 1{,}2.</mrow>
+        </md>
+        Nun ist
+        <md>
+            <mrow>\left|1 - \frac{x}{16}\right| = \left|\frac{15}{16} + \frac{1-x}{16}\right| \lt \frac{15{,}4}{16} \lt 1 - \frac{0{,}32}{15} = 1 - 0{,}02,</mrow>
+        </md>
+        ferner <m>\frac{1}{2}|1 - x| \lt 0{,}2</m> und
+        <md>
+            <mrow>\frac{1}{16}\left|\frac{(1-x)^2}{1 - \frac{x}{16}}\right| \lt \frac{0{,}16}{16\left(1 - \frac{1}{16}\right)} = \frac{0{,}16}{15} \lt \frac{0{,}30}{15} = 0{,}02,</mrow>
+        </md>
+        womit die Behauptung für den Abschnitt <m>n = 4</m> gezeigt ist.
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 4 -->
+    <paragraphs xml:id="szego-1928-sec-2-art-4">
+    <title>4</title>
+    <p>
+        Für <m>n = 2</m> ist die Behauptung leicht zu beweisen. Es ist nämlich<!-- Original: footnote 9 --><fn xml:id="szego-1928-fn-9">Vgl. a. a. O. <xref ref="szego-1928-fn-8" text="custom">8)</xref>, S. 85<ndash/>86.</fn> <m>|c_2| \leqq 2</m>, so daß für <m>c_2 \neq 0</m><!-- The page prints the old not-equal sign, = with a vertical stroke (PDF 201). -->, <m>|z_1| \lt \frac{1}{4}</m>, <m>|z_2| \lt \frac{1}{4}</m>
+        <md>
+            <mrow>|1 + c_2(z_1 + z_2)| \gt 1 - \frac{|c_2|}{2} \geqq 0</mrow>
+        </md>
+        gilt.
+    </p>
+    <!-- page 196 (PDF 202) -->
+    <p>
+        Wir betrachten endlich den Fall <m>n = 3</m>. Es genügt, den Satz für die von Herrn K. Löwner a. a. O. <xref ref="szego-1928-fn-4" text="custom">4)</xref> betrachteten Schlitzabbildungen zu beweisen<!-- Original: footnote 10 --><fn xml:id="szego-1928-fn-10">Vgl. die Bemerkung a. a. O. <xref ref="szego-1928-fn-4" text="custom">4)</xref>, S. 106.</fn>. Wir setzen dementsprechend
+        <md>
+            <!-- Original: (13) -->
+            <mrow xml:id="szego-1928-eq-13" number="yes">c_2 = 2\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau, \quad c_3 = 4\left(\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau\right)^2 - 2\int_0^{\infty} \kappa^2(\tau)\, e^{-2\tau}\, d\tau,</mrow>
+        </md>
+        wobei <m>\kappa(\tau)</m> eine stetige Funktion von <m>\tau</m> mit <m>|\kappa(\tau)| = 1</m> bezeichnet<!-- Original: footnote 11 --><fn xml:id="szego-1928-fn-11">A. a. O. <xref ref="szego-1928-fn-4" text="custom">4)</xref>. Vgl. die Formeln (51) und (57).</fn>.
+    </p>
+    <p>
+        Die Behauptung lautet dann
+        <md>
+            <mrow>1 + c_2(z_1 + z_2) + c_3(z_1^2 + z_1 z_2 + z_2^2) \neq 0 \qquad \left(|z_1| \lt \frac{1}{4},\, |z_2| \lt \frac{1}{4}\right).</mrow>
+        </md>
+        <!-- The page prints the old not-equal sign, = with a vertical stroke (PDF 202). -->
+        Wir zeigen sogar, daß für <m>|z_1| = |z_2| = \frac{1}{4}</m>
+        <md>
+            <!-- Original: (14) -->
+            <mrow xml:id="szego-1928-eq-14" number="yes">1 + \Re\{c_2(z_1 + z_2) + c_3(z_1^2 + z_1 z_2 + z_2^2)\} \gt 0</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Ersetzt man <m>z_1</m> und <m>z_2</m> durch <m>\varepsilon z_1</m> bzw. <m>\varepsilon z_2</m> und gleichzeitig <m>\kappa(\tau)</m> durch <m>\bar{\varepsilon}\kappa(\tau)</m>, <m>|\varepsilon| = 1</m>, so bleibt die linke Seite von <xref ref="szego-1928-eq-14"/> unverändert. Da <m>\varepsilon</m> stets so bestimmt werden kann, daß <m>\varepsilon z_1</m> und <m>\varepsilon z_2</m> konjugiert komplex sind, so genügt es also <xref ref="szego-1928-eq-14"/> für den Fall zu beweisen, daß
+        <md>
+            <mrow>z_1 = \frac{e^{i\varphi}}{4}, \qquad z_2 = \frac{e^{-i\varphi}}{4} \qquad (\varphi \text{ reell})</mrow>
+        </md>
+        ist. Dann lautet die Behauptung:
+        <md>
+            <mrow>1 + \cos\varphi\cdot\Re\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau \amp</mrow>
+            <mrow>\amp + \frac{2\cos 2\varphi + 1}{8}\, \Re\left\{2\left(\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau\right)^2 - \int_0^{\infty} \kappa^2(\tau)\, e^{-2\tau}\, d\tau\right\} \gt 0.</mrow>
+        </md>
+        Setzt man
+        <md>
+            <mrow>\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau = x_1 + iy_1, \quad 2\left(\int_0^{\infty} \kappa(\tau)\, e^{-\tau}\, d\tau\right)^2 - \int_0^{\infty} \kappa^2(\tau)\, e^{-2\tau}\, d\tau = x_2 + iy_2;</mrow>
+            <mrow>\cos\varphi = \lambda \quad (-1 \leqq \lambda \leqq 1),</mrow>
+        </md>
+        so erhält die zu beweisende Ungleichung die folgende Form:
+        <md>
+            <mrow>1 + \lambda x_1 + \frac{4\lambda^2 - 1}{8}\, x_2 \gt 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Ableitung des linksstehenden Ausdruckes nach <m>\lambda</m> ist <m>x_1 + \lambda x_2</m>; sie hat für <m>|x_1| \geqq |x_2|</m> konstantes Vorzeichen, wenn <m>-1 \leqq \lambda \leqq 1</m>, so daß in diesem Falle nur die Stellen <m>\lambda = \pm 1</m> zu prüfen sind. Letzteres gilt
+        <!-- page 197 (PDF 203) -->
+        überhaupt für <m>x_2 \leqq 0</m>. Für <m>|x_1| \lt x_2</m> hingegen muß allein die Stelle <m>\lambda = -\frac{x_1}{x_2}</m> betrachtet werden. Wir haben folglich zu zeigen:
+        <md>
+            <mrow>\text{a) }\ 1 - |x_1| + \frac{3}{8}\, x_2 \gt 0, \amp \quad \text{wenn } |x_1| \geqq |x_2| \text{ oder } |x_1| \lt |x_2|,\ x_2 \lt 0 \text{ ist.}</mrow>
+            <mrow>\text{b) }\ 1 \gt \frac{x_1^2}{2x_2} + \frac{x_2}{8}, \amp \quad \text{wenn } |x_1| \lt |x_2|,\ x_2 \gt 0 \text{ ist.}</mrow>
+        </md>
+        <!-- In a) the fraction 3/8 has this type's flat-topped 3, which looks like an 8 in the scan (PDF 203). -->
+    </p>
+    <p>
+        Die Ungleichung a) kann, wenn man <m>\kappa(\tau) = x(\tau) + iy(\tau)</m> setzt, folgendermaßen geschrieben werden:
+        <md>
+            <mrow>|x_1| + \frac{3}{8}\left\{2y_1^2 - 2x_1^2 + \int_0^{\infty} (x^2(\tau) - y^2(\tau))\, e^{-2\tau}\, d\tau\right\} \lt 1.</mrow>
+        </md>
+        Wegen <m>|x_1| \leqq 1</m> ist aber <m>|x_1| - \frac{3}{4}x_1^2 \leqq \frac{1}{3}</m>; es genügt also
+        <md>
+            <mrow>2\left(\int_0^{\infty} y(\tau)\, e^{-\tau}\, d\tau\right)^2 + \int_0^{\infty} (1 - 2y^2(\tau))\, e^{-2\tau}\, d\tau \lt \frac{16}{9}</mrow>
+        </md>
+        nachzuweisen. Die linke Seite ist hier
+        <md>
+            <mrow>\leqq 2\int_0^{\infty} y^2(\tau)\,(e^{-\tau} - e^{-2\tau})\, d\tau + \frac{1}{2} \leqq 2\int_0^{\infty} (e^{-\tau} - e^{-2\tau})\, d\tau + \frac{1}{2} = \frac{3}{2} \lt \frac{16}{9}.</mrow>
+        </md>
+    </p>
+    <p>
+        Zum Beweise von b) genügt es
+        <md>
+            <mrow>1 \gt \frac{x_2^2}{2x_2} + \frac{x_2}{8} = \frac{5x_2}{8}, \quad \text{d. h. } x_2 \lt \frac{8}{5}</mrow>
+        </md>
+        zu zeigen. Bekanntlich<!-- Original: footnote 12 --><fn xml:id="szego-1928-fn-12">A. a. O. <xref ref="szego-1928-fn-4" text="custom">4)</xref>, S. 120<ndash/>121. Die Ungleichung <m>|x_2 + iy_2| \leqq \frac{3}{2}</m> ist mit <m>|c_3| \leqq 3</m> gleichwertig.</fn> gilt mehr, nämlich
+        <md>
+            <mrow>|x_2| \leqq |x_2 + iy_2| \leqq \frac{3}{2} \lt \frac{8}{5}</mrow>
+        </md>
+    </p>
+    <p>
+        Damit ist Satz <xref ref="szego-1928-thm-I" text="custom">I</xref> vollständig bewiesen.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: § 2. Über die Klasse (S₀).  As printed: "§ 2." a second time, for the third section, which the introduction cites as § 3 (PDF 203). -->
+    <section xml:id="szego-1928-sec-3">
+    <title>Über die Klasse <m>(S_0)</m></title>
+    <p>
+        Wir dürfen annehmen, daß <m>c_0 = 0</m>, <m>c_1 = 1</m> ist.
+    </p>
+    <!-- Original: article 1 -->
+    <paragraphs xml:id="szego-1928-sec-3-art-1">
+    <title>1</title>
+    <p>
+        Eine solche Funktion <m>f(z)</m> gehört bekanntlich dann und nur dann zur Klasse <m>(S_0)</m>, wenn
+        <md>
+            <!-- Original: (15) -->
+            <mrow xml:id="szego-1928-eq-15" number="yes">\Re\, z\frac{f'(z)}{f(z)} \gt 0 \qquad \text{für} \quad |z| \lt 1</mrow>
+        </md>
+        <!-- page 198 (PDF 204) -->
+        gilt<!-- Original: footnote 13 --><fn xml:id="szego-1928-fn-13">Vgl. a. a. O. <xref ref="szego-1928-fn-8" text="custom">8)</xref>, S. 93.</fn>. Man hat ferner
+        <md>
+            <!-- Original: (16) -->
+            <mrow xml:id="szego-1928-eq-16" number="yes">\frac{1}{2\pi}\int_0^{2\pi} z\frac{f'(z)}{f(z)}\, d\varphi = 1 \qquad (z = re^{i\varphi},\ 0 \lt r \lt 1),</mrow>
+        </md>
+        so daß
+        <md>
+            <!-- Original: (17) -->
+            <mrow xml:id="szego-1928-eq-17" number="yes">\Re\, z\frac{f'(z)}{f(z)} \geqq \frac{1 - |z|}{1 + |z|} \qquad (|z| \lt 1)</mrow>
+        </md>
+        ist<!-- Original: footnote 14 --><fn xml:id="szego-1928-fn-14">Dies folgt aus dem Harnackschen Lemma: Wenn <m>u(r, \varphi)</m> eine für <m>r \lt 1</m> reguläre positive Potentialfunktion ist, für welche <!-- The next formula is a display in the original; a footnote holds no display, so it is set inline. --> <m>\frac{1}{2\pi}\int_0^{2\pi} u(r, \varphi)\, d\varphi = 1</m> gilt, dann hat man <m>\frac{1 - r}{1 + r} \leqq u(r, \varphi) \leqq \frac{1 + r}{1 - r}</m>.</fn>.
+    </p>
+    <p>
+        Außerdem gilt
+        <md>
+            <!-- Original: (17') -->
+            <mrow xml:id="szego-1928-eq-17p">\left|z\frac{f'(z)}{f(z)}\right| \leqq \frac{1 + |z|}{1 - |z|} \qquad (|z| \lt 1). \tag{17'}</mrow>
+        </md>
+        <!-- The mark of footnote 15 stands at the end of display (17') in the original; a display holds no footnote, so it is attached here. --><!-- Original: footnote 15 --><fn xml:id="szego-1928-fn-15">Dies folgt aus dem Carathéodoryschen Lemma: Wenn <m>u(r, \varphi)</m> eine für <m>r \lt 1</m> reguläre positive Potentialfunktion ist, für welche <!-- The next formula is a display in the original; a footnote holds no display, so it is set inline. --> <m>\frac{1}{2\pi}\int_0^{2\pi} u(r, \varphi)\, d\varphi = 1</m> gilt, wenn ferner <m>w(z)</m> die analytische Funktion bezeichnet, deren Realteil <m>u(r, \varphi)</m> ist, die sich ferner für <m>z = 0</m> auf 1 reduziert, so hat man <m>|w(z)| \leqq \frac{1 + |z|}{1 - |z|}</m>. <mdash/> Nach Fußnote <xref ref="szego-1928-fn-6" text="custom">6)</xref> gilt übrigens <xref ref="szego-1928-eq-17p" text="custom">(17')</xref> für eine beliebige Funktion <m>f(z)</m> der Klasse <m>(S)</m> mit <m>f(0) = 0</m>.</fn>
+    </p>
+    <p>
+        Wir setzen nun für <m>n \geqq 2</m>
+        <md>
+            <!-- Original: (18) -->
+            <mrow xml:id="szego-1928-eq-18" number="yes">z + c_2 z^2 + \ldots + c_n z^n = s_n(z), \quad f(z) = s_n(z) + \varrho_n(z)</mrow>
+        </md>
+        und stellen uns die Aufgabe, für <m>0 \lt |z| \lt \frac{1}{4}</m>
+        <md>
+            <!-- Original: (19) -->
+            <mrow xml:id="szego-1928-eq-19" number="yes">s_n(z) \neq 0</mrow>
+        </md>
+        <!-- The page prints the old not-equal sign, = with a vertical stroke (PDF 204). -->
+        und
+        <md>
+            <!-- Original: (20) -->
+            <mrow xml:id="szego-1928-eq-20" number="yes">\Re\, z\frac{s_n'(z)}{s_n(z)} = \Re\, z\frac{f'(z) - \varrho_n'(z)}{f(z) - \varrho_n(z)} = \Re\, z\frac{f'(z)}{f(z)} + \Re\, z\frac{\varrho_n(z)\dfrac{f'(z)}{f(z)} - \varrho_n'(z)}{f(z) - \varrho_n(z)} \gt 0</mrow>
+        </md>
+        nachzuweisen. Es genügt zu diesem Zwecke, <mdash/> behaupte ich <mdash/>, für <m>|z| = \frac{1}{4}</m>
+        <md>
+            <!-- Original: (21) -->
+            <mrow xml:id="szego-1928-eq-21" number="yes">|f(z)| \gt |\varrho_n(z)|</mrow>
+        </md>
+        und
+        <md>
+            <!-- Original: (22) -->
+            <mrow xml:id="szego-1928-eq-22" number="yes">\frac{1 - \frac{1}{4}}{1 + \frac{1}{4}} \geqq \frac{1}{4}\, \frac{|\varrho_n(z)|\left|\dfrac{f'(z)}{f(z)}\right| + |\varrho_n'(z)|}{|f(z)| - |\varrho_n(z)|}</mrow>
+        </md>
+        <!-- page 199 (PDF 205) -->
+        zu zeigen. In der Tat ist <m>\frac{\varrho_n(z)}{f(z)}</m> regulär für <m>|z| \lt 1</m>. Aus der Richtigkeit von <xref ref="szego-1928-eq-21"/> für <m>|z| = \frac{1}{4}</m> ergibt sich also dieselbe Ungleichung, also <xref ref="szego-1928-eq-19"/> für <m>0 \lt |z| \lt \frac{1}{4}</m>. Folglich ist <m>z\frac{s_n'(z)}{s_n(z)}</m> regulär für <m>|z| \leqq \frac{1}{4}</m> und aus der Richtigkeit von <xref ref="szego-1928-eq-20"/> für <m>|z| = \frac{1}{4}</m> folgt dieselbe Ungleichung für <m>|z| \lt \frac{1}{4}</m>. Für <m>|z| = \frac{1}{4}</m> ist aber <xref ref="szego-1928-eq-20"/> eine Folge von <xref ref="szego-1928-eq-22"/>, da doch <xref ref="szego-1928-eq-17"/> und <xref ref="szego-1928-eq-21"/> gelten.
+    </p>
+    <p>
+        Wir bemerken zunächst, daß die Koeffizientenabschätzung <xref ref="szego-1928-eq-5pp" text="custom">(5'')</xref> für die Klasse <m>(S_0)</m> bekannt ist<!-- Original: footnote 16 --><fn xml:id="szego-1928-fn-16">R. Nevanlinna, <articletitle>Über die konforme Abbildung von Sterngebieten</articletitle>, <pubtitle>Översikt av Finska Vetenskaps-Soc. Förh.</pubtitle> 63 (A) (1920<ndash/>21), Nr. 6.<!-- The volume's second digit is blurred: this type's flat-topped 3, read as 63, not 68 (PDF 205). --></fn>. Zum Beweise von <xref ref="szego-1928-eq-22"/> benötigen wir außer der Formel <xref ref="szego-1928-eq-11"/> noch die folgende
+        <md>
+            <!-- Original: (11') -->
+            <mrow xml:id="szego-1928-eq-11p">\sum_{\nu=m}^{\infty} \nu x^\nu = x^m\, \frac{m(1-x) + x}{(1-x)^2} \qquad (m = 0, 1, 2, \ldots). \tag{11'}</mrow>
+        </md>
+        Es ist also, <m>|z| = \frac{1}{4}</m>,
+        <md>
+            <!-- Original: (23) -->
+            <mrow xml:id="szego-1928-eq-23" number="yes">|\varrho_n(z)| \leqq \sum_{\nu=n+1}^{\infty} \frac{\nu}{4^\nu} = \frac{1}{4^{n+1}}\, \frac{\frac{3}{4}(n+1) + \frac{1}{4}}{\left(1 - \frac{1}{4}\right)^2} = \frac{3n + 4}{9\cdot 4^n}</mrow>
+        </md>
+        und nach der in § 1, 1<!-- As printed: "§ 1, 1"; the calculation meant is in § 2, article 1 (szego-1928-sec-2-art-1), PDF 205. --> durchgeführten Rechnung
+        <md>
+            <!-- Original: (23') -->
+            <mrow xml:id="szego-1928-eq-23p">|\varrho_n'(z)| \leqq \sum_{\nu=n+1}^{\infty} \frac{\nu^2}{4^{\nu-1}} = \frac{9n^2 + 24n + 20}{27\cdot 4^{n-1}}. \tag{23'}</mrow>
+        </md>
+        Man hat ferner wegen <xref ref="szego-1928-eq-17p" text="custom">(17')</xref> für <m>|z| = \frac{1}{4}</m>
+        <md>
+            <mrow>\left|\frac{f'(z)}{f(z)}\right| \leqq 4\, \frac{1 + \frac{1}{4}}{1 - \frac{1}{4}} = \frac{20}{3}.</mrow>
+        </md>
+        Schließlich ergibt sich aus <xref ref="szego-1928-eq-2"/>, <m>|z| = \frac{1}{4}</m>,
+        <md>
+            <mrow>|f(z)| \geqq \frac{\frac{1}{4}}{\left(1 + \frac{1}{4}\right)^2} = \frac{4}{25}.</mrow>
+        </md>
+    </p>
+    <p>
+        Für <m>n = 4</m> hat der Ausdruck rechts in <xref ref="szego-1928-eq-23"/> den Wert <m>\frac{1}{144} \lt \frac{4}{25}</m>, so daß <xref ref="szego-1928-eq-21"/> für <m>n \geqq 4</m> gilt. <xref ref="szego-1928-eq-22"/> ist nun eine Folge der Ungleichung
+        <md>
+            <!-- Original: (24) -->
+            <mrow xml:id="szego-1928-eq-24" number="yes">\frac{\dfrac{20}{3}\, \dfrac{3n + 4}{9\cdot 4^n} + \dfrac{9n^2 + 24n + 20}{27\cdot 4^{n-1}}}{\dfrac{4}{25} - \dfrac{3n + 4}{9\cdot 4^n}} \leqq \frac{12}{5},</mrow>
+        </md>
+        <!-- page 200 (PDF 206) -->
+        deren Richtigkeit für <m>n = 4</m> die für <m>n \geqq 4</m> zur Folge hat. Für <m>n = 4</m> ist sie aber richtig, weil doch
+        <md>
+            <mrow>\frac{\dfrac{5}{108} + \dfrac{65}{432}}{\dfrac{4}{25} - \dfrac{1}{144}} \lt \frac{\dfrac{1}{18} + \dfrac{1}{6}}{\dfrac{1}{8} - \dfrac{1}{72}} = \frac{2\cdot 72}{9\cdot 8} = 2 \lt \frac{12}{5}</mrow>
+        </md>
+        ist.
+    </p>
+    <!-- Original: unnumbered "Bemerkung." (spaced run-in head), PDF 206 -->
+    <remark xml:id="szego-1928-remark-n3">
+        <p>
+            Für <m>n = 3</m> wird der Ausdruck rechts in <xref ref="szego-1928-eq-23"/> gleich <m>\frac{13}{576} \lt \frac{4}{25}</m>. Die Ungleichung <xref ref="szego-1928-eq-24"/> ist dagegen in diesem Falle falsch; sie lautet nämlich in diesem Falle
+            <md>
+                <mrow>\frac{\dfrac{65}{27\cdot 16} + \dfrac{173}{27\cdot 16}}{\dfrac{4}{25} - \dfrac{13}{576}} \leqq \frac{12}{5}.</mrow>
+            </md>
+            Die linke Seite ist aber größer als
+            <md>
+                <mrow>\frac{\dfrac{4}{27} + \dfrac{10}{27}}{\dfrac{1}{5}} = \frac{70}{27} \gt \frac{12}{5}.</mrow>
+            </md>
+        </p>
+    </remark>
+    </paragraphs>
+
+    <!-- Original: article 2 -->
+    <paragraphs xml:id="szego-1928-sec-3-art-2">
+    <title>2</title>
+    <p>
+        Für <m>n = 2</m> ist die Behauptung leicht zu beweisen. Es handelt sich dann um die Ungleichung
+        <md>
+            <mrow>\Re\, \frac{1 + 2c_2 z}{1 + c_2 z} \gt 0 \qquad \left(|z| \lt \frac{1}{4}\right)</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\Re\, (1 + 2c_2 z)(1 + \bar{c}_2\bar{z}) \amp = 1 + 3\Re\, c_2 z + 2|c_2|^2 |z|^2</mrow>
+            <mrow>\amp = 2\left|\frac{3}{4} + c_2 z\right|^2 - \frac{1}{8} \gt 0 \qquad \left(|z| \lt \frac{1}{4}\right).</mrow>
+        </md>
+        Man hat aber <m>\left|\frac{3}{4} + c_2 z\right| \gt \frac{3}{4} - \frac{|c_2|}{4} \geqq \frac{1}{4}</m>, <m>(c_2 \neq 0)</m><!-- The page prints the old not-equal sign, = with a vertical stroke (PDF 206). -->, so daß
+        <md>
+            <mrow>\Re\, (1 + 2c_2 z)(1 + \bar{c}_2\bar{z}) \gt 2\cdot\frac{1}{16} - \frac{1}{8} = 0</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Wir kommen nun auf den etwas schwierigeren Fall <m>n = 3</m>. Wir werden beweisen, daß für <m>|z| \leqq \frac{1}{4}</m>
+        <md>
+            <mrow>\Re\, \frac{1 + 2c_2 z + 3c_3 z^2}{1 + c_2 z + c_3 z^2} \gt 0</mrow>
+        </md>
+        gilt. Der Nenner wird hier nicht 0, weil <m>|c_2 z + c_3 z^2| \leqq 2\cdot\frac{1}{4} + 3\cdot\frac{1}{16} = \frac{11}{16} \lt 1</m> ist. Man kann also <m>|z| = \frac{1}{4}</m> annehmen. Es genügt ferner diese Ungleichung für <m>z = \frac{1}{4}</m> zu beweisen. (Man betrachte <m>\bar{\varepsilon} f(\varepsilon z)</m> mit passendem <m>\varepsilon</m>, <m>|\varepsilon| = 1</m>.) Die Behauptung lautet also:
+        <md>
+            <!-- Original: (25) -->
+            <mrow xml:id="szego-1928-eq-25" number="yes">\Re\, \frac{1 + \frac{c_2}{2} + \frac{3c_3}{16}}{1 + \frac{c_2}{4} + \frac{c_3}{16}} \gt 0.</mrow>
+        </md>
+    </p>
+    <!-- page 201 (PDF 207) -->
+    <p>
+        Die Funktion
+        <md>
+            <!-- Original: (26) -->
+            <mrow xml:id="szego-1928-eq-26" number="yes">z\frac{f'(z)}{f(z)} = \frac{1 + 2c_2 z + 3c_3 z^2 + \ldots}{1 + c_2 z + c_3 z^2 + \ldots} = 1 + 2C_1 z + 2C_2 z^2 + \ldots</mrow>
+        </md>
+        hat für <m>|z| \lt 1</m> positiven Realteil, so daß nach der Carathéodory-Toeplitzschen Theorie der Funktionen dieser Art<!-- Original: footnote 17 --><fn xml:id="szego-1928-fn-17">Vgl. den Enzyklopädieartikel von L. Bieberbach, <articletitle>Neuere Untersuchungen über Funktionen von komplexen Variablen</articletitle> [II C 4, S. 379<ndash/>532], S. 501<ndash/>504.</fn>
+        <md>
+            <!-- Original: (27) -->
+            <mrow xml:id="szego-1928-eq-27" number="yes">|C_1| \leqq 1, \quad |C_2 - C_1^2| \leqq 1 - |C_1|^2</mrow>
+        </md>
+        gilt. (Umgekehrt gibt es zu vorgeschriebenen <m>C_1</m>, <m>C_2</m>, welche <xref ref="szego-1928-eq-27"/> erfüllen, stets eine Funktion <xref ref="szego-1928-eq-26"/> mit positivem Realteil für <m>|z| \lt 1</m>, folglich eine auf die obige Weise normierte Funktion <m>f(z)</m> der Klasse <m>(S_0)</m>.) Nun ist
+        <md>
+            <mrow>c_2 = 2C_1, \quad c_3 = C_2 + 2C_1^2.</mrow>
+        </md>
+        Man kann also <xref ref="szego-1928-eq-25"/> auch folgendermaßen schreiben:
+        <md>
+            <mrow>\Re\, \frac{1 + C_1 + \frac{3}{16}(C_2 + 2C_1^2)}{1 + \frac{C_1}{2} + \frac{1}{16}(C_2 + 2C_1^2)} \gt 0</mrow>
+        </md>
+        oder wenn man <m>C_2 - C_1^2 = \eta(1 - |C_1|^2)</m> setzt, wobei <m>|\eta| \leqq 1</m> ist,
+        <md>
+            <mrow>\Re\, \frac{1 + C_1 + \frac{3}{16}(3C_1^2 + \eta(1 - |C_1|^2))}{1 + \frac{C_1}{2} + \frac{1}{16}(3C_1^2 + \eta(1 - |C_1|^2))} \gt 0.</mrow>
+        </md>
+        Wir fassen den letzten Bruch bei festem <m>C_1</m> und <m>C_2</m> als eine Funktion von <m>\eta</m> auf. Sie ist regulär für <m>|\eta| \leqq 1</m><!-- The η here is worn (its descender faint), PDF 207. -->, weil (vgl. oben)
+        <md>
+            <mrow>\left|\frac{C_1}{2} + \frac{1}{16}(3C_1^2 + \eta(1 - |C_1|^2))\right| \leqq \frac{|C_1|}{2} + \frac{2|C_1|^2 + 1}{16} \leqq \frac{11}{16} \lt 1</mrow>
+        </md>
+        ist. Man darf folglich <m>|\eta| = 1</m> annehmen. Wir haben also zu zeigen, daß
+        <md>
+            <!-- Original: (25') -->
+            <mrow>\Re\left\{1 + C_1 + \frac{9}{16}C_1^2 + \frac{3}{16}\eta(1 - |C_1|^2)\right\} \amp</mrow>
+            <mrow xml:id="szego-1928-eq-25p">\times \amp \left\{1 + \frac{\bar{C}_1}{2} + \frac{3}{16}\bar{C}_1^2 + \frac{1}{16}\bar{\eta}(1 - |C_1|^2)\right\} \gt 0 \tag{25'}</mrow>
+        </md>
+        gilt. Wir setzen
+        <md>
+            <mrow>1 + C_1 + \frac{9}{16}C_1^2 = 3w_1, \quad 1 + \frac{C_1}{2} + \frac{3}{16}C_1^2 = w_2.</mrow>
+        </md>
+        Dann lautet <xref ref="szego-1928-eq-25p" text="custom">(25')</xref>
+        <md>
+            <mrow>\Re\left\{3w_1 + \frac{3}{16}\eta(1 - |C_1|^2)\right\}\left\{\bar{w}_2 + \frac{1}{16}\bar{\eta}(1 - |C_1|^2)\right\} \gt 0</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\Re\, w_1\bar{w}_2 + \frac{(1 - |C_1|^2)^2}{256} + \frac{1 - |C_1|^2}{16}\, \Re\, (w_1 + w_2)\bar{\eta} \gt 0.</mrow>
+        </md>
+        <!-- page 202 (PDF 208) -->
+        Diese Ungleichung ist nun gleichwertig mit
+        <md>
+            <mrow>\Re\, w_1\bar{w}_2 + \frac{(1 - |C_1|^2)^2}{256} \gt \frac{1 - |C_1|^2}{16}\, |w_1 + w_2|,</mrow>
+        </md>
+        d. h. mit
+        <md>
+            <mrow>\left(\frac{|w_1 + w_2|}{2} - \frac{1 - |C_1|^2}{16}\right)^2 \gt \frac{|w_1 - w_2|^2}{4}</mrow>
+        </md>
+        oder wegen <m>|w_1 + w_2| = \left|\frac{4}{3} + \frac{5}{6}C_1 + \frac{3}{8}C_1^2\right| \geqq \frac{4}{3} - \frac{5}{6} - \frac{3}{8} = \frac{1}{8}</m> mit
+        <md>
+            <mrow>|w_1 + w_2| - |w_1 - w_2| \gt \frac{1 - |C_1|^2}{8}.</mrow>
+        </md>
+        Setzt man <m>C_1 = \zeta</m>, so lautet diese letzte Ungleichung
+        <md>
+            <!-- Original: (28) -->
+            <mrow xml:id="szego-1928-eq-28" number="yes">\left|8 + 5\zeta + \frac{9}{4}\zeta^2\right| - |4 + \zeta| \gt \frac{3}{4}(1 - |\zeta|^2) \qquad (|\zeta| \leqq 1).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 3 -->
+    <paragraphs xml:id="szego-1928-sec-3-art-3">
+    <title>3</title>
+    <p>
+        Wir schreiben
+        <md>
+            <mrow>\zeta = -4 + \zeta_1 = -4 + re^{i\varphi};</mrow>
+        </md>
+        es ist geometrisch klar, daß <m>3 \leqq r \leqq 5</m> ist, daß ferner bei jedem festen <m>r</m>
+        <md>
+            <!-- Original: (29) -->
+            <mrow xml:id="szego-1928-eq-29" number="yes">-\varphi_0(r) \leqq \varphi \leqq \varphi_0(r)</mrow>
+        </md>
+        gilt, wobei <m>\varphi_0(r)</m> aus der Gleichung <m>|-4 + re^{i\varphi}| = 1</m> bestimmt werden kann, <m>0 \lt \varphi_0(r) \lt \frac{\pi}{2}</m>. Der Punkt <m>-4 + re^{i\varphi_0(r)}</m> liegt auf dem Einheitskreise. Man erhält
+        <md>
+            <!-- Original: (30) -->
+            <mrow xml:id="szego-1928-eq-30" number="yes">\cos\varphi_0(r) = \frac{15 + r^2}{8r}.</mrow>
+        </md>
+    </p>
+    <p>
+        Wegen <m>8 + 5\zeta + \frac{9}{4}\zeta^2 = 24 - 13\zeta_1 + \frac{9}{4}\zeta_1^2</m> kann nun <xref ref="szego-1928-eq-28"/> folgendermaßen geschrieben werden:
+        <md>
+            <!-- Original: (28') -->
+            <mrow xml:id="szego-1928-eq-28p">\left|24 - 13\zeta_1 + \frac{9}{4}\zeta_1^2\right| \gt \frac{3}{4} + Q, \tag{28'}</mrow>
+        </md>
+        wobei <m>Q = r - \frac{3}{4}|-4 + re^{i\varphi}|^2 = -12 + r(1 + 6\cos\varphi) - \frac{3}{4}r^2</m> ist. Mit Rücksicht auf <xref ref="szego-1928-eq-29"/> und <xref ref="szego-1928-eq-30"/> hat man
+        <md>
+            <!-- Original: (31) -->
+            <mrow xml:id="szego-1928-eq-31" number="yes">Q \geqq -12 + r + \frac{3}{4}(15 + r^2) - \frac{3}{4}r^2 = -\frac{3}{4} + r.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir schreiben nun <xref ref="szego-1928-eq-28p" text="custom">(28')</xref> in der Form
+        <md>
+            <mrow>|\alpha - \beta\zeta_1 + \gamma\zeta_1^2| \gt \frac{3}{4} + Q</mrow>
+        </md>
+        oder
+        <md>
+            <!-- Original: (32) -->
+            <mrow xml:id="szego-1928-eq-32" number="yes">[(\alpha + \gamma r^2)\cos\varphi - \beta r]^2 + (\alpha - \gamma r^2)^2(1 - \cos^2\varphi) - \left(\frac{3}{4} + Q\right)^2 \gt 0,</mrow>
+        </md>
+        wo übergangsweise <m>\alpha = 24</m>, <m>\beta = 13</m>, <m>\gamma = \frac{9}{4}</m> gesetzt worden ist. Wir denken uns
+        <md>
+            <mrow>\cos\varphi = \frac{Q + 12 - r + \frac{3}{4}r^2}{6r}</mrow>
+        </md>
+        <!-- page 203 (PDF 209) -->
+        gesetzt und betrachten die linke Seite <m>f(r, Q)</m> von <xref ref="szego-1928-eq-32"/> als Funktion von <m>r</m> und <m>Q</m>. Hierbei durchläuft <m>r</m> das Intervall <m>3 \leqq r \leqq 5</m> und <m>Q</m> ein gewisses, von <m>r</m> abhängendes Intervall <m>Q_1(r) \leqq Q \leqq Q_2(r)</m>. Es ist <m>Q_1(r) = -\frac{3}{4} + r</m>. Wir zeigen, daß <m>f(r, Q)</m> bei festem <m>r</m>, <m>3 \leqq r \leqq 5</m>, als Funktion von <m>Q</m> für <m>Q \geqq Q_1(r)</m> monoton wächst.
+    </p>
+    <p>
+        Man hat
+        <md>
+            <mrow>\frac{\partial f(r, Q)}{\partial Q} \amp = 2\, \frac{\alpha + \gamma r^2}{6r}\, [(\alpha + \gamma r^2)\cos\varphi - \beta r] - 2\, \frac{(\alpha - \gamma r^2)^2}{6r}\, \cos\varphi - 2\left(\frac{3}{4} + Q\right)</mrow>
+            <mrow>\amp = \frac{4}{3}\alpha\gamma r\cos\varphi - \frac{\beta}{3}(\alpha + \gamma r^2) - \frac{3}{2} - 2Q</mrow>
+            <mrow>\amp = \frac{4}{3}\alpha\gamma\, \frac{Q + 12 - r + \frac{3}{4}r^2}{6} - \frac{\beta}{3}(\alpha + \gamma r^2) - \frac{3}{2} - 2Q.</mrow>
+        </md>
+        Dieser Ausdruck ist positiv für <m>Q \geqq Q_1(r)</m>, wenn er für <m>Q = Q_1(r)</m> positiv ist, da ja <m>\frac{\partial^2 f(r, Q)}{\partial Q^2} = \frac{2}{9}\alpha\gamma - 2 \gt 0</m> ausfällt. Nun hat man aber
+        <md>
+            <mrow>\amp \frac{4}{3}\alpha\gamma\, \frac{15 + r^2}{8} - \frac{\beta}{3}(\alpha + \gamma r^2) - \frac{3}{2} - 2\left(-\frac{3}{4} + r\right)</mrow>
+            <mrow>\amp \quad = \frac{(\alpha - 2\beta)\gamma}{6}\, r^2 - 2r + \frac{\alpha(15\gamma - 2\beta)}{6} = -\frac{3}{4}r^2 - 2r + 31 \gt 0.</mrow>
+        </md>
+        Diese Ungleichung ist nämlich für <m>r = 5</m>, folglich auch für <m>3 \leqq r \leqq 5</m> richtig.
+    </p>
+    <p>
+        Damit ist gezeigt, daß <m>f(r, Q)</m> für <m>Q = Q_1(r)</m> Minimum wird. Dies heißt <m>\cos\varphi = \cos\varphi_0(r)</m> oder <m>|\zeta| = 1</m>, <m>\zeta = e^{i\psi}</m>. Dann lautet aber die Behauptung
+        <md>
+            <!-- Original: (28'') -->
+            <mrow xml:id="szego-1928-eq-28pp">\left|8e^{-i\psi} + 5 + \frac{9}{4}e^{i\psi}\right| \gt |4 + e^{i\psi}|, \tag{28''}</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>\left(\frac{41}{4}\cos\psi + 5\right)^2 + \left(\frac{23}{4}\sin\psi\right)^2 \gt 17 + 8\cos\psi</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>72\cos^2\psi + \frac{189}{2}\cos\psi + 8 + \left(\frac{23}{4}\right)^2 \gt 0.</mrow>
+        </md>
+        Die linke Seite wird für <m>\cos\psi = -\frac{189}{4\cdot 72}</m> Minimum, und zwar beträgt dies
+        <md>
+            <mrow>-\frac{189^2}{16\cdot 72} + 8 + \left(\frac{23}{4}\right)^2 \gt 0,</mrow>
+        </md>
+        weil <m>\frac{189^2}{16\cdot 72} \lt \frac{(16\cdot 12)^2}{16\cdot 72} = 32</m> und <m>\left(\frac{23}{4}\right)^2 \gt 24</m> ist.
+    </p>
+    <p>
+        Damit ist <xref ref="szego-1928-eq-28pp" text="custom">(28'')</xref>, also der Satz <xref ref="szego-1928-thm-II" text="custom">II</xref> bewiesen.
+    </p>
+    </paragraphs>
+
+    <!-- Original: article 4 -->
+    <paragraphs xml:id="szego-1928-sec-3-art-4">
+    <title>4</title>
+    <p>
+        Bekanntlich ist das Bild des Kreises <m>|z| \lt r</m> bei der Abbildung <m>w = f(z)</m> dann und nur dann schlicht und konvex, wenn das Bild des<!-- page 204 (PDF 210) -->selben Kreises bei der Abbildung <m>w = zf'(z)</m> in bezug auf <m>w = f(0)</m> schlicht und sternförmig<!-- The m of "sternförmig" is worn and looks like "rn" (PDF 210). --> ist<!-- Original: footnote 18 --><fn xml:id="szego-1928-fn-18">Vgl. etwa G. Pólya und G. Szegö, <pubtitle>Aufgaben und Lehrsätze aus der Analysis</pubtitle> 1 (Berlin: Julius Springer 1925), S. 105, Aufgabe 110.</fn>. Hieraus folgt der Satz
+    </p>
+    <!-- Original: II'. (unnamed theorem) -->
+    <theorem xml:id="szego-1928-thm-IIp">
+        <title>II'</title>
+        <statement>
+            <p>
+                Die Funktion
+                <md>
+                    <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+                </md>
+                sei regulär und schlicht im Kreise <m>|z| \lt 1</m> und bilde denselben auf ein konvexes Gebiet ab. Dann sind sämtliche Abschnitte
+                <md>
+                    <mrow>c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n \qquad (n = 1, 2, 3, \ldots)</mrow>
+                </md>
+                schlicht und <q>konvex</q> im Kreise <m>|z| \lt \frac{1}{4}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Konstante <m>\frac{1}{4}</m> kann auch hier durch keine größere ersetzt werden.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: § 3. Über die Klasse (E*): Die obere Abschätzung von σ.  As printed: "§ 3." for the fourth section, which the introduction cites as § 4 (PDF 210). -->
+    <section xml:id="szego-1928-sec-4">
+    <title>Über die Klasse <m>(E^*)</m>: Die obere Abschätzung von <m>\sigma</m></title>
+    <p>
+        In einer gemeinsamen Arbeit von W. Rogosinski und G. Szegö<!-- Original: footnote 19 --><fn xml:id="szego-1928-fn-19">W. Rogosinski und G. Szegö, <articletitle>Über die Abschnitte von Potenzreihen, die in einem Kreise beschränkt bleiben</articletitle>, <pubtitle>Math. Zeitschrift</pubtitle> 28 (1928), S. 73<ndash/>94. Vgl. insbesondere § 3.</fn> ist der folgende Satz bewiesen worden:
+    </p>
+    <!-- Original: unnumbered theorem (set in italic, without a heading), PDF 210 -->
+    <theorem xml:id="szego-1928-thm-rogosinski">
+        <statement>
+            <p>
+                Es sei <m>0 \lt \vartheta \leqq \frac{\pi}{2}</m>. Wenn die Potenzreihe
+                <md>
+                    <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+                </md>
+                für <m>|z| \lt 1</m> konvergiert und <m>|f(z)| \leqq 1</m> ist, dann gilt für <m>n = 0, 1, 2, \ldots</m>
+                <md>
+                    <!-- Original: (33) -->
+                    <mrow xml:id="szego-1928-eq-33" number="yes">\left|\sum_{\nu=0}^{n} \frac{\sin\left(1 - \frac{\nu}{n+1}\right)\vartheta}{\sin\vartheta}\, c_\nu\right| \lt \frac{1}{\sin\vartheta}\int_0^{\vartheta} J_0^2(x)\, dx,</mrow>
+                </md>
+                wo <m>J_0(x)</m> die Besselsche Funktion 0-ter Ordnung bedeutet.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Für <m>\vartheta \to 0</m> geht diese Ungleichung in die folgende über:
+        <md>
+            <mrow>\left|\sum_{\nu=0}^{n} \left(1 - \frac{\nu}{n+1}\right) c_\nu\right| \leqq 1,</mrow>
+        </md>
+        welche besagt, daß die arithmetischen Mittel erster Ordnung der Abschnitte von <m>f(z)</m> dem Betrage nach unterhalb der Schranke 1 bleiben.
+    </p>
+    <p>
+        Herr Fejér hat a. a. O. <xref ref="szego-1928-fn-3" text="custom">3)</xref>, S. 187<ndash/>188, die letzte Ungleichung benutzt, um <m>s_n = c_0 + c_1 + c_2 + \ldots + c_n</m> bei einer Funktion der Klasse <m>(E^*)</m> abzuschätzen. Benutzt man auf ähnliche Weise die Ungleichung <xref ref="szego-1928-eq-33"/>, so ergibt sich <m>\left(\text{für } \vartheta = \frac{\pi}{2}\right)</m> ein etwas schärferes Resultat.
+    </p>
+    <!-- page 205 (PDF 211) -->
+    <p>
+        In der Tat gilt
+        <md>
+            <mrow>s_n = \sum_{\nu=0}^{n} \frac{\sin\left(1 - \frac{\nu}{n+1}\right)\vartheta}{\sin\vartheta}\, c_\nu + \sum_{\nu=1}^{n} \frac{\sin\vartheta - \sin\left(1 - \frac{\nu}{n+1}\right)\vartheta}{\sin\vartheta}\, c_\nu,</mrow>
+        </md>
+        folglich
+        <md>
+            <mrow>|s_n| \lt \frac{1}{\sin\vartheta}\int_0^{\vartheta} J_0^2(x)\, dx + \sum_{\nu=1}^{n} \frac{\sin\vartheta - \sin\left(1 - \frac{\nu}{n+1}\right)\vartheta}{\sin\vartheta}\, |c_\nu|.</mrow>
+        </md>
+        Wegen <m>\sum_{\nu=1}^{\infty} \nu|c_\nu|^2 \leqq 1</m> (vgl. a. a. O. <xref ref="szego-1928-fn-3" text="custom">3)</xref>, S. 188) erhalten wir hieraus
+        <md>
+            <mrow>|s_n| \lt \frac{1}{\sin\vartheta}\int_0^{\vartheta} J_0^2(x)\, dx + \frac{1}{\sin\vartheta}\left\{\sum_{\nu=1}^{n} \frac{\left[\sin\vartheta - \sin\left(1 - \frac{\nu}{n+1}\right)\vartheta\right]^2}{\nu}\right\}^{\frac{1}{2}}.</mrow>
+        </md>
+        Mit der Bezeichnung
+        <md>
+            <mrow>\frac{[\sin\vartheta - \sin(\vartheta - x)]^2}{x} = h(x) \qquad (0 \lt x \leqq \vartheta;\ h(0) = 0)</mrow>
+        </md>
+        kann der Ausdruck in der Klammer <m>\{\ \}</m> folgendermaßen geschrieben werden:
+        <md>
+            <mrow>\frac{\vartheta}{n+1}\sum_{\nu=0}^{n} h\left(\frac{\nu}{n+1}\vartheta\right).</mrow>
+        </md>
+        Man hat aber für <m>0 \lt x \leqq \vartheta</m>
+        <md>
+            <mrow>x^2 h'(x) = [\sin\vartheta - \sin(\vartheta - x)]\, [2x\cos(\vartheta - x) - \sin\vartheta + \sin(\vartheta - x)] \geqq 0,</mrow>
+        </md>
+        weil doch
+        <md>
+            <mrow>\sin\vartheta - \sin(\vartheta - x) \leqq x\cos(\vartheta - x)</mrow>
+        </md>
+        ist. Folglich ist <m>h(x)</m> monoton wachsend und es gilt
+        <md>
+            <mrow>\frac{\vartheta}{n+1}\sum_{\nu=0}^{n} h\left(\frac{\nu}{n+1}\vartheta\right) \leqq \int_0^{\vartheta} h(x)\, dx,</mrow>
+        </md>
+        d. h.
+        <md>
+            <!-- Original: (34) -->
+            <mrow xml:id="szego-1928-eq-34" number="yes">|s_n| \lt \frac{1}{\sin\vartheta}\int_0^{\vartheta} J_0^2(x)\, dx + \frac{1}{\sin\vartheta}\left\{\int_0^{\vartheta} \frac{[\sin\vartheta - \sin(\vartheta - x)]^2}{x}\, dx\right\}^{\frac{1}{2}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Für <m>\vartheta = \frac{\pi}{2}</m> ist das erste Glied
+        <md>
+            <mrow>\int_0^{\frac{\pi}{2}} J_0^2(x)\, dx = 1{,}0777\ldots,</mrow>
+        </md>
+        <!-- The mark of footnote 20 stands at the end of this display in the original; a display holds no footnote, so it is attached here. --><!-- Original: footnote 20 --><fn xml:id="szego-1928-fn-20">A. a. O. <xref ref="szego-1928-fn-19" text="custom">19)</xref>, S. 77.</fn>
+        <!-- page 206 (PDF 212) -->
+        während das zweite
+        <md>
+            <mrow>= \left\{\int_0^{\frac{\pi}{2}} \frac{(1 - \cos x)^2}{x}\, dx\right\}^{\frac{1}{2}} = 2\left\{\int_0^{\frac{\pi}{4}} \frac{\sin^4 x}{x}\, dx\right\}^{\frac{1}{2}} \lt 2\left\{\int_0^{\frac{\pi}{4}} \sin^3 x\, \frac{2 + \cos x}{3}\, dx\right\}^{\frac{1}{2}}.</mrow>
+        </md>
+        Man hat
+        <md>
+            <mrow>\int_0^{\frac{\pi}{4}} \sin^3 x\, \frac{2 + \cos x}{3}\, dx \amp = \left(-\frac{1}{2}\cos x - \frac{1}{24}\cos 2x + \frac{1}{18}\cos 3x + \frac{1}{96}\cos 4x\right)_0^{\frac{\pi}{4}}</mrow>
+            <mrow>\amp = \frac{67 - 40\sqrt{2}}{144}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\frac{\sqrt{67 - 40\sqrt{2}}}{6} = 0{,}5382\ldots,</mrow>
+        </md>
+        so daß tatsächlich
+        <md>
+            <mrow>|s_n| \lt 1{,}0777\ldots + 0{,}5382\ldots = 1{,}6160\ldots</mrow>
+        </md>
+        gilt.
+    </p>
+    </section>
+
+    <!-- Original: § 4. Über die Klasse (E*): Die Berechnung von σ₂.  As printed: "§ 4." for the fifth section, which the introduction cites as § 5 (PDF 212). -->
+    <section xml:id="szego-1928-sec-5">
+    <title>Über die Klasse <m>(E^*)</m>: Die Berechnung von <m>\sigma_2</m></title>
+    <p>
+        Es sei
+        <md>
+            <mrow>f(z) = c_0 + c_1 z + c_2 z^2 + \ldots + c_n z^n + \ldots</mrow>
+        </md>
+        eine Funktion der Klasse <m>(E^*)</m>, d. h. regulär und schlicht für <m>|z| \lt 1</m>, ferner sei daselbst <m>|f(z)| \leqq 1</m>. Nach der in der Einleitung gegebenen Definition ist <m>\sigma_n</m> die obere Grenze von
+        <md>
+            <mrow>|c_0 + c_1 + c_2 + \ldots + c_n|</mrow>
+        </md>
+        für alle Funktionen der Klasse <m>(E^*)</m>. Es ist <m>\sigma_1 = \frac{5}{4} = 1{,}25</m>. Wir stellen uns die Aufgabe, <m>\sigma_2</m> zu berechnen.
+    </p>
+    <p>
+        Es sei
+        <md>
+            <!-- Original: (35) -->
+            <mrow xml:id="szego-1928-eq-35" number="yes">\psi(z) = \gamma_1 z + \gamma_2 z^2 + \ldots + \gamma_n z^n + \ldots</mrow>
+        </md>
+        eine beliebige Funktion der Klasse <m>(E^*)</m>, für die außerdem <m>\psi(0) = 0</m> gilt. Es sei ferner <m>|\alpha| \lt 1</m>. Dann ist
+        <md>
+            <!-- Original: (36) -->
+            <mrow xml:id="szego-1928-eq-36" number="yes">f(z) = \frac{\psi(z) - \alpha}{1 - \bar{\alpha}\psi(z)} \qquad (|\alpha| \lt 1)</mrow>
+        </md>
+        stets eine Funktion der Klasse <m>(E^*)</m>. Umgekehrt kann eine beliebige Funktion <m>f(z)</m> der Klasse <m>(E^*)</m> immer in dieser Form dargestellt werden, indem man <m>\alpha = -f(0)</m> setzt.
+    </p>
+    <p>
+        Wir erhalten durch Koeffizientenvergleichung
+        <md>
+            <!-- Original: (37) -->
+            <mrow xml:id="szego-1928-eq-37" number="yes">c_0 = -\alpha, \quad c_1 = \gamma_1(1 - |\alpha|^2), \quad c_2 = (\gamma_2 + \bar{\alpha}\gamma_1^2)(1 - |\alpha|^2), \quad \ldots,</mrow>
+        </md>
+        <!-- page 207 (PDF 213) -->
+        so daß
+        <md>
+            <mrow>c_0 + c_1 + c_2 = -\alpha + (\gamma_1 + \gamma_2 + \bar{\alpha}\gamma_1^2)(1 - |\alpha|^2).</mrow>
+        </md>
+        Es handelt sich um das Maximum des absoluten Betrages dieses Ausdruckes, während <m>\alpha</m> alle Zahlen mit <m>|\alpha| \lt 1</m> durchläuft und <m>\gamma_1</m>, <m>\gamma_2</m> die Anfangskoeffizienten einer beliebigen Funktion <m>\psi(z)</m> der Klasse <m>(E^*)</m> sind. Man kann hierbei <m>\gamma_1 = \gamma</m> ohne Beschränkung der Allgemeinheit als reell und positiv annehmen.
+    </p>
+    <p>
+        Es ist offenbar
+        <md>
+            <!-- Original: (38) -->
+            <mrow xml:id="szego-1928-eq-38" number="yes">0 \lt \gamma \leqq 1.</mrow>
+        </md>
+        Man hat ferner nach einem Satze von G. Pick<!-- Original: footnote 21 --><fn xml:id="szego-1928-fn-21">G. Pick, <articletitle>Über die konforme Abbildung eines Kreises auf ein schlichtes und zugleich beschränktes Gebiet</articletitle>, <pubtitle>Sitzungsberichte d. math.-naturwiss. Klasse d. Akademie d. Wiss. zu Wien, Zweite Abteilung</pubtitle>, 126 (1917), S. 247<ndash/>263.</fn>
+        <md>
+            <!-- Original: (39) -->
+            <mrow xml:id="szego-1928-eq-39" number="yes">|\gamma_2| \leqq 2\gamma(1 - \gamma).</mrow>
+        </md>
+        Umgekehrt, wenn zwei Zahlen <m>\gamma_1 = \gamma</m>, <m>\gamma_2</m> diesen beiden Ungleichungen genügen, so existiert stets eine Funktion <m>\psi(z)</m> der Klasse <m>(E^*)</m> mit diesen Anfangskoeffizienten.
+    </p>
+    <p>
+        Es ist also
+        <md>
+            <!-- Original: (40) -->
+            <mrow xml:id="szego-1928-eq-40" number="yes">|c_0 + c_1 + c_2| \leqq |-\alpha + (\gamma + \bar{\alpha}\gamma^2)(1 - |\alpha|^2)| + 2\gamma(1 - \gamma)(1 - |\alpha|^2),</mrow>
+        </md>
+        wo man bei passender Wahl von <m>f(z)</m> das Gleichheitszeichen realisieren kann. Wir wollen das Maximum der rechten Seite von <xref ref="szego-1928-eq-40"/> berechnen, wenn <m>\alpha</m> alle Zahlen mit <m>|\alpha| \lt 1</m> und <m>\gamma</m> alle Zahlen mit <m>0 \lt \gamma \leqq 1</m> durchläuft.
+    </p>
+    <p>
+        Wir setzen <m>\alpha = re^{i\varphi}</m> <m>(0 \lt r \lt 1)</m> und betrachten bei festem <m>r</m> den Ausdruck
+        <md>
+            <mrow>|-re^{i\varphi} + (\gamma + re^{-i\varphi}\gamma^2)(1 - r^2)| = \sqrt{(Ar\cos\varphi + B)^2 + C^2 r^2\sin^2\varphi}.</mrow>
+        </md>
+        Hierbei haben <m>A</m>, <m>B</m>, <m>C</m> die folgende Bedeutung:
+        <md>
+            <mrow>A = 1 - \gamma^2(1 - r^2), \qquad C = 1 + \gamma^2(1 - r^2), \qquad B = -\gamma(1 - r^2).</mrow>
+        </md>
+        Wir bemerken, daß
+        <md>
+            <mrow>A^2 - C^2 = 4\gamma B \lt 0</mrow>
+        </md>
+        ist. Es handelt sich, wenn man zur Abkürzung <m>\cos\varphi = \lambda</m> <m>(-1 \leqq \lambda \leqq 1)</m> setzt, um die Funktion
+        <md>
+            <mrow>u(\lambda) = (A^2 - C^2)\, r^2\lambda^2 + 2ABr\lambda + B^2 + C^2 r^2,</mrow>
+        </md>
+        deren Ableitung nach <m>\lambda</m>
+        <md>
+            <mrow>u'(\lambda) = 2(A^2 - C^2)\, r^2\lambda + 2ABr = 2Br(4\gamma r\lambda + A)</mrow>
+        </md>
+        ist. Wir unterscheiden zwei Fälle:
+    </p>
+    <!-- page 208 (PDF 214) -->
+    <p>
+        1.
+        <md>
+            <mrow>A \geqq 4\gamma r.</mrow>
+        </md>
+        Dann ist <m>u'(\lambda) \lt 0</m> für <m>-1 \lt \lambda \leqq 1</m>, so daß
+        <md>
+            <mrow>\operatorname*{Max}_{-1 \leqq \lambda \leqq 1} u(\lambda) = u(-1)</mrow>
+        </md>
+        wird.
+    </p>
+    <p>
+        2.
+        <md>
+            <mrow>A \lt 4\gamma r.</mrow>
+        </md>
+        In diesem Falle ist <m>u'(\lambda) = 0</m> für <m>\lambda = -\frac{A}{4\gamma r}</m>, und zwar besitzt hier <m>u(\lambda)</m> ein Maximum, d. h.
+        <md>
+            <mrow>\operatorname*{Max}_{-1 \leqq \lambda \leqq 1} u(\lambda) = u\left(-\frac{A}{4\nu r}\right).</mrow>
+        </md>
+        <!-- As printed: ν (no descender, unlike the γ of the line above) in the denominator 4νr, where the line above has 4γr (PDF 214). -->
+    </p>
+    <p>
+        Die Bedingung 1 besagt, daß
+        <md>
+            <!-- Original: (41) -->
+            <mrow xml:id="szego-1928-eq-41" number="yes">\gamma^2(1 - r^2) + 4\gamma r \leqq 1</mrow>
+        </md>
+        ist. Bei festem <m>r</m>, <m>0 \lt r \lt 1</m>, ist die linke Seite dieser Ungleichung monoton wachsend mit <m>\gamma</m>, und da <m>1 - r^2 + 4r \gt 1</m> ist, so gibt es einen Wert <m>g_0(r)</m>, <m>0 \lt g_0(r) \lt 1</m>, derart, daß für <m>0 \lt \gamma \leqq g_0(r)</m> die Bedingung 1, für <m>g_0(r) \lt \gamma \leqq 1</m> dagegen 2 erfüllt ist. Es ist übrigens
+        <md>
+            <mrow>g_0(r) = \frac{-2r + \sqrt{3r^2 + 1}}{1 - r^2}.</mrow>
+        </md>
+    </p>
+    <p>
+        In dem Falle 1 erhalten wir bei festem <m>r</m> und <m>\gamma</m> als das Maximum der rechten Seite von <xref ref="szego-1928-eq-40"/>
+        <md>
+            <!-- Original: (42) -->
+            <mrow xml:id="szego-1928-eq-42" number="yes">\amp r + (\gamma - r\gamma^2)(1 - r^2) + 2\gamma(1 - \gamma)(1 - r^2)</mrow>
+            <mrow number="no">\amp \quad = r + 3\gamma(1 - r^2) - (2 + r)(1 - r^2)\gamma^2 = P(r, \gamma).</mrow>
+        </md>
+    </p>
+    <p>
+        In dem Falle 2 setzen wir <m>\lambda = \cos\varphi = -\frac{A}{4\gamma r}</m> und erhalten für dasselbe Maximum
+        <md>
+            <mrow>\sqrt{\left(B - \frac{A^2}{4\gamma}\right)^2 + C^2\left(r^2 - \frac{A^2}{16\gamma^2}\right)} + 2\gamma(1 - \gamma)(1 - r^2) = Q(r, \gamma).</mrow>
+        </md>
+        Nun ist
+        <md>
+            <mrow>B - \frac{A^2}{4\gamma} = B - \frac{C^2 + 4\gamma B}{4\gamma} = -\frac{C^2}{4\gamma}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>r^2 - \frac{A^2}{16\gamma^2} = -\frac{C^2}{16\gamma^2} + \frac{3r^2 + 1}{4},</mrow>
+        </md>
+        so daß
+        <md>
+            <!-- Original: (43) -->
+            <mrow xml:id="szego-1928-eq-43" number="yes">Q(r, \gamma) \amp = \frac{C}{2}\sqrt{3r^2 + 1} + 2\gamma(1 - \gamma)(1 - r^2)</mrow>
+            <mrow number="no">\amp = \frac{1}{2}\sqrt{3r^2 + 1} + 2\gamma(1 - r^2) + \gamma^2(1 - r^2)\left(\frac{1}{2}\sqrt{3r^2 + 1} - 2\right).</mrow>
+        </md>
+    </p>
+    <p>
+        Es ist natürlich <m>P(r, g_0(r)) = Q(r, g_0(r))</m>. Wir haben zunächst bei festem <m>r</m>, <m>0 \lt r \lt 1</m>, das Maximum <m>M(r)</m> der stetigen Funktion von <m>\gamma</m> zu be<!-- page 209 (PDF 215) -->stimmen, welche für <m>0 \lt \gamma \leqq g_0(r)</m> mit <m>P(r, \gamma)</m> und für <m>g_0(r) \lt \gamma \leqq 1</m> mit <m>Q(r, \gamma)</m> übereinstimmt. Es wird dann
+        <md>
+            <!-- Original: (44) -->
+            <mrow xml:id="szego-1928-eq-44" number="yes">\sigma_2 = \operatorname*{Max}_{0 \lt r \lt 1} M(r).</mrow>
+        </md>
+        <!-- The mark of footnote 22 stands at the end of display (44) in the original; a display holds no footnote, so it is attached here. --><!-- Original: footnote 22 --><fn xml:id="szego-1928-fn-22">Wir werden gleich sehen, daß <m>M(r)</m> bis zu einem inneren Punkte des Intervalls 0, 1 monoton zunimmt und von da ab monoton abnimmt.</fn>
+    </p>
+    <p>
+        Nun verschwindet
+        <md>
+            <mrow>\frac{\partial P(r, \gamma)}{\partial\gamma} = (1 - r^2)[3 - 2(2 + r)\gamma]</mrow>
+        </md>
+        für den einzigen Wert <m>\gamma = g_1(r) = \frac{3}{2(2 + r)}</m>. Wir wollen die Bedingung in <m>r</m> dafür ermitteln, daß <m>g_1(r) \leqq g_0(r)</m> ist. Dies heißt nach <xref ref="szego-1928-eq-41"/>
+        <md>
+            <mrow>\left(\frac{3}{2(2 + r)}\right)^2 (1 - r^2) + \frac{3}{2(2 + r)}\, 4r \leqq 1</mrow>
+        </md>
+        oder
+        <md>
+            <!-- Original: (45) -->
+            <mrow xml:id="szego-1928-eq-45" number="yes">11r^2 + 32r \leqq 7.</mrow>
+        </md>
+    </p>
+    <p>
+        Anderseits verschwindet
+        <md>
+            <mrow>\frac{\partial Q(r, \gamma)}{\partial\gamma} = (1 - r^2)\left[2 - \left(4 - \sqrt{3r^2 + 1}\right)\gamma\right]</mrow>
+        </md>
+        nur für <m>\gamma = g_2(r) = \frac{2}{4 - \sqrt{3r^2 + 1}}</m>. Berechnen wir die Werte von <m>r</m>, für welche <m>g_2(r) \leqq g_1(r)</m> gilt. Diese Ungleichung besagt
+        <md>
+            <mrow>\frac{4 - \sqrt{3r^2 + 1}}{2} \geqq \frac{2(2 + r)}{3}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\frac{4}{3}(1 - r) \geqq \sqrt{3r^2 + 1},</mrow>
+        </md>
+        was, wie man leicht nachrechnet, mit <xref ref="szego-1928-eq-45"/> identisch ist.
+    </p>
+    <p>
+        Es sei also <m>r'</m> die positive Wurzel von <m>11r^2 + 32r = 7</m>. Man hat übrigens
+        <md>
+            <!-- Original: (46) -->
+            <mrow xml:id="szego-1928-eq-46" number="yes">r' = \frac{3\sqrt{37} - 16}{11}, \quad 0 \lt r' \lt 1.</mrow>
+        </md>
+        Dann gilt
+        <md>
+            <!-- Original: (47') -->
+            <mrow xml:id="szego-1928-eq-47p">g_0(r) \geqq g_1(r) \geqq g_2(r) \quad \text{für} \quad 0 \lt r \leqq r' \tag{47'}</mrow>
+        </md>
+        und
+        <md>
+            <!-- Original: (47'') -->
+            <mrow xml:id="szego-1928-eq-47pp">g_0(r) \leqq g_1(r) \leqq g_2(r) \quad \text{für} \quad r' \leqq r \lt 1. \tag{47''}</mrow>
+        </md>
+        Das Gleichheitszeichen tritt nur für <m>r = r'</m> ein.
+    </p>
+    <p>
+        Es sei nun zunächst <m>0 \lt r \leqq r'</m>. Dann erreicht <m>P(r, \gamma)</m> im Intervall <m>0 \lt \gamma \leqq g_0(r)</m> für <m>\gamma = g_1(r)</m> sein Maximum. Dagegen wird <m>Q(r, \gamma)</m> im Intervall <m>g_0(r) \leqq \gamma \leqq 1</m> abnehmen und erreicht für <m>\gamma = g_0(r)</m> sein Maximum. Es ist aber <m>Q(r, g_0(r)) = P(r, g_0(r)) \leqq P(r, g_1(r))</m>, folglich ist
+        <!-- page 210 (PDF 216) -->
+        das gesuchte Maximum
+        <md>
+            <!-- Original: (48) -->
+            <mrow xml:id="szego-1928-eq-48" number="yes">M(r) = P(r, g_1(r)) \amp = r + \frac{9}{2}\, \frac{1 - r^2}{2 + r} - \frac{9}{4}\, \frac{1 - r^2}{2 + r}</mrow>
+            <mrow number="no">\amp = \frac{9 + 8r - 5r^2}{4(2 + r)} \qquad (0 \lt r \leqq r').</mrow>
+        </md>
+    </p>
+    <p>
+        Es sei anderseits <m>r' \lt r \lt 1</m>. Dann ist <m>P(r, \gamma)</m> für <m>0 \lt \gamma \leqq g_0(r)</m> wachsend, erreicht also für <m>\gamma = g_0(r)</m> sein Maximum. Ferner wird <m>Q(r, \gamma)</m> im Intervall <m>g_0(r) \leqq \gamma \leqq 1</m> an der Stelle <m>\gamma = g_2(r)</m> Maximum. Durch Beachtung von <m>P(r, g_0(r)) = Q(r, g_0(r)) \lt Q(r, g_2(r))</m> ersieht man also, daß
+        <md>
+            <!-- Original: (49) -->
+            <mrow xml:id="szego-1928-eq-49" number="yes">M(r) = Q(r, g_2(r)) = \frac{1}{2}\sqrt{3r^2 + 1} + \frac{2(1 - r^2)}{4 - \sqrt{3r^2 + 1}} \quad (r' \lt r \lt 1)</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Die beiden Ausdrücke <xref ref="szego-1928-eq-48"/> und <xref ref="szego-1928-eq-49"/> stimmen für <m>r = r'</m> wegen <m>g_0(r') = g_1(r') = g_2(r')</m> überein, so daß <m>M(r)</m> für <m>r = r'</m> stetig ist.
+    </p>
+    <p>
+        Es sei <m>0 \lt r \lt r'</m>. Man hat
+        <md>
+            <mrow>4(2 + r)^2 M'(r) \amp = (8 - 10r)(2 + r) - 9 - 8r + 5r^2</mrow>
+            <mrow>\amp = 7 - 20r - 5r^2 \gt 0,</mrow>
+        </md>
+        weil
+        <md>
+            <mrow>5r'^2 + 20r' \lt 11r'^2 + 32r' = 7</mrow>
+        </md>
+        ist. Folglich hat man
+        <md>
+            <!-- Original: (50) -->
+            <mrow xml:id="szego-1928-eq-50" number="yes">\operatorname*{Max}_{0 \lt r \leqq r'} M(r) = M(r').</mrow>
+        </md>
+    </p>
+    <p>
+        Es sei anderseits <m>r' \lt r \lt 1</m>. Wir setzen
+        <md>
+            <mrow>4 - \sqrt{3r^2 + 1} = \varrho, \qquad r^2 = \frac{15 - 8\varrho + \varrho^2}{3},</mrow>
+        </md>
+        so daß
+        <md>
+            <mrow>M(r) = \frac{4 - \varrho}{2} + \frac{2}{\varrho}\left(1 - \frac{15 - 8\varrho + \varrho^2}{3}\right) = -\frac{8}{\varrho} + \frac{22}{3} - \frac{7}{6}\varrho.</mrow>
+        </md>
+        Man hat also
+        <md>
+            <mrow>M'(r) = \left(\frac{8}{\varrho^2} - \frac{7}{6}\right)\frac{d\varrho}{dr}.</mrow>
+        </md>
+        Wenn <m>r</m> wächst, so nimmt <m>\varrho</m> ab und es gilt
+        <md>
+            <mrow>2 \lt \varrho \lt 4 - \sqrt{3r'^2 + 1}.</mrow>
+        </md>
+        <m>M'(r)</m> verschwindet für <m>\varrho = 4\sqrt{\frac{3}{7}}</m> und wir behaupten, daß
+        <md>
+            <mrow>4\sqrt{\frac{3}{7}} \lt 4 - \sqrt{3r'^2 + 1}</mrow>
+        </md>
+        gilt. Diese Behauptung kann entweder durch direkte Rechnung oder einfacher folgendermaßen bewiesen werden. Im gegenteiligen Falle müßte <m>M(r)</m> im ganzen Intervalle <m>0 \lt r \lt 1</m> monoton wachsen. Dies ist aber
+        <!-- page 211 (PDF 217) -->
+        unmöglich, weil doch
+        <md>
+            <mrow>\lim_{r \to +0} M(r) = \frac{9}{8}, \qquad \lim_{r \to 1-0} M(r) = 1</mrow>
+        </md>
+        gilt.
+    </p>
+    <p>
+        Hiermit wird <m>M(r)</m> für <m>\varrho = 4\sqrt{\frac{3}{7}}</m> Maximum und zugleich sieht man, daß dieser Maximalwert größer als <m>M(r')</m> ausfällt. Wir haben also
+        <md>
+            <mrow>\sigma_2 = \operatorname*{Max}_{0 \lt r \lt 1} M(r) = -2\sqrt{\frac{7}{3}} + \frac{22}{3} - 2\sqrt{\frac{7}{3}} = \frac{22}{3} - 4\sqrt{\frac{7}{3}} = 1{,}2232\ldots.</mrow>
+        </md>
+        <!-- The denominators 3 under the radicals have this type's flat-topped 3; the last can look like an 8 in the scan (PDF 217). -->
+    </p>
+    <p>
+        Bekanntlich wird <m>\sigma_1</m> nur bei den Funktionen
+        <md>
+            <mrow>f(z) = \varepsilon\, \frac{z + \frac{1}{2}}{1 + \frac{z}{2}} \qquad (|\varepsilon| = 1)</mrow>
+        </md>
+        erreicht. Sie bilden den Einheitskreis <m>|z| \leqq 1</m> auf sich selbst ab.
+    </p>
+    <p>
+        Für welche Funktionen der Klasse <m>(E^*)</m> wird nun <m>\sigma_2</m> erreicht, d. h. bei welcher Funktion wird der zweite Abschnitt (bei passendem <m>z</m>, <m>|z| = 1</m>) gleich <m>\sigma_2</m>?
+    </p>
+    <p>
+        Soll <m>\sigma_2</m> erreicht werden, so muß zunächst in der Ungleichung <xref ref="szego-1928-eq-39"/> das Gleichheitszeichen gelten, d. h. die Funktion <m>\psi(z)</m> muß den Einheitskreis <m>|z| \lt 1</m> auf den längs eines geradlinigen, von einem Peripheriepunkt senkrecht nach innen gerichteten Schlitzes aufgeschnittenen Einheitskreis abbilden<!-- Original: footnote 23 --><fn xml:id="szego-1928-fn-23">Vgl. a. a. O. <xref ref="szego-1928-fn-21" text="custom">21)</xref>.</fn>. Nach der Abbildung <xref ref="szego-1928-eq-36"/> erhalten wir wiederum den aufgeschnittenen Einheitskreis, wobei der Schlitz ein von einem Peripheriepunkt ausgehender, nach innen gerichteter passender Orthogonalbogen ist. Dies ist das Bildgebiet bei der fraglichen Abbildung <m>w = f(z)</m>. Man erhält sämtliche Abbildungen dieser Art aus einer einzigen, wenn man das eben erwähnte Bildgebiet einer beliebigen Drehung um den Nullpunkt und einer Spiegelung an der reellen Achse unterwirft.
+    </p>
+    <!-- Place and date, set spaced in the original. -->
+    <p>
+        Königsberg, November 1927.
+    </p>
+    <p>
+        (Eingegangen am 10. 11. 1927.)
+    </p>
+    </section>
 </chapter>
