@@ -381,8 +381,8 @@
     <p>
         Um den Zusammenhang zwischen adjungierten Flächen und adjungiertem Variationsproblem darzulegen, greifen wir auf die Definitionsgleichung dieser Flächen zurück, die wir in der Form
         <md>
-            <!-- Original: (III), repeated -->
-            <mrow xml:id="haar-1928-eq-III-b">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\bar{\zeta} = F_{p_2}\, d\xi - F_{p_1}\, d\eta \tag{III}</mrow>
+            <!-- Original: (III), repeated. As printed: the third left-hand side is d ζ without a bar (PDF 496, zoomed; the bar is clear in (III) on PDF 491); read d ζ̄. -->
+            <mrow xml:id="haar-1928-eq-III-b">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\zeta = F_{p_2}\, d\xi - F_{p_1}\, d\eta \tag{III}</mrow>
         </md>
         <!-- page 491 (PDF 497) -->
         zugrunde legen, und berechnen die analog aufgebauten Ausdrücke
@@ -458,8 +458,8 @@
     <p>
         Wie bereits in <xref ref="haar-1928-art-2" text="custom">2.</xref> bemerkt wurde, es liefern die Gleichungen
         <md>
-            <!-- Original: (III), repeated. As printed: here the subscripts of F carry bars, F with subscript p̄_3, p̄_2, ..., unlike (III) on PDF 491 and 496 (PDF 498, zoomed at 600 dpi). -->
-            <mrow xml:id="haar-1928-eq-III-c">d\bar{\xi} = F_{\bar{p}_3}\, d\eta - F_{\bar{p}_2}\, d\zeta, \quad d\bar{\eta} = F_{\bar{p}_1}\, d\zeta - F_{\bar{p}_3}\, d\xi, \quad d\bar{\zeta} = F_{\bar{p}_2}\, d\xi - F_{\bar{p}_1}\, d\eta, \tag{III}</mrow>
+            <!-- Original: (III), repeated. As printed: here both F and its subscripts carry bars, F̄ with subscript p̄_3, p̄_2, ..., unlike (III) on PDF 491 and 496 (PDF 498, zoomed). -->
+            <mrow xml:id="haar-1928-eq-III-c">d\bar{\xi} = \bar{F}_{\bar{p}_3}\, d\eta - \bar{F}_{\bar{p}_2}\, d\zeta, \quad d\bar{\eta} = \bar{F}_{\bar{p}_1}\, d\zeta - \bar{F}_{\bar{p}_3}\, d\xi, \quad d\bar{\zeta} = \bar{F}_{\bar{p}_2}\, d\xi - \bar{F}_{\bar{p}_1}\, d\eta, \tag{III}</mrow>
         </md>
         die zur Definition der adjungierten Fläche dienten, gleichzeitig eine Abbildung zwischen diesen Flächen, indem wir Punkte beider Flächen, die zu denselben Parameterwerten gehören, einander entsprechen lassen; wir beschäftigen uns im Folgenden mit dieser Abbildung.
     </p>
@@ -560,7 +560,7 @@
         </md>
         sei und definieren in gleicher Weise auf der adjungierten Fläche als Differential der Bogenlänge
         <md>
-            <!-- The bar over the last F in the denominator is not distinct from the fraction rule above it on the page; read as \bar{F} like the others (PDF 500). -->
+            <!-- The bar over the last F in the denominator is not distinct from the fraction rule above it on the page; read as \bar{F} like the others (PDF 500). The bar over the p of the first subscript in the radicand's numerator is not visible at 300 dpi, though it is clear in the same radicand earlier on the page; read \bar{p}_1. -->
             <mrow>d\bar{s}^2 = \sqrt{\frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}} \Bigl(\frac{\bar{p}_1}{\bar{F}_{\bar{p}_1}}\, d\bar{\xi}^2 + \frac{\bar{p}_2}{\bar{F}_{\bar{p}_2}}\, d\bar{\eta}^2 + \frac{\bar{p}_3}{\bar{F}_{\bar{p}_3}}\, d\bar{\zeta}^2\Bigr);</mrow>
         </md>
         diese beiden Definitionen sind völlig <em>symmetrisch</em>, indem die Maßbestimmung auf der Extremalfläche in gleicher Weise aus der Gleichung dieser Fläche und aus dem ursprünglichen Variationsproblem aufgebaut ist, wie die Maßbestimmung auf der adjungierten Fläche aus dieser Fläche bzw. aus dem adjungierten Variationsproblem. Wir sind daher zu dem folgenden Satz gelangt:
@@ -861,8 +861,8 @@
         </md>
         so wird infolge unserer Annahmen gleichzeitig auch
         <md>
-            <!-- The bars over the two ζ's of the first line are faint (PDF 507). -->
-            <mrow>\bar{E}^* = \bar{\lambda}_1 \bar{\xi}_\alpha^2 + \bar{\lambda}_2 \bar{\eta}_\alpha^2 + \bar{\lambda}_3 \bar{\zeta}_\alpha^2 = \bar{\lambda}_1 \bar{\xi}_\beta^2 + \bar{\lambda}_2 \bar{\eta}_\beta^2 + \bar{\lambda}_3 \bar{\zeta}_\beta^2 = \bar{G}^* = E^* = G^*,</mrow>
+            <!-- As printed: the two ζ's of the first line have no bar (PDF 507, zoomed; ξ̄, η̄ beside them and the ζ̄'s of the second line are barred); read ζ̄. -->
+            <mrow>\bar{E}^* = \bar{\lambda}_1 \bar{\xi}_\alpha^2 + \bar{\lambda}_2 \bar{\eta}_\alpha^2 + \bar{\lambda}_3 \zeta_\alpha^2 = \bar{\lambda}_1 \bar{\xi}_\beta^2 + \bar{\lambda}_2 \bar{\eta}_\beta^2 + \bar{\lambda}_3 \zeta_\beta^2 = \bar{G}^* = E^* = G^*,</mrow>
             <mrow>\bar{F}^* = \bar{\lambda}_1 \bar{\xi}_\alpha \bar{\xi}_\beta + \bar{\lambda}_2 \bar{\eta}_\alpha \bar{\eta}_\beta + \bar{\lambda}_3 \bar{\zeta}_\alpha \bar{\zeta}_\beta = 0.</mrow>
         </md>
         Setzt man wiederum zur Abkürzung
