@@ -1,8 +1,505 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ackermann-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Erfüllbarkeit gewisser Zählausdrücke</title>
+    <!-- Byline as printed: "Von Wilhelm Ackermann in Göttingen." -->
     <author>Wilhelm Ackermann</author>
+
+    <introduction>
+    <!-- page 638 (PDF 644) -->
     <p>
-        Not yet transcribed (printed pages 638-649).
+        Die Herren Bernays und Schönfinkel haben in einer kürzlich erschienenen Abhandlung<fn xml:id="ackermann-1928-fn-1">P. Bernays und M. Schönfinkel, <articletitle>Zum Entscheidungsproblem der math. Logik</articletitle>, <pubtitle>Math. Annalen</pubtitle> 99 (1928).<!-- XREF: Mathematische Annalen 99, not in this book --></fn> einige einfache Fälle der Entscheidungsprobleme für die Relationslogik behandelt und erledigt. Es wurden dabei logische Ausdrücke betrachtet, die außer den logischen Grundverknüpfungen <q>und</q>, <q>oder</q>, <q>nicht</q>, <q>wenn <mdash/> so</q>, Prädikaten- und Relationsvariable und ferner All- und Seinszeichen für Individuen enthielten. Derartige Ausdrücke bezeichnet man nach Löwenheim auch als Zählausdrücke. Die Lösung des Entscheidungsproblems im Bereiche der Zählausdrücke bedeutet die Auffindung eines Verfahrens, durch das man imstande ist, festzustellen, ob ein vorgelegter Zählausdruck bei bestimmten Einsetzungen für die variablen Prädikate und Relationen stets eine richtige Aussage darstellt oder nicht. Die so definierte Allgemeingültigkeit eines Zählausdrucks kann noch von der Anzahl der Elemente des Individuenbereichs abhängen, für den man sich die Prädikate und Relationen definiert denkt. Die vollständigste Lösung des Entscheidungsproblems ist die, in der die Abhängigkeit der Allgemeingültigkeit von der Individuenanzahl genau angegeben ist.
     </p>
+    <p>
+        Man kann sich bei den Zählausdrücken auf diejenigen beschränken, die die sogenannte <q>Normalform</q> haben, d. h. bei denen die All- und Seinszeichen alle am Anfang der Formel stehen, und man wird die Zählausdrücke zweckmäßig nach der Art der zu ihnen gehörenden Kombinationen von All- und Seinszeichen klassifizieren.
+    </p>
+    <p>
+        In der Bernays-Schönfinkelschen Arbeit wurde die Frage nach der Allgemeingültigkeit für die folgenden Klassen von Formeln beantwortet:
+    </p>
+    <!-- page 639 (PDF 645) -->
+    <p>
+        Zunächst für diejenigen Formeln, bei denen jedes vorkommende Allzeichen jedem vorkommenden Existenzialzeichen vorangeht. Die allgemeinste Gestalt dieser Formeln ist
+        <md>
+            <mrow xml:id="ackermann-1928-eq-1" number="yes">(x_1)(x_2)\ldots(x_k)(Ey_1)\ldots(Ey_l)\mathfrak{A}(x_1, \ldots, x_k, y_1, \ldots, y_l).</mrow>
+        </md>
+        <!-- The mark of footnote 2 stands at the end of display (1) in the original; a display holds no footnote. -->
+        <fn xml:id="ackermann-1928-fn-2">Die Symbolik ist die gleiche wie in: D. Hilbert u. W. Ackermann, <pubtitle>Grundzüge der theoretischen Logik</pubtitle> (Springer 1928) [zitiert im folgenden als H.-A.].<!-- XREF: Hilbert–Ackermann, Grundzüge der theoretischen Logik, not in this book --></fn>
+    </p>
+    <p>
+        Die Fälle, daß kein Existenzialzeichen oder kein Allzeichen vorkommt, sind dabei eingeschlossen. Dieser Fall <xref ref="ackermann-1928-eq-1"/> läßt sich sehr einfach behandeln.
+    </p>
+    <p>
+        Besondere Schwierigkeiten bieten die Fälle, in denen Existenzialzeichen auch vor Allzeichen stehen. Der einfachste Fall ist hier
+        <md>
+            <mrow xml:id="ackermann-1928-eq-2" number="yes">(Ex)(y)\mathfrak{A}(x, y).</mrow>
+        </md>
+        Für diesen wurde in der genannten Arbeit ebenfalls ein Entscheidungsverfahren angegeben.
+    </p>
+    <p>
+        In der vorliegenden Arbeit will ich zunächst allgemein den Fall behandeln, daß auf ein Existenzialzeichen lauter Allzeichen folgen. Es handelt sich also um den Fall:
+        <md>
+            <mrow xml:id="ackermann-1928-eq-3" number="yes">(Ex)(y_1)\ldots(y_l)\mathfrak{A}(x, y_1, \ldots, y_l).</mrow>
+        </md>
+        Weiter sollen überhaupt die Ausdrücke betrachtet werden, bei denen nur ein Existenzialzeichen vorkommt. Der allgemeinste Fall ist hier:
+        <md>
+            <mrow xml:id="ackermann-1928-eq-4" number="yes">(x_1)\ldots(x_k)(Ey)(z_1)\ldots(z_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l).</mrow>
+        </md>
+    </p>
+    <p>
+        Übrigens beschränke ich mich bei meinen Überlegungen der Einfachheit halber auf zweigliedrige Relationen. Die Ausdehnung auf mehrgliedrige Relationen macht aber keine sachlichen Schwierigkeiten.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ackermann-1928-sec-1">
+    <title>Vorbereitungen und Angabe der Methode</title>
+    <p>
+        Statt die Allgemeingültigkeit von Zählausdrücken zu betrachten, kann man auch nach ihrer <em>Erfüllbarkeit</em> fragen. Ein Zählausdruck heißt <em>erfüllbar</em>, wenn es überhaupt eine bestimmte Einsetzung für die variablen Prädikate und Relationen gibt, so daß der Zählausdruck in eine richtige Behauptung übergeht. Die Allgemeingültigkeit eines Zählausdrucks ist gleichbedeutend mit der Nichterfüllbarkeit des entgegengesetzten, d. h. aus dem ursprünglichen durch Negation entstehenden Zählausdrucks. Für unsere Überlegungen ist es bequemer, uns mit der Erfüllbarkeit zu beschäftigen. Statt nach der Allgemeingültigkeit von Ausdrücken des Typs <xref ref="ackermann-1928-eq-3"/> und <xref ref="ackermann-1928-eq-4"/>, fragen wir daher nach der Erfüllbarkeit von Ausdrücken der folgenden Form:
+        <!-- page 640 (PDF 646) -->
+        <md>
+            <mrow xml:id="ackermann-1928-eq-3p">(x)(Ey_1)\ldots(Ey_l)\mathfrak{A}(x, y_1, \ldots, y_l), \tag{3'}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="ackermann-1928-eq-4p">(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l). \tag{4'}</mrow>
+        </md>
+    </p>
+    <p>
+        Die Erfüllbarkeit oder Nichterfüllbarkeit eines bestimmten Zählausdrucks ist natürlich ebenso eine Funktion der Anzahl der Elemente im zugrunde gelegten Individuenbereich wie die Allgemeingültigkeit. Für einen Bereich mit bestimmter endlicher Anzahl der Elemente ist nun die Entscheidung über die Erfüllbarkeit eines Ausdrucks ohne weiteres zu treffen. Man kann hier die Allzeichen und Existenzialzeichen durch endliche Konjunktionen bzw. Disjunktionen ersetzen, so daß sich das Problem auf ein solches des Aussagenkalküls reduziert, das keine Schwierigkeiten bietet<fn xml:id="ackermann-1928-fn-3">Vgl. H.-A., S. 79.<!-- XREF: Hilbert–Ackermann, Grundzüge der theoretischen Logik, S. 79, not in this book --></fn>.
+    </p>
+    <p>
+        Ich werde nun zeigen, daß für die Ausdrücke der Form <xref ref="ackermann-1928-eq-3p" text="custom">(3')</xref> und <xref ref="ackermann-1928-eq-4p" text="custom">(4')</xref> der folgende Satz gilt:
+    </p>
+    <!-- Original: unheaded statement in italics ("der folgende Satz") -->
+    <theorem xml:id="ackermann-1928-thm-finite">
+        <statement>
+            <p>
+                Ist ein derartiger Zählausdruck überhaupt erfüllbar, so ist er auch schon in einem Individuenbereich von bestimmter endlicher Anzahl der Elemente erfüllbar.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Mit der Angabe dieser zu einem bestimmten Ausdruck gehörigen endlichen Anzahl ist das Entscheidungsverfahren gegeben. Diese Anzahl sei für einen bestimmten Zählausdruck z. B. <m>k</m>. Für einen Individuenbereich der endlichen Anzahl <m>k</m> läßt sich, wie eben angeführt, die Entscheidung über die Erfüllbarkeit treffen. Entweder ist nun der betrachtete Zählausdruck für einen Bereich von <m>k</m> Individuen nicht erfüllbar, dann gilt dasselbe für jeden Individuenbereich. Oder aber er ist für einen Bereich von <m>k</m> Individuen erfüllbar, dann gilt dasselbe für jeden Bereich, der eine größere Anzahl von Individuen enthält<fn xml:id="ackermann-1928-fn-4">Vgl. Bernays und Schönfinkel, S. 3.<!-- XREF: Bernays und Schönfinkel, Math. Annalen 99, S. 3, not in this book --></fn>. Man braucht dann nur noch die Erfüllbarkeit des betreffenden Ausdrucks für Individuenbereiche der Anzahlen <m>1, 2, \ldots, k - 1</m> zu untersuchen, was sich wieder auf ein Problem des Aussagenkalküls reduziert.
+    </p>
+    <p>
+        Es kommt also darauf an, für jeden Zählausdruck der Form <xref ref="ackermann-1928-eq-3p" text="custom">(3')</xref> oder <xref ref="ackermann-1928-eq-4p" text="custom">(4')</xref> einen zugehörigen endlichen Individuenbereich anzugeben, für den der Zählausdruck erfüllbar sein muß, falls er nicht einen logischen Widerspruch darstellt. Es sei übrigens bemerkt, daß sich die angegebene Methode nicht für eine allgemeine Lösung des Entscheidungsproblems im Bereich der Zählausdrücke verwenden läßt, da es Zählausdrücke gibt, die für keinen endlichen Individuenbereich erfüllbar sind, wohl aber für den abzählbar unendlichen<fn xml:id="ackermann-1928-fn-5">Vgl. H.-A., Seite 80.<!-- XREF: Hilbert–Ackermann, Grundzüge der theoretischen Logik, Seite 80, not in this book --></fn>.
+    </p>
+    </section>
+
+    <!-- page 641 (PDF 647) -->
+    <!-- Original: § 2. -->
+    <section xml:id="ackermann-1928-sec-2">
+    <title>Die Behandlung der Zählausdrücke von der Form <m>(x)(Ey)\mathfrak{A}(x, y)</m></title>
+    <p>
+        Ich behandle in diesem Paragraphen den Bernays-Schönfinkelschen Fall noch einmal, da an ihm das Wesentliche der von mir benutzten Methode auch für die allgemeineren Fälle klarer werden wird. Ich will zunächst noch die weitere Einschränkung machen, daß die betrachteten Zählausdrücke nur eine einzige variable Relation <m>F</m> enthalten. <m>\mathfrak{A}(x, y)</m> ist dann eine Aussagenverbindung, die aus den Grundaussagen <m>F(x, x)</m>, <m>F(x, y)</m>, <m>F(y, x)</m>, <m>F(y, y)</m> zusammengesetzt ist. Um dies anzudeuten, schreibe ich den Zählausdruck als
+        <md>
+            <mrow>(x)(Ey)\mathfrak{A}(F(x, x), F(x, y), F(y, x), F(y, y)).</mrow>
+        </md>
+    </p>
+    <p>
+        Es sei dieser Ausdruck in irgendeinem Individuenbereich erfüllbar. <m>\Phi_0(x, y)</m> möge eine zugehörige erfüllende Relation sein. Zu jedem Element <m>x</m> des Individuenbereichs kann man dann ein anderes <m>y</m> finden, so daß
+        <md>
+            <mrow>\mathfrak{A}(\Phi_0(x, x), \Phi_0(x, y), \Phi_0(y, x), \Phi_0(y, y))</mrow>
+        </md>
+        richtig ist. Wir denken uns für jedes <m>x</m> eins der zugehörigen <m>y</m> ausgewählt, und bezeichnen es mit <m>\alpha(x)</m>. Es gilt dann allgemein, d. h. für jedes <m>x</m>:
+        <md>
+            <mrow>\mathfrak{A}(\Phi_0(x, x), \Phi_0(x, \alpha(x)), \Phi_0(\alpha(x), x), \Phi_0(\alpha(x), \alpha(x))).</mrow>
+        </md>
+    </p>
+    <p>
+        Zur Abkürzung bezeichnen wir <m>\alpha(x)</m> mit <m>\alpha_1(x)</m>, <m>\alpha\alpha(x)</m> mit <m>\alpha_2(x)</m>, <m>\alpha\alpha\alpha(x)</m> mit <m>\alpha_3(x)</m> usw. <m>x_0</m> möge irgendein willkürlich herausgegriffenes Element des Individuenbereichs bedeuten.
+    </p>
+    <p>
+        Wir nehmen nun einen neuen Individuenbereich, der aus den Elementen <m>0, 1, 2, \ldots</m> besteht. Für diesen Bereich definieren wir eine Relation <m>\Phi_1(x, y)</m> wie folgt:
+    </p>
+    <p>
+        Für alle <m>i</m> und <m>k</m> soll sein:
+        <md>
+            <mrow>\Phi_1(i, k) \sim \Phi_0(\alpha_i(x_0), \alpha_k(x_0))</mrow>
+        </md>
+        (<m>\alpha_0(x_0)</m> soll hier <m>x_0</m> selbst bezeichnen. Das Zeichen <m>\sim</m> bedeutet, daß die links und die rechts stehende Aussage den gleichen Wahrheitswert haben.)
+    </p>
+    <p>
+        Für den neuen Individuenbereich gilt offenbar:
+        <md>
+            <mrow>(x)\mathfrak{A}(\Phi_1(x, x), \Phi_1(x, x + 1), \Phi_1(x + 1, x), \Phi_1(x + 1, x + 1))</mrow>
+        </md>
+    </p>
+    <p>
+        Wir beweisen nun den folgenden
+    </p>
+    <!-- Original: Hilfssatz -->
+    <lemma xml:id="ackermann-1928-hilfssatz">
+        <statement>
+            <p>
+                Es möge eine ganze Zahl <m>n \geqq 3</m> und ein Element <m>a</m> des zuletzt erwähnten Bereiches geben, so daß
+                <md>
+                    <mrow>\Phi_1(a, a) \sim \Phi_1(a + n, a + n).</mrow>
+                </md>
+                Dann ist unser Zählausdruck schon in einem Bereiche von <m>n</m> Individuen erfüllbar.
+            </p>
+        </statement>
+    </lemma>
+    <!-- page 642 (PDF 648) -->
+    <proof>
+        <p>
+            Wir nehmen als Elemente des <m>n</m>-zahligen Bereichs <m>a, a + 1, a + 2, \ldots, a + (n - 1)</m>. Die erfüllende Relation <m>\Phi_2(x, y)</m> definieren wir wie folgt. Für die Paare
+            <md>
+                <!-- The first "a" of the second pair is worn on the page (at 1200 dpi it could be taken for "u"); read as a. -->
+                <mrow>(a + i, a + i),\ (a + i, a + i + 1) \quad\text{und}\quad (a + i + 1, a + i),</mrow>
+            </md>
+            wo <m>0 \leqq i \leqq n - 2</m>, <!-- The page shows a faint mark after "n - 2", taken as a comma (a speck above it could make it a semicolon). --> stimmt <m>\Phi_2</m> mit <m>\Phi_1</m> überein. Ferner ist
+            <md>
+                <!-- The mark after the first line is faint: a comma, possibly a semicolon. -->
+                <mrow>\Phi_2(a + n - 1, a) \sim \Phi_1(a + n - 1, a + n),</mrow>
+                <mrow>\Phi_2(a, a + n - 1) \sim \Phi_1(a + n, a + n - 1).</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>n \geqq 3</m>, steht diese letzte Festlegung nicht mit den vorigen in Widerspruch. Im übrigen ist <m>\Phi_2</m> beliebig. Wir ordnen nun jedem Element <m>x</m> des Bereiches <m>a, a + 1, \ldots, a + (n - 1)</m> ein anderes <m>\beta(x)</m> zu. Für <m>x = a, \ldots, a + (n - 2)</m>, ist das <m>x + 1</m>, für <m>a + (n - 1)</m>: <m>a</m>. Aus unserer Definition der Relation <m>\Phi_2</m> ergibt sich dann, daß
+            <md>
+                <mrow>\mathfrak{A}\bigl(\Phi_2(x, x), \Phi_2(x, \beta(x)), \Phi_2(\beta(x), x), \Phi_2(\beta(x), \beta(x))\bigr)</mrow>
+            </md>
+            für alle <m>x</m> eine richtige Aussage darstellt.
+        </p>
+        <p>
+            Der Zählausdruck
+            <md>
+                <mrow>(x)\,(Ey)\,\mathfrak{A}(F(x, x), F(x, y), F(y, x), F(y, y))</mrow>
+            </md>
+            ist also in dem Bereich <m>a, a + 1, \ldots, a + (n - 1)</m> erfüllbar.
+        </p>
+        <p>
+            Damit ist der Hilfssatz bewiesen.
+        </p>
+    </proof>
+    <p>
+        Demnach genügt es, wenn wir in dem Bereich <m>0, 1, 2, \ldots</m> ein Element <m>a</m> und eine ganze Zahl <m>n</m> von der angegebenen Art finden. Nun muß mindestens einer der folgenden drei Fälle zutreffen:
+        <md>
+            <mrow>\Phi_1(0, 0) \sim \Phi_1(3, 3),</mrow>
+            <mrow>\Phi_1(3, 3) \sim \Phi_1(6, 6),</mrow>
+            <mrow>\Phi_1(0, 0) \sim \Phi_1(6, 6).</mrow>
+        </md>
+    </p>
+    <p>
+        Daraus ergibt sich, daß <em>der Zählausdruck</em>
+        <md>
+            <mrow>(x)\,(Ey)\,\mathfrak{A}(F(x, x), F(x, y), F(y, x), F(y, y)),</mrow>
+        </md>
+        <em>wenn überhaupt, schon für einen Bereich mit der Individuenanzahl</em> 6 <em>erfüllbar ist.</em>
+    </p>
+    <p>
+        Die Lösung des Entscheidungsproblems ist damit für den betrachteten Fall gegeben.
+    </p>
+    <p>
+        Ich lege übrigens keinen Wert darauf, daß 6 oder die Zahlen, die ich für die komplizierteren Fälle angeben werde, die kleinsten Zahlen dieser Art sind. Es kommt mir nicht darauf an, ein rechnerisch möglichst einfaches Entscheidungsverfahren zu finden, sondern es soll nur die prinzipielle Möglichkeit der Entscheidung mit möglichst einfachen Mitteln dargetan werden.
+    </p>
+    <!-- page 643 (PDF 649) -->
+    <p>
+        Die Methode, die bei dem behandelten Falle angewandt wurde, beruhte darauf, daß gewissermaßen das Element <m>a + n</m> mit <m>a</m> identifiziert und die Definition der Funktion <m>\Phi_1</m> entsprechend abgeändert wurde.
+    </p>
+    <p>
+        Falls der Ausdruck <m>(x)\,(Ey)\,\mathfrak{A}(x, y)</m> nicht eine, sondern <m>n</m> variable Relationen <m>F_1(.\,, .), \ldots, F_n(.\,, .)</m> enthält, so wird ganz ähnlich verfahren. Der Ausdruck <m>\mathfrak{A}(x, y)</m> setzt sich hier durch Verbindung der <m>4\,n</m> Grundaussagen
+        <md>
+            <mrow>F_1(x, x),\quad F_1(x, y),\quad F_1(y, x),\quad F_1(y, y)</mrow>
+            <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>F_n(x, x),\quad F_n(x, y),\quad F_n(y, x),\quad F_n(y, y)</mrow>
+        </md>
+        zusammen. Wir denken uns wieder das zu einem <m>x</m> gehörige <m>y</m> mit <m>\alpha(x)</m> bezeichnet, und können in derselben Weise wie früher zu einem Bereich übergehen, der aus den Elementen <m>0, 1, 2, \ldots</m> besteht und für den <m>\alpha(x)</m> gleich <m>x + 1</m> ist. Die <m>n</m> erfüllenden Relationen in diesem Bereich seien
+        <md>
+            <mrow>\Phi_1(x, y),\ \Phi_2(x, y),\ \ldots,\ \Phi_n(x, y).</mrow>
+        </md>
+        Entsteht <m>\mathfrak{A}'(x, y)</m> aus <m>\mathfrak{A}(x, y)</m> dadurch, daß für <m>F_1, \ldots, F_n</m> die Relationen <m>\Phi_1, \Phi_2, \ldots, \Phi_n</m> eingesetzt werden, so gilt <m>(x)\,\mathfrak{A}'(x, x + 1)</m>.
+    </p>
+    <p>
+        Betrachten wir nun irgendein Element <m>a</m> dieses Bereiches. Für die Verteilung von Wahrheit, bzw. Falschheit auf die <m>n</m> Aussagen
+        <md>
+            <mrow>\Phi_1(a, a),\ \Phi_2(a, a),\ \ldots,\ \Phi_n(a, a)</mrow>
+        </md>
+        gibt es insgesamt <m>2^n</m> Möglichkeiten; für jedes Element <m>a</m> liegt eine dieser Möglichkeiten vor.
+    </p>
+    <p>
+        Es gilt nun der folgende
+    </p>
+    <!-- Original: Satz -->
+    <theorem xml:id="ackermann-1928-satz-2">
+        <statement>
+            <p>
+                Falls <m>m</m> eine ganze Zahl <m>\geqq 1</m> ist, so sind bei der Folge von Elementen <m>0, 1, \ldots, 3(m - 1)</m> mindestens <m>m</m> Möglichkeiten eingetreten, oder aber der Zählausdruck ist schon in einem Individuenbereich erfüllbar, der nur aus <m>3\cdot(m - 1)</m> Elementen besteht.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wir beweisen die Behauptung durch Induktion nach <m>m</m>. Für <m>m = 1</m> ist sie offenbar richtig. Für ein bestimmtes <m>m</m> sei schon alles gezeigt, und wir gehen jetzt zu <m>(m + 1)</m> über. Der ungünstigste Fall ist der, daß bis zum Gliede <m>3(m - 1)</m> genau <m>m</m> Möglichkeiten vorgekommen sind. Wir nehmen nun die Elemente <m>3\,m - 2</m>, <m>3\,m - 1</m>, <m>3\,m</m> hinzu. Kommt hier eine weitere Möglichkeit hinzu, so ist es gut. Andernfalls kommt unter <m>0, 1, \ldots, 3\,m - 3</m> ein Element <m>c</m> vor, so daß
+        <md>
+            <mrow>\Phi_1(3\,m, 3\,m) \sim \Phi_1(c, c),</mrow>
+            <mrow>\Phi_2(3\,m, 3\,m) \sim \Phi_2(c, c),</mrow>
+            <mrow>\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>\Phi_n(3\,m, 3\,m) \sim \Phi_n(c, c).</mrow>
+        </md>
+    </p>
+    <!-- page 644 (PDF 650) -->
+    <p>
+        Wir zeigen dann, daß der Zählausdruck in dem Bereich, der aus den Individuen <m>0, 1, \ldots, 3\,m - 1</m> besteht, erfüllbar ist. Zu diesem Zweck definieren wir in diesem Bereich <m>n</m> Relationen <m>\Phi_1'(x, y), \ldots, \Phi_n'(x, y)</m> wie folgt:
+    </p>
+    <p>
+        Für alle <m>i</m> <m>(1 \leqq i \leqq n)</m> und alle <m>k</m> <m>(0 \leqq k \leqq 3\,m - 2)</m> soll sein
+        <md>
+            <mrow>\Phi_i'(k, k + 1) \sim \Phi_i(k, k + 1),</mrow>
+            <!-- As printed: a prime on the right-hand Φ as well, "Φ′ᵢ(k + 1, k) ∼ Φ′ᵢ(k + 1, k)" (PDF 650, zoomed at 600 dpi). -->
+            <mrow>\Phi_i'(k + 1, k) \sim \Phi_i'(k + 1, k),</mrow>
+            <mrow>\Phi_i'(k, k) \sim \Phi_i(k, k).</mrow>
+        </md>
+        Ferner sei für alle <m>i</m>
+        <md>
+            <!-- As printed: "m" as the last argument on the right, not "3m" (PDF 650, zoomed at 600 dpi). -->
+            <mrow>\Phi_i'(3\,m - 1, c) \sim \Phi_i(3\,m - 1, m),</mrow>
+            <mrow>\Phi_i'(c, 3\,m - 1) \sim \Phi_i(3\,m, 3\,m - 1).</mrow>
+        </md>
+    </p>
+    <p>
+        Es werden also gewissermaßen die Elemente <m>c</m> und <m>3\,m</m> identifiziert. Die beiden letzten Festlegungen stehen nicht mit den vorhergehenden im Widerspruch, da <m>3\,m - 1 \neq c + 1</m><!-- The page prints the old sign "=|=" (an equals sign crossed by a vertical stroke), set here as \neq. -->. Im übrigen ist die Definition der Relationen <m>\Phi_1', \ldots, \Phi_n'</m> beliebig. <mdash/> Wir bezeichnen nun den Ausdruck, der aus <m>\mathfrak{A}(x, y)</m> dadurch entsteht, daß für <m>F_1, \ldots, F_n</m> die bestimmten Relationen <m>\Phi_1', \ldots, \Phi_n'</m> eingesetzt werden, mit <m>\mathfrak{A}''(x, y)</m>. Es bedeute ferner <m>\beta(x)</m> für ein Element <m>x</m> <m>(0 \leqq x \leqq 3\,m - 2)</m> das Element <m>x + 1</m>; <m>\beta(3\,m - 1)</m> sei gleich <m>c</m>. Es gilt dann für den aus <m>0, 1, \ldots, 3\,m - 1</m> bestehenden Bereich
+        <md>
+            <mrow>(x)\,\mathfrak{A}''(x, \beta(x)).</mrow>
+        </md>
+    </p>
+    <p>
+        Das folgt aus der Gültigkeit von <m>(x)\,\mathfrak{A}'(x, x + 1)</m> in dem Bereiche <m>0, 1, 2, \ldots</m>.
+    </p>
+    <p>
+        Das Bestehen von <m>(x)\,\mathfrak{A}''(x, \beta(x))</m> besagt aber, daß der Zählausdruck <m>(x)(Ey)\mathfrak{A}(x, y)</m> in einem aus <m>3\,m</m>, oder <m>3((m + 1) - 1)</m> Individuen bestehenden Bereich erfüllt ist. Unser Satz ist damit bewiesen.
+    </p>
+    <p>
+        Wir wenden diesen Satz jetzt an für <m>m = 2^n + 1</m>. Da es nur <m>2^n</m> Möglichkeiten gibt, so erhalten wir:
+    </p>
+    <!-- Original: unheaded statement in italics (the result of § 2) -->
+    <theorem xml:id="ackermann-1928-res-2">
+        <statement>
+            <p>
+                Unser Zählausdruck <m>(x)(Ey)\mathfrak{A}(x, y)</m> ist schon in einem Bereiche von <m>3\cdot 2^n</m> Individuen erfüllbar.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Damit ist die Entscheidungsfrage für die Zählausdrücke der Form <m>(x)(Ey)\mathfrak{A}(x, y)</m> vollständig erledigt.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ackermann-1928-sec-3">
+    <title>Die Behandlung der Zählausdrücke der Form <m>(x)\,(Ey_1)\,(Ey_2)\ldots(Ey_l)\,\mathfrak{A}(x, y_1, \ldots, y_l)</m></title>
+    <p>
+        Wir betrachten jetzt den allgemeineren Fall, daß hinter dem Allzeichen nicht nur ein, sondern allgemeiner <m>l</m> Existenzialzeichen vorkommen. Die Anzahl der vorkommenden Relationen sei wieder <m>n</m>.
+    </p>
+    <!-- page 645 (PDF 651) -->
+    <p>
+        Der Ausdruck sei in irgendeinem Bereich durch die Relationen <m>\Phi_1(x, y), \ldots, \Phi_n(x, y)</m> erfüllt. Durch die Einsetzung dieser bestimmten Relationen für die Relationsvariablen gehe <m>\mathfrak{A}(x, y_1, \ldots, y_l)</m> in <m>\mathfrak{A}'(x, y_1, \ldots, y_l)</m> über. Wir können uns jedem Element <m>x</m> eindeutig <m>l</m> andere Elemente <m>\alpha_1(x), \alpha_2(x), \ldots, \alpha_l(x)</m> zugeordnet denken, so daß
+        <md>
+            <!-- As printed: an opening bracket before 𝔄′ that is never closed; the mark after the first "x" inside the brackets is faint, taken as a comma (PDF 651, zoomed at 600 dpi). -->
+            <mrow>(x)(\mathfrak{A}'(x, \alpha_1(x), \alpha_2(x), \ldots, \alpha_l(x))</mrow>
+        </md>
+        eine richtige Aussage ist. <m>x_0</m> sei ein willkürlich herausgegriffenes Element. Dem Element <m>x_0</m> sind dann die <m>l</m> Elemente <m>\alpha_1(x_0), \alpha_2(x_0), \ldots, \alpha_l(x_0)</m> zugeordnet, einem Element <m>\alpha_i(x_0)</m> die <m>l</m> Elemente <m>\alpha_1\alpha_i(x_0) \ldots, \alpha_l\alpha_i(x_0)</m>. Wir können uns diese Zuordnung durch das folgende Schema veranschaulichen.
+    </p>
+    <figure xml:id="ackermann-1928-fig-1">
+        <caption/>
+        <image source="ackermann-1928-figure-1" width="80%">
+            <description><p>A tree schema. At the top, x₀, joined by lines to the elements α₁(x₀), α₂(x₀), …, α_l(x₀) of the row below. Each of these is joined to its own elements in the third row: α₁(x₀) to α₁α₁(x₀) … α_lα₁(x₀), α₂(x₀) to α₁α₂(x₀) … α_lα₂(x₀), and so on to α_l(x₀) with α₁α_l(x₀) … α_lα_l(x₀). In the fourth row, α₁α₁(x₀) is joined to α₁α₁α₁(x₀) … α_lα₁α₁(x₀), followed by a row of dots; a further row of dots closes the schema.</p></description>
+        </image>
+    </figure>
+    <p>
+        In dem oben angeschriebenen Schema brauchen natürlich nicht alle Elemente verschieden zu sein. Wir können sie aber immer als verschieden annehmen, und sie mit
+    </p>
+    <!-- The schema stands inside the sentence in the original ("und sie mit [schema] bezeichnen"); a paragraph holds no figure, so the sentence is split around it. -->
+    <figure xml:id="ackermann-1928-fig-2">
+        <caption/>
+        <image source="ackermann-1928-figure-2" width="55%">
+            <description><p>A tree schema. At the top, 0, joined by lines to the elements (1), (2), …, (l) of the row below; the first of them is printed "1)", its opening bracket missing. Each of these is joined to its own elements in the third row, which reads (11) … (1l) … (21) … (2l) … (l1) … (ll). A row of dots closes the schema.</p></description>
+        </image>
+    </figure>
+    <p>
+        bezeichnen. Wir brauchen nämlich für diesen neuen Bereich nur <m>n</m> Relationen <m>\Phi_1', \ldots, \Phi_n'</m> zu definieren, so daß immer gilt:
+        <md>
+            <!-- As printed: the bracket opened after Φᵢ is not closed (PDF 651, zoomed at 600 dpi). -->
+            <mrow>\Phi_i'[(a_1 \ldots a_m), (b_1 \ldots b_k)] \sim \Phi_i(\alpha_{a_m} \ldots \alpha_{a_1}(x_0), \alpha_{b_k} \ldots \alpha_{b_1}(x_0).</mrow>
+        </md>
+    </p>
+    <p>
+        Einem beliebigen Element <m>(a_1, \ldots, a_m)</m> sind hier die <m>l</m> Elemente:
+        <md>
+            <mrow>(a_1, \ldots, a_m, 1), (a_1, \ldots, a_m, 2), \ldots, (a_1, \ldots, a_m, l)</mrow>
+        </md>
+        <!-- page 646 (PDF 652) -->
+        zugeordnet. Entsteht <m>\mathfrak{A}''(x, y_1, \ldots, y_l)</m> aus <m>\mathfrak{A}(x, y_1, \ldots, y_l)</m> dadurch, daß für <m>F_1, \ldots, F_n</m> die Relationen <m>\Phi_1', \ldots, \Phi_n'</m> eingesetzt werden, so ist für ein beliebiges Element <m>(a_1, \ldots, a_m)</m>:
+        <md>
+            <!-- As printed: no comma before the last entry "1" and "l" in the second and last brackets (PDF 652, zoomed at 540 dpi). -->
+            <mrow>\mathfrak{A}''[(a_1, \ldots, a_m), (a_1, \ldots, a_m\, 1), \ldots, (a_1, \ldots, a_m\, l)]</mrow>
+        </md>
+        eine richtige Behauptung.
+    </p>
+    <p>
+        Zu dem <q>Stammbaum</q> eines Elementes <m>(a_1 \ldots a_m)</m> in dem zuletzt genannten Schema rechnen wir alle Elemente, deren Bezeichnung mit <m>(a_1, \ldots, a_m, \ldots)</m> beginnt. Es dürfte klar sein, was man unter den <m>l</m> Elementen zu verstehen hat, die zum 1. Gliede des Stammbaumes eines bestimmten Elementes gehören, unter den <m>l^2</m> Elementen, die zum 2. Gliede des Stammbaumes gehören, usw.
+    </p>
+    <p>
+        Wir greifen nun irgend <m>l</m> Elemente <m>b_1, b_2, \ldots, b_l</m> heraus, die einem anderen Elemente zugeordnet sind. Für die Verteilung von Wahrheit bzw. Falschheit auf die <m>n\cdot l^2</m> Aussagen
+        <md>
+            <mrow>\Phi_i(b_p, b_q)</mrow>
+        </md>
+        gibt es dann <m>2^{n\cdot l^2}</m> Möglichkeiten.
+    </p>
+    <p>
+        Sei nun <m>m</m> eine ganze Zahl <m>\geqq 1</m>. Wir betrachten die Möglichkeiten der oben genannten Art, die für zusammengehörige <m>l</m> Elemente eintreten. Es gilt dann der folgende Satz:
+    </p>
+    <!-- Original: Satz (run in: "Es gilt dann der folgende Satz:", the statement in italics) -->
+    <theorem xml:id="ackermann-1928-satz-3">
+        <statement>
+            <p>
+                In dem Stammbaum eines beliebigen Elementes sind bis zum <m>(3\,m - 2)</m>-ten Gliede mindestens <m>m</m> verschiedene Möglichkeiten eingetreten, oder aber der Zählausdruck ist schon in einem Individuenbereich erfüllt, der nur aus <m>\frac{l^{3m-2} - 1}{l - 1}</m> Elementen besteht <m>(l \geqq 2)</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Der Beweis geschieht durch Induktion nach <m>m</m>. Für <m>m = 1</m> stimmt die Behauptung. Für ein bestimmtes <m>m</m> sei schon alles gezeigt. Bis zum <m>(3\,m - 2)</m>-ten Gliede sind also ungünstigstenfalls genau <m>m</m> Möglichkeiten eingetreten. Wir nehmen nun weitere Elemente bis zum <m>(3\,m + 1)</m>-ten Gliede. Kommt hier eine neue Möglichkeit vor, so ist es gut. Andernfalls zeigen wir, daß der Zählausdruck schon in dem Bereich erfüllt ist, der aus den Elementen bis zum <m>3m</m>-ten Gliede besteht.
+    </p>
+    <p>
+        Es gilt nämlich folgendes: Jede Möglichkeit, die bei <m>l</m> zusammengehörigen Elementen des <m>(3\,m + 1)</m>-ten Gliedes vorkommt, wurde auch schon bis zum <m>(3\,m - 2)</m>-ten Gliede vertreten, und wir können dort für jede derartige Möglichkeit einen Repräsentanten von <m>l</m> zusammengehörigen Elementen auswählen. Für die Möglichkeit <m>\mathfrak{M}_i</m> seien das <m>a_{i1}, a_{i2}, \ldots, a_{il}</m>. Liegt nun für <m>l</m> zusammengehörige Elemente des <m>(3\,m + 1)</m>-ten Gliedes <m>b_1, b_2, \ldots, b_l</m> die Möglichkeit <m>\mathfrak{M}_i</m> vor, so wird gewissermaßen jedes <m>b_k</m> mit <m>a_{ik}</m> identifiziert, d. h. in dem neuen Bereiche, der nur aus den Elementen bis zum <m>3\,m</m>-ten Gliede besteht, wird einem Element <m>a</m> des <m>3\,m</m>-ten Gliedes, falls ihm vorher <m>b_1, \ldots, b_l</m> entsprach, jetzt <m>a_{i1}, \ldots, a_{il}</m> zugeordnet.
+        <!-- page 647 (PDF 653) -->
+        Die neuen erfüllenden Funktionen <m>\Phi_1'', \ldots, \Phi_n''</m> werden so festgelegt, daß
+        <md>
+            <mrow>\Phi_j''(a, a_{ik}) \sim \Phi_j'(a, b_k).</mrow>
+        </md>
+    </p>
+    <p>
+        Im übrigen bleiben die Relationen unverändert für die Paare, die aus einem Element und seinem zugeordneten bestehen. Da <m>a</m> nicht in dem auf <m>a_{ik}</m> folgenden Glied steht, so ist das möglich. Man erkennt nun leicht, daß auch in dem neuen Bereich der Zählausdruck
+        <md>
+            <mrow>(x)(Ey_1)\ldots(Ey_l)\mathfrak{A}(x, y_1, \ldots, y_l)</mrow>
+        </md>
+        erfüllt ist. Da der neue Bereich aus
+        <md>
+            <mrow>1 + l + l^2 + \ldots + l^{3m} = \frac{l^{3m+1} - 1}{l - 1} \quad\text{Elementen}</mrow>
+        </md>
+        besteht, so ist unser Satz bewiesen.
+    </p>
+    <p>
+        Wir wenden den Satz nun an für <m>m = 2^{n\cdot l^2} + 1</m>. Da es nur <m>2^{n\cdot l^2}</m> Möglichkeiten gibt, so erhalten wir das Resultat:
+    </p>
+    <!-- Original: unheaded statement in italics (the result of § 3) -->
+    <theorem xml:id="ackermann-1928-res-3">
+        <statement>
+            <p>
+                Ein Zählausdruck von der Form <m>(x)(Ey_1)\ldots(Ey_l)\mathfrak{A}(x, y_1, \ldots, y_l)</m> ist, falls überhaupt, schon in einem Individuenbereich erfüllt, der nur aus <m>\frac{l^{3\cdot 2^{n\cdot l^2} + 1} - 1}{l - 1}</m> Elementen besteht.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ackermann-1928-sec-4">
+    <!-- The mark after "y" in the heading is faint and low, like a full point; taken as a comma (PDF 653). -->
+    <title>Die Behandlung der Zählausdrücke von der Form <m>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</m></title>
+    <p>
+        Wir erweitern jetzt unsere Betrachtungen auf diejenigen Zählausdrücke, bei denen einer Kombination von der Form <m>(y)(Ez_1)\ldots(Ez_l)</m> noch eine beliebige endliche Anzahl <m>k</m> von Existenzialzeichen vorangeht. Die erfüllenden Relationen seien <m>\Phi_1, \Phi_2, \ldots, \Phi_n</m>.
+    </p>
+    <p>
+        <m>\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</m> gehe nach Einsetzung dieser Relationen in <m>\mathfrak{A}'(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</m> über. Es gibt dann in dem zugrunde gelegten Individuenbereich <m>k</m> Elemente <m>x_1^0, x_2^0, \ldots, x_k^0</m>, so daß
+        <md>
+            <mrow>(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}'(x_1^0, \ldots, x_k^0, y, z_1, \ldots, z_l)</mrow>
+        </md>
+        eine richtige Aussage darstellt. Die zu einem bestimmten <m>y</m> gehörigen Elemente können wir uns eindeutig bestimmt denken und bezeichnen sie mit <m>\alpha_1(y), \ldots, \alpha_l(y)</m>. Wir dürfen nun annehmen, daß der Individuenbereich die folgende Gestalt hat: Die <m>x_1^0, x_2^0, \ldots, x_k^0</m> sind alle verschieden, wir bezeichnen sie mit <m>0', 0'', \ldots, 0^{(k)}</m>. Zu jedem dieser <m>k</m> Elemente denken wir uns einen sich immer <m>l</m>-fach verzweigenden Stammbaum, wie wir ihn im vorigen Paragraphen hatten.
+    </p>
+    <!-- page 648 (PDF 654) -->
+    <figure xml:id="ackermann-1928-fig-3">
+        <caption/>
+        <image source="ackermann-1928-figure-3" width="80%">
+            <description><p>Three tree schemata side by side, their roots 0′, 0″ and, after a row of dots, 0ᵏ. 0′ is joined by lines to (1)′, (2)′ … (l)′; 0″ to (1)″ … (l)″; 0ᵏ to (1)ᵏ … (l)ᵏ. Below, (1)′ is joined to (11)′, (1)″ to (11)″ and (1)ᵏ to (11)ᵏ, each followed by a row of dots; a further row of dots closes the schema.</p></description>
+        </image>
+    </figure>
+    <p>
+        <!-- As printed: "z_k" for the last of the z, as again at the end of the long display below and in the last two displays of the article (PDF 654, 655; the subscript, zoomed at 700 dpi, has the arm of a k, unlike the l of "(Ez_l)"). -->
+        Die zu einem Element <m>y</m> gehörigen <m>z_1, z_2, \ldots, z_k</m> sind durch das nächste Glied des zu <m>y</m> gehörigen Stammbaumes gegeben. Z. B. gehören zu einem Element <m>(11)^i</m> die <m>l</m> Elemente
+        <md>
+            <mrow>(111)^i, (112)^i, \ldots, (11l)^i.</mrow>
+        </md>
+        Und entsprechend ist z. B.
+        <md>
+            <mrow>\mathfrak{A}'(0', 0'', \ldots, 0^k, (11)^i, (111)^i, (112)^i, \ldots, (11l)^i)</mrow>
+        </md>
+        eine richtige Aussage. Wir dürfen ferner annehmen, daß die verschiedenen Stammbäume kein Element gemeinsam haben.
+    </p>
+    <p>
+        Jedem Element des neuen Bereichs ist nämlich ein bestimmtes des alten Bereichs zugeordnet, z. B.<!-- The first letter is printed like an italic "r" ("r. B."), a wrong or damaged letter; read as "z. B." (PDF 654). --> ist das für <m>(123)^i</m> das Element <m>\alpha_3\alpha_2\alpha_1(x_i^0)</m>, und man definiert in dem neuen Bereich <m>n</m> Relationen so, daß ihr Zutreffen für ein Paar von geordneten Elementen davon abhängt, ob die ursprünglichen Relationen für das entsprechende Paar von Elementen zutrafen oder nicht.
+    </p>
+    <p>
+        Betrachten wir ein geordnetes Paar <m>(0^i, 0^j)</m>. Für irgendein <m>\Phi_p</m> stellt <m>\Phi_p(0^i, 0^j)</m> eine bestimmte Aussage dar, die wahr oder falsch sein kann. Wir wollen diese Aussage mit <m>\Gamma_{ij}^p</m> bezeichnen. Die Zuordnungen der Elemente denken wir uns durch <m>\beta_1(x), \ldots, \beta_l(x)</m> gegeben.
+    </p>
+    <p>
+        <m>(y)\,\mathfrak{A}'(0', \ldots, 0^k, y, \beta_1(y), \ldots, \beta_l(y))</m> ist eine richtige Aussage. Aus der Richtigkeit der Aussage und der besonderen Natur der <m>\beta</m> folgt, daß auch
+        <md>
+            <mrow>\amp (Ez_1)\ldots(Ez_l)\mathfrak{A}'(0', \ldots, 0^k, 0', z_1, \ldots, z_l)</mrow>
+            <mrow>\amp \qquad \&amp; (Ez_1)\ldots(Ez_l)\mathfrak{A}'(0' \ldots 0^k, 0'', z_1, \ldots, z_l)</mrow>
+            <mrow>\amp \qquad \&amp; \ldots \&amp; (Ez_1)\ldots(Ez_l)\mathfrak{A}'(0', \ldots, 0^k, 0^k, z_1, \ldots, z_l)</mrow>
+            <!-- As printed: "z_k" as the last argument (PDF 654, zoomed at 800 dpi). -->
+            <mrow>\amp \qquad \&amp; (y)(Ez_1)\ldots(Ez_l)\mathfrak{A}'(0', \ldots, 0^k, y, z_1, \ldots, z_k)</mrow>
+        </md>
+        eine richtige Aussage ist, und zwar beziehen sich hier sämtliche All- und Existenzialzeichen nur auf den Bereich, der aus dem ursprünglichen entsteht, wenn man die Elemente <m>0', \ldots, 0^k</m> fortläßt.
+    </p>
+    <p>
+        Wir können die letzte Aussage auf die Normalform bringen, indem wir das Allzeichen zuerst setzen und die <m>(k + 1)\cdot l</m> Existenzialzeichen folgen
+        <!-- page 649 (PDF 655) -->
+        lassen. Der so entstehende Zählausdruck enthält <m>n</m> Relationen <m>\Phi_1(x, y), \ldots, \Phi_n(x, y)</m>. ferner<!-- As printed: a full point before "ferner" (PDF 655). --> <m>2\,k\,n</m> Prädikate
+        <md>
+            <mrow>\Phi_1(0', x), \ldots, \Phi_1(0^k, x); \qquad \Phi_1(x, 0'), \ldots, \Phi_1(x, 0^k),</mrow>
+            <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>\Phi_n(0', x), \ldots, \Phi_n(0^k, x); \qquad \Phi_n(x, 0'), \ldots, \Phi_n(x, 0^k).</mrow>
+        </md>
+        Im ganzen kommen <m>n(1 + 2\,k)</m> Funktionen vor. Außerdem enthält er noch die bestimmten Aussagen <m>\Gamma_{ik}^p</m>.
+    </p>
+    <p>
+        Nach dem im <xref ref="ackermann-1928-sec-3" text="custom">§ 3</xref> bewiesenen Satz ist der Zählausdruck in einem Bereich erfüllbar, der aus
+        <md>
+            <!-- As printed: no closing bracket after "2k" in the exponent of 2 visible on the page, which reads n(1+2k (k+1)^2 l^2 (PDF 655, zoomed at 1200 dpi); the same expression in the last statement of the article has n(1+2k)(k+1)^2 l^2. -->
+            <mrow>\frac{[(k + 1)\, l]^{3\cdot 2^{n(1 + 2k(k + 1)^2 l^2} + 1} - 1}{(k + 1)\, l - 1}</mrow>
+        </md>
+        Elementen besteht.
+    </p>
+    <p>
+        Die erfüllenden Relationen und Prädikate seien
+        <md>
+            <mrow>\Phi_1'(x, y), \Phi_2'(x, y), \ldots, \Phi_n'(x, y);</mrow>
+            <mrow>\Psi_{11}(x), \ldots, \Psi_{1k}(x); \qquad X_{11}(x), \ldots, X_{1k}(x),</mrow>
+            <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>\Psi_{n1}(x), \ldots, \Psi_{nk}(x); \qquad X_{n1}(x), \ldots, X_{nk}(x).</mrow>
+        </md>
+    </p>
+    <p>
+        Wir fügen nun zu dem letzten Bereich wieder die Elemente <m>0', 0'', \ldots, 0^k</m> hinzu und ergänzen die Definition von <m>\Phi_1', \ldots, \Phi_n'</m> für diesen Bereich so, daß
+        <md>
+            <mrow>\Phi_p'(0^i, x) \sim \Psi_{pi}(x),</mrow>
+            <mrow>\Phi_p'(x, 0^i) \sim X_{pi}(x),</mrow>
+            <mrow>\Phi_p'(0^i, 0^j) \sim \Gamma_{ij}^p.</mrow>
+        </md>
+        Man überzeugt sich dann leicht, daß
+        <md>
+            <!-- As printed: "z_k" as the last argument (PDF 655, zoomed at 800 dpi). -->
+            <mrow>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_k)</mrow>
+        </md>
+        in diesem Bereich durch die Funktionen <m>\Phi_1', \ldots, \Phi_n'</m> erfüllbar ist.
+    </p>
+    <p>
+        Wir haben damit das Resultat:
+    </p>
+    <!-- Original: unheaded statement in italics (the result of § 4) -->
+    <theorem xml:id="ackermann-1928-res-4">
+        <statement>
+            <p>
+                Ist ein Zählausdruck von der Form
+                <md>
+                    <!-- As printed: "z_k" as the last argument (PDF 655, zoomed at 800 dpi). -->
+                    <mrow>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_k)</mrow>
+                </md>
+                überhaupt erfüllbar, so gilt das auch schon für einen Bereich von <m>\frac{[(k + 1)\, l]^{3\cdot 2^{n(1 + 2k)(k + 1)^2 l^2} + 1} - 1}{(k + 1)\, l - 1} + k</m> Individuen.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        (Eingegangen am 9. 2. 1928.)
+    </p>
+    </section>
 </chapter>
