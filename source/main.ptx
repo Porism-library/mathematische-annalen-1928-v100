@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Band 100, Berlin, Julius Springer, 1928. -->
+<!-- Catalog record: books/mathematische-annalen-1928-v100.yml.  Scan: internet-archive sim_mathematische-annalen_1928_100. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1928-v100">
+        <title>Mathematische Annalen, Band 100</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Über Gewebe auf Flächen in dreidimensionalen allgemeinen metrischen Räumen, printed pages 1-31 -->
+        <xi:include href="entries/gruss-1928.ptx"/>
+        <!-- Original: Über die partiellen Differenzengleichungen der mathematischen Physik, printed pages 32-74 -->
+        <xi:include href="entries/courant-1928.ptx"/>
+        <!-- Original: Untersuchungen über allgemeine Metrik, printed pages 75-163 -->
+        <xi:include href="entries/menger-1928.ptx"/>
+        <!-- Original: Über die charakteristischen Zahlen einer Kurve vom Maximal-Klassenindex, printed pages 164-178 -->
+        <xi:include href="entries/nagy-1928.ptx"/>
+        <!-- Original: Über die Züge der ebenen Kurven vom Maximal-Klassenindex, printed pages 179-187 -->
+        <xi:include href="entries/nagy-1928-2.ptx"/>
+        <!-- Original: Zur Theorie der schlichten Abbildungen, printed pages 188-211 -->
+        <xi:include href="entries/szego-1928.ptx"/>
+        <!-- Original: Über Folgen analytischer Funktionen, printed pages 212-263 -->
+        <xi:include href="entries/hartogs-1928.ptx"/>
+        <!-- Original: Über die Annäherung einer stetigen Funktion durch die Cesàroschen Mittel ihrer Fourierreihe, printed pages 264-277 -->
+        <xi:include href="entries/alexits-1928.ptx"/>
+        <!-- Original: Über den Eindeutigkeitssatz in der Theorie der verallgemeinerten trigonometrischen Integrale, printed pages 278-294 -->
+        <xi:include href="entries/jacob-1928.ptx"/>
+        <!-- Original: Zur Theorie der Gesellschaftsspiele, printed pages 295-320 -->
+        <xi:include href="entries/neumann-1928.ptx"/>
+        <!-- Original: Zur Axiomatik der Geometrie. I. Über Hilberts Vollständigkeitsaxiom, printed pages 321-333 -->
+        <xi:include href="entries/baldus-1928.ptx"/>
+        <!-- Original: Die trigonometrische Approximation für eine Klasse von verallgemeinerten fastperiodischen Funktionen, printed pages 334-356 -->
+        <xi:include href="entries/schmidt-1928.ptx"/>
+        <!-- Original: Über die Verallgemeinerungen fastperiodischer Funktionen, printed pages 357-366 -->
+        <xi:include href="entries/bohr-1928.ptx"/>
+        <!-- Original: Untersuchungen über die Borelschen Verallgemeinerungen des Picardschen Satzes, printed pages 367-383 -->
+        <xi:include href="entries/csillag-1928.ptx"/>
+        <!-- Original: Über einen Satz von Mellin, printed pages 384-398 -->
+        <xi:include href="entries/mahler-1928.ptx"/>
+        <!-- Original: Zwei Sätze über Funktionen von zwei komplexen Veränderlichen, printed pages 399-410 -->
+        <xi:include href="entries/bergmann-1928.ptx"/>
+        <!-- Original: Über eine zahlentheoretische Anwendung von Modulfunktionen zweier Veränderlicher, printed pages 411-437 -->
+        <xi:include href="entries/gotzky-1928.ptx"/>
+        <!-- Original: Der zweite Mittelwertssatz der Integralrechnung für komplexe Größen, printed pages 438-444 -->
+        <xi:include href="entries/holder-1928.ptx"/>
+        <!-- Original: Über das Flächenmaß rektifizierbarer Flächen, printed pages 445-479 -->
+        <xi:include href="entries/rado-1928.ptx"/>
+        <!-- Original: Berichtigung zu den Arbeiten: J. G. van der Corput, „Zum Teilerproblem“, Math. Annalen 98, S. 697–716, und L. W. Nieland, „Zum Kreisproblem“, in demselben Band, S. 717–736, printed pages 480 -->
+        <xi:include href="entries/van-der-corput-1928.ptx"/>
+        <!-- Original: Über adjungierte Variationsprobleme und adjungierte Extremalflächen, printed pages 481-502 -->
+        <xi:include href="entries/haar-1928.ptx"/>
+        <!-- Original: Konvergenz und Fehlerschätzung beim Ritzschen Verfahren, printed pages 503-521 -->
+        <xi:include href="entries/trefftz-1928.ptx"/>
+        <!-- Original: A Set of Continuous Orthogonal Functions, printed pages 522-529 -->
+        <xi:include href="entries/franklin-1928.ptx"/>
+        <!-- Original: Über die Fourierschen Reihen gewisser Funktionenklassen, printed pages 530-536 -->
+        <xi:include href="entries/szasz-1928.ptx"/>
+        <!-- Original: Sui moduli delle curve poligonali, e sopra un complemento al teorema di esistenza di Riemann, printed pages 537-551 -->
+        <xi:include href="entries/segre-1928.ptx"/>
+        <!-- Original: Representation of Manifolds, printed pages 552-578 -->
+        <xi:include href="entries/wilson-1928.ptx"/>
+        <!-- Original: Zur Topologie der Abbildungen von Mannigfaltigkeiten. Erster Teil. Neue Darstellung der Theorie des Abbildungsgrades für topologische Mannigfaltigkeiten, printed pages 579-608 -->
+        <xi:include href="entries/hopf-1928.ptx"/>
+        <!-- Original: Glättung von Flächenabbildungen, printed pages 609-617 -->
+        <xi:include href="entries/kneser-1928.ptx"/>
+        <!-- Original: Dimension und Zusammenhangsstufe, printed pages 618-633 -->
+        <xi:include href="entries/hurewicz-1928.ptx"/>
+        <!-- Original: Fundamentalsatz von den Stützen eines Eigebietes, printed pages 634-637 -->
+        <xi:include href="entries/brunn-1928.ptx"/>
+        <!-- Original: Über die Erfüllbarkeit gewisser Zählausdrücke, printed pages 638-649 -->
+        <xi:include href="entries/ackermann-1928.ptx"/>
+        <!-- Original: Abriß einer arithmetischen Theorie der Galoisschen Körper. (Erste Mitteilung.), printed pages 650-673 -->
+        <xi:include href="entries/ore-1928.ptx"/>
+        <!-- Original: Über die Automorphismen einer endlichen Abelschen Gruppe, printed pages 674-686 -->
+        <xi:include href="entries/shoda-1928.ptx"/>
+        <!-- Original: Galoissche Theorie der unendlichen algebraischen Erweiterungen, printed pages 687-698 -->
+        <xi:include href="entries/krull-1928.ptx"/>
+        <!-- Original: Über Gitterpunkte in mehrdimensionalen Ellipsoiden, printed pages 699-721 -->
+        <xi:include href="entries/jarnik-1928.ptx"/>
+        <!-- Original: Mendelismus, printed pages 722-751 -->
+        <xi:include href="entries/behr-1928.ptx"/>
+        <!-- Original: Berichtigung zu der Arbeit von Bartel L. van der Waerden, „Eine Verallgemeinerung des Bézoutschen Theorems“, Math. Annalen 99 (1928), S. 497–541, printed pages 752 -->
+        <xi:include href="entries/van-der-waerden-1928.ptx"/>
+
+    </book>
+</pretext>
