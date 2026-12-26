@@ -1,0 +1,52 @@
+entry: baldus-1928
+decisions:
+  - pdf_page: 327
+    where: "byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The printed byline 'Von Richard Baldus in Karlsruhe.' is recorded in the comment above <author>; every entry of the book gives the name alone in <author>, with no affiliation element."
+  - pdf_page: 334
+    where: "footnote 17, before 'Ein weiteres Beispiel'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does start a new paragraph here, but a PreTeXt fn holds no p elements, so the break can only be kept as the existing comment."
+  - pdf_page: 335
+    where: "footnote 18, before 'Hier ein Beispiel'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "Same as footnote 17: a fn cannot hold paragraphs, so the comment marking the break is all PreTeXt allows."
+  - pdf_page: 335
+    where: "footnote 18, list 'A_1, A_2, ..., A_n. ... seien die Elemente'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page clearly shows a point after A_n. The comma had been supplied; it now reads A_n. \\ldots with an 'As printed' comment, as conventions.md requires."
+  - pdf_page: 335
+    where: "footnote 17 (continued), 'Steinitz, Algebraische Theorie der Körper, Crelle 137.'"
+    reviewers: []
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The 400-dpi photograph (zoom crelle-photo3) shows the page prints 137. The middle digit is open on the left, with a top terminal and a middle join, like the two 3s in 'S. 72-73' in the same footnote type (zoom threes-photo). It lacks the closed upper and lower loops of the 8 in 'Nr. 8' on the same page (zoom eight-photo). The OCR's '187' came from the blur at 150 dpi. This decision rests on the photograph, not on the known volume number. The transcription's 137 stands."
+  - pdf_page: 336
+    where: "footnote 20, before 'Die soeben durchgeführte Betrachtung'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A fn holds no paragraphs, so the existing comment keeps the break."
+  - pdf_page: 338
+    where: "footnote 24, the breaks before 'Während so einerseits' and 'Auch auf einen andern Umstand'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A fn holds no paragraphs, so the two breaks are kept as comments, which they already are."
+summary: "One real error: in footnote 18 the misprinted point after A_n had been changed to a comma. It is now kept as printed, with a comment. The paragraph breaks inside footnotes are already marked by comments, which is all PreTeXt allows, and the byline's place is recorded in a comment. The question about the Crelle volume in footnote 17 is settled by the full-size photograph: the page prints 137, as transcribed. No questions remain."
