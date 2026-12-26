@@ -2,7 +2,1558 @@
 <chapter xml:id="behr-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Mendelismus</title>
     <author>J. v. Behr</author>
-    <p>
-        Not yet transcribed (printed pages 722-751).
-    </p>
+    <!-- Byline as printed: "Von J. v. Behr in Köln." -->
+    <!-- page 722 (PDF 728) -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="behr-1928-sec-1">
+        <title>Einleitung</title>
+        <p>
+            Unsere Problemstellung können wir kurz folgendermaßen skizzieren.
+            Wir betrachten eine Generation von Individuen irgendwelcher Art, mögen
+            sie nun dem Menschen-, Tier- oder Pflanzenreich angehören. Es sei möglich,
+            mit Rücksicht auf <m>n</m> Erbeigenschaften innerhalb dieser Generation
+            eine bestimmte Klasseneinteilung zu unterscheiden, die durch statistische
+            Erhebung zahlenmäßig bekannt sei. Wir fragen jetzt, unter welchen Voraussetzungen
+            wir etwas über die wahrscheinliche Klassenverteilung in der
+            <m>m</m>-ten, auf die Ausgangsgeneration folgenden Generation aussagen können,
+            und wie bei Annahme mendelnder Erbfaktoren, mögen sie nun voneinander
+            unabhängig oder miteinander gekoppelt sein, diese wahrscheinliche Verteilung
+            aussehen wird. Bei dieser Allgemeinheit der Fragestellung geht die
+            vorliegende Arbeit in mehr als einem Punkte über die unten genannten
+            Abhandlungen hinaus. Weinberg<fn>Weinberg, <pubtitle>Archiv für Rassen- und Gesellschaftsbiologie</pubtitle> 7 (1910).</fn>
+            und Tietze<fn>Tietze, <pubtitle>Zeitschrift für angewandte Mathematik und Mechanik</pubtitle>. Oktober 1923.</fn>
+            behandeln nur Mendelfaktoren, die voneinander unabhängig wirken. Das Problem der Koppelung
+            ist zum ersten Male in einer 1924 erschienenen Arbeit des Verfassers<fn>v. Behr, <articletitle>Zur Theorie mendelistischer Massenerscheinungen</articletitle>, Diss. Göttingen 1924<!-- no final full stop printed --></fn>
+            und zwar in allgemeiner Form untersucht worden. In allen eben genannten
+            Arbeiten finden sich Rekursionsformeln, die die Verteilungszahlen einer
+            Generation durch die der vorangehenden ausdrücken. Es fehlt aber die
+            allgemeine Formel, die die Verteilungszahlen der <m>m</m>-ten Generation durch
+            die der ersten ausdrückt, und die zu finden ein Hauptziel dieser Arbeit
+            <!-- page 723 (PDF 729) -->
+            ist. Im <xref ref="behr-1928-sec-6" text="custom">§ 6</xref> werden statistische Korrelationsmaße eingeführt, die geeignet
+            sind, eine neue, besonders dem Mathematiker und Statistiker verständliche
+            Definition des Mendelismus zu geben. Es wird nämlich bewiesen, daß diese
+            Korrelationsmaße <mdash/> unter gewissen Voraussetzungen <mdash/> beim Übergang
+            von einer Generation zur andern in geometrischer Progression klein werden.
+            Da diese Korrelationsmaße <mdash/> abgesehen von besonderen Komplikationen <mdash/>
+            der statistischen Messung zugänglich sind, leuchtet ihre Bedeutung für den
+            statistischen Beweis mendelistischer Vererbung ohne weiteres ein. Die in
+            der vorliegenden Arbeit erzielten Resultate sind so allgemeiner Natur, daß
+            die Resultate der früheren Arbeiten sich als einfache Spezialfälle ergeben.
+            Als wichtigster Satz, der auf diese Art einen neuen Beweis erfährt, sei der
+            folgende genannt, der zum ersten Male in der eben zitierten Arbeit des
+            Verfassers bewiesen wurde: Bei mendelistischer Vererbung ist die Klassenverteilung
+            der stationären Endgeneration, die sich aus einer gewissen
+            Anfangsgeneration entwickelt, vom Koppelungsgrad der Erbfaktoren gänzlich
+            unabhängig. Mit andern Worten: Wer Koppelungen zwischen
+            Erbfaktoren statistisch nachweisen will, darf kein stationäres (durchgezüchtetes)
+            Material benutzen; denn dieses liefert auf jeden Fall negative
+            Resultate. Die zahllosen Untersuchungen, die bisher an stationärem
+            Material vorgenommen wurden, erscheinen unter diesem Gesichtspunkte
+            als wertlos.
+        </p>
+        <p>
+            Diese Arbeit bemüht sich, durch starke Schematisierung und möglichst
+            formale Darstellung mit einem Minimum an biologischen Voraussetzungen
+            auszukommen. Durch Einführung eines symbolischen Rechenmechanismus
+            werden schwierige Rechnungen umgangen und übersichtliche Resultate
+            erzielt.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="behr-1928-sec-2">
+        <title>Ein Erbfaktorenpaar</title>
+        <p>
+            Es sei möglich, innerhalb der Generation, die wir betrachten, zweifelsfrei
+            drei Klassen <m>A</m>, <m>B</m>, <m>C</m> zu unterscheiden, denen bzw. <m>\alpha, \beta, \gamma</m> Individuen
+            beiderlei Geschlechts zugehören. Hierbei sollen die <m>\alpha, \beta, \gamma</m> Relativzahlen
+            sein, so daß
+            <md>
+                <mrow xml:id="behr-1928-eq-1">\alpha + \beta + \gamma = 1 \tag{1}</mrow>
+            </md>
+            ist. Wann können wir nun etwas über die wahrscheinliche Klassenverteilung
+            der nächsten Generation aussagen? Wir können es jedenfalls,
+            wenn wir etwas wissen 1. über die relative Häufigkeit, mit der geschlechtliche
+            Kreuzungen der verschiedenen Typen (<m>A \times A; A \times B; A \times C; B \times B</m>
+            usw.) zu erwarten sind; wenn wir 2. Wahrscheinlichkeiten
+            <!-- page 724 (PDF 730) -->
+            <md>
+                <mrow xml:id="behr-1928-eq-2">W^{\rho}_{\mu,\nu}, \qquad \left.\begin{matrix} \mu \\ \nu \\ \rho \end{matrix}\right\} = \alpha, \beta, \gamma, \tag{2}</mrow>
+            </md>
+            kennen, wo also z.<nbsp/>B. <m>W^{\gamma}_{\alpha,\beta}</m> die Wahrscheinlichkeit dafür bedeutet, daß die
+            Kreuzung von <m>A</m>- männlich mit <m>B</m>- weiblich als Abkömmling <m>C</m>-Klasse
+            ergibt. Wir müßten schließlich 3. etwas über die Fruchtbarkeit der einzelnen
+            Elternpaartypen (<m>A \times A</m>, <m>A \times B</m> usw.) wissen.
+        </p>
+        <p>
+            Wir beginnen mit dem letzten Punkt und setzen ad 3. voraus, daß
+            die Fruchtbarkeit der verschiedenen Elternpaartypen gleich groß sei.
+            Ad 1.: Über die relative Häufigkeit, mit der z.<nbsp/>B. Ehen zwischen brünetten,
+            dunkeläugigen Männern und blauäugigen Blondinen zu erwarten sind, läßt
+            sich a priori nichts aussagen. Wir wollen daher unsere Betrachtungen
+            auf solche Erbeigenschaften beschränken, die bei der Gattenwahl keine
+            Rolle spielen.
+        </p>
+        <!-- Original: paragraph labelled (3) -->
+        <p xml:id="behr-1928-par-3">
+            (3) Dann ist eine Verteilung der Elternpaartypen zu erwarten, die
+            einer rein zufälligen Kombination der männlichen mit den weiblichen
+            Individuen entsprechen würde. Um die Häufigkeit der einzelnen Kombinationen
+            zu berechnen, müßte man das Zahlenverhältnis der Geschlechter
+            in den drei Klassen <m>A</m>, <m>B</m>, <m>C</m> kennen.
+        </p>
+        <!-- Original: paragraph labelled (4) -->
+        <p xml:id="behr-1928-par-4">
+            (4) Indem wir die Betrachtung auf solche Erbeigenschaften beschränken,
+            die vom Geschlechte unabhängig sind, nehmen wir an, daß dieses Zahlenverhältnis
+            in allen drei Klassen dasselbe sei. Auf Grund der bisher eingeführten
+            Voraussetzungen können wir <mdash/> lediglich mit Hilfe der elementaren
+            Sätze über totale und zusammengesetzte Wahrscheinlichkeit <mdash/> die
+            folgenden Gleichungen hinschreiben:
+            <md>
+                <mrow xml:id="behr-1928-eq-5">\alpha' = \sum_{\mu,\nu} \mu \cdot \nu \cdot W^{\alpha}_{\mu,\nu}; \quad \beta' = \sum_{\mu,\nu} \mu \cdot \nu \cdot W^{\beta}_{\mu,\nu}; \quad \gamma' = \sum_{\mu,\nu} \mu \cdot \nu \cdot W^{\gamma}_{\mu,\nu} \tag{5}</mrow>
+                <mrow>(\mu = \alpha, \beta, \gamma;\ \nu = \alpha, \beta, \gamma).</mrow>
+            </md>
+            Statt dessen kann man auch schreiben
+            <md>
+                <mrow xml:id="behr-1928-eq-5a">\rho' = \sum_{\mu,\nu} \mu \cdot \nu \cdot W^{\rho}_{\mu,\nu} \qquad (\rho = \alpha, \beta, \gamma). \tag{5a}</mrow>
+            </md>
+            Hierbei ist <m>\alpha'</m> usw. die Wahrscheinlichkeit dafür, daß sich in der ersten
+            Filialgeneration der Typus <m>A</m> usw. findet. Zur Erläuterung der Gleichungen
+            <xref ref="behr-1928-eq-5" text="custom">(5)</xref> sei hinzugefügt: Das <m>\sum</m>-Zeichen auf der rechten Seite rührt daher,
+            daß es sich um eine totale Wahrscheinlichkeit handelt. Der einzelne Term,
+            z.<nbsp/>B. <m>\alpha \cdot \beta \cdot W^{\gamma}_{\alpha,\beta}</m> bedeutet die Wahrscheinlichkeit dafür, daß eine Kreuzung
+            zwischen <m>A</m> <ndash/> männlich und <m>B</m> <ndash/> weiblich zustande kommt
+            [s. <xref ref="behr-1928-eq-2" text="custom">(2)</xref> und <xref ref="behr-1928-par-3" text="custom">(3)</xref>],
+            und daß diese Kreuzung den Typ <m>C</m> hervorbringt.
+        </p>
+        <!-- page 725 (PDF 731) -->
+        <p>
+            In den bisherigen Voraussetzungen ist von Mendelismus noch nicht die
+            Rede gewesen. Die Spezialisierung wird erst durch zahlenmäßige Angabe
+            der Größen <m>W^{\rho}_{\mu,\nu}</m> vollzogen. Um nun diese <m>W</m> aus den Mendelschen Erbregeln
+            abzuleiten, führen wir vorübergehend folgende Bezeichnung ein:
+            <md>
+                <mrow xml:id="behr-1928-eq-6">\alpha = (I, I); \quad \beta = (\mathit{II}, \mathit{II}); \quad \gamma = (I, \mathit{II}) = (\mathit{II}, I). \tag{6}</mrow>
+            </md>
+            Durch diese Bezeichnung soll die erbbiologische Struktur der Individuen,
+            soweit sie für die Klasseneinteilung <m>A</m>, <m>B</m>, <m>C</m> in Betracht kommt, angedeutet
+            werden. <m>I</m> und <m>\mathit{II}</m> ist das Erbfaktorenpaar, auf das sich die Überschrift
+            dieses Paragraphen bezieht. Schon durch formale Verallgemeinerung kommt
+            man auf den Gedanken, neben Gen-(Erbfaktoren-)paaren auch Gentripel,
+            Genquadrupel, allgemein Genreihen <m>I, \mathit{II}, \mathit{III}, \mathit{IV}, \dots</m> zu betrachten. Man
+            hätte dann die Typen <m>(I, I)</m><!-- the first I is damaged in the print -->, <m>(I, \mathit{II})</m>, <m>(I, \mathit{III})</m> usw.; <m>(\mathit{II}, \mathit{II})</m> usw. zu unterscheiden.
+            Aber auch in diesem Falle wäre das Individuum durch eine
+            <em>Zwei</em>heit von Erbfaktoren definiert.
+        </p>
+        <!-- Original: paragraph labelled (7) -->
+        <p xml:id="behr-1928-par-7">
+            (7) Dies rührt daher, daß das eine Gen von dem männlichen und
+            das andere von dem weiblichen Elter stammt. Sind <m>p, q, r, s</m> irgendwelche
+            Gene aus der Reihe <m>I, \mathit{II}, \mathit{III}, \dots</m> usw., so stellt die folgende Gleichung ein
+            Schema des Erbprozesses im Falle <em>einer</em> Genenreihe dar (monohybrider Fall):
+            <md>
+                <mrow xml:id="behr-1928-eq-8">(p, q) \times (r, s) \equiv \left(\frac{p+q}{2}\right) \cdot \left(\frac{r+s}{2}\right) \equiv \frac{1}{4} \cdot (p, r) + \frac{1}{4} \cdot (p, s) + \frac{1}{4} \cdot (q, r) + \frac{1}{4} (q, s). \tag{8}</mrow>
+            </md>
+            Das <m>\equiv</m>-Zeichen deutet an, daß es sich um eine symbolische Gleichung
+            handelt.
+        </p>
+        <!-- Original: paragraph labelled (8a) -->
+        <p xml:id="behr-1928-par-8a">
+            (8a) Zu lesen ist die Gleichung wie folgt: Bei der geschlechtlichen
+            Kreuzung der Typen <m>(p, q)</m> und <m>(r, s)</m> entstehen <mdash/> vermöge einer rein
+            zufälligen Kombination <mdash/> mit der gleichen Wahrscheinlichkeit <m>\frac{1}{4}</m> die Typen
+            <m>(p, r)</m>, <m>(p, s)</m>, <m>(q, r)</m>, <m>(q, s)</m>. Schon auf Grund des bisher Gesagten
+            [s. <xref ref="behr-1928-par-7" text="custom">(7)</xref> u. <xref ref="behr-1928-eq-8" text="custom">(8)</xref>] können wir den Fundamentalsatz des Mendelismus verstehen,
+            nach dem der Vererbungsprozeß nichts ist als Kombination (d.<nbsp/>h.
+            also Mischung, aber nicht <em>Ver</em>mischung!) invarianter Erbfaktoren. Wenden
+            wir <xref ref="behr-1928-eq-8" text="custom">(8)</xref> auf das in diesem Paragraphen zu behandelnde Genpaar <m>I</m> und <m>\mathit{II}</m>
+            an, so erhalten wir nach <xref ref="behr-1928-eq-6" text="custom">(6)</xref> z.<nbsp/>B.
+            <md>
+                <mrow xml:id="behr-1928-eq-9">\gamma \times \gamma \equiv (I, \mathit{II}) \times (I, \mathit{II}) \tag{9}</mrow>
+                <mrow>\equiv \frac{1}{4} (I, I) + \frac{1}{2} (I, \mathit{II}) + \frac{1}{4} (\mathit{II}, \mathit{II}) \equiv \frac{1}{4} \cdot \alpha + \frac{1}{2} \cdot \gamma + \frac{1}{4} \cdot \beta.</mrow>
+            </md>
+            (In dieser symbolischen Gleichung sind <m>\alpha, \beta, \gamma</m> natürlich nicht Zahlwerte,
+            sondern Typenbezeichnungen.)
+        </p>
+        <p>
+            Hieraus folgt nach <xref ref="behr-1928-par-8a" text="custom">(8a)</xref> und <xref ref="behr-1928-eq-2" text="custom">(2)</xref>:
+            <md>
+                <mrow>W^{\alpha}_{\gamma,\gamma} = \frac{1}{4}, \quad W^{\beta}_{\gamma,\gamma} = \frac{1}{4}, \quad W^{\gamma}_{\gamma,\gamma} = \frac{1}{2}.</mrow>
+            </md>
+        </p>
+        <!-- page 726 (PDF 732) -->
+        <p>
+            In genau derselben Weise kann man die übrigen <m>W^{\rho}_{\mu,\nu}</m> bestimmen,
+            deren Werte in der folgenden Tabelle zusammengestellt sind.
+            <md>
+                <mrow xml:id="behr-1928-eq-10">\begin{array}{c|c|c|c|} \multicolumn{1}{c}{} &amp; \multicolumn{1}{c}{\alpha} &amp; \multicolumn{1}{c}{\beta} &amp; \multicolumn{1}{c}{\gamma} \\ \cline{2-4} \alpha &amp; 1,\ 0,\ 0 &amp; 0,\ 0,\ 1 &amp; \frac{1}{2},\ 0,\ \frac{1}{2} \\ \cline{2-4} \beta &amp; 0,\ 0,\ 1 &amp; 0,\ 1,\ 0 &amp; 0,\ \frac{1}{2},\ \frac{1}{2} \\ \cline{2-4} \gamma &amp; \frac{1}{2},\ 0,\ \frac{1}{2} &amp; 0,\ \frac{1}{2},\ \frac{1}{2} &amp; \frac{1}{4},\ \frac{1}{4},\ \frac{1}{2} \\ \cline{2-4} \end{array}. \tag{10}</mrow>
+            </md>
+            Gehen wir in dieser Tabelle z.<nbsp/>B. in das dritte Kästchen der oberen
+            Reihe, so können wir aus ihm die Werte <m>W^{\rho}_{\alpha,\gamma}</m> <m>(\rho = \alpha, \beta, \gamma)</m> entnehmen,
+            und zwar ist <m>W^{\alpha}_{\alpha,\gamma} = \frac{1}{2}</m>, <m>W^{\beta}_{\alpha,\gamma} = 0</m> usw.
+        </p>
+        <p>
+            Setzt man die Werte von <xref ref="behr-1928-eq-10" text="custom">(10)</xref> in <xref ref="behr-1928-eq-5" text="custom">(5)</xref> ein, so folgt durch einfache
+            Ausrechnung
+            <md>
+                <mrow xml:id="behr-1928-eq-11">\alpha' = \left(\alpha + \frac{\gamma}{2}\right)^{2}, \quad \beta' = \left(\beta + \frac{\gamma}{2}\right)^{2}, \quad \gamma' = 2 \left(\alpha + \frac{\gamma}{2}\right) \left(\beta + \frac{\gamma}{2}\right). \tag{11}</mrow>
+            </md>
+        </p>
+        <p>
+            Man überzeugt sich noch durch Ausrechnung von der formalen Gültigkeit
+            der Identitäten:
+            <md>
+                <mrow xml:id="behr-1928-eq-12">\left\{ \begin{aligned} &amp;\sum_{\mu,\nu} \mu \cdot \bar{\nu} \cdot W^{\alpha}_{\mu,\nu} = \left(\alpha + \frac{\gamma}{2}\right) \left(\bar{\alpha} + \frac{\bar{\gamma}}{2}\right); \quad \sum_{\mu,\nu} \mu \cdot \bar{\nu} \cdot W^{\beta}_{\mu,\nu} = \left(\beta + \frac{\gamma}{2}\right) \left(\bar{\beta} + \frac{\bar{\gamma}}{2}\right); \\ &amp;\sum_{\mu,\nu} \mu \cdot \bar{\nu} \cdot W^{\gamma}_{\mu,\nu} = \left(\alpha + \frac{\gamma}{2}\right) \cdot \left(\bar{\beta} + \frac{\bar{\gamma}}{2}\right) + \left(\beta + \frac{\gamma}{2}\right) \cdot \left(\bar{\alpha} + \frac{\bar{\gamma}}{2}\right) \qquad (\mu, \nu = \alpha, \beta, \gamma). \end{aligned} \right. \tag{12}</mrow>
+            </md>
+            Hierbei brauchen wir, da es sich um Identitäten handelt, über die überstrichenen
+            Größen einstweilen nicht mehr auszusagen, als die Gleichungen <xref ref="behr-1928-eq-12" text="custom">(12)</xref>
+            selbst besagen. Die Gleichungen <xref ref="behr-1928-eq-12" text="custom">(12)</xref> sind die Grundlagen des Folgenden.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="behr-1928-sec-3">
+        <title>Mehrere Erbfaktorenpaare</title>
+        <p>
+            Nehmen wir an, daß die eine Erbeigenschaft, von der bisher die Rede
+            war, die Haarfarbe sei mit den Klasseneinteilungen: schwarz, braun, blond.
+            (Hierbei spielt es keine Rolle, ob das Beispiel biologisch einwandfrei ist.)
+            Sei die Augenfarbe mit den Klassen: dunkel, mittel, hell eine zweite Eigenschaft,
+            die sich unabhängig von der ersten vererben möge, dann wird jede
+            der ersten drei Klassen mit Rücksicht auf die zweite Eigenschaft in drei
+            Unterklassen zerfallen. Es ergeben sich so neun Klassen, deren Häufigkeiten
+            bezeichnet werden mit
+            <md>
+                <mrow>\alpha_1 \alpha_2, \ \alpha_1 \beta_2, \ \alpha_1 \gamma_2, \ \beta_1 \alpha_2, \ \beta_1 \beta_2, \ \beta_1 \gamma_2, \ \gamma_1 \alpha_2 \ \text{usw.}</mrow>
+            </md>
+        </p>
+        <!-- page 727 (PDF 733) -->
+        <p>
+            Hierbei ist <m>\alpha_1 \alpha_2</m> usw. nicht etwa als Produkt von zwei Zahlen, sondern
+            als <em>eine</em> Zahl aufzufassen. In unserem Beispiel wäre z.<nbsp/>B. <m>\alpha_1 \gamma_2</m> die relative
+            Häufigkeit der Klasse <q>schwarz<ndash/>hell</q>, und <m>\beta_1 \beta_2</m> würde das entsprechende
+            für die Klasse <q>braun<ndash/>mittel</q> bedeuten. Im Falle von <m>n</m> Erbeigenschaften
+            hätte man die <m>3^n</m> Verteilungszahlen <m>\alpha_1 \alpha_2 \dots \alpha_{n-1} \alpha_n</m>, <m>\alpha_1 \alpha_2 \dots \alpha_{n-1} \beta_n</m>, <m>\dots</m>
+            usf. bis <m>\gamma_1 \gamma_2 \dots \gamma_{n-1} \gamma_n</m>. Den allgemeinen Typus dieser Verteilungszahlen
+            bezeichnen wir mit <m>\mu_1 \mu_2 \mu_3 \dots \mu_{n-1} \mu_n</m>, wo also die <m>\mu_i = \alpha_i, \beta_i, \gamma_i</m> <m>(i = 1, 2, \dots, n)</m>
+            sein können. In demselben Sinne wie <m>\mu</m> werden wir auch die
+            Buchstaben <m>\nu</m> und <m>\rho</m> gebrauchen. Entsprechend <xref ref="behr-1928-eq-1" text="custom">(1)</xref> ergibt sich:
+            <md>
+                <mrow xml:id="behr-1928-eq-13">\sum_{\mu_i} \mu_1 \mu_2 \dots \mu_{n-1} \mu_n = 1 \qquad (i = 1, \dots, n) \tag{13}</mrow>
+            </md>
+            und entsprechend <xref ref="behr-1928-eq-5a" text="custom">(5a)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-14">\rho_1' \rho_2' \dots \rho_{n-1}' \rho_n' = \sum_{\mu_i, \nu_i} \mu_1 \mu_2 \dots \mu_{n-1} \mu_n \cdot \nu_1 \nu_2 \dots \nu_{n-1} \nu_n \cdot W^{\rho_1 \rho_2 \dots \rho_{n-1} \rho_n}_{\mu_1 \mu_2 \dots \mu_n, \nu_1 \nu_2 \dots \nu_n}. \tag{14}</mrow>
+            </md>
+            Unserer Voraussetzung, daß die <m>n</m> Erbeigenschaften sich unabhängig voneinander
+            vererben, tragen wir durch den Ansatz Rechnung:
+            <md>
+                <mrow xml:id="behr-1928-eq-15">W^{\rho_1 \rho_2 \dots \rho_{n-1} \rho_n}_{\mu_1 \mu_2 \dots \mu_{n-1} \mu_n, \nu_1 \nu_2 \dots \nu_{n-1} \nu_n} = W^{\rho_1}_{\mu_1, \nu_1} \cdot W^{\rho_2}_{\mu_2, \nu_2} \cdot \ldots \cdot W^{\rho_n}_{\mu_n, \nu_n}, \tag{15}</mrow>
+            </md>
+            wobei die <m>W^{\rho_i}_{\mu_i, \nu_i}</m> von <m>i</m> unabhängig sein sollen. Also
+            <md>
+                <mrow xml:id="behr-1928-eq-16">W^{\rho_i}_{\mu_i, \nu_i} = W^{\rho}_{\mu, \nu} \qquad (i = 1, 2, \dots, n). \tag{16}</mrow>
+            </md>
+            Die <m>W^{\rho}_{\mu,\nu}</m> sind die nach <xref ref="behr-1928-eq-10" text="custom">(10)</xref> bekannten Mendelzahlen.
+        </p>
+        <p>
+            Jetzt zerlegen wir in <xref ref="behr-1928-eq-14" text="custom">(14)</xref> <m>\mu_1 \mu_2 \dots \mu_{n-1} \mu_n</m> in das <em>symbolische</em> Produkt
+            <m>\mu_1 \cdot \mu_2 \cdot \mu_3 \cdot \ldots \cdot \mu_{n-1} \cdot \mu_n</m>; desgleichen setzen wir <m>\nu_1 \nu_2 \dots \nu_{n-1} \nu_n</m> gleich
+            <m>\nu_1 \cdot \nu_2 \cdot \nu_3 \cdot \ldots \cdot \nu_{n-1} \cdot \nu_n</m>. Bevor wir aber in <xref ref="behr-1928-eq-14" text="custom">(14)</xref> irgend etwas an der Reihenfolge
+            der symbolischen Faktoren ändern, versehen wir die <m>\nu_i</m> mit einem
+            Querbalken. Dann geht <xref ref="behr-1928-eq-14" text="custom">(14)</xref> über in:
+            <md>
+                <mrow xml:id="behr-1928-eq-17">\rho_1' \rho_2' \dots \rho_{n-1}' \rho_n' = \sum_{\mu_i, \nu_i} \mu_1 \cdot \bar{\nu}_1 \cdot W^{\rho_1}_{\mu_1, \nu_1} \cdot \mu_2 \cdot \bar{\nu}_2 \cdot W^{\rho_2}_{\mu_2, \nu_2} \cdot \ldots \cdot \mu_n \cdot \bar{\nu}_n \cdot W^{\rho_n}_{\mu_n, \nu_n} \tag{17}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-17a">= \sum_{\mu_i, \nu_i} \prod_{k}^{1,n} \mu_k \cdot \bar{\nu}_k \cdot W^{\rho_k}_{\mu_k, \nu_k} \tag{17a}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-18">= \rho_1' \rho_2' \dots \rho_{n-1}' \rho_n' = \prod_{k}^{1,n} \sum_{\mu_k, \nu_k} \mu_k \cdot \bar{\nu}_k \cdot W^{\rho_k}_{\mu_k, \nu_k}. \tag{18}</mrow>
+            </md>
+        </p>
+        <p>
+            Zerlegt man auch die linke Seite von <xref ref="behr-1928-eq-18" text="custom">(18)</xref> in symbolische Faktoren,
+            so bleibt diese Gleichung richtig, wenn man setzt:
+            <md>
+                <mrow xml:id="behr-1928-eq-19">\rho_k' = \sum_{\mu_k, \nu_k} \mu_k \cdot \bar{\nu}_k \cdot W^{\rho_k}_{\mu_k, \nu_k} \qquad (k = 1, 2, \dots, n). \tag{!19}</mrow>
+            </md>
+            Das !-Zeichen erinnert daran, daß es sich nur um eine symbolische
+            Gleichung handelt.
+        </p>
+        <!-- page 728 (PDF 734) -->
+        <p>
+            Führt man die eben vollzogenen Rechenoperationen rückwärts durch,
+            so gelangt man in eindeutiger Weise von <xref ref="behr-1928-eq-19" text="custom">(19)</xref> zu <xref ref="behr-1928-eq-17" text="custom">(17)</xref>. Setzt man jetzt
+            die überstrichenen Symbolfaktoren und die nicht überstrichenen je für sich
+            zu wirklichen Zahlen zusammen (die <m>W^{\rho_k}_{\mu_k, \nu_k}</m> sind nach <xref ref="behr-1928-eq-16" text="custom">(16)</xref> wirkliche Zahlen),
+            so geht <xref ref="behr-1928-eq-17" text="custom">(17)</xref> in eindeutiger Weise in <xref ref="behr-1928-eq-14" text="custom">(14)</xref> über. Damit ist <xref ref="behr-1928-eq-19" text="custom">(19)</xref> als eine
+            erlaubte Schreibweise an Stelle von <xref ref="behr-1928-eq-14" text="custom">(14)</xref> nachgewiesen. Über das Rechnen
+            mit den Symbolen genügen die folgenden Bemerkungen. Wir werden nur
+            die Operationen der Addition und Multiplikation anwenden.
+        </p>
+        <!-- Original: paragraph labelled (20) -->
+        <p xml:id="behr-1928-par-20">
+            (20) Die Aufgabe des Querbalkens ist es, eine eindeutige Zusammensetzung
+            der Symbole zu wirklichen Zahlen zu gewährleisten, indem die
+            überstrichenen Symbolfaktoren und die nicht überstrichenen je für sich zu
+            wirklichen Zahlen zusammengefaßt werden. Diese Aufgabe kann er natürlich
+            nur erfüllen, wenn höchstens je <em>ein</em> vollständiges Produkt überstrichener
+            Symbole und nicht überstrichener zusammentreffen. Beispiel: Es sei <m>n = 4</m>.
+            Dann ist <m>\bar{\alpha}_2 \gamma_3 \gamma_1 \bar{\beta}_3 \alpha_2 \bar{\beta}_1 \bar{\gamma}_4 \gamma_4</m> zu lesen
+            <m>\gamma_1 \alpha_2 \gamma_3 \gamma_4 \cdot \bar{\beta}_1 \bar{\alpha}_2 \bar{\beta}_3 \bar{\gamma}_4 = \gamma_1 \alpha_2 \gamma_3 \gamma_4 \cdot \beta_1 \alpha_2 \beta_3 \gamma_4</m>;
+        </p>
+        <!-- Original: paragraph labelled (20a) -->
+        <p xml:id="behr-1928-par-20a">
+            (20a) d.<nbsp/>h. wenn der Querbalken seine Aufgabe erfüllt hat, kann er
+            weggelassen werden. Dagegen läßt sich <m>\alpha_2 \gamma_3 \gamma_1 \beta_3 \alpha_2 \bar{\beta}_1 \bar{\gamma}_4 \gamma_4</m> nicht eindeutig
+            zu wirklichen Zahlen zusammensetzen. Der Beweis für das Rechnen mit
+            den Symbolen, den wir im Einzelfalle nachher nicht mehr führen werden,
+            beruht immer auf der <mdash/> oben erwähnten <mdash/> Identität der Gleichungen
+            <xref ref="behr-1928-eq-19" text="custom">(19)</xref> und <xref ref="behr-1928-eq-14" text="custom">(14)</xref>. Bildet man irgendeine <em>lineare</em> Funktion der <m>\rho_1' \rho_2' \dots \rho_n'</m> einmal
+            nach <xref ref="behr-1928-eq-19" text="custom">(19)</xref> und dann nach <xref ref="behr-1928-eq-14" text="custom">(14)</xref>, so werden die beiden Resultate, die
+            man so erhält, gewiß in den einzelnen Symbolen identisch sein. Da aber
+            der Querbalken, weil die Funktionen der <m>\rho_1' \dots \rho_n'</m> <em>linear</em> sind, in eindeutiger
+            Weise die Zusammensetzung der Symbole zu wirklichen Zahlen festlegt,
+            müssen die beiden Resultate auch in den wirklichen Zahlen identisch
+            sein. Damit sind die formalen Rechnungen, die im folgenden ausgeführt
+            werden, gerechtfertigt.
+        </p>
+        <p>
+            Aus <xref ref="behr-1928-eq-19" text="custom">(19)</xref> folgt wegen <xref ref="behr-1928-eq-12" text="custom">(12)</xref> [siehe auch <xref ref="behr-1928-eq-16" text="custom">(16)</xref>]
+            <md>
+                <mrow xml:id="behr-1928-eq-21">\alpha_k' = \varepsilon_k \cdot \bar{\varepsilon}_k; \quad \beta_k' = \delta_k \cdot \bar{\delta}_k; \quad \gamma_k' = \varepsilon_k \cdot \bar{\delta}_k + \delta_k \cdot \bar{\varepsilon}_k, \tag{!21}</mrow>
+            </md>
+            wo gesetzt ist:
+            <md>
+                <mrow xml:id="behr-1928-eq-22">\varepsilon_k = \alpha_k + \frac{\gamma_k}{2}, \quad \delta_k = \beta_k + \frac{\gamma_k}{2} \qquad (k = 1, 2, \dots, n). \tag{!22}</mrow>
+            </md>
+        </p>
+        <p>
+            Nach <xref ref="behr-1928-eq-21" text="custom">(21)</xref> wird z.<nbsp/>B.
+            <md>
+                <mrow xml:id="behr-1928-eq-23">\alpha_1' \alpha_2' \dots \alpha_n' = \varepsilon_1 \varepsilon_2 \dots \varepsilon_n \cdot \bar{\varepsilon}_1 \bar{\varepsilon}_2 \dots \bar{\varepsilon}_n = (\varepsilon_1 \varepsilon_2 \dots \varepsilon_n)^2 \quad [\text{nach } (20\text{a})] \tag{23}</mrow>
+            </md>
+            <!-- the reference "(20a)" inside the display above is to paragraph (20a) -->
+        </p>
+        <p>
+            Nach demselben Verfahren kann man die übrigen <m>\rho_1' \rho_2' \dots \rho_n'</m> bilden.
+            <!-- As printed: a stray point before "die" ("man .die") -->
+            Rein mathematisch ist die Situation folgende: Gegeben sind <m>3^n</m> Zahlen
+            <m>\rho_1 \rho_2 \dots \rho_{n-1} \rho_n</m> <m>(\rho_k = \alpha_k, \beta_k, \gamma_k;\ k = 1, 2, \dots, n)</m>. Diesen <m>3^n</m> Zahlen werden
+            <!-- page 729 (PDF 735) -->
+            durch die Symboltransformation <xref ref="behr-1928-eq-21" text="custom">(21)</xref> <m>3^n</m> neue Zahlen <m>\rho_1' \rho_2' \dots \rho_{n-1}' \rho_n'</m> zugeordnet,
+            diesen wieder durch dieselbe Transformation <m>\rho_1'' \rho_2'' \dots \rho_{n-1}'' \rho_n''</m> usw.
+            Gefragt ist: Wie drücken sich die <m>\rho_1^m \rho_2^m \dots \rho_{n-1}^m \rho_n^m</m> durch die gegebenen
+            <m>\rho_1 \rho_2 \dots \rho_{n-1} \rho_n</m> aus? Gemäß <xref ref="behr-1928-eq-23" text="custom">(23)</xref> erhält man:
+            <md>
+                <mrow>\alpha_1'' \alpha_2'' \dots \alpha_{n-1}'' \alpha_n'' = (\varepsilon_1' \varepsilon_2' \dots \varepsilon_{n-1}' \varepsilon_n')^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Größen <m>\varepsilon_k</m> bildet man formal nach <xref ref="behr-1928-eq-22" text="custom">(22)</xref>
+            <md>
+                <mrow>\varepsilon_k' = \alpha_k' + \frac{\gamma_k'}{2} = \varepsilon_k \cdot \bar{\varepsilon}_k + \frac{1}{2} (\varepsilon_k \cdot \bar{\delta}_k + \delta_k \cdot \bar{\varepsilon}_k) \quad [\text{nach } (21)], \tag{!}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-24">\varepsilon_k' = \frac{\varepsilon_k \cdot \bar{{\ast}}_k + {\ast}_k \cdot \bar{\varepsilon}_k}{2} \qquad (k = 1, 2, \dots, n), \tag{!24}</mrow>
+            </md>
+            wo <m>{\ast}_k = \varepsilon_k + \delta_k</m> gesetzt ist.
+        </p>
+        <p>
+            Entsprechend folgt
+            <md>
+                <mrow>\delta_k' = \frac{\delta_k \cdot \bar{{\ast}}_k + {\ast}_k \cdot \bar{\delta}_k}{2}. \tag{!}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir führen jetzt folgende <mdash/> <m>2^n</m> Zahlen umfassende <mdash/> Bezeichnung ein
+            <md>
+                <mrow>\sigma_1 \sigma_2 \dots \sigma_{n-1} \sigma_n \qquad (\sigma_k = \varepsilon_k \text{ oder } \delta_k;\ k = 1, 2, \dots, n).</mrow>
+            </md>
+        </p>
+        <p>
+            Die <m>\sigma_1 \sigma_2 \dots \sigma_{n-1} \sigma_n</m> sind vermöge <xref ref="behr-1928-eq-22" text="custom">(22)</xref> lineare Kombinationen der
+            <m>\rho_1 \rho_2 \dots \rho_{n-1} \rho_n</m>, und daher, wenn diese gegeben sind, gleichfalls zahlenmäßig
+            bekannt. Im Gegensatz zu den <m>\rho_1 \rho_2 \dots \rho_n</m>, die wir als Individuenzahlen
+            bezeichnen können, wollen wir die <m>\sigma_1 \sigma_2 \dots \sigma_n</m> Gametenzahlen nennen.
+            Die biologische Bedeutung dieser Gametenzahlen ist aus der formalen Darstellung,
+            die wir gewählt haben, nicht ohne weiteres ersichtlich; doch werden
+            hierüber, besonders über das Verhältnis von Individuen- und Gametenzahlen,
+            wohl die Erörterungen des nächsten Paragraphen einige Klärung
+            bringen.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="behr-1928-sec-4">
+        <title>Der mathematische Kern des Problems</title>
+        <p>
+            Rein mathematisch ist die Situation jetzt folgende. Gegeben sind
+            <m>2^n</m> Zahlen <m>\sigma_1 \sigma_2 \dots \sigma_{n-1} \sigma_n</m>. Diesen werden <m>2^n</m> neue Zahlen <m>\sigma_1' \sigma_2' \dots \sigma_{n-1}' \sigma_n'</m>
+            durch die Symboltransformation <xref ref="behr-1928-eq-24" text="custom">(24)</xref> zugeordnet, die wir auch so schreiben
+            können:
+            <md>
+                <mrow xml:id="behr-1928-eq-25">\sigma_i' = \frac{\sigma_i \cdot \bar{{\ast}}_i + {\ast}_i \cdot \bar{\sigma}_i}{2} \qquad (\sigma_i = \varepsilon_i \text{ oder } \delta_i;\ i = 1, 2, \dots, n), \tag{!25}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-25a">{\ast}_i = \delta_i + \varepsilon_i. \tag{!25a}</mrow>
+            </md>
+        </p>
+        <p>
+            Durch dieselbe Transformation werden den <m>2^n</m> Zahlen <m>\sigma_1' \sigma_2' \dots \sigma_{n-1}' \sigma_n'</m>
+            <m>2^n</m> neue Zahlen <m>\sigma_1'' \sigma_2'' \dots \sigma_{n-1}'' \sigma_n''</m> zugeordnet usw. Gefragt wird: Wie
+            <!-- page 730 (PDF 736) -->
+            drücken sich die Zahlen <m>\sigma_1^m \sigma_2^m \dots \sigma_n^m</m> durch die Zahlen <m>\sigma_1 \sigma_2 \dots \sigma_n</m> aus?
+            Dies ist die Problemstellung, die wir in den Vordergrund schieben möchten,
+            <!-- The comma after "Problemstellung" prints as a point-like mark -->
+            zumal nach <xref ref="behr-1928-eq-21" text="custom">(21)</xref> die <m>\rho_1' \rho_2' \dots \rho_n'</m> quadratische Funktionen der <m>\sigma_1 \sigma_2 \dots \sigma_n</m>
+            werden [siehe z.<nbsp/>B. <xref ref="behr-1928-eq-23" text="custom">(23)</xref>] und daher ebenso die <m>\rho_1^{m+1} \rho_2^{m+1} \dots \rho_n^{m+1}</m> als
+            quadratische Funktionen der <m>\sigma_1^m \sigma_2^m \dots \sigma_n^m</m> berechenbar sind. Solange wir
+            uns darauf beschränken, lineare Funktionen der <m>\sigma_1' \sigma_2' \dots \sigma_n'</m> zu betrachten,
+            gewährleistet der Querbalken eine eindeutige Zusammensetzung der Symbole
+            zu wirklichen Zahlen. Dies hört jedoch auf, wenn wir zu<!-- a speck after "zu" on the page --> den Zahlen
+            <m>\sigma_1'' \sigma_2'' \dots \sigma_n''</m> übergehen, die quadratische Funktionen der <m>\sigma_1' \sigma_2' \dots \sigma_n'</m> sind.
+            Wir wollen daher die Rechenregel des Querbalkens durch eine ihr adäquate
+            ersetzen. Der Querbalken hat im wesentlichen nichts anderes getan, als
+            daß er für Symbole mit <em>gleichem</em> Index <m>i</m> die Vertauschbarkeit der Faktorenfolge
+            aufhob. Wir können daher, wenn wir diese Funktion des Querbalkens
+            als Rechenregel beibehalten, in <xref ref="behr-1928-eq-25" text="custom">(25)</xref> den Querstrich einfach fortlassen
+            und schreiben
+            <md>
+                <mrow xml:id="behr-1928-eq-26">\sigma_i' = \frac{\sigma_i \cdot {\ast}_i + {\ast}_i \cdot \sigma_i}{2} \qquad (\sigma_i = \delta_i \text{ oder } \varepsilon_i;\ i = 1, 2, \dots, n). \tag{!26}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir wollen statt dessen nun die folgende Schreibweise benutzen, die
+            einer rein rechnerischen Behandlung besser zugänglich ist.
+            <md>
+                <mrow xml:id="behr-1928-eq-27">\sigma_i' = \frac{(\sigma_i \cdot {\ast}_i)_1 + (\sigma_i \cdot {\ast}_i)_2}{2} \qquad (\sigma_i = \delta_i \text{ oder } \varepsilon_i;\ i = 1, 2, \dots, n). \tag{!27}</mrow>
+            </md>
+        </p>
+        <p>
+            Die für diese Schreibweise geltende Rechenregel heißt folgendermaßen:
+        </p>
+        <!-- Original: paragraph labelled (27a) -->
+        <p xml:id="behr-1928-par-27a">
+            (27a) Unmittelbar bevor die Symbole zu wirklichen Zahlen zusammengesetzt
+            werden, muß das <m>\sigma_i</m> in der runden Klammer an die Stelle
+            treten, die der Index hinter der Klammer angibt. Dann werden die Symbole
+            zu wirklichen Zahlen zusammengesetzt; jedoch darf unter Symbolen
+            mit gleichem Index <m>i</m> die Reihenfolge der Faktoren hierbei nicht geändert
+            werden. Diese Vorschrift ist der des Querbalkens völlig adäquat. Beispiel:
+            <m>n = 2</m>.
+            <md>
+                <mrow xml:id="behr-1928-eq-28">\sigma_1' \sigma_2' = \frac{1}{4} \cdot \{ (\sigma_1 \cdot {\ast}_1)_1 \cdot (\sigma_2 \cdot {\ast}_2)_1 + (\sigma_1 \cdot {\ast}_1)_1 \cdot (\sigma_2 \cdot {\ast}_2)_2 + (\sigma_1 \cdot {\ast}_1)_2 \cdot (\sigma_2 \cdot {\ast}_2)_1 \tag{28}</mrow>
+                <mrow>\qquad + (\sigma_1 \cdot {\ast}_1)_2 \cdot (\sigma_2 \cdot {\ast}_2)_2 \}</mrow>
+                <mrow>= \sigma_1' \sigma_2' = \frac{1}{4} \cdot \{ \sigma_1 \sigma_2 \cdot {\ast}_1 {\ast}_2 + \sigma_1 {\ast}_2 \cdot {\ast}_1 \sigma_2 + {\ast}_1 \sigma_2 \cdot \sigma_1 {\ast}_2 + {\ast}_1 {\ast}_2 \cdot \sigma_1 \sigma_2 \}</mrow>
+                <mrow>= \sigma_1' \sigma_2' = \frac{1}{2} \cdot \{ \sigma_1 \sigma_2 \cdot {\ast}_1 {\ast}_2 + \sigma_1 {\ast}_2 \cdot {\ast}_1 \sigma_2 \}.</mrow>
+            </md>
+            <!-- The second and third lines of (28) begin "= σ'_1σ'_2 =" as printed. -->
+        </p>
+        <p>
+            Diese Gleichung umfaßt natürlich vier Gleichungen, da <m>\sigma_1 = \delta_1</m> oder <m>\varepsilon_1</m>
+            und <m>\sigma_2 = \delta_2</m> oder <m>\varepsilon_2</m> sein kann. Nach <xref ref="behr-1928-eq-25a" text="custom">(25a)</xref> ist:
+            <md>
+                <mrow>\sigma_1 {\ast}_2 = \sigma_1 \delta_2 + \sigma_1 \varepsilon_2, \quad {\ast}_1 \sigma_2 = \delta_1 \sigma_2 + \varepsilon_1 \sigma_2, \quad {\ast}_1 {\ast}_2 = \delta_1 \delta_2 + \delta_1 \varepsilon_2 + \varepsilon_1 \delta_2 + \varepsilon_1 \varepsilon_2.</mrow>
+            </md>
+        </p>
+        <!-- page 731 (PDF 737) -->
+        <p>
+            Entsprechend <xref ref="behr-1928-eq-28" text="custom">(28)</xref> erhalten wir im allgemeinen Falle aus <xref ref="behr-1928-eq-27" text="custom">(27)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-29">\sigma_1' \sigma_2' \dots \sigma_{n-1}' \sigma_n' = \frac{1}{2^n} \cdot \sum_{a_i} (\sigma_1 \cdot {\ast}_1)_{a_1} \cdot (\sigma_2 \cdot {\ast}_2)_{a_2} \cdot (\sigma_3 \cdot {\ast}_3)_{a_3} \cdot \ldots \cdot (\sigma_n \cdot {\ast}_n)_{a_n}. \tag{29}</mrow>
+            </md>
+        </p>
+        <p>
+            Hierbei sind die <m>a_i</m> <m>(i = 1, 2, \dots, n)</m> unabhängig voneinander der
+            Werte 1 und 2 fähig. Es ergeben sich also <m>2^n</m> Summanden. Die Gleichung
+            <xref ref="behr-1928-eq-29" text="custom">(29)</xref>, die keine symbolische Gleichung ist, läßt eine anschauliche Illustration
+            zu. Wir werden im folgenden ein Problem auseinandersetzen, das als
+            ein exaktes Schema für den durch <xref ref="behr-1928-eq-29" text="custom">(29)</xref> dargestellten Kreuzungs- und Vererbungsprozeß
+            angesehen werden kann und dementsprechend durch <xref ref="behr-1928-eq-29" text="custom">(29)</xref>
+            seine Lösung erfährt. Auf einem Tisch sei vor uns eine große Anzahl von
+            Papierstreifen ausgebreitet. Auf jedem einzelnen Streifen mögen nebeneinander
+            <m>n</m> Kästchen abgetragen sei, so daß also z.<nbsp/>B. für <m>n = 5</m> sich folgendes
+            Bild ergibt: <m>\begin{array}{|c|c|c|c|c|} \hline \ &amp; \ &amp; \ &amp; \ &amp; \ \\ \hline \end{array}</m><!-- the page prints a small picture of a strip of five empty boxes; set here as an array -->.
+            Die <m>n</m> Kästchen eines jeden Streifens werden
+            auf der Rückseite des Papiers durch die mit roter Tinte in natürlicher
+            Anordnung eingetragenen Zahlen <m>1, 2, \dots, n-1, n</m> numeriert. Auf die
+            Vorderseite der Streifen tragen wir in die Kästchen wahllos entweder den
+            Buchstaben <m>\delta</m> oder <m>\varepsilon</m> ein. (Den Index dürfen wir hier weglassen, da er
+            bereits auf der Rückseite des Kästchens steht.) Bei Ausnutzung aller Möglichkeiten
+            entstehen auf diese Weise <m>2^n</m> Typen. Entsteht z.<nbsp/>B. der Typ
+            <m>\varepsilon \delta \delta \varepsilon \dots \varepsilon \varepsilon</m>, so bezeichne <m>\varepsilon_1 \delta_2 \delta_3 \varepsilon_4 \dots \varepsilon_{\nu-1} \varepsilon_n</m><!-- As printed: the subscript reads ν−1 (pointed ν, unlike the round n beside it); n−1 is meant --> die relative Häufigkeit, mit
+            der dieser Typ vorkommt. Allgemein werde die relative Häufigkeit der
+            Typen mit <m>\sigma_1 \sigma_2 \dots \sigma_n</m> bezeichnet <m>(\sigma_i = \varepsilon_i</m> oder <m>\delta_i)</m>.
+        </p>
+        <!-- Original: paragraph labelled (30) -->
+        <p xml:id="behr-1928-par-30">
+            (30) Nun stellen wir uns einen zweiten Haufen von Papierstreifen
+            her, der mit dem ersten völlig identisch sei, und beginnen, die Papierstreifen
+            paarweise zuzuordnen, indem wir für jedes Paar aus jedem der
+            beiden Haufen je einen Streifen entnehmen. Die also paarweise geordneten
+            Streifen zerschneiden wir, so daß jeder Streifen in seine <m>n</m> Kästchen
+            zerfällt.
+        </p>
+        <!-- Original: paragraph labelled (31) -->
+        <p xml:id="behr-1928-par-31">
+            (31) Aus den <m>2n</m> Kästchen eines Paares werden in völlig willkürlicher
+            Weise zwei neue Streifen gebildet, jedoch so, daß jeder neue Streifen auf
+            der Rückseite in natürlicher Reihenfolge die mit roter Tinte geschriebenen
+            Zahlen <m>1, 2, \dots, n</m> enthält. Sämtliche neue Streifen werden darauf zu
+            einem Haufen zusammengelegt. Wir fragen nach den relativen Häufigkeiten<!-- the u of "Häufigkeiten" is damaged in the print -->
+            <m>\sigma_1' \sigma_2' \dots \sigma_n'</m>, mit denen <mdash/> wahrscheinlich <mdash/> <em>jetzt</em> die einzelnen Typen vorhanden
+            sind. Auf diese Frage gibt die Gleichung <xref ref="behr-1928-eq-29" text="custom">(29)</xref> Antwort, was weiter
+            unten in allgemeinerer Form bewiesen werden wird. Um Mißverständnissen
+            vorzubeugen, sei erwähnt, daß dem Streifen<em>paar</em> in der Biologie das Einzelindividuum
+            entspricht. Das Einzelindividuum ist durch eine Zweiheit von
+            Gameten (Streifen) charakterisiert, nämlich einen, der von dem männlichen,
+            und einen, der von dem weiblichen Elter herrührt. In der bisherigen Problemstellung
+            <!-- page 732 (PDF 738) -->
+            sind zwei Spezialisierungen enthalten, von denen wir uns der
+            Reihe nach befreien werden. Die eine ist folgende:
+        </p>
+        <!-- Original: paragraph labelled (31a) -->
+        <p xml:id="behr-1928-par-31a">
+            (31a) Nach unserer Darstellung [s. <xref ref="behr-1928-par-31" text="custom">(31)</xref>] erscheinen alle möglichen
+            Paare neuer Streifen, die aus einem bestimmten Streifenpaar durch Zerstückelung
+            entstehen können, als <q>gleichmögliche</q> Fälle im Sinne der
+            Wahrscheinlichkeitsrechnung. Diese Voraussetzung werden wir im nächsten
+            Paragraphen fallen lassen und statt <xref ref="behr-1928-eq-29" text="custom">(29)</xref> die allgemeinere Transformation
+            behandeln:
+            <md>
+                <mrow xml:id="behr-1928-eq-32">\sigma_1' \sigma_2' \dots \sigma_{n-1}' \sigma_n' = \sum_{a_i} (\sigma_1 \cdot {\ast}_1)_{a_1} \cdot (\sigma_2 \cdot {\ast}_2)_{a_2} \dots (\sigma_n \cdot {\ast}_n)_{a_n} \cdot \omega(a_1, a_2, \dots, a_n), \tag{32}</mrow>
+            </md>
+            wobei die<!-- the i of "die" is damaged in the print --> <m>a_i</m> <m>(i = 1, 2, \dots, n)</m> unabhängig voneinander der Werte 1 und 2
+            fähig sind. Das <m>\sum</m>-Zeichen auf der rechten Seite deutet an, daß es sich
+            um eine totale Wahrscheinlichkeit handelt; d.<nbsp/>h. es deutet alle möglichen
+            Arten an, auf die ein bestimmter <em>neuer</em> Streifen aus alten Streifenpaaren
+            durch Zerstückelung entstehen kann. Die Bedeutung des einzelnen Summanden
+            macht man sich am besten an einem Beispiel klar. Setzen wir
+            <m>n = 5</m> und greifen den Summanden
+            <md>
+                <mrow>(\sigma_1 \cdot {\ast}_1)_2 \cdot (\sigma_2 \cdot {\ast}_2)_1 \cdot (\sigma_3 \cdot {\ast}_3)_2 \cdot (\sigma_4 \cdot {\ast}_4)_2 \cdot (\sigma_5 \cdot {\ast}_5)_1 \cdot \omega(2, 1, 2, 2, 1)</mrow>
+            </md>
+            heraus.
+            <md>
+                <mrow>(\sigma_1 \cdot {\ast}_1)_2 \cdot (\sigma_2 \cdot {\ast}_2)_1 \cdot (\sigma_3 \cdot {\ast}_3)_2 \cdot (\sigma_4 \cdot {\ast}_4)_2 \cdot (\sigma_5 \cdot {\ast}_5)_1</mrow>
+                <mrow>= {\ast}_1 \cdot \sigma_1 \cdot \sigma_2 \cdot {\ast}_2 \cdot {\ast}_3 \cdot \sigma_3 \cdot {\ast}_4 \cdot \sigma_4 \cdot \sigma_5 \cdot {\ast}_5 = {\ast}_1 \sigma_2 {\ast}_3 {\ast}_4 \sigma_5 \cdot \sigma_1 {\ast}_2 \sigma_3 \sigma_4 {\ast}_5</mrow>
+            </md>
+            [s. <xref ref="behr-1928-par-27a" text="custom">(27a)</xref>] bedeutet die Wahrscheinlichkeit dafür, daß bei der Paarung
+            der Streifen [s. <xref ref="behr-1928-par-30" text="custom">(30)</xref>] aus dem <em>ersten</em> Haufen ein Streifen gezogen wird,
+            der im zweiten und fünften Kästchen einen bestimmten vorgeschriebenen
+            Buchstaben <m>\sigma_2</m> bzw. <m>\sigma_5</m> hat, in den übrigen drei Kästchen aber irgendwie
+            mit <m>\varepsilon</m> oder <m>\delta</m> besetzt ist, und daß gleichzeitig aus dem <em>zweiten</em> Haufen
+            ein Streifen gezogen wird, der im ersten, dritten und vierten Kästchen
+            einen vorgeschriebenen Buchstaben <m>\sigma_1</m> bzw. <m>\sigma_3</m>, <m>\sigma_4</m> hat, in den beiden übrigen
+            aber irgendwie mit <m>\varepsilon</m> oder <m>\delta</m> besetzt ist. <m>\omega(2, 1, 2, 2, 1)</m> bedeutet dann
+            die Wahrscheinlichkeit dafür, daß aus einem solchen Streifenpaar auch
+            wirklich ein <em>neuer</em> Streifen entsteht, der im ersten, dritten und vierten
+            Kästchen die eben genannten <mdash/> aus dem zweiten Haufen stammenden <mdash/>
+            Buchstaben <m>\sigma_1</m>, <m>\sigma_3</m>, <m>\sigma_4</m> und im zweiten und fünften Kästchen die aus dem
+            ersten Haufen stammenden Buchstaben <m>\sigma_2</m> und <m>\sigma_5</m> hat.
+        </p>
+        <!-- Original: paragraph labelled (33) -->
+        <p xml:id="behr-1928-par-33">
+            (33) Nach diesem Beispiel ist es<!-- the e of "es" is damaged in the print --> klar, daß <m>\omega(a_1, a_2, \dots, a_{n-1}, a_n)</m>
+            die Wahrscheinlichkeit dafür bedeutet, daß durch Zerstückelung eines vorgegebenen
+            Streifenpaares [s. <xref ref="behr-1928-par-30" text="custom">(30)</xref>] ein neuer Streifen entsteht, der im
+            <m>i</m>-ten Kästchen mit einem aus dem <m>a_i</m>-ten Haufen stammenden Buchstaben
+            besetzt ist. <m>(a_i = 1, 2;\ i = 1, 2, \dots, n.)</m>
+            <!-- page 733 (PDF 739) -->
+            Diese <m>\omega</m>-Größen sollen für alle Streifenpaare der genannten Art dieselben
+            sein; sie sind also von den <m>\sigma</m>-Größen unabhängig. Nach dem Satz
+            von der totalen Wahrscheinlichkeit wird:
+            <md>
+                <mrow xml:id="behr-1928-eq-34">\sum_{a_i} \omega(a_1, a_2, \dots, a_n) = 1 \qquad (a_i = 1, 2;\ i = 1, 2, \dots, n). \tag{34}</mrow>
+            </md>
+            Diese Summe umfaßt <m>2^n</m> Summanden. In dem Falle, in dem alle <m>\omega</m>-Größen
+            einander gleich sind [s. <xref ref="behr-1928-par-31" text="custom">(31)</xref> und <xref ref="behr-1928-par-31a" text="custom">(31a)</xref>], wird jeder Summand gleich <m>\frac{1}{2^n}</m>.
+            Dann geht <xref ref="behr-1928-eq-32" text="custom">(32)</xref> in Gleichung <xref ref="behr-1928-eq-29" text="custom">(29)</xref> über, die damit als Lösung des speziellen
+            Streifenproblems nachgewiesen ist. Die zweite spezielle Voraussetzung, von
+            der wir aber bereits in diesem Paragraphen abgehen wollen, ist die, daß
+            sowohl in <xref ref="behr-1928-eq-27" text="custom">(27)</xref>, <xref ref="behr-1928-eq-29" text="custom">(29)</xref> wie auch in <xref ref="behr-1928-eq-32" text="custom">(32)</xref> für <m>\sigma_i</m> nur die Buchstaben <m>\varepsilon_i</m> oder
+            <m>\delta_i</m> zugelassen waren. Wir hätten statt dieser beiden Buchstaben auch <m>\varepsilon_{i1}</m>
+            und <m>\varepsilon_{i2}</m> schreiben können.
+        </p>
+        <!-- Original: paragraph labelled (35) -->
+        <p xml:id="behr-1928-par-35">
+            (35) Es ist aber sofort klar, daß <xref ref="behr-1928-eq-27" text="custom">(27)</xref>, <xref ref="behr-1928-eq-29" text="custom">(29)</xref> und <xref ref="behr-1928-eq-32" text="custom">(32)</xref> dieselbe Gestalt
+            behalten, wenn für die <m>\sigma_i</m> unabhängig voneinander Buchstaben aus der Reihe
+            <m>\varepsilon_{i1}, \varepsilon_{i2}, \varepsilon_{i3}, \varepsilon_{i4}, \dots, \varepsilon_{ik}</m> zugelassen werden <m>(i = 1, 2, \dots, n)</m>. Nur muß man
+            entsprechend <xref ref="behr-1928-eq-25a" text="custom">(25a)</xref> jetzt setzen:
+            <md>
+                <mrow xml:id="behr-1928-eq-35a">{\ast}_i = \varepsilon_{i1} + \varepsilon_{i2} + \varepsilon_{i3} + \dots + \varepsilon_{ik} \qquad (i = 1, \dots, n). \tag{35a}</mrow>
+            </md>
+            Summiert man in <xref ref="behr-1928-eq-29" text="custom">(29)</xref> und <xref ref="behr-1928-eq-32" text="custom">(32)</xref> z.<nbsp/>B. über <m>\sigma_3</m>, indem man <m>\sigma_3</m> der Reihe
+            nach die Werte <m>\varepsilon_{31}, \varepsilon_{32}, \varepsilon_{33}, \dots, \varepsilon_{3k}</m> annehmen läßt und dann die <m>k</m> Gleichungen
+            addiert,
+        </p>
+        <!-- Original: paragraph labelled (36) -->
+        <p xml:id="behr-1928-par-36">
+            (36)<!-- the closing parenthesis prints as a comma-like broken mark --> so erkennt man, daß sowohl <xref ref="behr-1928-eq-32" text="custom">(32)</xref> wie <xref ref="behr-1928-eq-29" text="custom">(29)</xref> und daher auch das
+            mit <xref ref="behr-1928-eq-29" text="custom">(29)</xref> identische <xref ref="behr-1928-eq-27" text="custom">(27)</xref> richtig bleiben, wenn man auf beiden Seiten
+            dieser Gleichungen entsprechende <m>\sigma_i</m> durch <m>{\ast}_i</m> ersetzt. Da die <m>\sigma_1 \sigma_2 \sigma_3 \dots \sigma_n</m>
+            relative Häufigkeiten bedeuten, ist ihre Summe gleich 1, also
+            <md>
+                <mrow xml:id="behr-1928-eq-37">\sum_{\sigma_i} \sigma_1 \sigma_2 \sigma_3 \dots \sigma_n = 1 = {\ast}_1 {\ast}_2 {\ast}_3 \dots {\ast}_n \qquad (i = 1, 2, \dots, n). \tag{37}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir knüpfen jetzt wieder an <xref ref="behr-1928-eq-29" text="custom">(29)</xref> an, das wir mit Rücksicht auf <xref ref="behr-1928-par-36" text="custom">(36)</xref>
+            folgendermaßen schreiben können:
+            <md>
+                <mrow xml:id="behr-1928-eq-38">v_1' v_2' v_3' \dots v_n' = \frac{1}{2^n} \cdot \sum_{a_i} (v_1 \cdot {\ast}_1)_{a_1} \cdot (v_2 \cdot {\ast}_2)_{a_2} \cdot (v_3 \cdot {\ast}_3)_{a_3} \dots (v_n \cdot {\ast}_n)_{a_n} \tag{38}</mrow>
+                <mrow>(a_i = 1, 2;\ i = 1, 2, \dots, n;\ v_i = \sigma_i \text{ oder } {\ast}_i;\ \sigma_i = \varepsilon_{i1}, \varepsilon_{i2}, \dots, \varepsilon_{ik}).</mrow>
+            </md>
+        </p>
+        <p>
+            Entsprechend erhalten wir für das mit <xref ref="behr-1928-eq-29" text="custom">(29)</xref> identische <xref ref="behr-1928-eq-27" text="custom">(27)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-39">v_i' = \frac{(v_i \cdot {\ast}_i)_1 + (v_i \cdot {\ast}_i)_2}{2} \qquad (i = 1, \dots, n). \tag{!39}</mrow>
+            </md>
+        </p>
+        <p>
+            Nun bilden wir
+            <md>
+                <mrow xml:id="behr-1928-eq-40">\sigma_1'' \sigma_2'' \dots \sigma_n'' = \frac{1}{2^n} \cdot \sum_{a_i}^{1,2} (\sigma_1' \cdot {\ast}_1')_{a_1} \cdot (\sigma_2' \cdot {\ast}_2')_{a_2} \dots (\sigma_n' \cdot {\ast}_n')_{a_n}. \tag{40}</mrow>
+            </md>
+            <!-- page 734 (PDF 740) -->
+            Auf der rechten Seite verfährt man genau, wie in <xref ref="behr-1928-par-27a" text="custom">(27a)</xref> angegeben
+            ist, und setzt hernach für die <m>v_1' v_2' \dots v_n'</m> die Werte aus <xref ref="behr-1928-eq-38" text="custom">(38)</xref> ein. Man
+            erhält:
+            <md>
+                <mrow xml:id="behr-1928-eq-41">\sigma_1'' \sigma_2'' \dots \sigma_n'' = \frac{1}{2^{2n}} \cdot \sum_{a_i} (\sigma_1 \cdot {\ast}_1 \cdot {\ast}_1 \cdot {\ast}_1)_{a_1} \cdot (\sigma_2 \cdot {\ast}_2 \cdot {\ast}_2 \cdot {\ast}_2)_{a_2} \cdot \ldots \cdot (\sigma_n \cdot {\ast}_n \cdot {\ast}_n \cdot {\ast}_n)_{a_n} \tag{41}</mrow>
+                <mrow>(a_i = 1, 2, 3, 4;\ i = 1, \dots, n).</mrow>
+            </md>
+            Für diesen Ausdruck gilt genau dieselbe Rechenregel wie in <xref ref="behr-1928-par-27a" text="custom">(27a)</xref>. Man
+            erkennt, daß man dasselbe Resultat erhalten hätte, wenn man in <xref ref="behr-1928-eq-40" text="custom">(40)</xref>
+            rein formal <xref ref="behr-1928-eq-39" text="custom">(39)</xref> eingesetzt hätte. Ist <m>m</m> irgendeine ganze Zahl, so folgt
+            entsprechend:
+            <md>
+                <mrow xml:id="behr-1928-eq-42">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{m \cdot n}} \cdot \sum_{a_i} (\sigma_1 \cdot {\ast}_1 \cdot {\ast}_1 \cdot \ldots \cdot {\ast}_1)_{a_1} \cdot \ldots \cdot (\sigma_n \cdot {\ast}_n \cdot {\ast}_n \cdot \ldots \cdot {\ast}_n)_{a_n} \tag{42}</mrow>
+                <mrow>(a_i = 1, 2, 3, \dots, 2^m;\ i = 1, 2, \dots, n).</mrow>
+            </md>
+        </p>
+        <!-- Original: paragraph labelled (42a) -->
+        <p xml:id="behr-1928-par-42a">
+            (42a) Hierbei besteht die einzelne runde Klammer <m>(\sigma_i \cdot {\ast}_i \cdot {\ast}_i \cdot \ldots \cdot {\ast}_i)</m>
+            aus <m>2^m</m> Symbolfaktoren, enthält also <m>(2^m - 1)</m> Sterne. Zu demselben Resultat
+            <xref ref="behr-1928-eq-42" text="custom">(42)</xref> gelangt man, wenn man die entsprechenden Transformationen
+            <m>v_i'', v_i''', \dots, v_i^m</m> unmittelbar an der Symbolgleichung <xref ref="behr-1928-eq-39" text="custom">(39)</xref> ausführt, ohne
+            <mdash/> der Vorschrift entsprechend [s. <xref ref="behr-1928-eq-26" text="custom">(26)</xref> und <xref ref="behr-1928-eq-27" text="custom">(27)</xref>] <mdash/> bei Symbolfaktoren
+            mit gleichem Index <m>i</m> die Reihenfolge der Faktoren zu ändern. Es folgt:
+            <md>
+                <mrow xml:id="behr-1928-eq-43">v_i^m = \frac{1}{2^m} \cdot \sum_{a_i} (v_i \cdot {\ast}_i \cdot {\ast}_i \cdot {\ast}_i \cdot \ldots \cdot {\ast}_i)_{a_i} \tag{!43}</mrow>
+                <mrow>(a_i = 1, 2, 3, \dots, 2^m;\ v_i = \sigma_i \text{ oder } {\ast}_i).</mrow>
+            </md>
+            Auf der rechten Seite steht die Summe aller Permutationen, die zwischen
+            den <m>(2^m - 1)</m> Sternen und dem einen <m>v_i</m> möglich sind. Für <m>v_i = \sigma_i</m> ergibt
+            sich, wenn man das Produkt <m>\sigma_1^m \sigma_2^m \dots \sigma_n^m</m> bildet, genau <xref ref="behr-1928-eq-42" text="custom">(42)</xref>. Die Summe
+            in <xref ref="behr-1928-eq-42" text="custom">(42)</xref> können wir in <m>n</m> Teilsummen zerlegen.
+            <md>
+                <mrow xml:id="behr-1928-eq-44">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{n \cdot m}} \cdot \left\{ \sum\nolimits^{(1)} + \sum\nolimits^{(2)} + \sum\nolimits^{(3)} + \dots + \sum\nolimits^{(c)} + \dots + \sum\nolimits^{(n)} \right\}, \tag{44}</mrow>
+            </md>
+            wobei also z.<nbsp/>B. <m>\sum\nolimits^{(3)}</m> diejenigen Summanden umfaßt, unter deren Indizes
+            <m>a_1, \dots, a_n</m>, die der Werte 1 bis <m>2^m</m> fähig sind, sich genau drei verschiedene
+            Zahlen aus der Reihe <m>1, \dots, 2^m</m> finden. Wir greifen aus <m>\sum\nolimits^{(c)}</m> einen beliebigen
+            Summanden heraus und veranschaulichen uns dessen Gestalt an
+            einem Beispiel, indem wir setzen: <m>n = 6</m>, <m>m = 3</m>, <m>c = 4</m>, <m>a_1 = 5</m>, <m>a_2 = 8</m>,
+            <m>a_3 = 1</m>, <m>a_4 = 5</m>, <m>a_5 = 2</m>, <m>a_6 = 5</m>. Von diesem Summanden erhalten wir
+            ein anschauliches Bild, wenn wir [s. <xref ref="behr-1928-eq-42" text="custom">(42)</xref>] die Symbolfaktoren der runden
+            Klammern in der Reihenfolge, die der Index hinter der Klammer angibt,
+            senkrecht untereinandersetzen.
+            <!-- page 735 (PDF 741) -->
+            <md>
+                <mrow xml:id="behr-1928-eq-45">\begin{array}{cccccc} a_1 &amp; a_2 &amp; a_3 &amp; a_4 &amp; a_5 &amp; a_6 \\ = 5 &amp; = 8 &amp; = 1 &amp; = 5 &amp; = 2 &amp; = 5 \\ \hline {\ast}_1 &amp; {\ast}_2 &amp; \sigma_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \\ {\ast}_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; \sigma_5 &amp; {\ast}_6 \\ {\ast}_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \\ {\ast}_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \\ \sigma_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; \sigma_4 &amp; {\ast}_5 &amp; \sigma_6 \\ {\ast}_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \\ {\ast}_1 &amp; {\ast}_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \\ {\ast}_1 &amp; \sigma_2 &amp; {\ast}_3 &amp; {\ast}_4 &amp; {\ast}_5 &amp; {\ast}_6 \end{array} \tag{45}</mrow>
+            </md>
+            Auf diese Weise setzen sich die Symbole von selbst <mdash/> gemäß <xref ref="behr-1928-par-27a" text="custom">(27a)</xref> <mdash/>
+            <!-- the closing dash after "(27a)" is faint on the page -->
+            zu wirklichen Zahlen zusammen; denn die Horizontalreihen sind wirkliche
+            Zahlen. Wir erhalten so ein Produkt von <m>2^m = 8</m> wirklichen Faktoren.
+            Von diesen <m>2^m</m> Faktoren enthalten aber nur <m>c = 4</m> Faktoren, nämlich die
+            erste, zweite, fünfte, achte Horizontalreihe, den Buchstaben <m>\sigma</m>. Die übrigen
+            setzen sich nur aus Sternen zusammen und haben daher nach <xref ref="behr-1928-eq-37" text="custom">(37)</xref> den
+            Wert 1. Wenn wir nun in <xref ref="behr-1928-eq-45" text="custom">(45)</xref> die Horizontalreihen permutieren, so
+            werden bei allen Permutationen, bei denen ein Buchstabe <m>\sigma</m> verschoben
+            wird, auch die in <xref ref="behr-1928-eq-45" text="custom">(45)</xref> senkrecht über den <m>\sigma_i</m> stehenden <m>a_i</m> ihre Werte
+            ändern. Wir erhalten also durch diese horizontalen Permutationen neue
+            Summanden aus <m>\sum\nolimits^{(c)}</m>, die aber alle, weil zwischen wirklichen Zahlen die
+            Reihenfolge der Faktoren willkürlich ist, einander im Werte gleich sind.
+            Nun lassen sich <m>2^m</m> Horizontalreihen, von denen <m>(2^m - c)</m> einander gleich
+            sind, auf <m>2^m! : (2^m - c)!</m> verschiedene Arten permutieren.
+        </p>
+        <!-- Original: paragraph labelled (46) -->
+        <p xml:id="behr-1928-par-46">
+            (46) Wir können also in <m>\sum\nolimits^{(c)}</m> immer <m>2^m! : (2^m - c)!</m> Summanden
+            zusammenfassen, wobei sinnvollerweise <m>c \leqq 2^m</m> und <m>0! = 1</m> zu setzen ist.
+            Es fragt sich nun, welchen von diesen einander gleichen Summanden wir
+            als Repräsentanten auswählen. Wir setzen fest, daß alle durch horizontale
+            Permutation ineinander übergehenden Summanden durch denjenigen ersetzt
+            werden sollen, für den gilt:
+            <md>
+                <mrow xml:id="behr-1928-eq-47">a_i \leqq 1 + \text{maximum}\,(a_1, a_2, a_3, \dots, a_{i-1}), \tag{47}</mrow>
+            </md>
+            wobei <m>a_1 = 1</m> festgesetzt wird und <m>\max(a_1, \dots, a_{i-1})</m> den größten Zahlwert
+            unter <m>a_1, a_2, \dots, a_{i-1}</m> bedeutet. Man überzeugt sich, daß es stets einen
+            und nur einen Summanden dieser Art gibt. Aus <xref ref="behr-1928-eq-47" text="custom">(47)</xref> folgt sofort für alle
+            nun übrigbleibenden Summanden, d.<nbsp/>h. die Repräsentanten:
+        </p>
+        <!-- Original: paragraph labelled (48) -->
+        <p xml:id="behr-1928-par-48">
+            (48) <m>a_i \leqq i</m> <m>(i = 1, 2, \dots, n)</m>, und speziell für die Summanden von <m>\sum\nolimits^{(c)}</m>
+            <m>a_i \leqq c</m>.
+        </p>
+        <!-- page 736 (PDF 742) -->
+        <p>
+            <xref ref="behr-1928-eq-44" text="custom">(44)</xref> geht jetzt <mdash/> wegen <xref ref="behr-1928-par-46" text="custom">(46)</xref> bis <xref ref="behr-1928-par-48" text="custom">(48)</xref> <mdash/> über in
+            <md>
+                <mrow xml:id="behr-1928-eq-49">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{m \cdot n}} \cdot \sum_{c}^{1,n} \frac{2^m!}{(2^m - c)!} \tag{49}</mrow>
+                <mrow>\qquad \times \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1 \cdot {\ast}_1 \cdot \ldots \cdot {\ast}_1)_{a_1} \cdot \ldots \cdot (\sigma_n \cdot {\ast}_n \cdot {\ast}_n \cdot \ldots \cdot {\ast}_n)_{a_n}</mrow>
+                <mrow>(i = 1, 2, \dots, n;\ c \leqq 2^m).</mrow>
+            </md>
+            Hierbei sind aber die <m>a_i</m> <mdash/> im Gegensatz zu <xref ref="behr-1928-eq-44" text="custom">(44)</xref> und <xref ref="behr-1928-eq-42" text="custom">(42)</xref> <mdash/> durch die
+            Ungleichung <xref ref="behr-1928-eq-47" text="custom">(47)</xref> eingeschränkt, während der Index <m>c</m> in <m>\sum\nolimits^{(c)}</m> auch für
+            die reduzierte Summandenzahl dieselbe Bedeutung hat wie in <xref ref="behr-1928-eq-44" text="custom">(44)</xref>. Die
+            runde Klammer <m>(\sigma_i \cdot {\ast}_i \cdot {\ast}_i \cdot \ldots \cdot {\ast}_i)</m> enthält [s. <xref ref="behr-1928-par-42a" text="custom">(42a)</xref>] immer noch <m>(2^m - 1)</m>
+            Sterne. Da aber in <m>\sum\nolimits^{(c)}</m> <m>a_i</m> nur der Werte von 1 bis <m>c</m> fähig ist, so werden
+            die Summanden von <m>\sum\nolimits^{(c)}</m> [s. <xref ref="behr-1928-eq-45" text="custom">(45)</xref>] nur in den ersten <m>c</m> Horizontalfaktoren
+            den Buchstaben <m>\sigma</m> enthalten. Die unteren <m>(2^m - c)</m> Horizontalfaktoren enthalten
+            nur Sterne und haben daher nach <xref ref="behr-1928-eq-37" text="custom">(37)</xref> den Wert 1. Es werden
+            also bei den Summanden von <m>\sum\nolimits^{(c)}</m> die letzten <m>(2^m - c)</m> Sterne nur zur
+            Bildung solcher belangloser Faktoren beitragen und können daher weggelassen
+            werden. <xref ref="behr-1928-eq-49" text="custom">(49)</xref> geht dann über in
+            <md>
+                <mrow xml:id="behr-1928-eq-50">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{n \cdot m}} \cdot \sum_{c}^{1,n} \frac{2^m!}{(2^m - c)!} \cdot \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \dots (\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n} \tag{50}</mrow>
+            </md>
+            <!-- In (50) the numerator 1 prints like a capital I (worn figure); at the right margin the last subscript shows only "a", its index n not visible. -->
+            wobei (nach <xref ref="behr-1928-eq-47" text="custom">(47)</xref>) <m>a_1 = 1</m>; <m>a_i \leqq 1 + \max(a_1, \dots, a_{i-1})</m>; <m>i = 1, 2, \dots, n</m>;
+            <m>c \leqq 2^m</m>. Hierbei ist der obere Index von <m>{\ast}_i^{(c-1)}</m> nicht mit dem oberen
+            Index <m>m</m> der linken Seite zu verwechseln, sondern es ist z.<nbsp/>B.
+            <md>
+                <mrow xml:id="behr-1928-eq-50a">{\ast}_i^{(4)} = {\ast}_i \cdot {\ast}_i \cdot {\ast}_i \cdot {\ast}_i; \quad {\ast}_i^{(0)} = 1. \tag{50a}</mrow>
+            </md>
+        </p>
+        <!-- Original: paragraph labelled (50b) -->
+        <p xml:id="behr-1928-par-50b">
+            (50b) Die Bemerkung <xref ref="behr-1928-par-36" text="custom">(36)</xref> gilt entsprechend auch für <xref ref="behr-1928-eq-50" text="custom">(50)</xref>.
+        </p>
+        <p>
+            Es ist zu beachten, daß die <m>\sum\nolimits^{(c)}</m> von <m>m</m> völlig unabhängig sind. Für
+            <m>m \to \infty</m> rückt der Koeffizient von <m>\sum\nolimits^{(n)}</m>
+            <md>
+                <mrow xml:id="behr-1928-eq-51">k_n = \frac{2^m!}{(2^m)^n \cdot (2^m - n)!} \to 1; \quad \lim_{m \to \infty} k_n = 1 \qquad (\text{bei festem } n). \tag{51}</mrow>
+            </md>
+        </p>
+        <p>
+            Nun ist die Summe der Zahlkoeffizienten aller Summanden, wie aus
+            dem mit <xref ref="behr-1928-eq-50" text="custom">(50)</xref> identischen <xref ref="behr-1928-eq-42" text="custom">(42)</xref> folgt, gleich 1. Schreibt man daher <xref ref="behr-1928-eq-50" text="custom">(50)</xref>
+            in der Form:
+            <md>
+                <mrow xml:id="behr-1928-eq-52">\sigma_1^m \sigma_2^m \dots \sigma_n^m = k_n \cdot \sum\nolimits^{(n)} + R, \tag{52}</mrow>
+            </md>
+            so wird <m>R \leqq 1 - k_n</m>, da jeder einzelne Summand von <m>\sum\nolimits^{(c)} \leqq 1</m> ist. Da
+            <m>0 \leqq R</m>, gilt wegen <xref ref="behr-1928-eq-51" text="custom">(51)</xref> <m>\lim\limits_{m \to \infty} R = 0</m>. Dann folgt aus <xref ref="behr-1928-eq-52" text="custom">(52)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-53">\sigma_1^\infty \sigma_2^\infty \dots \sigma_n^\infty = \sum\nolimits^{(n)} = (\sigma_1 \cdot {\ast}_1^{(n-1)})_1 \cdot (\sigma_2 \cdot {\ast}_2^{(n-1)})_2 \cdot (\sigma_3 \cdot {\ast}_3^{(n-1)})_3 \dots (\sigma_n \cdot {\ast}_n^{(n-1)})_n. \tag{53}</mrow>
+            </md>
+            <!-- In (53) the closing parenthesis of the index (n) is broken in the print. -->
+        </p>
+        <!-- page 737 (PDF 743) -->
+        <p>
+            Denn wegen der einschränkenden Voraussetzungen über die <m>a_i</m> enthält <m>\sum\nolimits^{(n)}</m>
+            nur den einen Summanden, für den gilt: <m>a_i = i</m>; <m>(i = 1, \dots, n)</m>. Setzt
+            man nun die rechte Seite von <xref ref="behr-1928-eq-53" text="custom">(53)</xref> <mdash/> entsprechend <xref ref="behr-1928-par-27a" text="custom">(27a)</xref> oder siehe
+            auch <xref ref="behr-1928-eq-45" text="custom">(45)</xref> <mdash/> zu wirklichen Zahlen zusammen, so ergibt sich ein Resultat,
+            das man symbolisch schreiben kann:
+            <md>
+                <mrow xml:id="behr-1928-eq-54">\sigma_i^\infty = {\ast}_1 {\ast}_2 {\ast}_3 \dots {\ast}_{i-1} \sigma_i {\ast}_{i+1} \dots {\ast}_{n-1} {\ast}_n \qquad (i = 1, \dots, n). \tag{!54}</mrow>
+            </md>
+            Diese Symbolgleichung ist insofern merkwürdig, als auf ihrer rechten Seite
+            eine wirkliche Zahl steht. Wir erhalten somit den Satz, daß im stationären
+            Zustande die Symbole <m>\sigma_i</m> als wirkliche Zahlen aufgefaßt werden
+            dürfen. Die rechte Seite von <xref ref="behr-1928-eq-54" text="custom">(54)</xref> bedeutet die relative Häufigkeit, mit
+            der <mdash/> vor Beginn der Streifenmischung <mdash/> der bestimmte Buchstabe <m>\sigma</m>
+            sich in einem Kästchen fand, auf dessen Rückseite die Zahl <m>i</m> <em>rot</em> aufgetragen
+            war. Entsprechend <xref ref="behr-1928-eq-54" text="custom">(54)</xref> folgt:
+            <md>
+                <mrow xml:id="behr-1928-eq-54a">{\ast}_i^\infty = {\ast}_1 {\ast}_2 {\ast}_3 \dots {\ast}_{i-1} {\ast}_i {\ast}_{i+1} \dots {\ast}_{n-1} {\ast}_n = 1 \quad [\text{nach } (37)];\ i = 1 \dots n. \tag{!54a}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="behr-1928-sec-5">
+        <title>Gekoppelte Genreihen</title>
+        <p>
+            Dieser Paragraph knüpft an Gleichung <xref ref="behr-1928-eq-32" text="custom">(32)</xref> an. Genau so, wie <xref ref="behr-1928-eq-29" text="custom">(29)</xref>
+            aus <xref ref="behr-1928-eq-14" text="custom">(14)</xref> abgeleitet wurde, kann man <xref ref="behr-1928-eq-32" text="custom">(32)</xref> aus <xref ref="behr-1928-eq-14" text="custom">(14)</xref> durch Modifikation
+            der Gleichung <xref ref="behr-1928-eq-15" text="custom">(15)</xref> herleiten. Doch sei hiervon Abstand genommen und
+            statt dessen auf die bereits zitierte Arbeit des Verfassers verwiesen, in der
+            eine ähnliche Untersuchung durchgeführt ist. Überträgt man die <mdash/> im
+            vorigen Paragraphen <mdash/> an <xref ref="behr-1928-eq-29" text="custom">(29)</xref> ausgeführten Operationen ganz entsprechend
+            auf <xref ref="behr-1928-eq-32" text="custom">(32)</xref>, so ergibt sich, <xref ref="behr-1928-eq-50" text="custom">(50)</xref> entsprechend:
+            <md>
+                <mrow xml:id="behr-1928-eq-55">\sigma_1^m \sigma_2^m \dots \sigma_n^m \tag{55}</mrow>
+                <mrow>= \sum_{c}^{1,n} \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \cdot \ldots \cdot (\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n} \cdot \omega^{(m)}(a_1, a_2, \dots, a_n)</mrow>
+                <mrow>(a_1 = 1;\ a_i \leqq 1 + \max(a_1, a_2, \dots, a_{i-1});\ i = 1, 2, \dots, n;\ c \leqq 2^m).</mrow>
+            </md>
+            <!-- In the last line of (55) the page prints "1, 2, .., n" with only two dots. -->
+        </p>
+        <p>
+            Der Index <m>m</m> bei <m>\omega^{(m)}</m> entspricht genau dem Index <m>m</m> der linken
+            Seite, hat also mit dem Index <m>(c - 1)</m> nichts zu tun. Die Größen <m>\omega^{(m)}</m>
+            sind durch die Transformation <xref ref="behr-1928-eq-32" text="custom">(32)</xref> natürlich eindeutig definiert; sie aber
+            explizit durch die <m>\omega^{(1)}</m> auszudrücken, ist die Aufgabe, die in diesem Paragraphen
+            gelöst werden soll. Die <m>\omega^{(1)}</m> sind übrigens <mdash/> wegen der Beschränkung
+            des Summationsindex <m>a_i</m> <mdash/> nicht mit den <m>\omega</m> in <xref ref="behr-1928-eq-32" text="custom">(32)</xref> identisch,
+            sondern setzen sich additiv aus je zweien zusammen, z.<nbsp/>B.
+            <md>
+                <mrow>\omega^{(1)}(1, 1, 2, 2, 1, 2, 2) = \omega(1, 1, 2, 2, 1, 2, 2) + \omega(2, 2, 1, 1, 2, 1, 1).</mrow>
+            </md>
+            <!-- page 738 (PDF 744) -->
+            Es gilt daher nach <xref ref="behr-1928-eq-34" text="custom">(34)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-55a">\sum_{a_i} \omega^{(1)}(a_1, a_2, \dots, a_n) = 1 \qquad (a_i = 1, 2;\ i = 2, 3, \dots, n;\ a_1 = 1). \tag{55a}</mrow>
+            </md>
+        </p>
+        <!-- Original: paragraph labelled (55b) -->
+        <p xml:id="behr-1928-par-55b">
+            (55b) <xref ref="behr-1928-eq-55" text="custom">(55)</xref> bleibt <mdash/> wegen <xref ref="behr-1928-par-36" text="custom">(36)</xref> <mdash/> richtig, wenn man auf beiden
+            Seiten entsprechende <m>\sigma_i</m> durch <m>{\ast}_i</m> ersetzt. Hierbei schreiben wir kürzer:
+            <md>
+                <mrow xml:id="behr-1928-eq-56">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \sum_{a_i} \pi(a_1, a_2, \dots, a_n) \cdot \omega^{(m)}(a_1, a_2, \dots, a_n) \tag{56}</mrow>
+                <mrow>(a_1 = 1;\ a_i \leqq 1 + \max(a_1, \dots, a_{i-1});\ i = 1, \dots, n).</mrow>
+            </md>
+            Hierbei ist gesetzt
+            <md>
+                <mrow xml:id="behr-1928-eq-57">\pi(a_1, a_2, \dots, a_n) = (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \dots (\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n}. \tag{57}</mrow>
+            </md>
+        </p>
+        <p>
+            Wendet man auf <xref ref="behr-1928-eq-57" text="custom">(57)</xref> die Transformation <xref ref="behr-1928-eq-56" text="custom">(56)</xref> <mdash/> für <m>m = 1</m> <mdash/> an
+            [s. auch <xref ref="behr-1928-par-55b" text="custom">(55b)</xref>], so folgt:
+            <md>
+                <mrow xml:id="behr-1928-eq-58a">\pi'(a_1, \dots, a_n) = (\sigma_1' \cdot ({\ast}_1')^{(c-1)})_{a_1} \cdot (\sigma_2' \cdot ({\ast}_2')^{(c-1)})_{a_2} \dots (\sigma_n' \cdot ({\ast}_n')^{(c-1)})_{a_n} \tag{58a}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-58">= \pi'(a_1, \dots, a_n) = \sum_{o_i} \pi(o_1, o_2, \dots, o_n) \cdot f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \tag{58}</mrow>
+                <mrow>(i = 1, \dots, n;\ o = o[n];\ \text{wenn } a_i \neq a_k, \text{ so ist } o_i \neq o_k).</mrow>
+            </md>
+            <!-- The not-equal sign is printed in the old form, two bars crossed by a vertical stroke; set as \neq here and below. -->
+        </p>
+        <!-- Original: paragraph labelled (58b) -->
+        <p xml:id="behr-1928-par-58b">
+            (58b) <m>o = o[n]</m> ist eine Abkürzung für: <m>o_i = 1, 2, \dots, i</m>; <m>o_1 = 1</m>;
+            <m>o_i \leqq 1 + \max(o_1, \dots, o_{i-1})</m>; <m>i = 1, 2, \dots, n</m>; gelegentlich werden wir auch
+            schreiben: <m>o_{|} = o_{|}[n]</m>.<!-- the subscript is a short vertical stroke, the author's index-slot notation (cf. a_| and u_| on page 740) -->
+        </p>
+        <p>
+            Der Summationsindex <m>o_i</m> ist also hier stärker eingeschränkt als <m>a_i</m> in
+            <xref ref="behr-1928-eq-56" text="custom">(56)</xref>. Die Größen <m>f^{(1)}</m> kann man natürlich explizit angeben, indem man
+            die rechte Seite von <xref ref="behr-1928-eq-58a" text="custom">(58a)</xref> ausrechnet; doch soll dies erst am Schluß
+            dieses Paragraphen [s. <xref ref="behr-1928-eq-78" text="custom">(78)</xref>] geschehen. Da jedoch die <m>f^{(1)}</m> Produkte gewisser
+            <m>\omega^{(1)}</m> sind [s. <xref ref="behr-1928-eq-55a" text="custom">(55a)</xref>], so folgt:
+            <md>
+                <mrow xml:id="behr-1928-eq-59">0 \leqq f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \leqq 1. \tag{59}</mrow>
+            </md>
+            Diese Beziehung folgt auch, da die <m>f^{(1)}</m> offenkundig <m>\geqq 0</m> sind, aus der
+            Gleichung
+            <md>
+                <mrow xml:id="behr-1928-eq-60">1 = \sum_{o_i} f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \tag{60}</mrow>
+                <mrow>(i = 1, \dots, n;\ o = o[n],\ a = a[n];\ \text{wenn } a_i \neq a_k, \text{ so ist } o_i \neq o_k).</mrow>
+            </md>
+            <!-- In the second line of (60) the first o of "o_i ≠ o_k" is damaged and looks like υ. -->
+        </p>
+        <p>
+            <xref ref="behr-1928-eq-60" text="custom">(60)</xref> beweisen wir wie folgt. <xref ref="behr-1928-eq-55" text="custom">(55)</xref> gilt ganz allgemein, welche Werte
+            wir auch für die <m>v_1, v_2, \dots, v_n</m> der rechten Seite <m>(v_i = \sigma_i \text{ oder } {\ast}_i;\ i = 1, \dots, n)</m>
+            wählen mögen. Wählen wir also die Werte der Gleichungen <xref ref="behr-1928-eq-54" text="custom">(54)</xref> und <xref ref="behr-1928-eq-54a" text="custom">(54a)</xref>,
+            so dürfen wir auf der rechten Seite von <xref ref="behr-1928-eq-55" text="custom">(55)</xref> die <m>\sigma</m> als wirkliche Zahlen
+            behandeln und die Sterne gleich 1 setzen. Dann folgt
+            <!-- page 739 (PDF 745) -->
+            <md>
+                <mrow xml:id="behr-1928-eq-61">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \sigma_1 \sigma_2 \dots \sigma_n \cdot \sum_{c} \sum_{a_i}{}^{(c)} \omega^{(m)}(a_1, \dots, a_n) \tag{61}</mrow>
+                <mrow>(c = 1, \dots, n;\ i = 1, \dots, n;\ a = a[n];\ c \leqq 2^m).</mrow>
+            </md>
+            Und ebenso folgt aus <xref ref="behr-1928-eq-57" text="custom">(57)</xref>, daß <em>alle</em> <m>\pi(a_1, a_2, \dots, a_n)</m> einander gleich
+            werden, also auch [s. <xref ref="behr-1928-eq-58" text="custom">(58)</xref>]
+            <md>
+                <mrow xml:id="behr-1928-eq-62">\pi(o_1, o_2, \dots, o_n) = \sigma_1 \sigma_2 \dots \sigma_n. \tag{62}</mrow>
+            </md>
+        </p>
+        <p>
+            Aus <xref ref="behr-1928-eq-61" text="custom">(61)</xref> folgt für <m>m = 1</m>
+            <md>
+                <mrow>\sigma_1' \sigma_2' \dots \sigma_n' = \sigma_1 \sigma_2 \dots \sigma_n \cdot \sum_{c}^{1,2} \sum_{a_i}{}^{(c)} \omega^{(1)}(a_1 \dots a_n) = \sigma_1 \sigma_2 \dots \sigma_n \quad [\text{nach } (55\text{a})],</mrow>
+            </md>
+            und ebenso gilt <mdash/> wegen <xref ref="behr-1928-par-55b" text="custom">(55b)</xref> <mdash/> <m>v_1' v_2' \dots v_n' = v_1 \dots v_n</m> <m>(v_i = \sigma_i \text{ oder } {\ast}_i)</m>.
+            Jetzt folgt sofort aus <xref ref="behr-1928-eq-57" text="custom">(57)</xref> und <xref ref="behr-1928-eq-58a" text="custom">(58a)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-63">\pi'(a_1, \dots, a_n) = \pi(a_1, \dots, a_n) = \sigma_1 \sigma_2 \dots \sigma_n. \tag{63}</mrow>
+            </md>
+            Definiert man nun Größen <m>\pi^{(m)}(a_1, a_2, \dots, a_n)</m>, indem man die Transformation
+            <xref ref="behr-1928-eq-58" text="custom">(58)</xref> wiederholt auf sich selbst anwendet, so sind durch die
+            folgende Darstellung von <m>\pi^{(m)}</m> wieder Größen <m>f^{(m)}</m> definiert:
+            <md>
+                <mrow xml:id="behr-1928-eq-64">\pi^{(m)}(a_1, a_2, \dots, a_n) = \sum_{o_i} \pi(o_1, o_2, \dots, o_n) \cdot f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \tag{64}</mrow>
+                <mrow>(i = 1, \dots, n;\ o = o[n];\ a = a[n];\ \text{wenn } a_i \neq a_k, \text{ so ist } o_i \neq o_k).</mrow>
+            </md>
+            Nimmt man nun für die <m>\pi</m> die Werte aus <xref ref="behr-1928-eq-62" text="custom">(62)</xref>, so folgt <mdash/> entsprechend
+            <xref ref="behr-1928-eq-63" text="custom">(63)</xref> <mdash/> der Reihe nach <m>\pi(a_1, \dots, a_n) = \pi^{(1)}(a_1, \dots, a_n) = \pi^{(2)}(a_1, \dots, a_n)</m>
+            <m>= \dots \pi^{(m)}(a_1, \dots, a_n) = \sigma_1 \sigma_2 \dots \sigma_n</m>. Dann liefert <xref ref="behr-1928-eq-64" text="custom">(64)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-65a">1 = \sum_{o_i} f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \tag{65a}</mrow>
+                <mrow>(i = 1, \dots, n;\ o = o[n];\ a = a[n];\ \text{wenn } a_i \neq a_k, \text{ so ist } o_i \neq o_k).</mrow>
+            </md>
+        </p>
+        <p>
+            Damit ist auch <xref ref="behr-1928-eq-60" text="custom">(60)</xref> bewiesen.
+        </p>
+        <p>
+            Durch <xref ref="behr-1928-eq-64" text="custom">(64)</xref> sind die <m>f^{(m)}</m> definiert. Aus der Identität
+            <md>
+                <mrow>\pi^{(m+1)}(a_1, \dots, a_n)</mrow>
+                <mrow>= \sum_{o_i} \pi'(o_1, \dots, o_n) \cdot f^{(m)} \begin{Bmatrix} o_1, \dots, o_n \\ a_1, \dots, a_n \end{Bmatrix} \equiv \sum_{o_i} \pi(o_1, \dots, o_n) \cdot f^{(m+1)} \begin{Bmatrix} o_1, \dots, o_n \\ a_1, \dots, a_n \end{Bmatrix}</mrow>
+            </md>
+            <!-- The second summation sign of this display carries a mark at its upper right that looks like a prime; read as part of the glyph. -->
+            ergeben sich Rekursionsformeln für <m>f^{(m+1)}</m> dadurch, daß man für die <m>\pi'</m>
+            den sich aus <xref ref="behr-1928-eq-64" text="custom">(64)</xref> <mdash/> für <m>m = 1</m> <mdash/> ergebenden Wert einsetzt.
+            <md>
+                <mrow xml:id="behr-1928-eq-65">f^{(m+1)} \begin{Bmatrix} o_1, \dots, o_n \\ a_1, \dots, a_n \end{Bmatrix} = \sum_{u_i} f^{(m)} \begin{Bmatrix} u_1, \dots, u_n \\ a_1, \dots, a_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} o_1, \dots, o_n \\ u_1, \dots, u_n \end{Bmatrix} \tag{65}</mrow>
+                <mrow>(i = 1, \dots, n;\ a = a[n];\ o = o[n];\ u = u[n];</mrow>
+                <mrow>\text{wenn } a_i \neq a_k, \text{ so ist } u_i \neq u_k;\ \text{wenn } u_i \neq u_k, \text{ so ist } o_i \neq o_k).</mrow>
+            </md>
+            <!-- The label of (65) prints as "65)", its opening parenthesis missing. -->
+        </p>
+        <!-- page 740 (PDF 746) -->
+        <p>
+            Wir wollen nun für die Relation
+            <md>
+                <mrow>\text{wenn } a_i \neq a_k, \text{ so ist } u_i \neq u_k</mrow>
+            </md>
+            die neue Bezeichnung <m>a \lt = u</m> einführen, gelegentlich auch dafür <m>a_{|} \lt = u_{|}</m>
+            schreiben. Hierbei handelt es sich natürlich nur um eine symbolische
+            Größenbeziehung, denn <em>ohne</em> Index haben <m>a_{|}</m> und <m>u_{|}</m> sowie <m>a</m> und <m>u</m> gar
+            keinen Zahlwert. Wenn wir nun die <m>f^{(m)}</m> nach <xref ref="behr-1928-eq-65" text="custom">(65)</xref> durch fortgesetzte
+            Rekursion bestimmen, ergibt sich:
+            <!-- The relation is printed as two separate signs, "<" and "=" (and "= >" below), with a space between; set here as \lt = and = \gt. -->
+            <md>
+                <mrow xml:id="behr-1928-eq-66">\left\{ \begin{aligned} &amp;f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \\ &amp;= \sum_{u_{i2}} \sum_{u_{i3}} \dots \sum_{u_{im}} f^{(1)} \begin{Bmatrix} u_{12}, u_{22}, \dots, u_{n2} \\ a_1, a_2, \dots, a_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} u_{13}, u_{23}, \dots, u_{n3} \\ u_{12}, u_{22}, \dots, u_{n2} \end{Bmatrix} \dots \\ &amp;\times f^{(1)} \begin{Bmatrix} u_{1(r+1)}, u_{2(r+1)}, \dots, u_{n(r+1)} \\ u_{1r}, u_{2r}, \dots, u_{nr} \end{Bmatrix} \dots f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ u_{1m}, u_{2m}, \dots, u_{nm} \end{Bmatrix}. \end{aligned} \right. \tag{66}</mrow>
+            </md>
+            <!-- In (66) the o_2 in the first line, and the o_2 in the last factor, print with a broken top and look like u_2. -->
+            <md>
+                <mrow xml:id="behr-1928-eq-66a">u_{|r} = u_{|r}[n]; \qquad r = 2, 3, \dots, m; \tag{66a}</mrow>
+                <mrow>a_{|} \lt = u_{|1} \lt = u_{|2} \lt = u_{|3} \dots \lt = u_{|r} \dots \lt = u_{|m} \lt = o_{|}.</mrow>
+            </md>
+            Hierbei bedeutet z.<nbsp/>B. <m>u_{|2} \lt = u_{|3}</m>: Wenn <m>u_{i2} \neq u_{k2}</m>, so ist <m>u_{i3} \neq u_{k3}</m>,
+            und entsprechend <m>u_{|m} \lt = o_{|}</m>: Wenn <m>u_{im} \neq u_{km}</m>, so ist <m>o_i \neq o_k</m>. Hieraus
+            folgt sofort: Wenn <m>o_i = o_k</m>, so ist <m>u_{im} = u_{km}</m>, wofür wir abgekürzt schreiben;
+            <m>o_{|} = \gt u_{|m}</m>. Diese symbolischen Ungleichungen sind also von rechts
+            nach links und von links nach rechts lesbar. Diese Auffassung erleichtert
+            die Übersicht über den Wertevorrat der <m>u_{ir}</m>. <xref ref="behr-1928-eq-66" text="custom">(66)</xref> gilt nur für <m>m \geqq 2</m>.
+            Jetzt zerlegen wir die Summe auf der rechten Seite von <xref ref="behr-1928-eq-66" text="custom">(66)</xref> wie folgt:
+            <md>
+                <mrow xml:id="behr-1928-eq-67">f^{(m)} \begin{Bmatrix} o_1, \dots, o_n \\ a_1, \dots, a_n \end{Bmatrix} = \sum_{u_{ir}}^{(1)} + \sum_{u_{ir}}^{(2)} + \dots + \sum_{u_{ir}}^{(s)} + \sum_{u_{ir}}^{(s+1)} + \dots \tag{67}</mrow>
+                <mrow>(i = 1, 2, \dots, n;\ r = 2, 3, \dots, m).</mrow>
+            </md>
+        </p>
+        <p>
+            <m>\sum\limits_{u_{ir}}^{(s)}</m> soll diejenigen Summanden der rechten Seite von <xref ref="behr-1928-eq-66" text="custom">(66)</xref> umfassen,
+            die <m>s</m> Faktoren <m>f^{(1)}</m> enthalten, bei denen die <em>Zahlwerte</em> der <m>a_i</m> bzw. <m>u_{ir}</m>
+            bzw. <m>o_i</m> in der unteren Zeile verschieden sind von den Zahlwerten der
+            genau darüber stehenden <m>a_i</m> bzw. <m>u_{ir}</m> bzw. <m>o_i</m>; diese Summanden müssen
+            also außerdem <m>(m - s)</m> Faktoren enthalten, bei denen die Zahlwerte der
+            unteren Zeile mit den genau darüber stehenden völlig übereinstimmen. Wir
+            wollen die Gestalt des Summanden von <m>\sum\nolimits^{(s)}</m> an einem speziellen Beispiel
+            kennenlernen und setzen zu diesem Zweck: <m>n = 4</m>, <m>m = 6</m>, <m>s = 2</m>, <m>a_i = 1</m>, <m>o_i = i</m>
+            <m>(i = 1, 2, \dots, n)</m>. Aus <m>\sum\nolimits^{(2)}</m> werde der folgende Summand herausgegriffen:
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} 1, 1, 1, 1 \\ 1, 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 1, 1, 1 \\ 1, 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 1, 2 \\ 1, 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 1, 2 \\ 1, 2, 1, 2 \end{Bmatrix}</mrow>
+                <mrow>f^{(1)} \begin{Bmatrix} 1, 2, 3, 4 \\ 1, 2, 1, 2 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 3, 4 \\ 1, 2, 3, 4 \end{Bmatrix}.</mrow>
+            </md>
+            <!-- In the lower row of the fourth factor the last comma prints like a full stop ("1, 2, 1. 2"). -->
+            <!-- page 741 (PDF 747) -->
+            Vorübergehend benutzen wir folgende Abkürzung hierfür:
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} x \\ x \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} x \\ x \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ x \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} z \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} z \\ z \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir greifen nun einen andern Summanden von <m>\sum\nolimits^{(2)}</m> heraus, der aber
+            auch die beiden Faktoren <m>f^{(1)} \begin{Bmatrix} y \\ x \end{Bmatrix}</m> und <m>f^{(1)} \begin{Bmatrix} z \\ y \end{Bmatrix}</m> enthält, z.<nbsp/>B.
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} y \\ x \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} z \\ y \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Suchen wir so alle Summanden aus <m>\sum\nolimits^{(2)}</m> heraus, die die beiden Faktoren
+            <m>f^{(1)} \begin{Bmatrix} y \\ x \end{Bmatrix}</m> und <m>f^{(1)} \begin{Bmatrix} z \\ y \end{Bmatrix}</m> enthalten, addieren alle diese Summanden,
+            so folgt:
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} y \\ x \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} z \\ y \end{Bmatrix} \cdot S^{(4)} \left( f^{(1)} \begin{Bmatrix} x \\ x \end{Bmatrix}, f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix}, f^{(1)} \begin{Bmatrix} z \\ z \end{Bmatrix} \right).</mrow>
+            </md>
+        </p>
+        <p>
+            Kürzen wir vorübergehend ab: <m>f^{(1)} \begin{Bmatrix} x \\ x \end{Bmatrix}</m> mit <m>\eta_1</m>, <m>f^{(1)} \begin{Bmatrix} y \\ y \end{Bmatrix}</m> mit <m>\eta_2</m> usw.,
+            so ist
+            <md>
+                <mrow>\left\{ \begin{aligned} &amp;S^{(4)}(\eta_1, \eta_2, \eta_3) = \eta_1^4 + \eta_1^3 (\eta_2 + \eta_3) + \eta_1^2 (\eta_2^2 + \eta_2 \cdot \eta_3 + \eta_3^2) \\ &amp;\qquad + \eta_1 (\eta_2^3 + \eta_2^2 \cdot \eta_3 + \eta_2 \cdot \eta_3^2 + \eta_3^3) + \eta_2^4 + \eta_2^3 \cdot \eta_3 + \eta_2^2 \cdot \eta_3^2 + \eta_2 \cdot \eta_3^3 + \eta_3^4. \end{aligned} \right.</mrow>
+            </md>
+            <m>S^{(4)}</m> ist also eine symmetrische Funktion von <m>\eta_1, \eta_2, \eta_3</m><!-- no full stop printed -->
+        </p>
+        <p>
+            Als die genau entsprechende symmetrische Funktion <m>(m - s)</m>-ten Grades
+            der Größen <m>\eta_1, \eta_2, \eta_3, \eta_4, \dots</m> usw. definieren wir:
+            <md>
+                <mrow xml:id="behr-1928-eq-68">\left\{ \begin{aligned} &amp;S^{(m-s)}(\eta_1, \eta_2, \dots,) = \eta_1^{m-s} + \eta_1^{m-s-1} \cdot S^{(1)}(\eta_2, \dots) + \eta_1^{m-s-2} \cdot S^{(2)}(\eta_2, \dots) \\ &amp;\qquad + \dots + \eta_1 \cdot S^{(m-s-1)}(\eta_2, \dots) + S^{(m-s)}(\eta_2, \dots). \end{aligned} \right. \tag{68}</mrow>
+            </md>
+            <!-- As printed: "(η_1, η_2, …,)" with a comma before the parenthesis; in the second line "(η_2, .. )" prints with two dots. -->
+            <md>
+                <mrow xml:id="behr-1928-eq-68a">S^{(m-s)}(\eta_1) = \eta_1^{m-s}; \qquad S^{(0)}(\eta_1) = 1. \tag{68a}</mrow>
+            </md>
+        </p>
+        <p>
+            Führen wir nun für die <m>f^{(1)}</m> in <xref ref="behr-1928-eq-66" text="custom">(66)</xref> eine kürzere Bezeichnung ein,
+            indem wir z.<nbsp/>B. <m>f^{(1)} \begin{Bmatrix} u_{14}, u_{24}, \dots, u_{n4} \\ u_{13}, u_{23}, \dots, u_{n3} \end{Bmatrix}</m> abkürzen durch <m>f^{(1)} \begin{Bmatrix} u_{|4} \\ u_{|3} \end{Bmatrix}</m>, so geht
+            <xref ref="behr-1928-eq-67" text="custom">(67)</xref> bzw. <xref ref="behr-1928-eq-66" text="custom">(66)</xref> über in
+            <!-- In the abbreviated factor the dots of the lower row print as ". , ." -->
+            <md>
+                <mrow xml:id="behr-1928-eq-69">f^{(m)} \begin{Bmatrix} o_{|} \\ u_{|1} \end{Bmatrix} = \sum_{s=1}^{m} \sum_{u_{ir}}^{(s)} f^{(1)} \begin{Bmatrix} u_{|2} \\ u_{|1} \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} u_{|3} \\ u_{|2} \end{Bmatrix} \dots f^{(1)} \begin{Bmatrix} o_{|} \\ u_{|s} \end{Bmatrix} \tag{69}</mrow>
+                <mrow>S^{(m-s)} \left( f^{(1)} \begin{Bmatrix} u_{|1} \\ u_{|1} \end{Bmatrix}, \dots, f^{(1)} \begin{Bmatrix} u_{|r} \\ u_{|r} \end{Bmatrix}, \dots, f^{(1)} \begin{Bmatrix} u_{|s} \\ u_{|s} \end{Bmatrix}, f^{(1)} \begin{Bmatrix} o_{|} \\ o_{|} \end{Bmatrix} \right).</mrow>
+            </md>
+            Hierbei ist zu beachten, daß <m>a_{|}</m>, wie es <xref ref="behr-1928-eq-66" text="custom">(66)</xref> entsprechen würde, durch <m>u_{|1}</m>
+            ersetzt ist. Für die Summationsindizes gelten dieselben Einschränkungen
+            wie in <xref ref="behr-1928-eq-66a" text="custom">(66a)</xref>, nur ist außerdem in den symbolischen Ungleichungen noch
+            der Fall der Gleichheit auszuschließen; d.<nbsp/>h.
+            <md>
+                <mrow xml:id="behr-1928-eq-69a">u_{|1} \lt \neq u_{|2} \lt \neq u_{|3} \dots \lt \neq u_{|s} \lt \neq o_{|}. \tag{!69a}</mrow>
+            </md>
+            <!-- page 742 (PDF 748) -->
+            Im Gegensatz zu <xref ref="behr-1928-eq-66" text="custom">(66)</xref> ist jetzt der Fall ausgeschlossen, daß z.<nbsp/>B. bei
+            <m>f^{(1)} \begin{Bmatrix} u_{|(r+1)} \\ u_{|r} \end{Bmatrix} = f^{(1)} \begin{Bmatrix} u_{1(r+1)} \dots u_{n(r+1)} \\ u_{1r} \dots u_{nr} \end{Bmatrix}</m> die <em>Zahlwerte sämtlicher</em> <m>u</m> der unteren
+            Zeile gleich den Zahlwerten der darüber stehenden <m>u</m> seien. Dagegen
+            könnte sehr wohl z.<nbsp/>B. <m>u_{2r} = u_{2(r+1)}</m> sein, und nach <xref ref="behr-1928-eq-66a" text="custom">(66a)</xref> ist ja auch stets
+            <m>u_{1r} = u_{1(r+1)} = 1</m> [s. <xref ref="behr-1928-par-58b" text="custom">(58b)</xref>]. <m>s</m> läuft zwar von 1 bis <m>m</m>; doch werden von
+            einem bestimmten <m>m</m> ab keine neuen <m>\sum\nolimits^{(s)}</m> mehr hinzukommen können,
+            da infolge der Beschränkungen der Summationsindizes keine Summanden
+            mehr vorhanden sind. Man sieht leicht ein, daß
+            <md>
+                <mrow xml:id="behr-1928-eq-70">s \leqq (n - 1) \quad \text{ist}; \quad (n \geqq 2). \tag{70}</mrow>
+            </md>
+        </p>
+        <p>
+            Wegen der Ungleichungen <xref ref="behr-1928-eq-69a" text="custom">(69a)</xref>, aus denen folgt <m>u_{|1} \lt \neq o_{|}</m><!-- the o prints like a zero -->, ist <xref ref="behr-1928-eq-69" text="custom">(69)</xref>
+            zur Berechnung der Größen <m>f^{(m)} \begin{Bmatrix} o_{|} \\ o_{|} \end{Bmatrix} = f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ o_1, o_2, \dots, o_n \end{Bmatrix}</m> nicht brauchbar.
+            Doch folgt unmittelbar aus <xref ref="behr-1928-eq-65" text="custom">(65)</xref>, indem man dort <m>a</m> durch <m>o</m> ersetzt,
+            <md>
+                <mrow>f^{(m+1)} \begin{Bmatrix} o_1 \dots o_n \\ o_1 \dots o_n \end{Bmatrix} = f^{(m)} \begin{Bmatrix} o_1 \dots o_n \\ o_1 \dots o_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} o_1 \dots o_n \\ o_1 \dots o_n \end{Bmatrix},</mrow>
+            </md>
+            weil die Summe der rechten Seite in <xref ref="behr-1928-eq-65" text="custom">(65)</xref> nur diesen einen Summanden
+            enthält. Daher
+            <md>
+                <mrow xml:id="behr-1928-eq-71">f^{(m)} \begin{Bmatrix} o_1 \dots o_n \\ o_1 \dots o_n \end{Bmatrix} = \left( f^{(1)} \begin{Bmatrix} o_1 \dots o_n \\ o_1 \dots o_n \end{Bmatrix} \right)^m. \tag{71}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir wollen nun zur Erläuterung von <xref ref="behr-1928-eq-69" text="custom">(69)</xref> und <xref ref="behr-1928-eq-71" text="custom">(71)</xref> alle typischen
+            Gleichungen dieser Art im Falle <m>n = 3</m> aufschreiben.
+            <md>
+                <mrow>f^{(m)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix} = \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix} \right)^m;</mrow>
+                <mrow>f^{(m)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 1 \end{Bmatrix} = f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 1 \end{Bmatrix} \cdot S^{(m-1)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 2 \end{Bmatrix} \right);</mrow>
+            </md>
+            entsprechende Gleichungen ergeben sich für <m>f^{(m)} \begin{Bmatrix} 1, 2, 1 \\ 1, 1, 1 \end{Bmatrix}</m> und <m>f^{(m)} \begin{Bmatrix} 1, 2, 2 \\ 1, 1, 1 \end{Bmatrix}</m>.
+            <md>
+                <mrow>f^{(m)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 1 \end{Bmatrix} = f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 1 \end{Bmatrix} \cdot S^{(m-1)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right)</mrow>
+                <mrow>+ f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 2 \end{Bmatrix} \cdot S^{(m-2)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 2 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right)</mrow>
+                <mrow>+ f^{(1)} \begin{Bmatrix} 1, 2, 1 \\ 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 1 \end{Bmatrix} \cdot S^{(m-2)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 1 \\ 1, 2, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right)</mrow>
+                <mrow>+ f^{(1)} \begin{Bmatrix} 1, 2, 2 \\ 1, 1, 1 \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 2 \end{Bmatrix} \cdot S^{(m-2)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 1 \\ 1, 1, 1 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 2 \\ 1, 2, 2 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right).</mrow>
+                <mrow>f^{(m)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 2 \end{Bmatrix} = \left( f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 2 \end{Bmatrix} \right)^m;</mrow>
+                <mrow>f^{(m)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 2 \end{Bmatrix} = f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 2 \end{Bmatrix} \cdot S^{(m-1)} \left( f^{(1)} \begin{Bmatrix} 1, 1, 2 \\ 1, 1, 2 \end{Bmatrix}, f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right).</mrow>
+            </md>
+            <!-- On this page some commas inside the braces print like full stops ("1, 1. 2" in the second equation, "1, 1. 1" in the lower row of the f^(m){1,2,3 / 1,1,1}); read as commas. -->
+            <!-- page 743 (PDF 749) -->
+            Entsprechende Gleichungen ergeben sich, wenn man in den beiden
+            letzten<!-- the l of "letzten" is broken and looks like i --> 1, 1, 2 durch 1, 2, 1 oder 1, 2, 2 ersetzt.
+            <md>
+                <mrow>f^m \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} = \left( f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right)^m.</mrow>
+            </md>
+            <!-- As printed: f^m, without the parentheses of f^(m), on the left. -->
+            Also im ganzen zwölf Gleichungen.
+        </p>
+        <p>
+            Eine numerisch brauchbare Rekursionsformel für die <m>S</m> erhalten wir
+            aus <xref ref="behr-1928-eq-68" text="custom">(68)</xref>, indem wir dort <m>\eta_1</m> durch <m>\vartheta_1</m> ersetzen und dann bilden:
+            <md>
+                <mrow>\left\{ \begin{aligned} &amp;\frac{S^{(m-s)}(\eta_1, \eta_2, \dots) - S^{(m-s)}(\vartheta_1, \eta_2, \dots)}{\eta_1 - \vartheta_1} \\ &amp;= S^{(m-s-1)}(\eta_1, \vartheta_1) + S^{(m-s-2)}(\eta_1, \vartheta_1) \cdot S^{(1)}(\eta_2, \dots) \\ &amp;\quad + S^{(m-s-3)}(\eta_1, \vartheta_1) \cdot S^{(2)}(\eta_2, \dots) + \dots + S^{(0)}(\eta_1, \vartheta_1) \cdot S^{(m-s-1)}(\eta_2, \dots) = \end{aligned} \right.</mrow>
+                <mrow xml:id="behr-1928-eq-72">\frac{S^{(m-s)}(\eta_1, \eta_2, \dots) - S^{(m-s)}(\vartheta_1, \eta_2, \dots)}{\eta_1 - \vartheta_1} = S^{(m-s-1)}(\vartheta_1, \eta_1, \eta_2, \dots). \tag{72}</mrow>
+            </md>
+        </p>
+        <p>
+            Damit ergibt sich folgende Regel zur Berechnung der Größen <m>S^{(m-s)}</m>
+            in <xref ref="behr-1928-eq-69" text="custom">(69)</xref>, die wir der Kürze halber bezeichnen mit <m>S^{(m-s)}(\eta_1, \dots, \eta_r, \dots, \eta_s, \eta_{s+1})</m>.
+            <md>
+                <mrow>\begin{array}{ccc} \eta_1^m \quad \eta_2^m \quad \eta_3^m \quad \eta_4^m \quad \dots \quad \eta_s^m \quad \eta_{s+1}^m \\[1ex] \dfrac{\eta_1^m - \eta_2^m}{\eta_1 - \eta_2}; \quad \dfrac{\eta_2^m - \eta_3^m}{\eta_2 - \eta_3}; \quad \dfrac{\eta_3^m - \eta_4^m}{\eta_3 - \eta_4}; \quad \dots \\[2ex] \dfrac{\dfrac{\eta_1^m - \eta_2^m}{\eta_1 - \eta_2} - \dfrac{\eta_2^m - \eta_3^m}{\eta_2 - \eta_3}}{\eta_1 - \eta_3}; \quad \dfrac{\dfrac{\eta_2^m - \eta_3^m}{\eta_2 - \eta_3} - \dfrac{\eta_3^m - \eta_4^m}{\eta_3 - \eta_4}}{\eta_2 - \eta_4}; \quad \dots \\[2ex] \text{usw.} \qquad\qquad\qquad \text{usw.} \qquad\qquad\qquad \text{usw.} \end{array}</mrow>
+            </md>
+        </p>
+        <p>
+            Hieraus folgt, da <m>s</m> nach <xref ref="behr-1928-eq-70" text="custom">(70)</xref> eine endliche Zahl ist, daß für alle echten
+            Brüche <m>\eta_r</m> gelten muß
+            <md>
+                <mrow xml:id="behr-1928-eq-73">\lim_{m \to \infty} S^{(m-s)}(\eta_1, \dots, \eta_r, \dots, \eta_{s+1}) = 0, \quad \text{wenn} \quad 0 \leqq \eta_r \lt 1 \quad \text{ist}. \tag{73}</mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="behr-1928-eq-73" text="custom">(73)</xref> bleibt auch richtig, wenn einige der <m>\eta_r</m> einander gleich sind, auch
+            wenn sie gleich null sein sollten. Von <xref ref="behr-1928-eq-73" text="custom">(73)</xref> wollen wir sofort eine Anwendung
+            machen, indem wir voraussetzen [s. <xref ref="behr-1928-eq-59" text="custom">59</xref>]
+            <md>
+                <mrow xml:id="behr-1928-eq-74">0 \leqq f^{(1)} \begin{Bmatrix} a_1, a_2, \dots, a_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \lt 1, \quad \text{wenn mindestens ein } a_i \neq i;\ a = a[n]. \tag{74}</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn aber <em>alle</em> <m>a_i = i</m> sind, so folgt aus <xref ref="behr-1928-eq-60" text="custom">(60)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-74a">1 = \sum_{o_i} f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ 1, 2, \dots, n \end{Bmatrix} = f^{(1)} \begin{Bmatrix} 1, 2, \dots, n \\ 1, 2, \dots, n \end{Bmatrix}, \tag{74a}</mrow>
+            </md>
+            <!-- In the last brace of (74a) the dots of the lower row print as ". , ." -->
+            da wegen <m>a_{|} \lt = o_{|}</m> die Summe <m>\sum</m> nur diesen Summanden enthält. Dann
+            folgt aus <xref ref="behr-1928-eq-69" text="custom">(69)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-75">\lim_{m \to \infty} f^{(m)} \begin{Bmatrix} o_{|} \\ u_{|1} \end{Bmatrix} = f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ u_{11}, u_{21}, \dots, u_{n1} \end{Bmatrix} = 0, \tag{75}</mrow>
+            </md>
+            <!-- page 744 (PDF 750) -->
+            wenn mindestens ein <m>o_i \neq i</m> ist, da dann wegen <xref ref="behr-1928-eq-74" text="custom">(74)</xref> auch <xref ref="behr-1928-eq-73" text="custom">(73)</xref> gilt und
+            daher die <m>S^{(m-s)}</m> auf der rechten Seite von <xref ref="behr-1928-eq-69" text="custom">(69)</xref> sämtlich null werden.
+            Nun folgt aus <xref ref="behr-1928-eq-65a" text="custom">(65a)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-75a">\lim_{m \to \infty} \sum_{o_i} f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} = 1 = f^\infty \begin{Bmatrix} 1, 2, \dots, n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \tag{75a}</mrow>
+                <mrow>(o = o[n],\ a = a[n];\ a_{|} \lt = o_{|}).</mrow>
+            </md>
+        </p>
+        <p>
+            Wegen <xref ref="behr-1928-eq-75" text="custom">(75)</xref> und <xref ref="behr-1928-eq-75a" text="custom">(75a)</xref> folgt aus <xref ref="behr-1928-eq-64" text="custom">(64)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-75b">\pi^\infty(a_1, a_2, \dots, a_n) = \pi(1, 2, \dots, n), \tag{75b}</mrow>
+            </md>
+            also auch [s. <xref ref="behr-1928-eq-57" text="custom">(57)</xref>]
+            <md>
+                <mrow>\pi^\infty(1, 1, 1, \dots, 1) = \pi(1, 2, \dots, n).</mrow>
+            </md>
+            Diese Gleichung ist aber völlig identisch mit <xref ref="behr-1928-eq-53" text="custom">(53)</xref> und daher auch mit
+            <xref ref="behr-1928-eq-54" text="custom">(54)</xref> und <xref ref="behr-1928-eq-54a" text="custom">(54a)</xref>. Wir haben damit von neuem (zum ersten Male in der
+            bereits zitierten Arbeit des Verfassers) den Satz bewiesen, daß der Koppelungsgrad
+            der Erbfaktoren auf den Endzustand der Entwicklung überhaupt
+            keinen Einfluß hat. Über die Koppelung [s. <xref ref="behr-1928-eq-32" text="custom">(32)</xref> bis <xref ref="behr-1928-par-33" text="custom">(33)</xref>] wurde nichts
+            anderes vorausgesetzt, als daß ihre Gesetzmäßigkeit die des Zufalls ist
+            und daher mit den Mitteln der Wahrscheinlichkeitsrechnung beschrieben
+            werden kann, denn von der Voraussetzung <xref ref="behr-1928-eq-74" text="custom">(74)</xref>, die unsern Beweis sehr
+            erleichtert hat, werden wir sofort zeigen, daß sie die Allgemeinheit der
+            Problemstellung nicht beeinträchtigt.
+        </p>
+        <!-- Original: paragraph labelled (76) -->
+        <p xml:id="behr-1928-par-76">
+            (76) Zu diesem Zwecke wollen wir<!-- the r of "wir" is broken --> die in <xref ref="behr-1928-eq-58" text="custom">(58)</xref> eingeführten Größen
+            <m>f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ e_1, e_2, \dots, e_n \end{Bmatrix}</m> (der Buchstabe <m>a</m> ist jetzt durch <m>e</m> ersetzt) explizit
+            durch die <m>\omega^{(1)}</m> [s. <xref ref="behr-1928-eq-55" text="custom">(55)</xref>] ausdrücken, indem wir die auf der rechten Seite
+            von <xref ref="behr-1928-eq-58a" text="custom">(58a)</xref> enthaltene Substitution durchführen, nachdem wir zuvor dort
+            die Symbole zu wirklichen Zahlen zusammengesetzt haben.
+        </p>
+        <p>
+            Nach <xref ref="behr-1928-eq-55" text="custom">(55)</xref> sind wegen <m>c \leqq 2^m</m> <mdash/> für <m>m = 1</m> <mdash/> die <m>a_i</m> in <m>\omega^{(1)}(a_1, a_2, \dots, a_n)</m>
+            <m>(i = 2 \dots n)</m> der Werte 1 und 2 fähig. Überdies ist <m>a_1 = 1</m>. Wir wollen
+            jetzt <m>\omega^{(1)}(a_1 \dots a_n)</m> in das symbolische Produkt
+            <md>
+                <mrow xml:id="behr-1928-eq-77">\omega^{(1)}(a_1, a_2, \dots, a_n) = \omega_1(a_1) \cdot \omega_2(a_2) \cdot \omega_3(a_3) \dots \omega_n(a_n) \tag{!77}</mrow>
+            </md>
+            zerlegen. (Auf der rechten Seite ist der obere Index (1), da eine Verwechslung
+            nicht möglich ist, fortgelassen.) Wir setzen weiter als Abkürzung
+            <md>
+                <mrow xml:id="behr-1928-eq-77a">\left\{ \begin{aligned} &amp;\omega_i({\ast}) = \omega_i(1) + \omega_i(2); \quad (i = 2, 3, \dots, n). \quad \text{Dagegen ist} \\ &amp;\omega_1({\ast}) = \omega_1(1), \quad \text{da } a_1 \text{ nur gleich.} \end{aligned} \right. \tag{!77a}</mrow>
+            </md>
+            <!-- As printed: "da a_1 nur gleich." ends there (the value 1 is not printed). -->
+            <md>
+                <mrow xml:id="behr-1928-eq-77b">\omega_1({\ast}) \cdot \omega_2({\ast}) \cdot \ldots \cdot \omega_n({\ast}) = 1 \quad [\text{nach } (55\text{a})]. \tag{!77b}</mrow>
+            </md>
+            Dann können wir <mdash/> genau so, wie in <xref ref="behr-1928-eq-57" text="custom">(57)</xref> die <m>\pi(a_1 \dots a_n)</m> <mdash/> die Größen
+            <m>f^{(1)} \begin{Bmatrix} o_1 \dots o_n \\ e_1 \dots e_n \end{Bmatrix}</m> als symbolisches Produkt darstellen.
+            <!-- page 745 (PDF 751) -->
+            <md>
+                <mrow xml:id="behr-1928-eq-78">f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ e_1, e_2, \dots, e_n \end{Bmatrix} \tag{78}</mrow>
+                <mrow>= \sum_{a_i} (\omega_1(a_1) \cdot \omega_1({\ast})^{(c-1)})_{e_1} \cdot (\omega_2(a_2) \cdot \omega_2({\ast})^{(c-1)})_{e_2} \cdot \ldots \cdot (\omega_n(a_n) \cdot \omega_n({\ast})^{(c-1)})_{e_n}.</mrow>
+            </md>
+            <m>a_i = 1, 2</m>; <m>i = 2, \dots, n</m>; <m>a_1 = 1</m>; wenn <m>e_i \neq e_k</m>, so ist <m>o_i \neq o_k</m>; wenn <m>e_i = e_k</m>,
+            so ist <m>a_i =</m> oder <m>\neq a_k</m>, je nachdem <m>o_i =</m> oder <m>\neq o_k</m> ist. Alle <m>f^{(1)} \begin{Bmatrix} o_1 \dots o_n \\ e_1 \dots e_n \end{Bmatrix}</m>,
+            deren Indizes diesen Ungleichungen nicht genügen, sind null. Es ist z.<nbsp/>B.
+            <m>\omega_i({\ast})^{(4)} = \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot w_i({\ast})</m><!-- As printed: the fourth factor is printed with a Latin w, not ω -->; <m>\omega_i({\ast})^{(0)} = 1</m>.
+        </p>
+        <p>
+            Im übrigen gilt für die Zusammensetzung der Symbole <m>\omega_i(a_i)</m> und
+            <m>\omega_i({\ast})</m> zu wirklichen Zahlen dieselbe Rechenregel wie in <xref ref="behr-1928-eq-50" text="custom">(50)</xref> und <xref ref="behr-1928-par-27a" text="custom">(27a)</xref>.
+            <m>c</m> ist die Anzahl der verschiedenen Zahlwerte, die sich unter <m>e_1, e_2, \dots, e_n</m>
+            finden. Beispiel: <m>f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 1, 1 \end{Bmatrix} = 0</m>; <m>f^{(1)} \begin{Bmatrix} 1, 2, 1 \\ 1, 1, 1 \end{Bmatrix} = \sum\limits_{a_i} \omega_1(a_1) \cdot \omega_2(a_2) \cdot \omega_3(a_3)</m>,
+            da <m>c = 1</m> ist. Da <m>o_3 = o_1</m>, so ist <m>a_3 = a_1 = 1</m>; da <m>o_1 \neq o_2</m>, so ist <m>a_1 \neq a_2</m>;
+            also muß <m>a_2 = 2</m> sein. <m>f^{(1)} \begin{Bmatrix} 1, 2, 1 \\ 1, 1, 1 \end{Bmatrix} = \omega^{(1)}(1, 2, 1)</m> (nach <xref ref="behr-1928-eq-77" text="custom">77</xref>); ebenso
+            <m>f^{(1)} \begin{Bmatrix} 1, 2, 2, 1, 2, 1 \\ 1, 1, 1, 1, 1, 1 \end{Bmatrix} = \omega^{(1)}(1, 2, 2, 1, 2, 1)</m> usw. Es genügt, die Behauptung
+            <xref ref="behr-1928-par-76" text="custom">(76)</xref> an einem Beispiel zu illustrieren. Sei etwa <mdash/> im Gegensatz zu
+            unsrer Voraussetzung <xref ref="behr-1928-eq-74" text="custom">(74)</xref> <mdash/>
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} 1, 2, 2, 3, 1, 1 \\ 1, 2, 2, 3, 1, 1 \end{Bmatrix} = 1.</mrow>
+            </md>
+            Nach <xref ref="behr-1928-eq-78" text="custom">(78)</xref> wird:
+            <md>
+                <mrow>f^{(1)} \begin{Bmatrix} 1, 2, 2, 3, 1, 1 \\ 1, 2, 2, 3, 1, 1 \end{Bmatrix} = \omega^{(1)}(1, {\ast}, {\ast}, {\ast}, 1, 1) \cdot [\omega^{(1)}({\ast}, 1, 1, {\ast}, {\ast}, {\ast})</mrow>
+                <mrow>\qquad + \omega^{(1)}({\ast}, 2, 2, {\ast}, {\ast}, {\ast})] \cdot \omega^{(1)}({\ast}, {\ast}, {\ast}, {\ast}, {\ast}, {\ast}).</mrow>
+            </md>
+            Da die <m>\omega^{(1)}</m> Wahrscheinlichkeiten sind, die der Gleichung <xref ref="behr-1928-eq-55a" text="custom">(55a)</xref> unterliegen,
+            so folgt, daß jeder Faktor des vorstehenden Produkts gleich 1 sein muß,
+            wenn das ganze Produkt den Wert 1 hat. Es genügt, den Faktor
+            <m>[\omega^{(1)}({\ast}, 1, 1, {\ast}, {\ast}, {\ast}) + \omega^{(1)}({\ast}, 2, 2, {\ast}, {\ast}, {\ast})] = 1</m> herauszugreifen.
+        </p>
+        <p>
+            Nach <xref ref="behr-1928-eq-77" text="custom">(77)</xref> und <xref ref="behr-1928-eq-77a" text="custom">(77a)</xref> können wir schreiben:
+            <md>
+                <mrow>\sum_{a_i} \omega^{(1)}(a_1, a_2, a_3, \dots, a_6) = 1 \qquad (i = 1, 2, \dots, 6),</mrow>
+                <mrow>(a_i = 1, 2;\ i = 2, \dots, 6;\ a_1 = 1;\ a_2 = a_3).</mrow>
+            </md>
+            Ziehen wir diese Gleichung von <xref ref="behr-1928-eq-55a" text="custom">(55a)</xref> ab, so folgt:
+            <md>
+                <mrow>\sum_{a_i} \omega^{(1)}(a_1, a_2, a_3, \dots, a_6) = 0 \qquad (i = 1, \dots, 6),</mrow>
+                <mrow>(a_i = 1, 2;\ i = 2, \dots, 6;\ a_1 = 1;\ a_2 \neq a_3).</mrow>
+            </md>
+            Da nun die <m>\omega^{(1)}</m> Wahrscheinlichkeiten sind, folgt
+            <md>
+                <mrow>\omega^{(1)}(a_1, a_2, a_3, \dots, a_6) = 0, \quad \text{wenn} \quad a_2 \neq a_3.</mrow>
+            </md>
+            <!-- page 746 (PDF 752) -->
+            Jetzt liefert <xref ref="behr-1928-eq-55" text="custom">(55)</xref> bzw. <xref ref="behr-1928-eq-56" text="custom">(56)</xref> <mdash/> für <m>m = 1</m> <mdash/>
+            <md>
+                <mrow>\sigma_1' \sigma_2' \sigma_3' \dots \sigma_6' = \sum_{a_i} \pi(a_1, a_2, a_3, \dots, a_6) \cdot \omega^{(1)}(a_1, a_2, a_3, \dots, a_6) \quad (i = 1 \dots n)</mrow>
+                <mrow>(a_i = 1, 2;\ \ i = 2, \dots, n;\ \ a_1 = 1;\ \ a_2 = a_3).</mrow>
+            </md>
+            Denken wir nun an die Bedeutung von <m>\pi</m> [s. <xref ref="behr-1928-eq-57" text="custom">(57)</xref>], so können wir für
+            diese Gleichung in zweckmäßiger Abänderung der Bezeichnung schreiben:
+            <md>
+                <mrow>\sigma_1 \overline{\sigma_2 \sigma_3}' \sigma_4' \sigma_5' \sigma_6' = \sum_{a_i} \pi(a_1, \overline{a_2, a_3}, a_4, a_5, a_6) \cdot w^{(1)}(a_1, \overline{a_2, a_3}, a_4, a_5, a_6)</mrow>
+                <mrow>(a_i = 1, 2;\ \ i = 2, \dots, n;\ \ a_1 = 1;\ \ a_2 = a_3).</mrow>
+            </md>
+            <!-- As printed: in this display σ_1 carries no prime, and the second factor on the right is printed with a Latin w, not ω. -->
+            Hierbei soll der Querbalken über <m>\overline{\sigma_2 \sigma_3}</m> und <m>\overline{a_2 a_3}</m> andeuten, daß wir jetzt
+            <m>\overline{\sigma_2 \sigma_3}</m> und <m>\overline{a_2 a_3}</m> je als einen Buchstaben auffassen dürfen. Für das oben
+            angeführte Schema der Papierstreifenmischung bedeutet dies, daß das
+            zweite und dritte Kästchen eines jeden Streifens als <em>ein</em> Kästchen aufgefaßt
+            werden dürfen, da sie bei der Streifenzerstückelung niemals getrennt
+            werden. Und so wie in diesem Falle gelangt man stets, wenn <xref ref="behr-1928-eq-74" text="custom">(74)</xref> nicht
+            erfüllt ist, von einem Streifenproblem mit <m>n</m> Kästchen zu einem solchen
+            mit <m>n'</m> Kästchen, wo <m>n' \lt n</m> ist. Es ist also klar, daß <xref ref="behr-1928-eq-74" text="custom">(74)</xref> die Allgemeinheit
+            der Problemstellung nicht beeinträchtigt.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="behr-1928-sec-6">
+        <title>Die Transformation der statistischen Korrelationsmaße</title>
+        <p>
+            In diesem Paragraphen werden die Buchstaben <m>a_i</m>, <m>e_i</m>, <m>o_i</m>, <m>u_i</m>, <m>z_i</m> als
+            Summationsindizes verwandt. Es gilt immer: <m>a = a[n]</m>, <m>e = e[n]</m>,
+            <m>o = o[n]</m>, <m>u = u[n]</m>, <m>z = z[n]</m> [s. <xref ref="behr-1928-par-58b" text="custom">(58b)</xref>]. Diese Summationsindizes können
+            sich gegenseitig vertreten, so daß also die Auswechselung der Buchstaben
+            lediglich schreibtechnische Bedeutung hat.
+        </p>
+        <p>
+            Bilden wir nach <xref ref="behr-1928-eq-64" text="custom">(64)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-79">\pi^{(m)}(1, 1, 1, \dots, 1) = \sum_{o_i} \pi(o_1, o_2, \dots, o_n) \cdot f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ 1, 1, \dots, 1 \end{Bmatrix} \tag{79}</mrow>
+                <mrow>(i = 1, \dots, n),</mrow>
+            </md>
+            so ist diese Gleichung <mdash/> wegen <xref ref="behr-1928-eq-57" text="custom">(57)</xref> <mdash/> identisch mit <xref ref="behr-1928-eq-55" text="custom">(55)</xref> und daher
+            folgt
+            <md>
+                <mrow xml:id="behr-1928-eq-79a">\omega^{(m)}(o_1, o_2, \dots, o_n) = f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ 1, 1, \dots, 1 \end{Bmatrix} \qquad (o_i \leqq 2^m\ [\text{s. } (55)]). \tag{79a}</mrow>
+            </md>
+        </p>
+        <p>
+            Nach <xref ref="behr-1928-eq-65a" text="custom">(65a)</xref> ist dann
+            <md>
+                <mrow xml:id="behr-1928-eq-80">1 = \sum_{o_i} \omega^{(m)}(o_1, o_2, \dots, o_n) \qquad (i = 1, \dots, n;\ o_i \leqq 2^m) \tag{80}</mrow>
+            </md>
+            und nach <xref ref="behr-1928-eq-65" text="custom">(65)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-80a">\omega^{(m+1)}(o_1, o_2, \dots, o_n) = \sum_{u_i} \omega^{(m)}(u_1, \dots, u_n) \cdot f^{(1)} \begin{Bmatrix} o_1, \dots, o_n \\ u_1, \dots, u_n \end{Bmatrix} \tag{80a}</mrow>
+                <mrow>(i = 1, \dots, n;\ o_i \leqq 2^{m+1};\ u_i \leqq 2^m;\ u \lt = o).</mrow>
+            </md>
+            <!-- page 747 (PDF 753) -->
+            Wir wollen nun neue Größen <m>g^{(m)}(a_1, a_2, \dots, a_n)</m> definieren. Es sei
+            <md>
+                <mrow xml:id="behr-1928-eq-81">g^{(m)}(a_1, a_2, \dots, a_n) = \sum_{o_i} \omega^{(m)}(o_1, \dots, o_n) \qquad (i = 1, \dots, n) \tag{81}</mrow>
+                <mrow>(o_i \leqq 2^m;\ a = \gt o).</mrow>
+            </md>
+            <!-- In the second line of (81) the o of o_i prints like the figure 0. -->
+        </p>
+        <p>
+            Nach <xref ref="behr-1928-eq-80a" text="custom">(80a)</xref> wird jetzt
+            <md>
+                <mrow xml:id="behr-1928-eq-82">g^{(m+1)}(a_1, a_2, \dots, a_n) = \sum_{u_i} \omega^{(m)}(u_1, \dots, u_n) \cdot d^{(1)} \begin{Bmatrix} a_1, \dots, a_n \\ u_1, \dots, u_n \end{Bmatrix} \tag{82}</mrow>
+                <mrow>(i = 1, \dots, n;\ u \lt = a).</mrow>
+            </md>
+            Hierbei ist gesetzt
+            <md>
+                <mrow xml:id="behr-1928-eq-82a">d^{(1)} \begin{Bmatrix} a_1, \dots, a_n \\ u_1, \dots, u_n \end{Bmatrix} = \sum_{o_i} f^{(1)} \begin{Bmatrix} o_1, \dots, o_n \\ u_1, \dots, u_n \end{Bmatrix} \tag{82a}</mrow>
+                <mrow>(i = 1, \dots, n;\ a = \gt o = \gt u).</mrow>
+            </md>
+        </p>
+        <p>
+            Läßt man in <xref ref="behr-1928-eq-81" text="custom">(81)</xref> die <m>a_i</m> alle Werte annehmen, die durch die Bedingung
+            <m>a = a[n]</m> zugelassen sind, so erhält man ein Gleichungssystem,
+            das stets nach den Größen <m>\omega^{(m)}</m> der rechten Seite auflösbar ist, wie man
+            durch Induktionsschluß zeigt; daher sind die Größen <m>\omega^{(m)}</m> als lineare
+            Funktionen gewisser <m>g^{(m)}</m> darstellbar. Führt man nun in <xref ref="behr-1928-eq-82" text="custom">(82)</xref> und <xref ref="behr-1928-eq-79" text="custom">(79)</xref>
+            [s. <xref ref="behr-1928-eq-79a" text="custom">(79a)</xref>] statt der <m>\omega^{(m)}</m> diese linearen Funktionen der <m>g^{(m)}</m> ein, so wird
+            aus <xref ref="behr-1928-eq-79" text="custom">(79)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-83">\pi^{(m)}(1, 1, \dots, 1) = \sum_{e_i} \gamma(e_1, e_2, \dots, e_n) \cdot g^{(m)}(e_1, e_2, \dots, e_n) \tag{83}</mrow>
+                <mrow>(i = 1, \dots, n).</mrow>
+            </md>
+            Aus <xref ref="behr-1928-eq-82" text="custom">(82)</xref> wird entsprechend
+            <md>
+                <mrow xml:id="behr-1928-eq-84">g^{(m+1)}(a_1, a_2, \dots, a_n) = \sum_{z_i} h^{(1)} \begin{Bmatrix} a_1, \dots, a_n \\ z_1, \dots, z_n \end{Bmatrix} g^{(m)}(z_1, z_2, \dots, z_n) \tag{84}</mrow>
+                <mrow>(i = 1, \dots, n;\ \ a = \gt z).</mrow>
+            </md>
+        </p>
+        <p>
+            Um die Größen <m>\gamma</m> bzw. <m>h^{(1)}</m> zu bestimmen, braucht man nur in <xref ref="behr-1928-eq-83" text="custom">(83)</xref>
+            bzw. <xref ref="behr-1928-eq-84" text="custom">(84)</xref> für die <m>g^{(m)}</m> die Werte aus <xref ref="behr-1928-eq-81" text="custom">(81)</xref> einzusetzen, hiernach nach
+            den <m>\omega^{(m)}</m> zu ordnen und dann <xref ref="behr-1928-eq-83" text="custom">(83)</xref> bzw. <xref ref="behr-1928-eq-84" text="custom">(84)</xref> mit <xref ref="behr-1928-eq-79" text="custom">(79)</xref> [s. <xref ref="behr-1928-eq-79a" text="custom">(79a)</xref>] bzw.
+            <xref ref="behr-1928-eq-82" text="custom">(82)</xref> zu vergleichen.
+            <md>
+                <mrow xml:id="behr-1928-eq-85">\pi(o_1, o_2, \dots, o_n) = \sum_{e_i} \gamma(e_1, e_2, \dots, e_n) \qquad (i = 1, \dots, n;\ o \lt = e) \tag{85}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="behr-1928-eq-86">d^{(1)} \begin{Bmatrix} a_1, a_2, \dots, a_n \\ u_1, u_2, \dots, u_n \end{Bmatrix} = \sum_{z_i} h^{(1)} \begin{Bmatrix} a_1, \dots, a_n \\ z_1, \dots, z_n \end{Bmatrix} \tag{86}</mrow>
+                <mrow>(i = 1, \dots, n;\ \ u \lt = z \lt = a).</mrow>
+            </md>
+        </p>
+        <p>
+            Indem man die <m>o_i</m> in <xref ref="behr-1928-eq-85" text="custom">(85)</xref> und die <m>a_i</m> bzw. <m>u_i</m> in <xref ref="behr-1928-eq-86" text="custom">(86)</xref> alle zugelassenen
+            Werte annehmen läßt, erhält man Gleichungssysteme, die die Berechnung
+            aller möglichen Größen <m>\gamma</m> und <m>h^{(1)}</m> erlauben. Die durch <xref ref="behr-1928-eq-85" text="custom">(85)</xref>
+            <!-- page 748 (PDF 754) -->
+            definierten Größen <m>\gamma</m> nennen wir die statistischen Korrelationsmaße der
+            <m>\sigma_1 \sigma_2 \dots \sigma_n</m>, bzw. der entsprechenden Typen (Papierstreifen des Schemas).
+            Aus <xref ref="behr-1928-eq-85" text="custom">(85)</xref> folgt
+            <md>
+                <mrow>\pi(1, 2, 3, \dots, n) = \gamma(1, 2, 3, \dots, n);</mrow>
+            </md>
+            daher
+            <md>
+                <mrow xml:id="behr-1928-eq-87">\pi^\infty(1, 2, \dots, n) = \gamma^\infty(1, 2, \dots, n) = \pi(1, 2, \dots, n) = \gamma(1, 2, \dots, n) \tag{87}</mrow>
+            </md>
+            [siehe <xref ref="behr-1928-eq-75b" text="custom">(75b)</xref>].
+        </p>
+        <p>
+            Also <m>\gamma^\infty(1, 2, \dots, n) = \gamma(1, 2, \dots, n)</m>. Dagegen sind alle übrigen
+            <md>
+                <mrow xml:id="behr-1928-eq-87a">\gamma^\infty(e_1, e_2, \dots, e_n) = 0, \tag{87a}</mrow>
+            </md>
+            wenn mindestens <em>ein</em> <m>e_i \neq i</m>.
+        </p>
+        <p>
+            Denn aus <xref ref="behr-1928-eq-85" text="custom">(85)</xref> folgt
+            <md>
+                <mrow>\pi^\infty(o_1 \dots o_n) = \sum_{e_i} \gamma^\infty(e_1 \dots e_n) = \pi^\infty(1, 2, \dots, n) \quad [\text{siehe } (75\text{b})].</mrow>
+            </md>
+        </p>
+        <p>
+            Subtrahiert man hiervon <xref ref="behr-1928-eq-87" text="custom">(87)</xref>:
+            <md>
+                <mrow>\gamma^\infty(1, 2, \dots, n) = \pi^\infty(1, 2, \dots, n),</mrow>
+            </md>
+            <!-- On the right the page prints "1, 2, …. n", the last comma as a point. -->
+            so folgt
+            <md>
+                <mrow xml:id="behr-1928-eq-88">\sum_{e_i}{}' \gamma^\infty(e_1, e_2, \dots, e_n) = 0 \qquad (i = 1, \dots, n;\ e = \gt o). \tag{88}</mrow>
+            </md>
+        </p>
+        <p>
+            Hierbei soll der Strich bei <m>\sum'</m> andeuten, daß der Summand <m>\gamma^\infty(1, 2, \dots, n)</m>
+            auszulassen ist. Läßt man in der symbolischen Ungleichung <m>e = \gt o</m> die
+            untere Grenze <m>o</m> variieren, indem man die <m>o_i</m> alle zugelassenen Werte annehmen
+            läßt <m>(o = o[n])</m>, so liefert <xref ref="behr-1928-eq-88" text="custom">(88)</xref> ein Gleichungsystem, aus dem
+            man sukzessive alle <m>\gamma^\infty</m>, die in <xref ref="behr-1928-eq-87a" text="custom">(87a)</xref> genannt sind, als null erweisen kann.
+            Wir haben die Größen <m>\gamma</m> nicht wegen ihrer Eigenschaft <xref ref="behr-1928-eq-87a" text="custom">(87a)</xref> angeführt <mdash/>
+            diese Eigenschaft haben auch andere Größen <mdash/>, sondern weil sie unter
+            gewissen Voraussetzungen eine besonders einfache Transformation erfahren.
+            Bilden wir nach <xref ref="behr-1928-eq-83" text="custom">(83)</xref> die Identität
+            <md>
+                <mrow>\pi^{(m+1)}(1, 1, 1, \dots, 1) = \sum_{e_i} \gamma'(e_1 \dots e_n) \cdot g^{(m)}(e_1 \dots e_n)</mrow>
+                <mrow>\equiv \sum_{e_i} \gamma(e_1 \dots e_n) \cdot g^{(m+1)}(e_1 \dots e_n).</mrow>
+            </md>
+        </p>
+        <p>
+            Jetzt setzen wir auf der rechten Seite für <m>g^{(m+1)}</m> den Ausdruck aus
+            <xref ref="behr-1928-eq-84" text="custom">(84)</xref> ein, ordnen nach <m>g^{(m)}</m> und finden durch Vergleich beider Seiten der
+            vorstehenden Identität
+            <md>
+                <mrow xml:id="behr-1928-eq-89">\gamma'(z_1 \dots z_n) = \sum_{e_i} \gamma(e_1, e_2, \dots, e_n) \cdot h^{(1)} \begin{Bmatrix} e_1 \dots e_n \\ z_1 \dots z_n \end{Bmatrix} \tag{89}</mrow>
+                <mrow>(i = 1, \dots, n;\ z \lt = e).</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Transformation <xref ref="behr-1928-eq-89" text="custom">(89)</xref> brauchen wir nicht besonders zu untersuchen,
+            da sie <mdash/> formal <mdash/> völlig übereinstimmt mit der Transformation
+            <!-- page 749 (PDF 755) -->
+            <xref ref="behr-1928-eq-58" text="custom">(58)</xref>. Es gilt also <xref ref="behr-1928-eq-64" text="custom">(64)</xref> entsprechend:
+            <md>
+                <mrow xml:id="behr-1928-eq-90">\gamma^{(m)}(z_1 \dots z_n) = \sum_{e_i} \gamma(e_1, e_2, \dots, e_n) \cdot h^{(m)} \begin{Bmatrix} e_1 \dots e_n \\ z_1 \dots z_n \end{Bmatrix} \tag{90}</mrow>
+            </md>
+            und für <m>h^{(m)}</m> gilt genau die Gleichung <xref ref="behr-1928-eq-69" text="custom">(69)</xref>, nur daß wir den Buchstaben <m>f</m>
+            durch <m>h</m> ersetzen müssen. Damit ist die <m>m</m>-fache Transformation der statistischen
+            Korrelationsmaße <m>\gamma</m> in allgemeinster Form behandelt. Wir wenden
+            uns nun einem Spezialfall zu, der die Einführung gerade der Funktionen
+            <m>\gamma</m> als Maße rechtfertigen wird. Zu diesem Zweck leiten wir aus der
+            Formel <xref ref="behr-1928-eq-82a" text="custom">(82a)</xref>, indem wir für die <m>f^{(1)}</m> auf der rechten Seite die Werte aus
+            <xref ref="behr-1928-eq-78" text="custom">(78)</xref> einsetzen, folgende Formel ab:
+            <md>
+                <mrow xml:id="behr-1928-eq-91">d^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ u_1 \dots u_n \end{Bmatrix} = \sum_{r_i} (\omega_1(r_1) \cdot \omega_1({\ast})^{(c-1)})_{u_1} \dots (\omega_n(r_n) \cdot \omega_n({\ast})^{(c-1)})_{u_n} \tag{91}</mrow>
+                <mrow>(i = 1, \dots, n);</mrow>
+            </md>
+            <m>r_i = 1, 2</m>; <m>r_1 = 1</m>; <m>a = \gt u</m>; wenn <m>a_i = a_k</m>, so ist <m>r_i = r_k</m>; <m>c</m> ist die Anzahl
+            der verschiedenen Zahlwerte, die sich unter <m>u_1, u_2, \dots, u_n</m> finden.
+        </p>
+        <p>
+            Diese Formel wollen wir auf den speziellen Fall anwenden, in dem
+            die <m>w_i(a_i)</m> in <xref ref="behr-1928-eq-77" text="custom">(77)</xref> nicht symbolische Faktoren, sondern wirkliche Zahlen
+            sind und der Bedingung unterliegen
+            <md>
+                <mrow xml:id="behr-1928-eq-92">0 \leqq w_i(a_i) \leqq 1; \quad \omega_i({\ast}) = 1. \tag{92}</mrow>
+            </md>
+            <!-- As printed: w_i(a_i) is set with a Latin w, here and in the sentence before, beside ω_i(∗). -->
+        </p>
+        <p>
+            Für diese speziellen Werte geht <xref ref="behr-1928-eq-91" text="custom">(91)</xref> über in
+            <md>
+                <mrow xml:id="behr-1928-eq-93">d^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ u_1 \dots u_n \end{Bmatrix} = \sum_{r_i} \omega_1(r_1) \cdot \omega_2(r_2) \dots \omega_n(r_n) \qquad (i = 1, \dots, n); \tag{93}</mrow>
+            </md>
+            <m>(a = \gt u;\ r_i = 1, 2;\ r_1 = 1;\ \text{wenn } a_i = a_k, \text{ so ist } r_i = r_k)</m>.
+        </p>
+        <p>
+            An dieser Gleichung ist das Wesentlichste, daß die rechte Seite von <m>u</m>
+            unabhängig ist. Es ist also
+            <md>
+                <mrow xml:id="behr-1928-eq-94">d^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ u_1 \dots u_n \end{Bmatrix} = d^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix} \qquad (a = \gt u). \tag{94}</mrow>
+            </md>
+        </p>
+        <p>
+            Aus <xref ref="behr-1928-eq-86" text="custom">(86)</xref> folgt
+            <md>
+                <mrow xml:id="behr-1928-eq-95">d^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix} = h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix}. \tag{95}</mrow>
+            </md>
+        </p>
+        <p>
+            Ziehen wir diese Gleichung von <xref ref="behr-1928-eq-86" text="custom">(86)</xref> ab, so folgt wegen <xref ref="behr-1928-eq-94" text="custom">(94)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-96">0 = \sum_{z_i}{}' h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ z_1 \dots z_n \end{Bmatrix} \qquad (i = 1, \dots, n;\ u \lt = z \lt = a). \tag{96}</mrow>
+            </md>
+        </p>
+        <p>
+            Hierbei soll der Strich bei <m>\sum'</m> andeuten, daß der Summand
+            <m>h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix}</m> auszulassen ist. Hält man nun in <xref ref="behr-1928-eq-96" text="custom">(96)</xref> zunächst die <m>a_i</m> fest
+            und läßt die <m>u_i</m> variieren, jedoch so, daß die symbolische Ungleichung
+            <!-- page 750 (PDF 756) -->
+            <m>u \lt = a</m> erfüllt bleibt, so erhält man, wenn man hernach auf die <m>a_i</m> variiert,
+            Gleichungssysteme, aus denen man der Reihe nach alle
+            <md>
+                <mrow xml:id="behr-1928-eq-97">h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ z_1 \dots z_n \end{Bmatrix} \tag{97}</mrow>
+            </md>
+            in <xref ref="behr-1928-eq-96" text="custom">(96)</xref> als null erweisen kann.
+        </p>
+        <p>
+            Jetzt folgt sofort aus <xref ref="behr-1928-eq-84" text="custom">(84)</xref>
+            <md>
+                <mrow xml:id="behr-1928-eq-98">\gamma'(z_1, z_2, \dots, z_n) = \gamma(z_1, z_2, \dots, z_n) \cdot h^{(1)} \begin{Bmatrix} z_1 \dots z_n \\ z_1 \dots z_n \end{Bmatrix}. \tag{98}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir erkennen also, daß <mdash/> unter der Voraussetzung <xref ref="behr-1928-eq-92" text="custom">(92)</xref> <mdash/> die als
+            statistische Korrelationsmaße bezeichneten Größen <m>\gamma</m> eine ganz besonders
+            einfache Transformation erfahren, und darum bieten sie sich von selbst als
+            die natürlichen Maße an. Es sei hervorgehoben, daß die Voraussetzung
+            <xref ref="behr-1928-eq-92" text="custom">(92)</xref> nicht die Unabhängigkeit der Erbfaktoren bedeutet, von der in den
+            <xref ref="behr-1928-sec-1" text="custom">§§ 1</xref> bis <xref ref="behr-1928-sec-4" text="custom">4</xref> die Rede war. Auf diesen Fall kommt man erst, wenn man setzt
+            <md>
+                <mrow xml:id="behr-1928-eq-99">\omega_i(a_i) = \frac{1}{2}; \quad i = 2. \dots, n; \quad \omega_1(a_1) = w_1({\ast}) = 1 \quad [\text{siehe } (77\text{a})]. \tag{99}</mrow>
+            </md>
+            <!-- As printed: "i = 2. …, n" with a point after 2, and w_1(∗) with a Latin w. -->
+        </p>
+        <p>
+            Wegen <xref ref="behr-1928-eq-97" text="custom">(97)</xref> folgt aus <xref ref="behr-1928-eq-84" text="custom">(84)</xref>
+            <md>
+                <mrow>g^{(m+1)}(a_1, a_2, \dots, a_n) = g^{(m)}(a_1, a_2, \dots, a_n) \cdot h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nun folgt aus <xref ref="behr-1928-eq-81" text="custom">(81)</xref>, <xref ref="behr-1928-eq-93" text="custom">(93)</xref> und <xref ref="behr-1928-eq-95" text="custom">(95)</xref>, daß
+            <md>
+                <mrow xml:id="behr-1928-eq-100a">g^{(1)}(a_1 \dots a_n) = h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix}, \tag{100a}</mrow>
+            </md>
+            so daß also
+            <md>
+                <mrow xml:id="behr-1928-eq-100">g^{(m)}(a_1, a_2, \dots, a_n) = (g^{(1)}(a_1, a_2, \dots, a_n))^m. \tag{100}</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist klar, daß unter der Wirkung von <xref ref="behr-1928-eq-92" text="custom">(92)</xref> sich noch andre Vereinfachungen
+            ergeben müssen; so wird z.<nbsp/>B. auch <m>f^{(m)} \begin{Bmatrix} o_{|} \\ u_{|1} \end{Bmatrix}</m> in <xref ref="behr-1928-eq-69" text="custom">(69)</xref> in einfacher
+            Weise berechenbar, woraus sich dann wieder gewisse Identitäten
+            ergeben. Doch wollen wir auf alle diese Formeln nicht eingehen und zum
+            Schluß nur noch die Frage beantworten: Was wird aus <xref ref="behr-1928-eq-100" text="custom">(100)</xref>, wenn man
+            die Voraussetzung <xref ref="behr-1928-eq-99" text="custom">(99)</xref> einführt? Nach <xref ref="behr-1928-eq-81" text="custom">(81)</xref> ist
+            <md>
+                <mrow xml:id="behr-1928-eq-101">g^{(1)}(a_1, a_2, \dots, a_n) = \sum_{o_i} w^{(1)}(o_1 \dots o_n) \qquad (i = 1, \dots, n) \tag{101}</mrow>
+                <mrow>(o_1 = 1;\ o_i = 1, 2;\ i = 2, \dots, n;\ a = \gt o).</mrow>
+            </md>
+            <!-- As printed: w^(1) with a Latin w in (101). -->
+            Der einzelne Summand dieser Summe hat wegen <xref ref="behr-1928-eq-99" text="custom">(99)</xref> und <xref ref="behr-1928-eq-77" text="custom">(77)</xref> den Wert
+            <m>2^{1-n}</m>. Ist <m>\alpha</m> die Anzahl der verschiedenen Zahlwerte, die sich unter den
+            <m>a_1, a_2, \dots, a_n</m> in <xref ref="behr-1928-eq-101" text="custom">(101)</xref> finden, so ist <m>2^{\alpha-1}</m> die Anzahl der Summanden auf
+            der rechten Seite von <xref ref="behr-1928-eq-101" text="custom">(101)</xref>. Also ist
+            <md>
+                <mrow xml:id="behr-1928-eq-102">g^{(1)}(a_1 \dots a_n) = 2^{\alpha-n} \quad \text{und nach (100):} \quad g^{(m)}(a_1 \dots a_n) = (2^m)^{\alpha-n}. \tag{102}</mrow>
+            </md>
+        </p>
+        <!-- page 751 (PDF 757) -->
+        <p>
+            Setzt man diesen Wert in <xref ref="behr-1928-eq-83" text="custom">(83)</xref> ein, so folgt <mdash/> wegen <xref ref="behr-1928-eq-57" text="custom">(57)</xref> <mdash/>
+            <md>
+                <mrow>\sigma_1^m \sigma_2^m \dots \sigma_n^m = \sum_{a_i} \gamma(a_1, a_2, \dots, a_n) \cdot (2^m)^{\alpha-n} \qquad (i = 1, \dots, n).</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist klar, daß diese Gleichung mit der identisch ist, die aus <xref ref="behr-1928-eq-50" text="custom">(50)</xref>
+            folgt, wenn man dort die rechte Seite nach Potenzen von <m>\frac{1}{2^m}</m> entwickelt.
+            Aus <xref ref="behr-1928-eq-102" text="custom">(102)</xref> und <xref ref="behr-1928-eq-100a" text="custom">(100a)</xref> folgt: <m>h^{(1)} \begin{Bmatrix} a_1 \dots a_n \\ a_1 \dots a_n \end{Bmatrix} = 2^{\alpha-n}</m>, so daß sich also im
+            Falle der unabhängigen Erbfaktoren [siehe <xref ref="behr-1928-eq-99" text="custom">(99)</xref>] ergibt:
+            <md>
+                <mrow xml:id="behr-1928-eq-103">\gamma'(a_1, a_2, \dots, a_n) = \gamma(a_1, a_2, \dots, a_n) \cdot 2^{\alpha-n}. \tag{103}</mrow>
+            </md>
+            <!-- On the right of (103) the page prints "a_2, …. a_n", the last comma as a point. -->
+        </p>
+        <p>
+            Diese Gleichung, die also besagt, daß die statistischen Korrelationsmaße
+            beim Übergang von einer Generation zur folgenden in geometrischer
+            Progression klein werden, kann geradezu als Definition des mendelistischen
+            Erbganges aufgefaßt werden, wofern es sich um nichtgekoppelte Erbfaktoren
+            handelt. Daß der allgemeineren Gleichung <xref ref="behr-1928-eq-98" text="custom">(98)</xref>, die mit <xref ref="behr-1928-eq-103" text="custom">(103)</xref> in
+            der Form übereinstimmt, auch eine solche <em>biologische</em> Bedeutung zugesprochen
+            werden kann, ist nach den bisher vorliegenden Untersuchungen
+            der Biologen nicht anzunehmen.
+        </p>
+        <p>
+            (Eingegangen am 20. 10. 1927.)
+        </p>
+    </section>
 </chapter>
