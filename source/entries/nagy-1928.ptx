@@ -1,8 +1,396 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="nagy-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die charakteristischen Zahlen einer Kurve vom Maximal-Klassenindex</title>
+    <!-- Byline as printed: "Von Julius v. Sz. Nagy in Klausenburg." -->
     <author>Julius v. Sz. Nagy</author>
+
+    <!-- page 164 (PDF 170) -->
+    <!-- Original: 1. Einleitung. -->
+    <section xml:id="nagy-1928-sec-1">
+    <title>Einleitung</title>
     <p>
-        Not yet transcribed (printed pages 164-178).
+        <!-- Footnote 1 is attached in the original to the last word of the article's title ("Maximal-Klassenindex¹)"); PreTeXt allows no footnote in a title, so it hangs on the first words here. -->
+        Unter<!-- Original: footnote 1 --><fn xml:id="nagy-1928-fn-1">Diese Abhandlung wurde am 17. Mai 1926 der ungarischen Akademie der Wissenschaften vorgelegt.</fn> einer <em>Kurve</em> verstehen wir eine reelle stetige und geschlossene ebene Kurve, die aus endlichvielen konvexen Bögen besteht und in jedem Punkte eine bestimmte, mit dem Berührungspunkte sich stetig ändernde Tangente hat. Die Klasse bzw. der Klassenindex der Kurve ist die größte bzw. kleinste Anzahl der Tangenten der Kurve, die von einem beliebigen Punkte ihrer Ebene ausgehen.
     </p>
+    <p>
+        In einer vorigen Abhandlung<!-- Original: footnote 2 --><fn xml:id="nagy-1928-fn-2"><articletitle><q>Über Kurven vom Maximal-Klassenindex. Über Kurven vom Maximalindex</q></articletitle>, <pubtitle>Math. Annalen</pubtitle> 89 (1923), S. 32<ndash/>75 [Berichtigung <pubtitle>Math. Annalen</pubtitle> 90 (1923), S. 142 bis 143]. Diese Abhandlung wird im folgenden mit. A. zitiert.</fn> haben wir für eine Kurve <m>n</m>-ter Klasse vom Maximal-Klassenindex das Geschlecht <m>p</m> mit dem Zusammenhange eines gewissen, der Kurve zugehörigen Gebietes <m>T</m> definiert. Dieses Gebiet wird von den Punkten der Ebene gebildet, aus denen <m>n - 2</m> Tangenten an die Kurve gezogen werden können. Ist das Gebiet <m>T</m> <m>p + 1</m>-fach zusammenhängend, so ist <m>p</m> das Geschlecht der Kurve. Zerfällt das Gebiet <m>T</m> in die zusammenhängenden Gebiete <m>T_1, T_2, \dots, T_k</m> mit dem Zusammenhange <m>p_1 + 1, p_2 + 1, \dots, p_k + 1</m>, so ist
+        <md>
+            <mrow>p = p_1 + p_2 + \dots + p_k - k + 1.</mrow>
+        </md>
+    </p>
+    <p>
+        In dieser Abhandlung beweisen wir die folgenden Hauptsätze:
+    </p>
+    <!-- Original: I. (no heading word; the statement is set in italics) -->
+    <theorem xml:id="nagy-1928-thm-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Hat eine ebene Kurve <m>n</m>-ter Klasse vom Maximal-Klassenindex <m>r</m> Spitzen erster Art, <m>t</m> Doppeltangenten, <m>w</m> Wendetangenten (<m>w = 0</m> oder <m>1</m>)
+                <!-- page 165 (PDF 171) -->
+                und das Geschlecht <m>p</m>, so sind
+                <md>
+                    <mrow>r = n - 2 + 2p \quad \text{und} \quad t + w = \frac{(n-1)(n-2)}{2} - p.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: II. -->
+    <theorem xml:id="nagy-1928-thm-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Stimmen für eine algebraische Kurve vom Maximal-Klasssenindex die algebraische und Realitätsklasse überein, so stimmt auch das algebraische und das Realitätsgeschlecht überein und die Kurve hat nur reelle Tangentensingularitäten.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: III. -->
+    <theorem xml:id="nagy-1928-thm-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Eine einzügige algebraische Kurve von der algebraischen Klasse <m>n</m> und vom Klassenindex <m>n - 2</m> ist entweder rational oder elliptisch.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Auf Grund des Dualitätsprinzips lassen sich entsprechende Sätze für die ebenen Kurven vom Maximalindex aussprechen.
+    </p>
+    <p>
+        Der zu Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> duale Satz ist eine Verallgemeinerung einiger Sätze von Herrn C. Juel über die Anzahl der Doppelpunkte und der Wendetangenten für eine ebene Projektion einer Raumkurve vom Maximalindex, die auf einer Regelfläche zweiter Ordnung liegt<!-- Original: footnote 3 --><fn xml:id="nagy-1928-fn-3"><articletitle><q>Die gewundenen Kurven vom Maximalindex auf einer Regelfläche zweiter Ordnung,</q></articletitle> <pubtitle>Kgl. Danske Vidensk. Selks. Skrifter, Nat. og Math. Afd.</pubtitle>, 8. Raekke (1917), S. 279<ndash/>294.</fn>.
+    </p>
+    </section>
+
+    <!-- Original: 2. Elementare Deformationen. -->
+    <section xml:id="nagy-1928-sec-2">
+    <title>Elementare Deformationen</title>
+    <p>
+        Wir beweisen unsere Sätze mittels fünf elementarer Deformationen <m>\alpha, \beta, \gamma, \delta</m> und <m>\varepsilon</m>.
+    </p>
+    <p>
+        Wir ersetzen einen Elementarbogen <m>\arc{AB}</m> einer Kurve <m>C</m> vom Maximalindex<!-- The line ends "Maximal-" and the next begins "index"; joined as the entry's "Maximalindex" (PDF 171). -->, die keine Wendetangente hat, durch einen Elementarbogen mit denselben Endpunkten, so daß die Punkte <m>A</m> und <m>B</m> für die neue Kurve <m>C'</m> ebensolche (gewöhnliche Punkte oder Spitzen erster Art) Punkte sind, wie sie für <m>C</m> waren. Liegt kein Punkt von <m>C</m> im Gebiete zwischen den zwei Elementarbögen mit den Endpunkten <m>A</m> und <m>B</m>, so wendet man auf die Kurve <m>C</m> eine <em>Deformation</em> <m>\alpha</m> an.
+    </p>
+    <p>
+        Ersetzt man die Elementarbögen <m>\arc{AS}</m> und <m>\arc{SB}</m> der Kurve <m>C</m>, von denen im Punkte <m>S</m> eine Spitze erster Art gebildet wird, durch solche Elementarbögen <m>\arc{AS}'</m> und <m>\arc{S'B}</m>, von denen im Punkte <m>S'</m> eine Spitze erster Art gebildet wird, sind ferner die Punkte <m>A</m> und <m>B</m> für die neue Kurve <m>C'</m> ebensolche Punkte, wie für die Kurve <m>C</m>, und liegt endlich kein Punkt der Kurve <m>C</m> in dem von den Bögen <m>ASB</m> und <m>AS'B</m> begrenzten Gebiete, so wendet man auf die Kurve <m>C</m> eine <em>Deformation</em> <m>\beta</m> an.
+    </p>
+    <p>
+        Wir wenden auf die Kurve <m>C</m> die <em>Deformation</em> <m>\gamma</m> an, wenn wir einen ihrer Elementarbögen durch eine Deformation <m>\alpha</m> so lange deformieren, bis er einen anderen Elementarbogen von <m>C</m> berührt. Die so erhaltenen zwei, einander berührenden Elementarbögen liegen an den entgegengesetzten
+        <!-- page 166 (PDF 172) -->
+        Seiten der gemeinsamen Tangente. Dies folgt aus der Eigenschaft der Kurve <m>C</m> vom Maximal-Klassenindex, daß man aus einem Punkte der Ebene entweder die konvexen oder die konkaven Seiten der Kurve <m>C</m> erreichen kann, ohne die Kurve zu überschreiten<!-- Original: footnote 4 --><fn xml:id="nagy-1928-fn-4">Vgl. A., S. 50.</fn>.
+    </p>
+    <p>
+        Die Kurve <m>C'</m>, in welche die Kurve <m>C</m> durch Deformationen <m>\alpha</m>, <m>\beta</m> und <m>\gamma</m> überführt wird, ist wieder vom Maximal-Klassenindex, weil sie keine stationäre und keine Wendetangente hat und weil man aus einem Punkte der Ebene dieselben Seiten ihrer Elementarbögen erreichen kann. Bewegt sich ein Punkt <m>P</m> in der Ebene, so kann sich die Anzahl der Tangenten der Kurve <m>C</m> aus dem Punkte <m>P</m> nur dann ändern, wenn der Punkt <m>P</m> die Kurve <m>C</m> überschreitet. Die Veränderung ist <m>+ 2</m> bzw. <m>- 2</m>, je nachdem der Punkt <m>P</m> einen Elementarbogen von <m>C</m> von seiner konkaven bzw. von seiner konvexen Seite aus übertritt.
+    </p>
+    <p>
+        Berühren die Elementarbögen <m>\arc{AB}</m> und <m>\arc{CD}</m> der Kurve <m>C</m> (nach der Durchführung einer Deformation <m>\gamma</m>) einander im Punkte <m>M</m>, so bildet der Elementarbogen <m>\arc{AM}</m> mit einem der Elementarbögen <m>\arc{CM}</m> und <m>\arc{DM}</m> im Punkte <m>M</m> eine Spitze erster Art. Ist <m>\arc{CM}</m> dieser Elementarbogen, so bilden auch die Elementarbögen <m>\arc{BM}</m> und <m>\arc{DM}</m> im Punkte <m>M</m> wieder eine Spitze erster Art. Durch die <em>Deformation</em> <m>\delta</m> werden diese zwei Spitzen im Punkte <m>M</m> voneinander getrennt.
+    </p>
+    <p>
+        Die <em>Deformation</em> <m>\varepsilon</m> bringt durch Deformationen <m>\beta</m> die durch eine Deformation <m>\delta</m> entstandenen zwei Spitzen voneinander in endlichen Abstand.
+    </p>
+    <p>
+        Die Umkehrung einer Elementardeformation <m>\alpha</m> bzw. <m>\beta</m> ist wieder eine Deformation <m>\alpha</m> bzw. <m>\beta</m>. Unter den fünf Elementardeformationen ist nur die Deformation <m>\delta</m> unstetig.
+    </p>
+    </section>
+
+    <!-- Original: 3. Die Anwendbarkeit der Deformationen γ, δ, ε auf eine im Endlichen liegende einzügige Kurve C n-ter Klasse vom Maximal-Klassenindex und vom Geschlechte eins. -->
+    <section xml:id="nagy-1928-sec-3">
+    <title>Die Anwendbarkeit der Deformationen <m>\gamma, \delta, \varepsilon</m> auf eine im Endlichen liegende einzügige Kurve <m>C</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex und vom Geschlechte eins</title>
+    <p>
+        Die Deformationen <m>\alpha</m> und <m>\beta</m> lassen sich auf jede Kurve vom Maximal-Klassenindex anwenden. Wir wollen jetzt beweisen, daß man auf eine einzügige, im Endlichen liegende Kurve <m>C</m> vom Maximal-Klassenindex, deren Ordnung <m>n \gt 3</m> und deren Geschlecht eins ist, auch die Deformation <m>\gamma</m> (und nachher die Deformationen <m>\delta</m> und <m>\varepsilon</m>) anwenden kann.
+    </p>
+    <p>
+        Die Kurve <m>C</m> hat das Geschlecht eins, also bilden die Punkte, aus denen <m>n - 2</m> Tangenten an die Kurve gehen, ein zweifach zusammenhängendes Gebiet <m>T_1</m>. Wegen der Einzügigkeit von <m>C</m> ist demnach das von <m>C</m> begrenzte endliche Gebiet <m>T_0</m> (aus dessen Punkten an die Kurve
+        <!-- page 167 (PDF 173) -->
+        <m>n</m> Tangenten gehen) einfach zusammenhängend. Aus einem Punkte des Gebietes <m>T_1</m> bzw. <m>T_0</m> ist die konkave bzw. konvexe Seite der Kurve erreichbar, ohne die Kurve zu überschreiten.
+    </p>
+    <p>
+        Ist <m>P</m> das kleinste geradlinige konvexe Polygon, das sich um die Spitzen der Kurve <m>C</m> spannen läßt, so hat die Kurve keinen Punkt außerhalb des Polygones <m>P</m>.
+    </p>
+    <p>
+        Würde nämlich die im Endlichen liegende Kurve <m>C</m> von einer Stützgeraden <m>e</m> des Polygons <m>P</m> geschnitten, so gäbe es auf der mit <m>P</m> entgegengesetzten Seite der Geraden <m>e</m> eine mit <m>e</m> parallele Gerade <m>e_1</m>, von der die Kurve <m>C</m> nicht getroffen wird. Läßt man nun eine Gerade <m>g</m> von <m>e_1</m> ausgehend parallel der Geraden <m>e</m> sich nähern, so wird die erste der Geraden <m>g</m>, von der die Kurve <m>C</m> getroffen wird, eine Tangente <m>t</m>, weil kein singulärer Punkt der Kurve außerhalb des Polygons <m>P</m> liegen kann.
+    </p>
+    <p>
+        Auf der Tangente <m>t</m> kann man aber im Berührungspunkte die konvexe Seite der Kurve erreichen. Daraus folgt, daß man aus den Punkten der Geraden <m>e_1</m> und <m>t</m> die konvexe Seite der Kurve erreichen kann. Dies ist aber unmöglich, weil das einfach zusammenhängende Gebiet <m>T_0</m> keine ganze Geraden enthalten kann. Daraus folgt die Richtigkeit der Behauptung. Aus der Behauptung geht insbesondere hervor, daß das Polygon <m>P</m> mindestens drei Eckpunkte enthält, da sich die Kurve <m>C</m> andernfalls nach dem Bewiesenen auf einen Punkt bzw. auf eine Strecke reduzieren müßte.
+    </p>
+    <p>
+        Die Kurve hat also mindestens drei Spitzen. Hat die Kurve <m>C</m> genau drei Spitzen erster Art, so besteht sie aus drei Elementarbögen, deren Endpunkte die Spitzen der Kurve sind. Bezeichnen nämlich <m>A</m> und <m>B</m> zwei Spitzen der Kurve <m>C</m>, so schneidet die Stützgerade <m>AB</m> des Polygons <m>P</m> den singularitätenfreien Bogen <m>\arc{AB}</m> außerhalb der Punkte <m>A</m> und <m>B</m> in keinem anderen Punkte. Daraus folgt, daß der Bogen <m>\arc{AB}</m> ein Elementarbogen ist. Eine solche Kurve ist dritter Klasse und hat keine Doppeltangente<!-- Original: footnote 5 --><fn xml:id="nagy-1928-fn-5">Vgl. A., S. 60.</fn>.
+    </p>
+    <p>
+        Ist die Klasse <m>n</m> der Kurve <m>C</m> vom Maximal-Klassenindex vom Geschlechte eins größer als drei, so ist auch die Anzahl <m>r</m> der Spitzen größer als drei. Sobald <m>r \gt 3</m> ist, kann angenommen werden, daß die Kurve auch einen Elementarbogen hat, dessen Endtangenten sich im Gebiete <m>T_1</m> schneiden. Tritt dies nicht ein, so zeigen wir, daß die Kurve <m>C</m> sich durch Deformationen <m>\alpha</m> und <m>\beta</m> in eine Kurve <m>C'</m> überführen läßt, für welche die Annahme erfüllt ist.
+    </p>
+    <p>
+        Läuft ein Punkt die Kurve <m>C</m> in positiver Richtung um (so daß das endliche Gebiet <m>T_0</m> links bleibt), so werde die Reihenfolge der Spitzen bzw. ihrer Tangenten mit <m>A_1, A_2, \dots, A_r</m> bzw. <m>a_1, a_2, \dots, a_r</m> bezeichnet. Aus
+        <!-- page 168 (PDF 174) -->
+        der Annahme, daß die Kurve <m>C</m> keinen solchen Elementarbogen hat, dessen Endtangenten sich im Gebiete <m>T_1</m> schneiden, folgt, daß die singularitätenfreien Bögen <m>\arc{A_1A_2}, \arc{A_2A_3}, \dots, \arc{A_rA_1}</m> alle Elementarbögen, die Winkel <m>(a_1a_2), (a_2a_3), \dots, (a_ra_1)</m> alle positiv und kleiner als <m>\pi</m> sind und ihre Summe <m>2\pi</m> ausmacht.
+    </p>
+    <p>
+        Ist nämlich <m>B_k</m> der Schnittpunkt der Geraden <m>a_k</m> und <m>a_{k+1}</m> und durchläuft der Punkt <m>P</m>, dessen Tangente <m>p</m> ist, den Bogen <m>\arc{A_kA_{k+1}}</m> <m>(k = 1, 2, \dots, r;\ A_{r+1} \equiv A_1)</m> von <m>A_k</m> aus, so durchläuft der Schnittpunkt <m>Q</m> der Tangenten <m>a_k</m> und <m>p</m> die im Gebiete <m>T_0</m> liegende endliche Strecke <m>A_kB_k</m> einfach. Der Punkt <m>Q</m> bewegt sich nämlich auf <m>a_k</m> in einem bestimmten Sinne, während der Punkt <m>P</m> den von Singularitäten freien Bogen <m>\arc{A_kA_{k+1}}</m> durchläuft, und er kann aus dem Gebiete <m>T_0</m> nicht austreten. Widrigenfalls gäbe es auf dem Bogen <m>\arc{A_kA_{k+1}}</m> einen Elementarbogen, dessen Tangenten einander im Gebiete <m>T_1</m> schneiden würden.
+    </p>
+    <p>
+        Aus dem Gesagten folgt, daß der Bogen <m>\arc{A_kA_{k+1}}</m> ein Elementarbogen ist, der ganz im Dreiecke <m>A_kB_kA_{k+1}</m> liegt. Ähnlicherweise liegt der Elementarbogen <m>\arc{A_{k+1}A_{k+2}}</m> im Dreiecke <m>A_{k+1}B_{k+1}A_{k+2}</m>, daß außer den gemeinsamen Punkten der Strecken <m>A_{k+1}B_k</m> und <m>A_{k+1}B_{k+1}</m> mit dem Dreiecke <m>A_kB_kA_{k+1}</m> keinen anderen gemeinsamen Punkt haben kann. Die Winkel <m>(a_1, a_2), (a_2, a_3), \dots, (a_r, a_1)</m> sind also alle positiv und kleiner als <m>\pi</m> und ihre Summe macht <m>2\pi</m> aus.
+    </p>
+    <p>
+        Es gibt also wenigstens ein Paar der nacheinander folgenden Winkel, deren Summe kleiner als <m>\pi</m> ist. Angenommen also, daß <m>(a_1a_2) + (a_2a_3) \lt \pi</m> und <m>A_2'</m> ein Punkt desjenigen Gebietes ist, welches von den Geraden <m>a_1</m> und <m>a_3</m> und von den Elementarbögen <m>\arc{A_1A_2}</m> und <m>\arc{A_2A_3}</m> begrenzt wird, so kann man den Bogen <m>A_1A_2A_3</m> durch eine Deformation <m>\beta</m> in den Bogen <m>A_1A_2'A_3</m> überführen, so daß die Spitzentangente im Punkte <m>A_2'</m> mit <m>a_1</m> parallel ist. Die Endtangenten des Elementarbogens <m>\arc{A_1A_2'}</m> schneiden einander also im Gebiete <m>T_1</m>. (<xref ref="nagy-1928-fig-1" text="custom">Fig. 1</xref>.)
+    </p>
+    <!-- Original: Fig. 1 (set beside the paragraph above; no caption beyond the label) -->
+    <figure xml:id="nagy-1928-fig-1">
+        <caption/>
+        <image source="nagy-1928-figure-1" width="50%">
+            <description><p>Three cusps A₁, A₂, A₃ of the curve, joined by two concave arcs drawn heavy: A₁ to A₂ and A₂ to A₃; short heavy pieces of the neighbouring arcs rise from A₁ on the left and from A₃ towards the upper right. The cusp tangents a₁ (through A₁, slanting up to the right), a₂ (through A₂, nearly vertical) and a₃ (through A₃, slanting down to the right across the figure) are thin straight lines. A dashed arc runs from A₁ to a point A₂′ just left of a₂ above A₂, and a second dashed arc from A₂′ to A₃; the dashed tangent a₂′ at A₂′ is drawn parallel to a₁.</p></description>
+        </image>
+    </figure>
+    <p>
+        Ist nun <m>\arc{AB}</m> ein Elementarbogen der Kurve <m>C</m>, dessen Endtangenten einander im Gebiete <m>T_1</m> schneiden, so kann man auf ihn die Deformation <m>\gamma</m> anwenden, weil es in dem von dem Elementarbogen <m>\arc{AB}</m> und von seinen Endtangenten begrenzten endlichen Gebiete auch solche Elemantarbögen
+        <!-- page 169 (PDF 175) -->
+        mit den Endpunkten <m>A</m> und <m>B</m> gibt, von denen der übrigbleibende Bogen der Kurve <m>C</m> geschnitten wird. Daraus folgt, daß die Deformationen <m>\gamma, \delta, \varepsilon</m> auf eine im Endlichen liegende Kurve <m>n\,(\gt 3)</m>-ter Klasse vom Geschlechte eins <mdash/> nach entsprechenden Deformationen <m>\alpha</m> und <m>\beta</m> <mdash/> immer anwendbar sind.
+    </p>
+    </section>
+
+    <!-- Original: 4. Die Einwirkungen der Elementardeformationen auf die Klasse und die Anzahl der Doppeltangenten einer Kurve n-ter Klasse vom Maximal-Klassenindex ohne Wendetangente. -->
+    <section xml:id="nagy-1928-sec-4">
+    <title>Die Einwirkungen der Elementardeformationen auf die Klasse und die Anzahl der Doppeltangenten einer Kurve <m>n</m>-ter Klasse vom Maximal-Klassenindex ohne Wendetangente</title>
+    <p>
+        Eine Kurve <m>C</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex, die keine Wendetangente hat, geht durch die Elementardeformationen in eine Kurve <m>C'</m> über, die wieder vom Maximal-Klassenindex ist. Die Kurve <m>C'</m> hat nämlich keinen Doppelpunkt, keine stationäre und Wendetangente und aus einem Punkte der Ebene können entweder die konvexen oder die konkaven Seiten der Elementarbögen der Kurve <m>C'</m> erreicht werden, ohne <m>C'</m> zu überschreiten. Wird also bewiesen, daß aus einem Punkte, von dem dieselbe (konvexe oder konkave) Seite der Kurven <m>C</m> und <m>C'</m> erreicht werden kann, an beide Kurven die gleiche Anzahl von Tangenten gezogen werden kann, so haben die Kurven <m>C</m> und <m>C'</m> dieselbe Klasse.
+    </p>
+    <p>
+        Bedeutet <m>P</m> den Schnittpunkt der Endtangenten des Elementarbogens <m>\arc{AB}</m> und wendet man auf diesen Elementarbogen die Deformationen <m>\alpha</m>, <m>\gamma</m> oder <m>\delta</m> an, so gehen dieselben Tangenten an beide Kurven <m>C</m> und <m>C'</m> aus dem Punkte <m>P</m>. Deformiert man die Elementarbögen <m>\arc{AS}</m> und <m>\arc{SB}</m>, von denen im Punkte <m>S</m> eine Spitze erster Art gebildet wird, durch eine Deformation <m>\beta</m> oder <m>\varepsilon</m>, so geht aus dem Schnittpunkte <m>P</m> der Tangenten der Kurve in den Punkten <m>A</m> und <m>B</m> noch eine und nur eine Tangente an jeden der beiden Bögen <m>ASB</m> und <m>AS'B</m>. Die Klassen der Kurven <m>C</m> und <m>C'</m> stimmen also überein.
+    </p>
+    <p>
+        Wendet man auf die Kurve <m>C</m> eine Deformation <m>\alpha</m> oder <m>\beta</m> an, so bleibt auch die Anzahl der Doppeltangenten unverändert, wie aus den Untersuchungen von Herrn A. Kneser über die Gestalten<!-- The final "n" of "Gestalten" is damaged in the print and looks like "r," (PDF 175). --> ebener Kurven folgt<!-- Original: footnote 6 --><fn xml:id="nagy-1928-fn-6"><articletitle><q>Einige allgemeine Sätze über die einfachsten Gestalten ebener Kurven</q></articletitle>, <pubtitle>Math. Annalen</pubtitle> 41 (1893), §§ 17<ndash/>19, S. 369<ndash/>376.</fn>.
+    </p>
+    <p>
+        Herr Kneser hat bewiesen, daß bei irgendeiner stetigen Deformation einer Kurve eine Doppeltangente einfach erhalten bleibt, solange ihre Berührungspunkte getrennt und nicht singulär sind. Man kann aber ebenso beweisen, daß eine Doppeltangente auch dann einfach erhalten bleibt, wenn die Berührungspunkte getrennt sind und einer oder beide von ihnen mit einer oder mit zwei Spitzen erster Art zusammenfallen. Daraus folgt, daß
+        <!-- page 170 (PDF 176) -->
+        die Anzahl der Doppeltangenten durch die Deformationen <m>\alpha</m> und <m>\beta</m> unverändert bleibt.
+    </p>
+    <p>
+        Durch irgendeine Deformation <m>\gamma</m> fallen zwei Doppeltangenten in eine zusammen, welche durch die Deformation <m>\delta</m> in die gemeinsame Tangente zweier Spitzen verwandelt wird. Diese gemeinsame Spitzentangente ist nur für eine Doppeltangente zu rechnen. Die nacheinandergeführten Deformationen <m>\gamma, \delta</m> und <m>\varepsilon</m> vermindern also die Anzahl der Doppeltangenten um eins und vergrößern die Anzahl der Spitzen, die durch die Deformationen <m>\alpha, \beta</m> und <m>\gamma</m> nicht verändert wird, um zwei.
+    </p>
+    </section>
+
+    <!-- Original: 5. Im Endlichen liegende einzügige Kurven vom Maximal-Klassenindex und vom Geschlechte eins. -->
+    <section xml:id="nagy-1928-sec-5">
+    <title>Im Endlichen liegende einzügige Kurven vom Maximal-Klassenindex und vom Geschlechte eins</title>
+    <p>
+        Wir bezeichnen mit <m>C^{(1)}</m> eine im Endlichen liegende Kurve <m>n</m>-ter Klasse vom Maximal-Klassenindex und vom Geschlechte eins, die <m>r</m> Spitzen erster Art und <m>t</m> Doppeltangenten hat. Durch Elementardeformationen, unter denen die Deformationen <m>\gamma</m> und <m>\delta</m> je einmal vorkommen, wird die Kurve <m>C^{(1)}</m> in eine zweizügige Kurve <m>C_1</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex überführt, die <m>r + 2</m> Spitzen und <m>t - 1</m> Doppeltangenten besitzt. Es ist klar, daß keiner der zwei Züge von <m>C_1</m> den anderen Zug umgibt.
+    </p>
+    <p>
+        Wir werden auf die zwei Züge der Kurve <m>C_1</m> vom Maximal-Klassenindex, die wieder Kurven vom Maximal-Klassenindex und vom Geschlechte eins sind, noch einmal die vorigen Deformationen an und wiederholen dieses Verfahren auf die entstandenen Kurvenzüge, solange die Deformationen <m>\gamma, \delta, \varepsilon</m> angewendet werden können, d. h. so lange, bis alle entstandenen Züge dritter Klasse mit drei Spitzen sind. Hat die Kurve <m>C^{(1)}</m> <m>r</m> Spitzen, so geht sie durch <m>(r - 3)</m>-malige Anwendung der Deformationen <m>\gamma, \delta, \varepsilon</m> in <m>r - 2</m> Züge dritter Klasse mit je drei Spitzen über, von denen keiner Zug einen anderen umschließen kann.
+    </p>
+    <p>
+        Die Klasse dieser aus <m>r - 2</m> Zügen dritter Klasse bestehenden Kurve <m>C_{r-3}</m> ist <m>r</m>, weil man aus einem innerhalb eines Zuges liegenden Punkte an diesen Zug drei Tangenten, an die übrigen <m>r - 3</m> Züge je eine Tangente ziehen kann. Die Klasse der Kurve <m>C_{r-3}</m> ist aber (nach § <xref ref="nagy-1928-sec-4" text="custom">4</xref>) <m>n</m>, also ist <m>r = n = n + 2p - 2</m>.
+    </p>
+    <p>
+        Die Anzahl der Doppeltangenten der Kurve <m>C^{(1)}</m> läßt sich auf Grund unseres folgenden Satzes bestimmen<!-- Original: footnote 7 --><fn xml:id="nagy-1928-fn-7"><articletitle><q>Über einen v. Staudtschen Satz</q></articletitle>, <pubtitle>Acta Litt. ac. Sc. Reg. Univ. Francisco-Josephinae, Szeged (Ungarn), Sect. Sc. Math.</pubtitle> 2 (1924), S. 67<ndash/>68.</fn>:
+    </p>
+    <!-- Original: IV. (no heading word; the statement is set in italics) -->
+    <theorem xml:id="nagy-1928-thm-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Haben die einzügigen ebenen Kurven <m>C_m</m> und <m>C_n</m> keinen gemeinsamen Punkt, keinen Doppelpunkt und keine stationäre und Wendetangente, liegt ferner die Kurve <m>C_m</m> im Endlichen und gehen endlich <m>n</m> bzw. <m>m</m>
+                <!-- page 171 (PDF 177) -->
+                Tangenten aus einem Punkte der Kurve <m>C_m</m> bzw. <m>C_n</m> an die andere Kurve, so haben die zwei Kurven <m>m\cdot n</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Nach diesem Satze haben je zwei Züge dritter Klasse der Kurve <m>C_{r-3}</m> je eine gemeinsame Tangente, die Kurve <m>C_{r-3}</m> hat also <m>\frac{(n-2)(n-3)}{2}</m> Doppeltangenten. Durch <m>(r - 3)</m>-fache Anwendung der Deformation <m>\delta</m> wurde die Anzahl der Doppeltangenten der Kurve <m>C^{(1)}</m> um <m>r - 3 = n - 3</m> vermindert, also ist
+        <md>
+            <mrow>t = \frac{(n-2)(n-3)}{2} + n - 3 = \frac{(n-1)(n-2)}{2} - 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Damit ist der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> für die Kurve <m>C^{(1)}</m> bewiesen.
+    </p>
+    </section>
+
+    <!-- Original: 6. Im Endlichen liegende Kurven vom Maximal-Klassenindex und vom Geschlechte null. -->
+    <section xml:id="nagy-1928-sec-6">
+    <title>Im Endlichen liegende Kurven vom Maximal-Klassenindex und vom Geschlechte null</title>
+    <p>
+        Nimmt man in der Ebene eine dreispitzige Kurve <m>\overline{C}</m> dritter Klasse an, welche die im Endlichen liegende Kurve <m>C^{(0)}</m> vom Maximal-Klassenindex und vom Geschlechte null umschließt, so kann man aus den Punkten des ringförmigen Gebietes zwischen den Kurven <m>C^{(0)}</m> und <m>\overline{C}</m> die konvexen Seiten beider Kurven erreichen. Verkleinert man die Kurve <m>\overline{C}</m> so lange, bis sie die Kurve <m>C^{(0)}</m> berührt, so werden die Kurven <m>C^{(0)}</m> und <m>\overline{C}</m> durch Deformation <m>\delta, \varepsilon</m> in einem der Berührungspunkte der zwei Kurven in eine einzügige Kurve <m>C^{(1)}</m> vom Maximal-Klassenindex und vom Geschlechte eins vereinigt.
+    </p>
+    <p>
+        Ist <m>n</m>, <m>r</m> und <m>t</m> bzw. <m>n'</m>, <m>r'</m> und <m>t'</m> die Klasse, die Anzahl der Spitzen und diejenige der Doppeltangenten der Kurve <m>C^{(0)}</m> bzw. <m>C^{(1)}</m>, so bestehen die Gleichungen
+        <md>
+            <mrow>r' = n', \quad n' = n + 3, \quad r' = r + 5, \quad t' = \frac{(n'-1)(n'-2)}{2} - 1, \quad t' = t + 3n - 1,</mrow>
+        </md>
+        woraus <m>r = n - 2</m>, <m>t = \frac{(n-1)(n-2)}{2}</m> ist. Damit ist der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> für die Kurve <m>C^{(0)}</m> bewiesen.
+    </p>
+    <p>
+        Um die Anzahl der Spitzen und Doppeltangenten einer im Endlichen liegenden einzügigen Kurve vom Maximal-Klassenindex bestimmen zu können, ist auch ein anderes Verfahren vorhanden. Es ist nicht schwer einzusehen, daß eine solche Kurve durch Deformationen <m>\alpha</m> und <m>\beta</m> in ein konvexes oder konkaves Bogenpolygon<!-- Original: footnote 8 --><fn xml:id="nagy-1928-fn-8">Vgl. A., S. 36<ndash/>41.</fn> überführt werden kann, dessen Spitzen alle oder <mdash/> im Falle Bogenpolygons <mdash/> mit der Ausnahme einer Spitze alle auf einer Geraden liegen und ihre Spitzentangenten auf diese Gerade senkrecht fallen. Für ein solches Bogenpolygon kann man die Anzahl der Spitzen und die Anzahl der Doppeltangenten direkt bestimmen.
+    </p>
+    </section>
+
+    <!-- page 172 (PDF 178) -->
+    <!-- Original: 7. Im Endlichen liegende irreduzible Kurven vom Maximal-Klassenindex und vom Geschlechte p. -->
+    <section xml:id="nagy-1928-sec-7">
+    <title>Im Endlichen liegende irreduzible Kurven vom Maximal-Klassenindex und vom Geschlechte <m>p</m></title>
+    <p>
+        Eine Kurve <m>C</m> <m>n</m>-ter Klasse ist reduzibel und zerfällt in die Kurven <m>C_1, C_2, \dots, C_k</m> <m>n_1</m>-ter, <m>n_2</m>-ter, <m>\dots</m>, <m>n_k</m>-ter Klasse, wenn <m>n = n_1 + n_2 + \dots + n_k</m> ist und die Kurven <m>C_1, C_2, \dots, C_k</m> zusammen jeden Zug der Kurve <m>C</m> enthalten, und zwar jeden nur einmal. Tritt das Zerfallen der Kurve bei keinerlei Einteilung ihrer Züge ein, so ist sie irreduzibel.
+    </p>
+    <p>
+        Eine Kurve <m>n</m>-ter Klasse <m>C^{(p)}</m> vom Maximal-Klassenindex ist dann und nur dann irreduzibel, wenn die Punkte, aus denen an die Kurve <m>n - 2</m> Tangenten gehen, ein zusammenhängendes, und zwar <m>p + 1</m>-fach zusammenhängendes Gebiet <m>T</m> bilden<!-- Original: footnote 9 --><fn xml:id="nagy-1928-fn-9">Vgl. A., S. 63.</fn>. Man bekommt in der Ebene ein von im Endlichen liegenden Randkurven begrenztes <m>p + 1</m>-fach zusammenhängendes Gebiet, wenn man entweder in der ganzen Ebene oder in einem von einer Randkurve begrenzten einfach zusammenhängenden ebenen Gebiete <m>p</m> Löcher bohrt. Daraus folgt, daß eine im Endlichen liegende irreduzible Kurve <m>C^{(p)}</m> vom Geschlechte <m>p</m> und vom Maximal-Klassenindex aus <m>p</m> Zügen vom Geschlechte eins, von denen keiner einen anderen umschließt, und noch entweder aus einem oder aus keinem Zuge vom Geschlechte null besteht. Der Zug vom Geschlechte null umschließt die übrigen <m>p</m> Züge.
+    </p>
+    <p>
+        Besteht die Kurve <m>C^{(p)}</m> aus den Zügen <m>C_1, C_2, \dots, C_k</m> <m>(k = p</m> oder <m>p + 1)</m> und bezeichnen <m>n, n_1, n_2, \dots, n_k</m>; <m>r, r_1, r_2, \dots, r_k</m> bzw. <m>t, t_1, t_2, \dots, t_k</m> die Klassen, die Anzahlen der Spitzen bzw. der Doppeltangenten für die Kurven <m>C^{(p)}, C_1, C_2, \dots, C_k</m>, so bestehen für <m>k = p</m> die Gleichungen
+        <md>
+            <mrow>n = n_1 + n_2 + \dots + n_p - 2p + 2, \qquad r = r_1 + r_2 + \dots + r_p,</mrow>
+            <mrow>n_1 = r_1, \quad n_2 = r_2, \quad \dots, \quad n_p = r_p,</mrow>
+            <!-- The sign under the sum is the old not-equal sign, = with a vertical stroke; written \neq. -->
+            <mrow>t = t_1 + t_2 + \dots + t_p + \sum_{\substack{h \neq j\\(h, j = 1, 2, \dots, p)}} (n_h - 2)(n_j - 2),</mrow>
+            <mrow>t_h = \frac{(n_h-1)(n_h-2)}{2} - 1 \qquad (h = 1, 2, \dots, p);</mrow>
+        </md>
+        für <m>k = p + 1</m> aber die Gleichungen
+        <md>
+            <mrow>n = n_1 + n_2 + \dots + n_{p+1} - 2p, \qquad r = r_1 + r_2 + \dots + r_{p+1}</mrow>
+            <mrow>n_1 = r_1, \quad n_2 = r_2, \quad \dots, \quad n_p = r_p, \quad n_{p+1} = r_{p+1} + 2,</mrow>
+            <mrow>t = t_1 + t_2 + \dots + t_{p+1} + \sum_{\substack{h \neq j\\(h, j = 1, 2, \dots, p+1)}} (n_h - 2)(n_j - 2),</mrow>
+            <!-- After "p)," the page shows a small low dot as well (",."), probably a speck; not transcribed (PDF 178). -->
+            <mrow>t_h = \frac{(n_h-1)(n_h-2)}{2} - 1 \quad (h = 1, 2, \dots, p), \qquad t_{p+1} = \frac{(n_{p+1}-1)(n_{p+1}-2)}{2},</mrow>
+        </md>
+        <!-- page 173 (PDF 179) -->
+        weil die Anzahl der gemeinsamen Tangenten der Kurvenzüge <m>C_h</m> und <m>C_j</m> nach dem Satze <xref ref="nagy-1928-thm-IV" text="custom">IV</xref> <m>(n_h - 2)(n_j - 2)</m> ist.
+    </p>
+    <p>
+        Aus den beiden Gleichungssystemen folgen die Gleichungen
+        <md>
+            <mrow>r = n - 2 + 2p \quad \text{und} \quad t = \frac{(n-1)(n-2)}{2} - p,</mrow>
+        </md>
+        wodurch der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> für die Kurve <m>C^{(p)}</m> bewiesen ist.
+    </p>
+    </section>
+
+    <!-- Original: 8. Irreduzible und reduzible Kurven vom Maximal-Klassenindex ohne Wendetangente. -->
+    <section xml:id="nagy-1928-sec-8">
+    <title>Irreduzible und reduzible Kurven vom Maximal-Klassenindex ohne Wendetangente</title>
+    <p>
+        Wir bezeichnen mit <m>C</m> eine irreduzible oder reduzible Kurve <m>n</m>-ter Klasse vom Maximal-Klassenindex, die <m>r</m> Spitzen, <m>t</m> Doppeltangenten und das Geschlecht <m>p</m> hat. Die Kurve kann im Endlichen liegen oder sie läßt sich ins Endliche nicht projizieren.
+    </p>
+    <p>
+        Bilden die Punkte, aus denen <m>n - 2</m> Tangenten an die Kurve <m>C</m> gehen, <m>k</m> in sich zusammenhängende, miteinander nicht zusammenhängende ebene Gebiete <m>T_1, T_2, \dots, T_k</m> mit dem Zusammenhange <m>p_1 + 1, p_2 + 1, \dots, p_k + 1</m>, so ist <m>p = p_1 + p_2 + \dots + p_k - k + 1</m>. Für eine irreduzible Kurve <m>C</m> ist <m>k = 1</m>.
+    </p>
+    <p>
+        Der Index <m>i</m> der Kurve <m>C</m> ist die niedrigste Anzahl der Punkte, in denen die Kurve von einer Geraden der Ebene getroffen werden kann. Für eine Kurve ohne Wendetangente ist die Ordnung und der Index eine gerade Zahl.
+    </p>
+    <p>
+        Der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> wird für eine Kurve <m>C</m> durch vollständige Induktion bewiesen. Es wird gezeigt, daß der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurven <m>C</m> vom Index <m>i</m> gültig ist, wenn seine Gültigkeit für die Kurven <m>C</m> vom Index <m>i - 2</m> nachgewiesen ist.
+    </p>
+    <p>
+        Es sei <m>g</m> eine Gerade, von der die Kurve <m>C</m> vom Index <m>i</m> in <m>i</m> Punkten geschnitten wird, wobei <m>i \geqq 2</m> ist. Es kann angenommen werden, daß die Gerade <m>g</m>, von der die Kurve <m>C</m> in <m>i</m> Punkten geschnitten wird, von der unendlichfernen Geraden der Ebene abweicht. Es gibt auf der Geraden <m>g</m> immer einen außerhalb der Kurve im Endlichen liegenden Punkt <m>P</m>, aus dem man die konkave Seite der Kurve erreichen kann (weil die Kurve von <m>g</m> in <m>i \geqq 2</m> Punkten geschnitten wird). Projiziert man nun eine durch den Punkt <m>P</m> hindurchgehende von <m>g</m> verschiedene Gerade <m>e</m> ins Unendliche und bezeichnet man mit <m>C'</m> bzw. <m>g'</m> die Projektion der Kurve <m>C</m> bzw. der Geraden <m>g</m>, so liegen die Schnittpunkte der Geraden <m>g'</m> mit der Kurve <m>C'</m> alle im Endlichen und man erreicht aus dem unendlichfernen Punkte der Geraden <m>g'</m> (der die Projektion des Punktes <m>P</m> ist) die konkave Seite der Kurve <m>C'</m>. Es kann also angenommen werden, daß alle <m>i</m> Schnittpunkte von <m>g</m> mit <m>C</m> im Endlichen liegen und daß man aus dem unendlichfernen Punkte der Geraden <m>g</m> die konkave Seite der Kurve erreichen kann, ohne die Kurve
+        <!-- page 174 (PDF 180) -->
+        zu überschreiten. Bezeichnen <m>A_1, A_2, \dots, A_i</m> diese <m>i</m> Punkte und ihre Aufeinanderfolge auf der Geraden <m>g</m>, so liegt die Strecke <m>A_1A_2</m> in einem Gebiete <m>G</m> der Ebene, aus dessen Punkten <m>n</m> Tangenten an die Kurve <m>C</m> gehen. Ist <m>M</m> ein im Gebiete <m>G</m> liegendes Oval, von dem die Kurve <m>C</m> in den Punkten <m>A_1</m> und <m>A_2</m> berührt wird, so ist die aus den Kurven <m>C</m> und <m>M</m> bestehende Kurve <m>C_M</m> <m>n + 2</m>-ter Klasse und vom Maximal-Klassenindex. Die Kurve <m>C_M</m> bleibt auch dann <m>n + 2</m>-ter Klasse und vom Maximal-Klassenindex, wenn sie durch in den Punkten <m>A_1</m> und <m>A_2</m> angewandte Deformationen <m>\delta</m> und <m>\varepsilon</m> in eine Kurve <m>C_M'</m> überführt wird, die außerhalb der Punkte <m>A_3, A_4, \dots, A_i</m> keine anderen Punkte mit der Geraden <m>g</m> gemeinsam hat.
+    </p>
+    <p>
+        Nimmt man die Gültigkeit des Satzes <xref ref="nagy-1928-thm-I" text="custom">I</xref> für die Kurven <m>C</m> vom Index <m>i - 2</m> an, so gilt der Satz für die Kurve <m>C_M'</m>, weil ihr Index <m>i - 2</m> ist. Bezeichnen <m>n', r', t', p'</m> die Klasse, die Anzahl der Spitzen, die Anzahl der Doppeltangenten bzw. das Geschlecht der Kurve <m>C_M'</m>, so bestehen die Gleichungen
+        <md>
+            <mrow>r' = n' - 2 + 2p', \qquad t' = \frac{(n'-1)(n'-2)}{2} - p',</mrow>
+            <mrow>n' = n + 2, \qquad r' = r + 4, \qquad t' = t + 2n - 2.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Kurve <m>C_M</m> hat nämlich (nach Satz <xref ref="nagy-1928-thm-IV" text="custom">IV</xref>) <m>2n</m> gemeinsame Tangenten mit dem Ovale <m>M</m> und deshalb <m>2n + t</m> Doppeltangenten. Diese Anzahl wird durch die in den Punkten <m>A_1</m> und <m>A_2</m> durchgeführten Deformationen <m>\delta</m> und <m>\varepsilon</m> um zwei vermindert.
+    </p>
+    <p>
+        Aus den vorigen Gleichungen ergeben sich die folgenden:
+        <md>
+            <mrow>r = n - 2 + 2(p' - 1) \quad \text{und} \quad t = \frac{(n-1)(n-2)}{2} - (p' - 1).</mrow>
+        </md>
+    </p>
+    <p>
+        Wir werden jetzt zeigen, daß <m>p' = p + 1</m> ist.
+    </p>
+    <p>
+        Wir bezeichnen mit <m>T</m> bzw. <m>T'</m> die Gebiete, aus deren Punkten <m>n - 2</m> bzw. <m>n' - 2</m> Tangenten an die Kurve <m>C</m> bzw. <m>C_M'</m> gehen. Auf Grund der Konstruktion der Kurve <m>C_M'</m> aus der Kurve <m>C</m> entsteht das Gebiet <m>T'</m> aus dem Gebiete <m>T</m>, wenn man die Punkte <m>A_1</m> und <m>A_2</m> der Grenze von <m>T</m> durch eine Brücke, d. h. durch eine außerhalb von <m>T</m> liegende Elementarfläche, verbindet. Die Punkte <m>A_1</m> und <m>A_2</m> liegen beide an der Grenze eines Gebietes <m>T_h</m>, oder liegen auf den Grenzen zweier der Gebiete <m>T_1, T_2, \dots, T_k</m>. Das Gebiet <m>T</m> entsteht aus dem Gebiete <m>T'</m>, wenn man die Brücke entfernt. Das Entfernen der Brücke ist mit der Anwendung eines Querschnittes topologisch äquivalent, von dem die Punkte <m>A_1</m> und <m>A_2</m> der Brücke voneinander getrennt werden.
+    </p>
+    <p>
+        Verbindet die Brücke zwei Punkte der Grenze des Gebietes <m>T_1</m>, so vergrößert sie den Zusammenhang des Gebietes um eins, sie läßt aber die
+        <!-- page 175 (PDF 181) -->
+        Zusammenhänge der übrigen <m>k - 1</m> Gebiete <m>T_2, T_3, \dots, T_k</m> unverändert. Daraus folgt die Gleichung <m>p' = (p_1 + 1) + p_2 + p_3 + \dots + p_k - k + 1 = p + 1</m>.
+    </p>
+    <p>
+        Werden die Grenzen der Gebiete <m>T_1</m> und <m>T_2</m> durch die Brücke miteinander verbunden, so besteht für das Geschlecht <m>p_{12}</m> des aus <m>T_1</m> und <m>T_2</m> durch die Brücke entstandenen Gebietes die Gleichung <m>p_{12} + 1 = (p_1 + 1) + (p_2 + 1) - 1</m>, d. h. die Gleichung <m>p_{12} = p_1 + p_2</m>. Die Zusammenhänge <m>p_1 + p_2, p_3, p_4, \dots, p_k</m> bleiben also durch die Brücke unverändert, die Anzahl der Gebiete wird aber um eins vermindert, so daß auch in diesem Falle <m>p' = p + 1</m> ist.
+    </p>
+    <p>
+        Damit ist bewiesen, daß der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurven <m>C</m> vom Index <m>i</m> gültig ist, sobald er für die Kurven vom Maximal-Klassenindex und vom Index <m>i - 2</m> gilt. Der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> ist also für die Kurven vom Maximal-Klassenindex ohne Wendetangente vollständig bewiesen, sobald seine Gültigkeit für die Kurven vom Maximal-Klassenindex und vom Index Null nachgewiesen ist. Jede solche Kurve läßt sich ins Endliche projizieren. Denn es existiert eine zur Kurve fremde Gerade und diese kann durch eine zentrale Projektion ins unendlich Ferne geworfen werden, wobei die (zur Geraden fremde) Kurve ins Endliche projiziert wird.
+    </p>
+    <p>
+        Bezeichnet <m>C_0</m> eine im Endlichen liegende reduzible Kurve vom Maximal-Klassenindex, die in <m>k</m> irreduzible Kurven zerfällt, so werden wir beweisen, daß der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurve <m>C_0</m> gültig ist, sobald er für die in <m>k - 1</m> irreduzible Kurven zerfallenden und im Endlichen liegenden Kurven vom Maximal-Klassenindex gilt.
+    </p>
+    <p>
+        Die Punkte der Ebene, aus denen <m>n - 2</m> Tangenten an die Kurve <m>C_0</m> <m>n</m>-ter Klasse gehen, bilden <m>k</m> zusammenhängende, miteinander nicht zusammenhängende Gebiete <m>T_1, T_2, \dots, T_k</m>. Die <m>k</m> irreduziblen Kurven, in welche die Kurve <m>C_0</m> zerfällt, bestehen aus den Randkurven der Gebiete <m>T_1, T_2, \dots, T_k</m>.
+    </p>
+    <p>
+        Ist <m>P_1</m> bzw. <m>P_2</m> ein innerer Punkt des Gebietes <m>T_1</m> bzw. <m>T_2</m> und bedeuten <m>A_1, A_2, \dots, A_m</m> die aufeinanderfolgenden Schnittpunkte der endlichen Strecke <m>P_1P_2</m> mit der Kurve <m>C_0</m>, so liegen die Strecken <m>A_1A_2, A_3A_4, \dots, A_{m-1}A_m</m> außerhalb der Gebiete <m>T_h</m> <m>(h = 1, 2, \dots, k)</m>. Der Punkt <m>A_1</m> bzw. <m>A_m</m>, liegt auf dem Rande des Gebietes <m>T_1</m> bzw. <m>T_2</m>. Es gibt also eine solche Strecke <m>A_jA_{j+1}</m>, deren Endpunkte auf Ränder verschiedener Gebiete <m>T_{h_1}</m> und <m>T_{h_2}</m> fallen.
+    </p>
+    <p>
+        Ist <m>M</m> ein im Endlichen außerhalb der Gebiete <m>T_h</m> liegendes Oval von dem die Kurve <m>C_0</m> in den Punkten <m>A_j</m> und <m>A_{j+1}</m> berührt wird, so gehen die Kurven <m>C_0</m> und <m>M</m> durch Deformationen <m>\delta</m> und <m>\varepsilon</m> in den Punkten <m>A_j</m> und <m>A_{j+1}</m> in eine Kurve <m>C_0'</m> vom Maximal-Klassenindex über, die aus <m>k - 1</m> irreduziblen Kurven besteht. Die Anwendung dieser
+        <!-- page 176 (PDF 182) -->
+        Deformationen ist mit der Anwendung einer Brücke äquivalent, von der die Gebiete <m>T_{h_1}</m> und <m>T_{h_2}</m> verbunden werden.
+    </p>
+    <p>
+        Die Kurve <m>C_0</m> eine spezielle Kurve <m>C</m>. Die Kurve <m>C_0'</m> entsteht aus <m>C_0</m> so, wie die Kurve <m>C'</m> aus <m>C</m> entstanden ist. Wir haben schon bewiesen, daß der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurve <m>C</m> gilt, wenn er für die Kurve <m>C'</m> besteht. Daraus folgt, daß der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurve <m>C_0</m> gültig bleibt, wenn er für die Kurve <m>C_0'</m> gültig ist. Besteht also der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> für jede Kurve vom Maximal-Klassenindex, die in <m>k - 1</m> im Endlichen liegende irreduzible Kurven zerfällt, so gilt er für jede reduzible Kurve vom Maximal-Klassenindex, die in <m>k</m> irreduzible Kurven zerfällt. Der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> wurde aber im vorigen Paragraphen für den Fall irreduzibler im Endlichen liegender Kurven vom Maximal-Klassenindex, d. h. für den Fall <m>C_0'</m> und <m>k - 1 = 1</m> bewiesen. Der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> gilt also erstens für jede Kurve vom Maximal-Klassenindex und vom Index Null und zweitens für jede Kurve <m>C</m> vom Maximal-Klassenindex und vom geraden Index.
+    </p>
+    </section>
+
+    <!-- Original: 9. Kurven vom Maximal-Klassenindex mit einer Wendetangente. -->
+    <section xml:id="nagy-1928-sec-9">
+    <title>Kurven vom Maximal-Klassenindex mit einer Wendetangente</title>
+    <p>
+        Eine Kurve <m>\overline{C}</m> vom Maximal-Klassenindex kann höchstens eine Wendetangente <m>q</m> haben, von der die Kurve außerhalb des Wendepunktes <m>Q</m> nicht geschnitten wird<!-- Original: footnote 10 --><fn xml:id="nagy-1928-fn-10">Vgl. A., S. 48.</fn>. Würde nämlich die Kurve von ihrer Wendetangente <m>q</m> außerhalb von <m>Q</m> berührt, so könnte man sie durch passende Deformationen <m>\alpha</m>, von denen die charakteristischen Zahlen der Kurven nicht verändert würden, in eine Kurve <m>\overline{C}'</m> überführen, die von der Wendetangente <m>q</m> nicht getroffen wird.
+    </p>
+    <p>
+        Man kann einen genug kleinen, den Wendepunkt <m>Q</m> in sich enthaltenden Bogen der Kurve <m>\overline{C}</m> durch einen in der Nähe der Geraden <m>q</m> liegenden hyperbolischen (ins Unendliche sich erstreckenden) Elementarbogen mit den Endpunkten <m>A</m> und <m>B</m> so ersetzen, daß die Punkte <m>A</m> und <m>B</m> gewöhnliche Punkte, die Gerade <m>q</m> eine Assymptote für die aus <m>\overline{C}</m> so erhaltene Kurve <m>C'</m> sind, ferner daß die Klasse, der Klassenindex und die Anzahl der Spitzen für die Kurven <m>\overline{C}</m> und <m>C'</m> übereinstimmen (<xref ref="nagy-1928-fig-2" text="custom">Fig. 2</xref>). Statt der Wendetangente der Kurve <m>\overline{C}</m> hat die Kurve <m>C'</m> um eine Doppeltangente mehr als die Kurve <m>\overline{C}</m>. Es gibt in der Nähe der Geraden <m>q</m> eine Gerade <m>q_1</m>, von der die Kurve <m>C'</m> nicht getroffen wird. Die Kurve <m>C'</m> läßt sich also ins Endliche projizieren.
+    </p>
+    <!-- Original: Fig. 2 (set beside the paragraph above; no caption beyond the label) -->
+    <figure xml:id="nagy-1928-fig-2">
+        <caption/>
+        <image source="nagy-1928-figure-2" width="35%">
+            <description><p>A horizontal straight line q. A heavy curve comes up from the lower left, crosses q at the inflexion point Q, near the middle, and bends steeply upwards at the right. Two dashed curves run close to q: one starts at the point B on the heavy curve below q, left of Q, and runs to the right just below q; the other starts at the point A on the heavy curve above q, right of Q, and runs to the left just above q. Together they show the hyperbolic arc with the asymptote q that replaces the arc through Q.</p></description>
+        </image>
+    </figure>
+    <p>
+        Man kann die Möglichkeit der Deformation der Kurve <m>\overline{C}</m> in die Kurve <m>C'</m> an den Dualen <m>\Gamma</m> und <m>\Gamma'</m> der Kurven <m>\overline{C}</m> und <m>C'</m> einfacher
+        <!-- page 177 (PDF 183) -->
+        einsehen. Die Kurve <m>\Gamma'</m> entsteht aus der Kurve <m>\Gamma</m> vom Maximalindex, wenn ein genügend kleiner Bogen <m>AB</m> der Kurve <m>\Gamma</m>, von dem die einzige Spitze <m>S</m> der Kurve enthalten wird, durch eine genügend kleine Schleife so ersetzt wird, daß die Punkte <m>A</m> und <m>B</m> auch für die entstandene Kurve <m>\Gamma'</m> gewöhnliche Punkte sind. Die Schleife ist eine offene Kurve, die außerhalb eines Doppelpunktes keine anderen Punkt- oder Geradensingularitäten hat.
+    </p>
+    <p>
+        Aus der Spitze <m>S</m> geht keine Tangente an die Kurve <m>\Gamma</m> außer der Spitzentangente. Im entgegengesetzten Falle gäbe es nämlich in der Nähe der Tangente <m>t</m> der Kurve <m>\Gamma</m> aus dem Punkte <m>S</m> eine Gerade, die mit der Kurve wenigstens um vier weniger gemeinsame Punkte hätte, als die Gerade <m>t</m>. Die Kurve <m>\Gamma</m> wäre also nicht vom Maximalindex.
+    </p>
+    <p>
+        Schreibt man also um den Punkt <m>S</m> einen Kreis <m>K</m>, von dem ein einziger Bogen <m>\gamma</m> aus der Kurve <m>\Gamma</m> ausgeschnitten wird, und hat der Bogen <m>\gamma</m> außer der Spitze <m>S</m> keine andere Punkt- oder Tangentensingularität, so gibt es einen konzentrischen, den Bogen <m>\gamma</m> in zwei Punkten <m>A_1</m> und <m>B_1</m> schneidenden kleineren Kreis <m>K_1</m>, der von keiner Tangente, von der die Kurve <m>\Gamma</m> außerhalb des Kreises <m>K</m> berührt wird, geschnitten wird. Wenn man den im Kreise <m>K_1</m> liegenden Teilbogen <m>A_1B_1</m> von <m>\gamma</m> durch eine im Kreise <m>K_1</m> liegende Schleife so ersetzt, daß durch diese Ersetzung auch der Bogen <m>\gamma</m> in eine Schleife überführt wird, so hat die aus <m>\Gamma</m> so erhaltene Kurve <m>\Gamma'</m> keine Doppeltangente, weil auch die Kurve <m>\Gamma</m> keine Doppeltangente hat. Die Kurve <m>\Gamma'</m> ist also vom Maximalindex. Jede Tangente der Kurve <m>\Gamma</m>, von der sie außerhalb des Bogens <m>\gamma</m> berührt wird, berührt auch die Kurve <m>\Gamma'</m> und trifft beide Kurven in denselben Punkten. Daraus folgt, daß die Ordnungen der Kurven <m>\Gamma</m> und <m>\Gamma'</m> übereinstimmen. Die Anzahl der singulären Punkte bzw. die Anzahl der Wendetangenten sind für beide Kurven dieselben.
+    </p>
+    <p>
+        Auf Grund dessen stimmen also die Werte von <m>n</m>, <m>r</m> und <m>t + w</m>, d. h. die Klasse, die Anzahl der Spitzen bzw. der singulären Tangenten für die Kurven <m>\overline{C}</m> und <m>C'</m> überein. Wird also gezeigt, daß auch das Geschlecht für beide Kurven dasselbe ist, so ist der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> auch für die Kurve <m>\overline{C}</m> und auf Grund der vorigen für alle Kurven vom Maximal-Klassenindex bewiesen.
+    </p>
+    <p>
+        Bezeichnet <m>\eta</m> die Deformation, welche die Kurve <m>\overline{C}</m> in die Kurve <m>C'</m> überführt, so deformiert <m>\eta</m> nur denjenigen Zug <m>Z</m> der Kurve <m>\overline{C}</m> in einen Zug <m>Z'</m>, der den Wendepunkt <m>Q</m> enthält. Die Deformation <m>\eta</m> führt die Gebiete <m>T_0</m> und <m>T_0'</m>, aus deren Punkten die minimale Anzahl der Tangenten an den Zug <m>Z</m> bzw. <m>Z'</m> gehen, ineinander über. Sind <m>T_1, T_2, \dots, T_k</m> die zur Kurve <m>\overline{C}</m> gehörigen Gebiete, aus deren Punkten die minimale Anzahl der Tangenten an die Kurve <m>\overline{C}</m> gehen, so wird nur dasjenige dieser Gebiete durch die Deformation <m>\eta</m> deformiert, für welches der Zug <m>Z</m> ein
+        <!-- page 178 (PDF 184) -->
+        Rand ist. Daraus folgt, daß die Geschlechte der Kurven <m>\overline{C}</m> und <m>C'</m> dieselben sind, wenn die Geschlechte der Züge <m>Z</m> und <m>Z'</m> übereinstimmen.
+    </p>
+    <p>
+        Aus den Punkten der Geraden <m>q</m> ist die konvexe Seite des Zuges <m>Z'</m> erreichbar. Das außerhalb von <m>T_0'</m> liegende Gebiet <m>T_1'</m> der Ebene kann also ganze Geraden enthalten. Das Gebiet <m>T_1'</m> ist also zweifach und das Gebiet <m>T_0'</m> einfach zusammenhängend. Daraus folgt, daß die Kurve <m>Z'</m> vom Geschlecht null ist. Auch der Zusammenhang des Gebietes <m>T_0</m> ist eins und deshalb ist auch die Kurve <m>Z</m> vom Geschlecht null. Die projektive Ebene wird nämlich von dem einufrigen Rückerschnitte <m>Z</m> nicht zerteilt. Sie wird von <m>Z</m> in ein einfach zusammenhängendes Gebiet verwandelt. Dieses einfach zusammenhängende Gebiet wird vom Querschnitte längs der Wendetangente <m>q</m> in zwei einfach zusammenhängende Gebiete zerteilt. Das eine dieser zwei Gebiete ist <m>T_0</m>. Die Gebiete <m>T_0</m> und <m>T_0'</m> sind also einfach zusammenhängend, die Kurven <m>Z</m> und <m>Z'</m> sind vom Geschlechte null. Damit ist der Satz <xref ref="nagy-1928-thm-I" text="custom">I</xref> für jede Kurve vom Maximal-Klassenindex bewiesen.
+    </p>
+    </section>
+
+    <!-- Original: 9. Algebraische Kurven vom Maximal-Klassenindex. (printed "9." a second time; PreTeXt numbers it 10) -->
+    <section xml:id="nagy-1928-sec-10">
+    <title>Algebraische Kurven vom Maximal-Klassenindex</title>
+    <p>
+        Wir wollen jetzt den Satz <xref ref="nagy-1928-thm-II" text="custom">II</xref> beweisen.
+    </p>
+    <p>
+        Bezeichnet <m>p</m> bzw. <m>p^*</m> das Realitäts-Geschlecht bzw. das algebraische Geschlecht der algebraischen Kurve vom Maximal-Klassenindex <m>C^*</m>, für welche die algebraische und Realitäts-Klasse dieselbe ist, so ist <m>p^* \leqq p</m>, weil die Kurve <m>C^*</m> auch nichtreelle Tangentensingularitäten haben kann. Die Anzahl der nichtreellen Tangentensingularitäten ist wenigstens 2, also besteht auch die Ungleichung <m>p^* \leqq p - 2</m>, wenn <m>p^* \lt p</m> ist.
+    </p>
+    <p>
+        Die Kurve <m>C</m> hat <m>p</m> oder <m>p + 1</m> Züge, sie kann aber nach dem bekannten Harnackschen Satze höchstens <m>p^* + 1</m> Züge haben. Es folgt also, daß <m>p^* \geqq p - 1</m> ist. Die Ungleichungen <m>p^* \leqq p - 2</m> und <m>p^* \geqq p - 1</m> können nicht zugleich bestehen. Damit ist es bewiesen, daß <m>p^* = p</m> ist und die Kurve <m>C</m> keine nichtreelle Tangentensingularität hat.
+    </p>
+    <p>
+        Aus dem Satz <xref ref="nagy-1928-thm-II" text="custom">II</xref> folgt der Satz <xref ref="nagy-1928-thm-III" text="custom">III</xref>.
+    </p>
+    <p>
+        (Eingegangen am 25. 5. 1926.)
+    </p>
+    </section>
 </chapter>
