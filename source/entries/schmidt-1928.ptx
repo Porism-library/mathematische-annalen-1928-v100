@@ -1,8 +1,966 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schmidt-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die trigonometrische Approximation für eine Klasse von verallgemeinerten fastperiodischen Funktionen</title>
+    <!-- Byline as printed: "Von Robert Schmidt in Kiel." -->
     <author>Robert Schmidt</author>
+
+    <!-- page 334 (PDF 340) -->
+    <introduction xml:id="schmidt-1928-einleitung">
+    <!-- Original heading: "Einleitung und Definitionen." (centred, bold, above the first paragraph).  The schema allows no title on an introduction, so the heading is carried by the introduction element itself (as in alexits-1928 and csillag-1928). -->
     <p>
-        Not yet transcribed (printed pages 334-356).
+        Auf der Düsseldorfer Tagung habe ich über eine Klasse von Funktionen vorgetragen, die folgendermaßen erklärt sind:
     </p>
+    <!-- Original: unnumbered "Definition¹)." (spaced run-in heading, statement in italics; footnote 1 hangs on the heading and is moved to the start of the statement) -->
+    <definition xml:id="schmidt-1928-def-wellenfunktion">
+        <statement>
+            <p>
+                <!-- Original: footnote 1 --><fn xml:id="schmidt-1928-fn-1">Vgl. <pubtitle>Jahresbericht der D. M. V.</pubtitle> 36, Heft 1/4, S. 2<mdash/>3. Die dort vorausgesetzte Stetigkeit von <m>f(x)</m> ist im Rahmen der vorliegenden Untersuchung belanglos.</fn>Eine Funktion <m>f(x)</m>, die samt dem Betrage ihres Quadrats in jedem endlichen Intervall im Lebesgueschen Sinne integrierbar ist, soll <term>Wellenfunktion</term> heißen, wenn folgendes zutrifft:
+            </p>
+            <!-- Original: requirement "1." -->
+            <p xml:id="schmidt-1928-forderung-1">
+                1. Zu jedem Paar <m>\varepsilon \gt 0</m>, <m>\vartheta \gt 0</m> gibt es ein <m>L(\varepsilon, \vartheta) \gt 0</m>, ein <m>l(\varepsilon, \vartheta) \gt 0</m> und reelle Zahlen <m>\tau(\varepsilon, \vartheta)</m> derart, daß
+                <md>
+                    <mrow>|f(\xi + \tau) - f(\xi)| \leqq \varepsilon</mrow>
+                </md>
+                wesentlich überall erfüllt ist, d. h. in jedem Intervall <m>x \lt \xi \lt x + L</m> der Länge <m>L</m> höchstens bis auf eine Menge <m>\mathfrak{P}(\varepsilon, \vartheta, \tau, x, L)</m> vom Maß
+                <md>
+                    <mrow>|\mathfrak{P}| \leqq \vartheta L;</mrow>
+                </md>
+                und zwar sind die Zahlen <m>\tau</m> in jedem Intervall der Länge <m>l</m> mindestens einmal vertreten.
+            </p>
+            <!-- Original: requirement "2." -->
+            <p xml:id="schmidt-1928-forderung-2">
+                2. Zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>\vartheta(\varepsilon) \gt 0</m> und ein <m>L(\varepsilon) \gt 0</m>, so daß, wenn <m>\mathfrak{Q}</m> eine beliebige Teilmenge eines beliebigen Intervalls <m>x \lt \xi \lt x + L</m> vom Maß
+                <md>
+                    <mrow>|\mathfrak{Q}| \leqq \vartheta L</mrow>
+                </md>
+                ist, stets
+                <md>
+                    <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+                </md>
+                erfüllt ist.
+            </p>
+        </statement>
+    </definition>
+    <!-- page 335 (PDF 341) -->
+    <p>
+        Unter den Wellenfunktionen sind die fastperiodischen Funktionen von Herrn H. Bohr<!-- Original: footnote 2 --><fn xml:id="schmidt-1928-fn-2">H. Bohr, <articletitle>Zur Theorie der fastperiodischen Funktionen I, II, III</articletitle>, <pubtitle>Acta Mathematica</pubtitle> 45, S. 29<mdash/>121; 46, S. 101<mdash/>214; 47, S. 237<mdash/>281 (1924<mdash/>26), und eine Reihe weiterer Abhandlungen.</fn>, ferner die von den Herren W. Stepanoff<!-- Original: footnote 3 --><fn xml:id="schmidt-1928-fn-3">W. Stepanoff, <articletitle>Über einige Verallgemeinerungen der fastperiodischen Funktionen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 95 (1926), S. 473<mdash/>498.</fn> und N. Wiener<!-- Original: footnote 4 --><fn xml:id="schmidt-1928-fn-4">N. Wiener, <articletitle>On the representation of functions by trigonometrical integrals</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 24 (1925), S. 575<mdash/>616.</fn> angegebenen und untersuchten Funktionenklassen enthalten<!-- Original: footnote 5 --><fn xml:id="schmidt-1928-fn-5">Über den Bereich der Wellenfunktionen hinaus gehen unter Umständen diejenigen Funktionen, die Herr O. Toeplitz: <articletitle>Ein Beispiel zur Theorie der fastperiodischen Funktionen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 98 (1927), S. 281<ndash/>295, als <q>Belegungen vom Typus <m>A</m></q> bezeichnet. Diese erfüllen unmittelbar die Forderung <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> der Wellenfunktionen, die Forderung <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> jedoch dann und nur dann, wenn die dort auftretenden Integrale <m>\int_0^1 |g_n(s)|^2 \, ds</m> beschränkt sind, während Herr Toeplitz allgemeiner <mdash/> hierin ist eine Bemerkung, die Herr Toeplitz auf Grund einer mündlichen Mitteilung von mir am Schlusse seiner Arbeit angefügt hat, zu berichtigen <mdash/> solche Belegungen vom Typus <m>A</m> betrachtet, für die nur <m>\sum_{n=1}^{\infty} \frac{1}{2^n} \int_0^1 |g_n(s)|^2 \, ds</m> konvergiert. Dies ergibt sich daraus, daß für jede Wellenfunktion der Grenzwert <m>\lim_{T \to \infty} \frac{1}{2T} \int_{x-T}^{x+T} |f(\xi)|^2 \, d\xi</m> gleichmäßig in <m>x</m> existiert (<xref ref="schmidt-1928-sec-4" text="custom">§ 4</xref>), während Herr Toeplitz von seinen Belegungen nur das Vorhandensein von <m>\lim_{T \to \infty} \frac{1}{2T} \int_{-T}^{+T} |f(\xi)|^2 \, d\xi</m> fordert.</fn>.
+    </p>
+    <p>
+        In der vorliegenden Abhandlung werde ich den Problemkreis des Fischer-Rieszschen Satzes, aus dem heraus ich auf die Wellenfunktionen geführt wurde, ganz beiseite lassen. Das Ziel ist vielmehr die Aufstellung und der Beweis eines <em>Analogons</em> des Satzes von Herrn Bohr über die <em>gleichmäßige Approximierbarkeit der fastperiodischen Funktionen durch trigonometrische Polynome</em><!-- Original: footnote 6 --><fn xml:id="schmidt-1928-fn-6"><pubtitle>Acta Mathematica</pubtitle> 46, S. 184.</fn>. Mit diesem Analogon ist die Analyse der Wellenfunktionen in genau dem Umfange geleistet, wie es in der Theorie der fastperiodischen Funktionen durch den Bohrschen Approximationssatz der Fall ist.
+    </p>
+    <p>
+        Was die Formulierung eines solchen Analogons anbetrifft, so wird es sich zunächst darum handeln, dem Begriff der gleichmäßigen Konvergenz einer Funktionenfolge in passender, d. h. der Natur der Wellenfunktionen angemessener Weise einen neuen Begriff zur Seite zu stellen. Die <q>im Mittel scharfe Konvergenz</q> einer Funktionenfolge erweist sich als geeignet:
+    </p>
+    <!-- page 336 (PDF 342) -->
+    <!-- Original: unnumbered "Definition." (spaced run-in heading, statement in italics) -->
+    <definition xml:id="schmidt-1928-def-scharf">
+        <statement>
+            <p>
+                Die Funktionen <m>f_1(x), f_2(x), \ldots</m> seien samt den Beträgen ihrer Quadrate in jedem endlichen Intervall im Lebesgueschen Sinne integrierbar. Eine solche Funktionenfolge soll <term>im Mittel scharf konvergent</term> heißen, wenn es zu jedem <m>\varepsilon \gt 0</m> ein <m>L(\varepsilon) \gt 0</m> und einen Index <m>n(\varepsilon)</m> gibt derart, daß
+                <md>
+                    <mrow>\frac{1}{L} \int_x^{x+L} |f_q(\xi) - f_p(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+                </md>
+                erfüllt ist für alle Indexpaare <m>p \geqq n</m>, <m>q \geqq n</m> und alle <m>x</m>.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        Es ist klar, was unter <q><em>scharfer Konvergenz im Mittel gegen eine Grenzfunktion</em></q> zu verstehen ist. <mdash/> Eine Funktionenfolge, die im Mittel scharf gegen eine Grenzfunktion konvergiert, ist offenbar im Mittel scharf konvergent.
+    </p>
+    <p>
+        Der Begriff der scharfen Konvergenz im Mittel ist <em>nicht weiter</em> als der in der Theorie der fastperiodischen Funktionen gebräuchliche Begriff der Konvergenz im Mittel, bei dem nur
+        <md>
+            <mrow>\lim_{T \to \infty} \frac{1}{2T} \int_{-T}^{+T} |f_q(\xi) - f_p(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+        </md>
+        für alle Indexpaare <m>p \geqq n</m>, <m>q \geqq n</m> gefordert wird; daß jener Begriff wirklich <em>enger</em> ist als dieser, lehrt die Funktionenfolge
+        <md>
+            <mrow>f_n(x) = \begin{cases} 1 \amp \text{für } -n \leqq x \leqq +n \\ 0 \amp \text{sonst,} \end{cases}</mrow>
+        </md>
+        oder die Folge von fastperiodischen (stetigen reinperiodischen) Funktionen
+        <md>
+            <mrow>f_n(x) = \begin{cases} \sin \frac{\pi x}{n} \amp \text{für } k n^2 \leqq x \leqq k n^2 + n \\ 0 \amp \text{sonst} \end{cases}</mrow>
+            <mrow>(k = 0, \pm 1, \pm 2, \ldots).</mrow>
+        </md>
+    </p>
+    <p>
+        Beide Funktionenfolgen konvergieren im Mittel gegen <m>f(x) \equiv 0</m>, sie sind aber nicht im Mittel scharf konvergent.
+    </p>
+    <p>
+        Wenn andererseits die Funktionen <m>f_1(x), f_2(x), \ldots</m> reinperiodisch mit gemeinsamer Periode <m>\omega</m> und im Mittel konvergent sind, dann sind sie auch im Mittel scharf konvergent <m>(L = \omega)</m>. Die scharfe Konvergenz im Mittel ist also eine Verallgemeinerung der Konvergenz im Mittel für ein endliches Intervall, jedoch eine nicht so weitgehende wie die Konvergenz im Mittel im Sinne der Bohrschen Theorie.
+    </p>
+    <p>
+        Trotz ihres Charakters als <em>Verallgemeinerung der Konvergenz im Mittel</em> für ein endliches Intervall ist, wie sich zeigen wird, die scharfe Konver<!-- page 337 (PDF 343) -->genz im Mittel als <em>Analogon der gleichmäßigen Konvergenz</em> anzusehen; es gilt nämlich <mdash/> und das ist das Ziel dieser Untersuchung <mdash/> der folgende <em>Approximationssatz</em>:
+    </p>
+    <!-- Original: the approximation theorem, set in italics without a heading; it is proved as Satz 8 in § 6 -->
+    <theorem xml:id="schmidt-1928-approximationssatz">
+        <statement>
+            <p>
+                Zu jeder Wellenfunktion
+                <md>
+                    <mrow>f(x) \sim \sum_{\nu=1}^{\infty} a_\nu e^{i \lambda_\nu x}</mrow>
+                </md>
+                gibt es eine Folge von trigonometrischen Polynomen der Form
+                <md>
+                    <mrow>Q_n(x) = \sum_{\nu=1}^{k_n} b_\nu^{(n)} e^{i \lambda_\nu x},</mrow>
+                </md>
+                die <em>im Mittel scharf</em> gegen <m>f(x)</m> konvergiert. D. h. also, zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>L(\varepsilon) \gt 0</m> und einen Index <m>n(\varepsilon)</m> derart, daß
+                <md>
+                    <mrow>\frac{1}{L} \int_x^{x+L} |Q_\nu(\xi) - f(\xi)|^2 \, d\xi \leqq \varepsilon</mrow>
+                </md>
+                für <em>alle</em> <m>\nu \geqq n</m> und alle <m>x</m> erfüllt ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Der erste Abschnitt bringt die Existenz der erforderlichen Integralmittelwerte, insbesondere die Existenz der Fourierkoeffizienten der Wellenfunktionen. Hierbei stellt sich die Identität der Wellenfunktionen mit einer Funktionenklasse heraus, die sich aus der wichtigen Untersuchung von Herrn H. Weyl<!-- Original: footnote 7 --><fn xml:id="schmidt-1928-fn-7">H. Weyl. <articletitle>Integralgleichungen und fastperiodische Funktionen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 338<mdash/>356.</fn> zur Theorie der fastperiodischen Funktionen als die allgemeinste ergibt, auf die sich die Methode von Weyl direkt anwenden läßt. Diese Feststellung gestattet es, den Beweis der Parsevalschen Gleichung für Wellenfunktionen durch den Hinweis auf die Entwicklungen von Weyl zu erledigen.
+    </p>
+    <p>
+        Im zweiten Abschnitt beweise ich den oben formulierten Approximationssatz. <mdash/> Es darf wohl schon hier kurz beleuchtet werden, warum sich der Beweis des Approximationssatzes wesentlich von den bekannten Beweisen analoger Sätze unterscheidet. Der Grund liegt darin, daß die Definition der scharfen Konvergenz im Mittel nicht an einen Entfernungsbegriff im Funktionenraume anknüpft. Während man zum Beweise von Approximationssätzen hinsichtlich gleichmäßiger Konvergenz oder Konvergenz im Mittel nur <em>eine</em> approximierende Funktion (Polynom) nachzuweisen hat, deren Entfernung von der zugrunde gelegten Funktion vorgegeben klein ist, kann eine solche Vereinfachung bei Approximationssätzen hinsichtlich scharfer Konvergenz im Mittel der Natur der Sache nach nicht eintreten.
+    </p>
+    </introduction>
+
+    <!-- page 338 (PDF 344) -->
+    <!-- Original: I. Abschnitt. (no title of its own; PreTeXt numbers it 1) -->
+    <section xml:id="schmidt-1928-abschnitt-I">
+    <title>Abschnitt</title>
+
+    <!-- Original: § 1. (PreTeXt numbers it 1.1) -->
+    <subsection xml:id="schmidt-1928-sec-1">
+    <title>Vorbereitende Betrachtungen über die Definition der Wellenfunktionen</title>
+    <p>
+        Der Zweck der Forderung <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> in der Definition der Wellenfunktionen wird im folgenden der sein, an solchen Stellen <m>\xi</m> abschätzend einzugreifen, wo die Forderung <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> keine Ansprüche an die Differenzen <m>f(\xi + \tau) - f(\xi)</m> stellt, also in den Mengen <m>\mathfrak{P}</m>. Daß die Forderung <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> diesen Zweck zu erfüllen wirklich geeignet ist, ist nicht ohne weiteres erkennbar, da das <m>L(\varepsilon)</m> aus <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> zunächst in keiner Beziehung zum <m>L(\varepsilon, \vartheta)</m> aus <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> steht. Tatsächlich darf jedoch angenommen werden, daß die Längen <m>L(\varepsilon)</m> und <m>L(\varepsilon, \vartheta)</m> übereinstimmen; genauer:
+    </p>
+    <!-- Original: unheaded statement in italics -->
+    <proposition xml:id="schmidt-1928-prop-gleiche-laengen">
+        <statement>
+            <p>
+                Zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>\vartheta(\varepsilon) \gt 0</m> und ein <m>L(\varepsilon) \gt 0</m> derart, daß <m>L</m> sowohl als <m>L(\varepsilon)</m> in <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> als auch <mdash/> mit diesem <m>\vartheta</m> <mdash/> als <m>L(\varepsilon, \vartheta)</m> in <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> geeignet ist.
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Das ergibt sich sofort daraus, daß man die Forderungen <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> und <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> ohne sachliche Änderung durch die folgenden Forderungen <xref ref="schmidt-1928-forderung-1a" text="custom">1a</xref> und <xref ref="schmidt-1928-forderung-2a" text="custom">2a</xref> ersetzen kann:
+    </p>
+    <!-- Original: requirements "1a." and "2a.", unheaded, in italics like the Definition -->
+    <definition xml:id="schmidt-1928-def-forderungen-1a-2a">
+        <statement>
+            <p xml:id="schmidt-1928-forderung-1a">
+                1a. Zu jedem Paar <m>\varepsilon \gt 0</m>, <m>\vartheta \gt 0</m> gibt es ein <m>L_1(\varepsilon, \vartheta) \gt 0</m>, ein <m>l(\varepsilon, \vartheta) \gt 0</m> und reelle Zahlen <m>\tau(\varepsilon, \vartheta)</m> derart, daß
+                <md>
+                    <mrow>|f(\xi + \tau) - f(\xi)| \leqq \varepsilon</mrow>
+                </md>
+                wesentlich überall erfüllt ist, d. h. in jedem Intervall <m>x \lt \xi \lt x + L</m> einer <em>beliebigen Länge</em> <m>L \geqq L_1</m> höchstens bis auf eine Menge <m>\mathfrak{P}(\varepsilon, \vartheta, \tau, x, L)</m> vom Maß
+                <md>
+                    <mrow>|\mathfrak{P}| \leqq \vartheta L;</mrow>
+                </md>
+                und zwar sind die Zahlen <m>\tau</m> in jedem Intervall der Länge <m>l</m> mindestens einmal vertreten.
+            </p>
+            <p xml:id="schmidt-1928-forderung-2a">
+                2a. Zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>\vartheta(\varepsilon) \gt 0</m> und ein <m>L_2(\varepsilon) \gt 0</m>, so daß, wenn <m>\mathfrak{Q}</m> eine beliebige Teilmenge eines Intervalls <m>x \lt \xi \lt x + L</m> der <em>beliebigen Länge</em> <m>L \geqq L_2</m> vom Maß
+                <md>
+                    <mrow>|\mathfrak{Q}| \leqq \vartheta L</mrow>
+                </md>
+                ist, stets
+                <md>
+                    <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+                </md>
+                erfüllt ist.
+            </p>
+        </statement>
+    </definition>
+    <!-- Original: "Beweis für die Gleichwertigkeit von 1 mit 1a und 2 mit 2a." (spaced run-in heading) -->
+    <proof xml:id="schmidt-1928-beweis-gleichwertigkeit">
+        <title>für die Gleichwertigkeit von 1 mit 1a und 2 mit 2a</title>
+        <p>
+            Wenn die Forderungen <xref ref="schmidt-1928-forderung-1a" text="custom">1a</xref> und <xref ref="schmidt-1928-forderung-2a" text="custom">2a</xref> erfüllt sind, dann sind es offenbar auch <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> und <xref ref="schmidt-1928-forderung-2" text="custom">2</xref>. <mdash/> Das Umgekehrte ist, soweit es die Forderungen <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> und <xref ref="schmidt-1928-forderung-1a" text="custom">1a</xref>
+            <!-- page 339 (PDF 345) -->
+            betrifft, fast selbstverständlich. Nimmt man nämlich <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> als erfüllt an, und schreibt dort für den Augenblick <m>L_0(\varepsilon, \vartheta)</m> und <m>l_0(\varepsilon, \vartheta)</m> statt <m>L(\varepsilon, \vartheta)</m> und <m>l(\varepsilon, \vartheta)</m>, so sind, behaupte ich,
+            <md>
+                <mrow>L_1(\varepsilon, \vartheta) = L_0\Bigl(\varepsilon, \frac{\vartheta}{2}\Bigr) \quad \text{und} \quad l(\varepsilon, \vartheta) = l_0\Bigl(\varepsilon, \frac{\vartheta}{2}\Bigr)</mrow>
+            </md>
+            als <m>L_1</m> und <m>l</m> in <xref ref="schmidt-1928-forderung-1a" text="custom">1a</xref> geeignet. Denn ist <m>L \geqq L_1</m> beliebig, und die natürliche Zahl <m>n</m> gemäß <m>n L_0 \leqq L \lt (n + 1) L_0</m> bestimmt, so gilt für ein beliebiges, als <m>\tau\bigl(\varepsilon, \frac{\vartheta}{2}\bigr)</m> in <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> brauchbares <m>\tau</m>: Die Ungleichung <m>|f(\xi + \tau) - f(\xi)| \leqq \varepsilon</m> ist erfüllt in jedem Intervall <m>x \lt \xi \lt x + (n + 1) L_0</m> höchstens bis auf eine Menge vom Maß <m>(n + 1) \frac{\vartheta}{2} L_0 = \frac{n + 1}{n} \cdot \frac{\vartheta}{2} \cdot n L_0 \leqq \vartheta L</m>, und das um so mehr in jedem Intervall <m>x \lt \xi \lt x + L</m>.
+        </p>
+        <p>
+            Es bleibt noch zu zeigen: Wenn die Forderung <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> erfüllt ist, dann ist es auch <xref ref="schmidt-1928-forderung-2a" text="custom">2a</xref>. Zunächst ergibt sich aus <xref ref="schmidt-1928-forderung-2" text="custom">2</xref>, wenn man etwa <m>\varepsilon = 1</m> wählt, für <m>L = L(1)</m> die Beschränktheit von
+            <md>
+                <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi)|^2 \, d\xi,</mrow>
+            </md>
+            daraus die Beschränktheit von
+            <md>
+                <mrow>\int_x^{x+1} |f(\xi)|^2 \, d\xi,</mrow>
+            </md>
+            und weiter bei jedem festen <m>\Lambda_0 \gt 0</m> die Existenz einer Zahl <m>K \gt 0</m> derart, daß
+            <md>
+                <mrow xml:id="schmidt-1928-eq-1" number="yes">\frac{1}{\Lambda} \int_x^{x+\Lambda} |f(\xi)|^2 \, d\xi \leqq K^2</mrow>
+            </md>
+            ist für alle <m>\Lambda \geqq \Lambda_0</m> und alle <m>x</m>. Endlich ergibt die Schwarzsche Ungleichung
+            <md>
+                <mrow xml:id="schmidt-1928-eq-2" number="yes">\frac{1}{\Lambda} \int_x^{x+\Lambda} |f(\xi)| \, d\xi \leqq K</mrow>
+            </md>
+            für alle <m>\Lambda \geqq \Lambda_0</m> und alle <m>x</m>.
+        </p>
+        <p>
+            In <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> werde für den Augenblick <m>\vartheta_0(\varepsilon)</m> und <m>L_0(\varepsilon)</m> statt <m>\vartheta(\varepsilon)</m> und <m>L(\varepsilon)</m> geschrieben, und <m>K</m> sei so bestimmt, daß <xref ref="schmidt-1928-eq-1"/> für <m>\Lambda_0 = L_0</m> erfüllt ist. Ich behaupte nun: Wenn die natürliche Zahl <m>m_0</m> so gewählt wird, daß
+            <md>
+                <!-- The denominator's digit looks like an 8 in this type at every zoom; it is read as 3, the same glyph as in epsilon/3 on the next line and in epsilon^2/3 on page 341 (PDF 347), where the estimate epsilon^2/3 + K^2/m_0 <= epsilon^2 needs exactly this bound. -->
+                <mrow>\frac{K^2}{m_0} \leqq \frac{2 \varepsilon^2}{3}</mrow>
+            </md>
+            ist, dann sind <m>\vartheta(\varepsilon) = \vartheta_0\bigl(\frac{\varepsilon}{3}\bigr)</m> und <m>L_2(\varepsilon) = m_0 L_0\bigl(\frac{\varepsilon}{3}\bigr)</m> als <m>\vartheta</m> und <m>L_2</m> in <xref ref="schmidt-1928-forderung-2a" text="custom">2a</xref> geeignet. <mdash/> Zum Beweise sei das Intervall <m>J = (x, x + L)</m> mit <m>L \geqq L_2</m> be<!-- page 340 (PDF 346) -->liebig gewählt, und <m>\mathfrak{Q}</m> bezeichne eine beliebige Teilmenge dieses Intervalls vom Maß <m>|\mathfrak{Q}| \leqq \vartheta L</m>. Es sei ferner
+            <md>
+                <mrow>m L_0 \leqq L \lt (m + 1) L_0 \qquad \Bigl(L_0 = L_0\bigl(\tfrac{\varepsilon}{3}\bigr)\Bigr),</mrow>
+            </md>
+            so daß also <m>m \geqq m_0</m> ist. Ich betrachte das Intervall
+            <md>
+                <mrow>J_0 = (x, x + m L_0)</mrow>
+            </md>
+            und seine Teilintervalle
+            <md>
+                <mrow>J_1 = (x, x + L_0),\ J_2 = (x + L_0, x + 2 L_0),\ \ldots,\ J_m = (x + (m - 1) L_0, x + m L_0).</mrow>
+            </md>
+            Es bezeichne <m>\mathfrak{Q}_0</m> den Durchschnitt von <m>J_0</m> und <m>\mathfrak{Q}</m>; es ist
+            <md>
+                <mrow>|\mathfrak{Q}_0| \leqq |\mathfrak{Q}| \leqq \vartheta L \leqq 2 \vartheta m L_0.</mrow>
+            </md>
+        </p>
+        <p>
+            Ferner bezeichne <m>\mathfrak{Q}_\mu</m> den Durchschnitt von <m>J_\mu</m> und <m>\mathfrak{Q}</m> <m>(\mu = 1, 2, \ldots, m)</m>. Die Maße <m>|\mathfrak{Q}_\mu|</m> sollen in der Form
+            <md>
+                <mrow xml:id="schmidt-1928-eq-3" number="yes">|\mathfrak{Q}_\mu| = \vartheta_\mu \cdot L_0 \qquad (\mu = 1, 2, \ldots, m)</mrow>
+            </md>
+            geschrieben werden. Es bedeute allgemein <m>n_\nu</m> die Anzahl derjenigen Intervalle <m>J_\mu</m> <m>(\mu = 1, \ldots, m)</m>, für die
+            <md>
+                <mrow xml:id="schmidt-1928-eq-4" number="yes">\nu \vartheta \leqq \vartheta_\mu \lt (\nu + 1) \vartheta \qquad (\nu = 0, 1, 2, \ldots)</mrow>
+            </md>
+            ist. Von einem gewissen <m>\nu</m>, etwa <m>\nu = k + 1</m> an sind alle diese Anzahlen <m>= 0</m>, und es ist dann
+            <md>
+                <mrow>n_0 + n_1 + \ldots + n_k = m.</mrow>
+            </md>
+            Ferner ist wegen <xref ref="schmidt-1928-eq-3"/> und <xref ref="schmidt-1928-eq-4"/>
+            <md>
+                <mrow>n_1 \cdot \vartheta L_0 + n_2 \cdot 2 \vartheta L_0 + \ldots + n_k \cdot k \vartheta L_0 \leqq |\mathfrak{Q}_1| + \ldots + |\mathfrak{Q}_m| = |\mathfrak{Q}_0| \leqq 2 \vartheta m L_0,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\sum_{\nu=1}^{k} \nu n_\nu \leqq 2 m.</mrow>
+            </md>
+        </p>
+        <p>
+            Andererseits kann man, wenn ein bestimmtes <m>\mu</m> ins Auge gefaßt wird und
+            <md>
+                <mrow>\kappa \vartheta \leqq \vartheta_\mu \lt (\kappa + 1) \vartheta</mrow>
+            </md>
+            ist, <m>\mathfrak{Q}_\mu</m> in <m>\kappa + 1</m> Teilmengen
+            <md>
+                <mrow>\mathfrak{Q}_\mu = \mathfrak{Q}_{\mu 1} + \mathfrak{Q}_{\mu 2} + \ldots + \mathfrak{Q}_{\mu, \kappa+1}</mrow>
+            </md>
+            zerlegen derart, daß
+            <md>
+                <mrow>|\mathfrak{Q}_{\mu 1}| \leqq \vartheta L_0,\ \ldots,\ |\mathfrak{Q}_{\mu, \kappa+1}| \leqq \vartheta L_0</mrow>
+            </md>
+            erfüllt ist. Dann wird, da jede der Mengen <m>\mathfrak{Q}_{\mu 1}, \ldots, \mathfrak{Q}_{\mu, \kappa+1}</m> im Intervall <m>J_\mu</m> als Menge <m>\mathfrak{Q}</m> in <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> geeignet ist,
+            <md>
+                <mrow>\frac{1}{L_0} \int_{\mathfrak{Q}_\mu} |f(\xi)|^2 \, d\xi \leqq \frac{1}{L_0} \int_{\mathfrak{Q}_{\mu 1}} + \ldots + \frac{1}{L_0} \int_{\mathfrak{Q}_{\mu, \kappa+1}} \leqq (\kappa + 1) \frac{\varepsilon^2}{9}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 341 (PDF 347) -->
+            Nunmehr erhält man
+            <md>
+                <mrow>\frac{1}{m L_0} \int_{\mathfrak{Q}_0} |f(\xi)|^2 \, d\xi \amp = \frac{1}{m} \Bigl(\frac{1}{L_0} \int_{\mathfrak{Q}_1} + \ldots + \frac{1}{L_0} \int_{\mathfrak{Q}_m}\Bigr) \leqq \frac{1}{m} \sum_{\nu=0}^{k} n_\nu (\nu + 1) \frac{\varepsilon^2}{9}</mrow>
+                <mrow>\amp = \frac{1}{m} \cdot \frac{\varepsilon^2}{9} \Bigl\{\sum_{\nu=1}^{k} \nu n_\nu + \sum_{\nu=0}^{k} n_\nu\Bigr\} \leqq \frac{1}{m} \cdot \frac{\varepsilon^2}{9} (2 m + m) = \frac{\varepsilon^2}{3};</mrow>
+            </md>
+            schließlich
+            <md>
+                <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \frac{m L_0}{L} \cdot \frac{1}{m L_0} \int_{\mathfrak{Q}_0} + \frac{L_0}{L} \cdot \frac{1}{L_0} \int_{x+m L_0}^{x+(m+1) L_0},</mrow>
+            </md>
+            <!-- The subscript of the second numerator, L_0/L_2, is broken in the print; read as 0, which L_2 = m_0 L_0 requires. -->
+            daraus wegen <m>\frac{m L_0}{L} \leqq 1</m>, <m>\frac{L_0}{L} \leqq \frac{L_0}{L_2} = \frac{1}{m_0}</m>:
+            <md>
+                <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{3} + \frac{K^2}{m_0} \leqq \varepsilon^2.</mrow>
+            </md>
+        </p>
+    </proof>
+    </subsection>
+
+    <!-- Original: § 2. (PreTeXt numbers it 1.2) -->
+    <subsection xml:id="schmidt-1928-sec-2">
+    <title>Übereinstimmung der Wellenfunktionen mit einer Funktionenklasse von Weyl</title>
+    <p>
+        Nach diesen Vorbereitungen beweise ich nunmehr die Identität der Klasse der Wellenfunktionen mit der Funktionenklasse, die von Herrn Weyl in der zitierten Arbeit eingeführt wurde, und zwar zuerst in der Form der Definition, die Herr Weyl mit (V)<!-- "(V)" is set in bold type, here and below. --> bezeichnet<!-- Original: footnote 8 --><fn xml:id="schmidt-1928-fn-8"><pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 354.</fn>:
+    </p>
+    <!-- Original: Satz 1. -->
+    <theorem xml:id="schmidt-1928-satz-1">
+        <statement>
+            <p>
+                Eine Funktion <m>f(x)</m>, die samt dem Betrage ihres Quadrats in jedem endlichen Intervall integrierbar ist, ist dann und nur dann eine Wellenfunktion, wenn es zu jedem <m>\varepsilon \gt 0</m> ein <m>L_0(\varepsilon) \gt 0</m>, ein <m>l(\varepsilon) \gt 0</m> und reelle Zahlen <m>\tau(\varepsilon)</m> gibt derart, daß
+                <md>
+                    <mrow xml:id="schmidt-1928-eq-5" number="yes">\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+                </md>
+                für <em>alle</em> <m>L \geqq L_0</m> und alle <m>x</m> erfüllt ist; und zwar sind die Zahlen <m>\tau</m> in jedem Intervall der Länge <m>l</m> mindestens einmal vertreten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        1. <m>f(x)</m> sei eine Wellenfunktion. Zu gegebenem <m>\varepsilon \gt 0</m> können dann <m>L_2 \gt 0</m> und <m>\vartheta \gt 0</m> so bestimmt werden, daß
+        <md>
+            <mrow xml:id="schmidt-1928-eq-6" number="yes">\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{9}</mrow>
+        </md>
+        <!-- page 342 (PDF 348) -->
+        im Sinne der Forderung <xref ref="schmidt-1928-forderung-2a" text="custom">2a</xref> erfüllt ist. Nachdem insbesondere <m>\vartheta</m> so fixiert ist, lassen sich <m>l</m> und <m>L_1</m> so wählen, daß
+        <md>
+            <mrow xml:id="schmidt-1928-eq-7" number="yes">|f(\xi + \tau) - f(\xi)| \leqq \frac{\varepsilon}{3}</mrow>
+        </md>
+        im Sinne der Forderung <xref ref="schmidt-1928-forderung-1a" text="custom">1a</xref> erfüllt ist. Wenn <m>L_0</m> die größere der Zahlen <m>L_1</m> und <m>L_2</m> ist, so treffen <xref ref="schmidt-1928-eq-6"/> und <xref ref="schmidt-1928-eq-7"/> im angegebenen Sinne jedenfalls für alle <m>L \geqq L_0</m> zu. Wegen <xref ref="schmidt-1928-eq-7"/> ist
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{9} + \frac{1}{L} \int_{\mathfrak{P}} |f(\xi + \tau) - f(\xi)|^2 \, d\xi,</mrow>
+        </md>
+        wo <m>|\mathfrak{P}| \leqq \vartheta L</m>, so daß also <m>\mathfrak{P}</m> als <m>\mathfrak{Q}</m> in <xref ref="schmidt-1928-eq-6"/> genommen werden kann:
+        <md>
+            <mrow>\frac{1}{L} \int_{\mathfrak{P}} |f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{9},</mrow>
+        </md>
+        ferner
+        <md>
+            <mrow>\frac{1}{L} \int_{\mathfrak{P}} |f(\xi + \tau)|^2 \, d\xi \leqq \frac{\varepsilon^2}{9},</mrow>
+        </md>
+        daher
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{9} + 2 \frac{\varepsilon^2}{9} + 2 \frac{\varepsilon^2}{9} \lt \varepsilon^2.</mrow>
+        </md>
+    </p>
+    <p>
+        2. <m>f(x)</m> möge die Eigenschaft <xref ref="schmidt-1928-eq-5"/> haben. Zu gegebenem Paar <m>\varepsilon \gt 0</m>, <m>\vartheta \gt 0</m> kann man dann <m>L</m> und <m>l</m> so bestimmen, daß
+        <md>
+            <mrow xml:id="schmidt-1928-eq-8" number="yes">\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \varepsilon^2 \cdot \vartheta</mrow>
+        </md>
+        erfüllt ist für alle <m>x</m>, und zwar für Zahlen <m>\tau</m>, die in jedem Intervall der Länge <m>l</m> mindestens einmal vertreten sind. Mit diesem <m>L = L(\varepsilon, \vartheta)</m> und diesem <m>l = l(\varepsilon, \vartheta)</m> genügt <m>f(x)</m> der Forderung <xref ref="schmidt-1928-forderung-1" text="custom">1</xref>. Denn wenn <m>\mathfrak{P}</m> die Teilmenge des Intervalls <m>(x, x + L)</m> ist, auf der
+        <md>
+            <mrow>|f(\xi + \tau) - f(\xi)| \gt \varepsilon</mrow>
+        </md>
+        ist, so folgt aus <xref ref="schmidt-1928-eq-8"/>:
+        <md>
+            <mrow>\frac{1}{L} \varepsilon^2 |\mathfrak{P}| \leqq \frac{1}{L} \int_{\mathfrak{P}} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \frac{1}{L} \int_x^{x+L} \leqq \varepsilon^2 \vartheta,</mrow>
+            <mrow>|\mathfrak{P}| \leqq \vartheta L.</mrow>
+        </md>
+    </p>
+    <p>
+        Daß <m>f(x)</m> auch der Forderung <xref ref="schmidt-1928-forderung-2" text="custom">2</xref> genügt, folgt so: Zunächst bestimme man <m>L</m> und <m>l</m> so, daß
+        <!-- page 343 (PDF 349) -->
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2}{4}</mrow>
+        </md>
+        für alle <m>x</m> und geeignete <m>\tau</m> zutrifft. Nachdem <m>x</m> beliebig gewählt ist, nehme man ein <m>\tau</m> aus dem Intervall <m>(-x, -x + l)</m>, so daß also für <m>y = x + \tau</m> das Intervall <m>(y, y + L)</m> ganz dem von <m>x</m> unabhängigen Intervall <m>(0, L + l)</m> angehört. Es bedeute nun <m>\mathfrak{Q}</m> eine vorläufig beliebige meßbare Teilmenge von <m>(x, x + L)</m>, und <m>\mathfrak{Q}'</m> die zu <m>\mathfrak{Q}</m> kongruente Teilmenge von <m>(y, y + L)</m>. Dann ist
+        <md>
+            <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \amp \leqq \frac{2}{L} \int_{\mathfrak{Q}} |f(\xi + \tau)|^2 \, d\xi + \frac{2}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi</mrow>
+            <mrow>\amp \leqq \frac{2}{L} \int_{\mathfrak{Q}'} |f(\eta)|^2 \, d\eta + \frac{\varepsilon^2}{2}.</mrow>
+        </md>
+        Das zuletzt auftretende Integral liegt unterhalb <m>\frac{\varepsilon^2 L}{4}</m>, wenn nur <m>|\mathfrak{Q}|</m> unter einer genügend kleinen, von <m>x</m> unabhängigen positiven Schranke gelegen ist. Zu gegebenem <m>\varepsilon \gt 0</m> läßt sich also in der Tat ein <m>\vartheta \gt 0</m> so bestimmen, wie es behauptet wird.
+    </p>
+    <p>
+        Man kann jetzt nach dem Vorgange von Herrn Weyl weiterschließen, also von der Definition (V) zurückgehen auf die ursprüngliche Definition der Weylschen Funktionenklasse (dort S. 16, Nr. 3<!-- XREF: Weyl, Math. Annalen 97, not in this book; the "3" is set in bold type -->), dann den Anschluß an die Eigenwerttheorie der linearen Integralgleichungen herstellen und so die Parsevalsche Gleichung gewinnen (dort § 4 und § 6 Schluß<!-- XREF: Weyl, Math. Annalen 97, not in this book -->). Bei der Durchführung dieses Weges in allen Einzelheiten, insbesondere beim Nachweis der Existenz der Fourierkoeffizienten, stellen sich jedoch Wiederholungen in den Beweisen ein. Aus diesem Grunde erscheint es mir zweckmäßig, von vornherein die Existenz aller in Betracht kommenden Mittelwerte sicherzustellen; dabei wird auch der eben erwähnte direkte Übergang von der einen zur anderen Definition der Weylschen Funktionenklasse eingespart. <mdash/> Dann ändert sich jedoch die Anordnung des Stoffes bis zur Parsevalschen Gleichung für Wellenfunktionen gegenüber der von Herrn Weyl skizzierten so erheblich, daß es wohl <mdash/> mindestens aus Gründen der Bequemlichkeit für den Leser <mdash/> angebracht ist, die Sätze und Beweise mit einiger Ausführlichkeit zu behandeln. Das geschieht in den nächsten beiden Paragraphen. Der entscheidende Teil der Untersuchung von Herrn Weyl, der Beweis der Parsevalschen Gleichung, bleibt natürlich unberührt.
+    </p>
+    </subsection>
+
+    <!-- page 344 (PDF 350) -->
+    <!-- Original: § 3. (PreTeXt numbers it 1.3) -->
+    <subsection xml:id="schmidt-1928-sec-3">
+    <title>Der Mittelwert <m>\mathfrak{M}\{f(x)\}</m></title>
+    <!-- Original: Satz 2. -->
+    <theorem xml:id="schmidt-1928-satz-2">
+        <statement>
+            <p>
+                Wenn <m>f(x)</m> eine Wellenfunktion ist, dann gibt es zu jedem <m>\varepsilon \gt 0</m> ein <m>L_3(\varepsilon) \gt 0</m> derart, daß
+                <md>
+                    <mrow>\left| \frac{1}{L} \int_{x''}^{x''+L} f(\xi) \, d\xi - \frac{1}{L} \int_{x'}^{x'+L} f(\xi) \, d\xi \right| \leqq \varepsilon</mrow>
+                </md>
+                erfüllt ist für alle <m>L \geqq L_3</m> und alle Paare <m>x', x''</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweise möge das <m>\varepsilon</m> des Satzes <xref ref="schmidt-1928-satz-1" text="custom">1</xref> durch <m>\frac{\varepsilon}{4}</m> ersetzt werden, und es kann und soll dort <m>l \geqq L_0</m> angenommen werden. Es folgt: Wenn <m>\tau</m> eine beliebige oberhalb <m>l</m> gelegene Zahl <m>\tau</m> des Satzes <xref ref="schmidt-1928-satz-1" text="custom">1</xref> ist, <m>\tau \geqq l</m>, dann ist
+        <md>
+            <mrow xml:id="schmidt-1928-eq-9" number="yes">\left| \frac{1}{\tau} \int_{x''}^{x''+\tau} f(\xi) \, d\xi - \frac{1}{\tau} \int_{x'}^{x'+\tau} f(\xi) \, d\xi \right| \leqq \frac{\varepsilon}{2}</mrow>
+        </md>
+        für alle Paare <m>x', x''</m> erfüllt. Nachdem nämlich <m>x</m> beliebig gewählt ist, werde unter den Zahlen <m>\tau</m> des Satzes <xref ref="schmidt-1928-satz-1" text="custom">1</xref> eine solche, etwa <m>\tau'</m>, gewählt, daß <m>y = x - \tau'</m> in das Intervall <m>(0, l)</m> fällt,
+        <md>
+            <mrow>0 \lt y \lt l.</mrow>
+        </md>
+        Dann ist
+        <md>
+            <mrow>\left| \frac{1}{\tau} \int_x^{x+\tau} f(\xi) \, d\xi - \frac{1}{\tau} \int_0^{\tau} f(\xi) \, d\xi \right| \leqq \left| \frac{1}{\tau} \int_x^{x+\tau} - \frac{1}{\tau} \int_y^{y+\tau} \right| + \left| \frac{1}{\tau} \int_y^{y+\tau} - \frac{1}{\tau} \int_0^{\tau} \right|;</mrow>
+        </md>
+        <md>
+            <mrow>\left| \frac{1}{\tau} \int_x^{x+\tau} - \frac{1}{\tau} \int_y^{y+\tau} \right|^2 \amp = \left| \frac{1}{\tau} \int_y^{y+\tau} f(\xi + \tau') \, d\xi - \frac{1}{\tau} \int_y^{y+\tau} f(\xi) \, d\xi \right|^2</mrow>
+            <mrow>\amp \leqq \frac{1}{\tau} \int_y^{y+\tau} |f(\xi + \tau') - f(\xi)|^2 \, d\xi = J_1,</mrow>
+        </md>
+        <md>
+            <mrow>\left| \frac{1}{\tau} \int_y^{y+\tau} - \frac{1}{\tau} \int_0^{\tau} \right|^2 \amp = \left| \frac{1}{\tau} \int_{\tau}^{y+\tau} - \frac{1}{\tau} \int_0^{y} \right|^2 \leqq \frac{1}{\tau} \int_0^{y} |f(\xi + \tau) - f(\xi)|^2 \, d\xi</mrow>
+            <mrow>\amp \leqq \frac{1}{l} \int_0^{l} |f(\xi + \tau) - f(\xi)|^2 \, d\xi = J_2.</mrow>
+        </md>
+        Wegen <m>\tau \geqq l \geqq L_0</m> kann sowohl auf <m>J_1</m> als auch auf <m>J_2</m> die Abschätzung <xref ref="schmidt-1928-eq-5"/> angewendet werden,
+        <md>
+            <mrow>J_1 \leqq \frac{\varepsilon^2}{16} \quad \text{und} \quad J_2 \leqq \frac{\varepsilon^2}{16}.</mrow>
+        </md>
+        <!-- page 345 (PDF 351) -->
+        Es ist daher
+        <md>
+            <mrow xml:id="schmidt-1928-eq-10" number="yes">\left| \frac{1}{\tau} \int_{x''}^{x''+\tau} - \frac{1}{\tau} \int_{x'}^{x'+\tau} \right| \leqq \left| \frac{1}{\tau} \int_{x''}^{x''+\tau} - \frac{1}{\tau} \int_0^{\tau} \right| + \left| \frac{1}{\tau} \int_{x'}^{x'+\tau} - \frac{1}{\tau} \int_0^{\tau} \right| \leqq \frac{\varepsilon}{2}.</mrow>
+        </md>
+    </p>
+    <p>
+        Um den Beweis des Satzes <xref ref="schmidt-1928-satz-2" text="custom">2</xref> zu Ende zu führen, werde nunmehr das obige <m>\tau \geqq l</m> fest gewählt; die Schranke <m>K</m> genüge den Anforderungen von <xref ref="schmidt-1928-eq-2"/> mit <m>\Lambda_0 = L_0</m>, und es sei <m>n_0 \geqq \frac{8K}{\varepsilon}</m>. Dann ist
+        <md>
+            <mrow>L_3 = n_0 \cdot \tau</mrow>
+        </md>
+        ein <m>L_3</m>, dessen Existenz zu beweisen ist. Es sei nämlich <m>L \geqq L_3</m> beliebig, und
+        <md>
+            <mrow>n \tau \leqq L \lt (n + 1) \tau,</mrow>
+        </md>
+        also <m>n \geqq n_0</m>. Man erhält mit Rücksicht auf <m>\tau \geqq l \geqq L_0</m>:
+        <md>
+            <!-- As printed: the upper limit of the first integral reads "x - L" (PDF 351, zoomed at 600 dpi); the following lines have x + L. -->
+            <mrow>\amp \left| \frac{1}{L} \int_x^{x-L} f(\xi) \, d\xi - \frac{1}{n\tau} \int_x^{x+n\tau} f(\xi) \, d\xi \right|</mrow>
+            <mrow>\amp \leqq \left| \frac{1}{L} - \frac{1}{n\tau} \right| \cdot \int_x^{x+L} |f(\xi)| \, d\xi + \left| \frac{1}{n\tau} \int_x^{x+L} f(\xi) \, d\xi - \frac{1}{n\tau} \int_x^{x+n\tau} f(\xi) \, d\xi \right|</mrow>
+            <mrow>\amp \leqq \frac{\tau}{n\tau} \cdot \frac{1}{L} \int_x^{x+L} |f(\xi)| \, d\xi + \frac{1}{n} \cdot \frac{1}{\tau} \int_{x+\tau n}^{x+n\tau+\tau} |f(\xi)| \, d\xi \leqq \frac{1}{n} K + \frac{1}{n} K \leqq \frac{2}{n_0} K \leqq \frac{\varepsilon}{4}.</mrow>
+        </md>
+        Weiter ist
+        <md>
+            <mrow>\amp \left| \frac{1}{L} \int_{x''}^{x''+L} f(\xi) \, d\xi - \frac{1}{L} \int_{x'}^{x'+L} f(\xi) \, d\xi \right|</mrow>
+            <mrow>\amp \leqq \left| \frac{1}{L} \int_{x''}^{x''+L} - \frac{1}{n\tau} \int_{x''}^{x''+n\tau} \right| + \left| \frac{1}{L} \int_{x'}^{x'+L} - \frac{1}{n\tau} \int_{x'}^{x'+n\tau} \right| + \left| \frac{1}{n\tau} \int_{x''}^{x''+n\tau} - \frac{1}{n\tau} \int_{x'}^{x'+n\tau} \right|.</mrow>
+        </md>
+        Von diesen drei Summanden sind die ersten beiden unter <m>\frac{\varepsilon}{4}</m> gelegen. Setzt man <xref ref="schmidt-1928-eq-10"/> für die Paare
+        <md>
+            <mrow>x', x'';\ x' + \tau, x'' + \tau;\ \ldots;\ x' + (n - 1) \tau, x'' + (n - 1) \tau</mrow>
+        </md>
+        an und bildet das arithmetische Mittel, so erkennt man, daß der dritte Summand unter <m>\frac{\varepsilon}{2}</m>, die ganze Summe also unter <m>\varepsilon</m> gelegen ist. Damit ist der Satz <xref ref="schmidt-1928-satz-2" text="custom">2</xref> bewiesen.
+    </p>
+    <p>
+        Der Satz <xref ref="schmidt-1928-satz-2" text="custom">2</xref> involviert offenbar die Existenz des Mittelwertes
+        <md>
+            <!-- An italic M here, as in "Mittelwertes M{F(x)}" on the next page; elsewhere the mean value is a Fraktur M. -->
+            <mrow>M\{f(x)\} = \lim_{T \to \infty} \frac{1}{2T} \int_{-T}^{+T} f(\xi) \, d\xi</mrow>
+        </md>
+        <!-- page 346 (PDF 352) -->
+        für jede Wellenfunktion, ist jedoch damit nicht ausgeschöpft. <mdash/> Wenn eine Funktion <m>F(x)</m> diese Eigenschaft hat: Zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>L_3(\varepsilon) \gt 0</m> derart, daß
+        <md>
+            <mrow>\left| \frac{1}{L} \int_{x''}^{x''+L} F(\xi) \, d\xi - \frac{1}{L} \int_{x'}^{x'+L} F(\xi) \, d\xi \right| \leqq \varepsilon</mrow>
+        </md>
+        erfüllt ist für alle <m>L \geqq L_3</m> und alle Paare <m>x', x''</m>, dann will ich sagen,
+        <md>
+            <mrow>\mathfrak{M}\{F(x)\} \ \textit{existiert};</mrow>
+        </md>
+        zugleich soll <m>\mathfrak{M}\{F(x)\}</m> zur Bezeichnung des dann vorhandenen Mittelwertes <m>M\{F(x)\}</m> dienen. <mdash/> Mit <m>\mathfrak{M}\{F_1(x)\}, \ldots, \mathfrak{M}\{F_n(x)\}</m> existiert auch
+        <md>
+            <mrow>\mathfrak{M}\{c_1 F_1(x) + \ldots + c_n F_n(x)\} = c_1 \mathfrak{M}\{F_1(x)\} + \ldots + c_n \mathfrak{M}\{F_n(x)\}.</mrow>
+        </md>
+    </p>
+    <p>
+        Der genaue Inhalt des Satzes <xref ref="schmidt-1928-satz-2" text="custom">2</xref> läßt sich nun wiedergeben durch den
+    </p>
+    <!-- Original: Satz 2a. (run into the preceding sentence) -->
+    <theorem xml:id="schmidt-1928-satz-2a">
+        <statement>
+            <p>
+                Für jede Wellenfunktion <m>f(x)</m> existiert <m>\mathfrak{M}\{f(x)\}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wenn <m>\mathfrak{M}\{F(x)\}</m> existiert, und <m>F(x)</m> in der Weise von Parametern abhängt, daß sich die Zahlen <m>L_3(\varepsilon)</m> unabhängig von den Parametern bestimmen lassen, so möge das durch <q><m>\mathfrak{M}\{F(x)\}</m> <em>existiert gleichmäßig in den Parametern</em></q> zum Ausdruck gebracht werden. <mdash/> Insbesondere existiert dann <m>\mathfrak{M}\{F(x + s)\}</m> gleichmäßig in <m>s</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 4. (PreTeXt numbers it 1.4) -->
+    <subsection xml:id="schmidt-1928-sec-4">
+    <title>Der Mittelwert <m>\mathfrak{M}\{|f(x)|^2\}</m> und die Fourierkoeffizienten</title>
+    <p>
+        Man überzeugt sich ohne Mühe, daß sich der Beweis für die Existenz von <m>\mathfrak{M}\{f(x)\}</m> ohne wesentliche Änderungen durchführen läßt, wenn von <m>f(x)</m> nur folgendes vorausgesetzt wird:
+    </p>
+    <!-- Original: three conditions marked α), β), γ), each set in italics -->
+    <p xml:id="schmidt-1928-eigenschaft-alpha">
+        <m>\alpha</m>) <em><m>f(x)</m> und <m>|f(x)|</m> sind in jedem endlichen Intervall integrierbar.</em>
+    </p>
+    <p xml:id="schmidt-1928-eigenschaft-beta">
+        <m>\beta</m>) <em><m>f(x)</m> genügt der Forderung</em> <xref ref="schmidt-1928-forderung-1" text="custom">1</xref> <em>in der Definition der Wellenfunktionen.</em>
+    </p>
+    <p xml:id="schmidt-1928-eigenschaft-gamma">
+        <m>\gamma</m>) <em>Zu jedem <m>\varepsilon \gt 0</m> gibt es ein <m>\vartheta \gt 0</m> und ein <m>L \gt 0</m>, so daß, wenn <m>\mathfrak{Q}</m> eine beliebige Teilmenge eines beliebigen Intervalls <m>x \lt \xi \lt x + L</m> vom Maß <m>|\mathfrak{Q}| \leqq \vartheta L</m> ist, stets</em>
+        <md>
+            <mrow>\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)| \, d\xi \leqq \varepsilon</mrow>
+        </md>
+        <em>erfüllt ist.</em>
+    </p>
+    <p>
+        Wenn <m>f(x)</m> eine Wellenfunktion ist, dann haben, behaupte ich, die Funktionen <m>f(x + s) \cdot \bar{f}(x)</m> und <m>f(x + s) \cdot f(x)</m> die Eigenschaften <xref ref="schmidt-1928-eigenschaft-alpha" text="custom"><m>\alpha</m>)</xref> bis <xref ref="schmidt-1928-eigenschaft-gamma" text="custom"><m>\gamma</m>)</xref>. Beim Beweise kann ich mich auf <m>f(x + s) \cdot \bar{f}(x)</m> beschränken; für <m>f(x + s) \cdot f(x)</m> ergibt sich das Entsprechende, wenn man überall den Querstrich fortläßt.
+    </p>
+    <p>
+        <!-- page 347 (PDF 353) -->
+        Die Eigenschaft <xref ref="schmidt-1928-eigenschaft-alpha" text="custom"><m>\alpha</m>)</xref> kommt der Funktion <m>f(x + s) \bar{f}(x)</m> offenbar zu. Hinsichtlich <xref ref="schmidt-1928-eigenschaft-gamma" text="custom"><m>\gamma</m>)</xref> folgt das gleiche aus der Schwarzschen Ungleichung:
+        <md>
+            <mrow>\Bigl(\frac{1}{L} \int_{\mathfrak{Q}} |f(\xi + s) \bar{f}(\xi)| \, d\xi\Bigr)^2 \leqq \frac{1}{L} \int_{\mathfrak{Q}} |f(\xi + s)|^2 \, d\xi \cdot \frac{1}{L} \int_{\mathfrak{Q}} |f(\xi)|^2 \, d\xi \leqq \varepsilon^4,</mrow>
+        </md>
+        unabhängig von <m>s</m>.
+    </p>
+    <p>
+        Endlich möge <m>K</m> so gewählt sein, daß
+        <md>
+            <mrow>\frac{1}{\Lambda} \int_x^{x+\Lambda} |f(\xi)|^2 \, d\xi \leqq K^2</mrow>
+        </md>
+        für alle <m>\Lambda \geqq 1</m> und alle <m>x</m> zutrifft <xref ref="schmidt-1928-eq-1"/>. Zu gegebenem Paar <m>\varepsilon \gt 0</m>, <m>\vartheta \gt 0</m> kann nunmehr nach Satz <xref ref="schmidt-1928-satz-1" text="custom">1</xref> ein <m>L \geqq 1</m> und ein <m>l \gt 0</m> so bestimmt werden, daß
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq \frac{\varepsilon^2 \vartheta^2}{4 K^2}</mrow>
+        </md>
+        im Sinne jenes Satzes erfüllt ist. Es ist
+        <md>
+            <mrow>\amp f(x + s + \tau) \bar{f}(x + \tau) - f(x + s) \bar{f}(x)</mrow>
+            <mrow>\amp = f(x + s + \tau) [\bar{f}(x + \tau) - \bar{f}(x)] + \bar{f}(x) [f(x + s + \tau) - f(x + s)],</mrow>
+        </md>
+        und daher mit Hilfe der Schwarzschen Ungleichung
+        <md>
+            <mrow>\amp \Bigl(\frac{1}{L} \int_x^{x+L} |f(\xi + s + \tau) \bar{f}(\xi + \tau) - f(\xi + s) \bar{f}(\xi)| \, d\xi\Bigr)^2</mrow>
+            <mrow>\amp \leqq 2 \cdot \frac{1}{L} \int_x^{x+L} |f(\xi + s + \tau)|^2 \, d\xi \cdot \frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi</mrow>
+            <mrow>\amp \quad + 2 \cdot \frac{1}{L} \int_x^{x+L} |f(\xi)|^2 \, d\xi \cdot \frac{1}{L} \int_x^{x+L} |f(\xi + s + \tau) - f(\xi + s)|^2 \, d\xi</mrow>
+            <mrow>\amp \leqq 4 K^2 \frac{\varepsilon^2 \vartheta^2}{4 K^2} = \varepsilon^2 \vartheta^2,</mrow>
+        </md>
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + s + \tau) \bar{f}(\xi + \tau) - f(\xi + s) \bar{f}(\xi)| \, d\xi \leqq \varepsilon \vartheta</mrow>
+        </md>
+        für alle <m>x</m>, und zwar für Werte <m>\tau</m>, die in jedem Intervall der Länge <m>l</m> mindestens einmal vertreten sind; außerdem sind <m>L</m> und <m>l</m> unabhängig von <m>s</m>.
+    </p>
+    <p>
+        Wenn nun <m>\mathfrak{P}</m> die Menge der Stellen <m>\xi</m> des Intervalls <m>(x, x + L)</m> ist, für die
+        <md>
+            <mrow>|f(\xi + s + \tau) \bar{f}(\xi + \tau) - f(\xi + s) \bar{f}(\xi)| \gt \varepsilon</mrow>
+        </md>
+        <!-- page 348 (PDF 354) -->
+        ist, so erhält man
+        <md>
+            <mrow>\frac{1}{L} \varepsilon |\mathfrak{P}| \leqq \varepsilon \vartheta,</mrow>
+            <mrow>|\mathfrak{P}| \leqq \vartheta L.</mrow>
+        </md>
+    </p>
+    <p>
+        Damit ist gezeigt, daß <m>f(x + s) \bar{f}(x)</m> für jeden Wert <m>s</m> die Eigenschaft <xref ref="schmidt-1928-eigenschaft-beta" text="custom"><m>\beta</m>)</xref> hat; und zwar sind die Zahlen <m>L(\varepsilon, \vartheta)</m> und <m>l(\varepsilon, \vartheta)</m> unabhängig von <m>s</m>.
+    </p>
+    <p>
+        Auf Grund der Bemerkungen zu Beginn dieses Paragraphen ist demnach bewiesen:
+    </p>
+    <!-- Original: Satz 3. -->
+    <theorem xml:id="schmidt-1928-satz-3">
+        <statement>
+            <p>
+                Für jede Wellenfunktion <m>f(x)</m> existieren
+                <md>
+                    <mrow>\mathfrak{M}\{f(x + s) \bar{f}(x)\} \quad \textit{und} \quad \mathfrak{M}\{f(x + s) f(x)\}</mrow>
+                </md>
+                gleichmäßig in <m>s</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Für jede Wellenfunktion existiert insbesondere
+        <md>
+            <mrow>\mathfrak{M}\{|f(x)|^2\}.</mrow>
+        </md>
+    </p>
+    <p>
+        Ferner existiert
+        <md>
+            <mrow>m(s) = \mathfrak{M}\{|f(x + s) - f(x)|^2\}</mrow>
+        </md>
+        gleichmäßig in <m>s</m>, und nach Satz <xref ref="schmidt-1928-satz-1" text="custom">1</xref> folgt für jedes <m>\varepsilon \gt 0</m> die Existenz einer Zahl <m>l(\varepsilon) \gt 0</m> derart, daß
+        <md>
+            <mrow xml:id="schmidt-1928-eq-11" number="yes">m(s) \leqq \varepsilon^2</mrow>
+        </md>
+        in jedem Intervall der Länge <m>l</m> für mindestens ein <m>s</m> erfüllt ist. Die Zahlen <m>s = \tau = \tau(\varepsilon)</m>, die der Ungleichung <xref ref="schmidt-1928-eq-11"/> genügen, sind den <q>zu <m>\varepsilon</m> gehörigen Verschiebungszahlen</q> der fastperiodischen Funktionen genau analog, und kommen mit diesen überein, wenn <m>f(x)</m> fastperiodisch ist. Weyl nennt diese Zahlen <m>\tau</m> <q>Fastperioden vom Annäherungsgrad <m>\varepsilon</m></q>. Es steht nichts im Wege, diese Bezeichnungen auf die durch <xref ref="schmidt-1928-eq-11"/> erklärten Zahlen <m>\tau</m> für Wellenfunktionen zu übertragen. Die Verschiebungszahlen oder Fastperioden der Wellenfunktionen sind jedoch, weil zu ihrer Definition die Existenz gewisser Mittelwerte vorausgesetzt werden muß oder das doch nur mühsam zu umgehen ist, nicht geeignet, die primäre Rolle zu spielen wie die Verschiebungszahlen in der Bohrschen Theorie. <mdash/> Wenn <m>\tau_1, \ldots, \tau_n</m> Verschiebungszahlen der Wellenfunktion <m>f(x)</m> sind, die zu <m>\varepsilon</m> gehören, so ist <m>\tau_1 + \ldots + \tau_n</m> eine Verschiebungszahl von <m>f(x)</m>, die zu <m>n \varepsilon</m> gehört, denn man hat
+        <md>
+            <mrow>m(\tau_1 + \ldots + \tau_n) \leqq n (m(\tau_1) + \ldots + m(\tau_n)) \leqq (n \varepsilon)^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Herr Weyl hat bemerkt, daß für jede Funktion <m>f(x)</m> seiner Klasse <mdash/> also für jede Wellenfunktion <mdash/> die zugeordnete Funktion
+        <md>
+            <mrow>g(s) = \mathfrak{M}\{f(x + s) \bar{f}(x)\}</mrow>
+        </md>
+        <!-- page 349 (PDF 355) -->
+        fastperiodisch ist; in der Tat erhält man bei beliebigem <m>t</m> mit Hilfe der Schwarzschen Ungleichung
+        <md>
+            <mrow>\amp |g(s + t) - g(s)|^2 = |\mathfrak{M}\{[f(x + s + t) - f(x + s)] \cdot \bar{f}(x)\}|^2</mrow>
+            <mrow>\amp \leqq \mathfrak{M}\{|f(x + s + t) - f(x + s)|^2\} \cdot \mathfrak{M}\{|f(x)|^2\} = m(t) \cdot \mathfrak{M}\{|f(x)|^2\},</mrow>
+        </md>
+        und <xref ref="schmidt-1928-eq-11"/> liefert jetzt für alle <m>s</m> und für genügend dicht gelegene <m>\tau</m>
+        <md>
+            <mrow>|g(s + \tau) - g(s)| \leqq \varepsilon.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Stetigkeit von <m>g(s)</m> folgt aus der Stetigkeit von <m>m(t)</m> an der Stelle <m>t = 0</m>, die ihrerseits aus
+        <md>
+            <mrow>\lim_{L \to \infty} \frac{1}{L} \int_0^{L} |f(\xi + t) - f(\xi)|^2 \, d\xi = \mathfrak{M}\{|f(x + t) - f(x)|^2\}</mrow>
+        </md>
+        gleichmäßig in <m>t</m>, und bei festem <m>L</m> nach Lebesgue
+        <md>
+            <mrow>\lim_{t \to 0} \int_0^{L} |f(\xi + t) - f(\xi)|^2 \, d\xi = 0</mrow>
+        </md>
+        abzulesen ist.
+    </p>
+    <p>
+        Wegen
+        <md>
+            <mrow>m(s) \amp = \mathfrak{M}\{f(x + s) \bar{f}(x + s)\} - \mathfrak{M}\{f(x + s) \bar{f}(x)\} - \mathfrak{M}\{\bar{f}(x + s) f(x)\}</mrow>
+            <mrow>\amp \quad + \mathfrak{M}\{f(x) \bar{f}(x)\} = 2 g(0) - g(s) - \bar{g}(s)</mrow>
+        </md>
+        ist auch <m>m(s)</m> fastperiodisch im Bohrschen Sinne.
+    </p>
+    <p>
+        Die Existenz des Fourierkoeffizienten der Wellenfunktionen hängt nun wesentlich von der Gültigkeit des Summensatzes für Wellenfunktionen ab:
+    </p>
+    <!-- Original: Satz 4. -->
+    <theorem xml:id="schmidt-1928-satz-4">
+        <statement>
+            <p>
+                Wenn <m>f_1(x)</m> und <m>f_2(x)</m> Wellenfunktionen sind, dann ist auch die Summe <m>f(x) = f_1(x) + f_2(x)</m> eine Wellenfunktion.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Denn weil die Funktionen <m>m_1(s)</m> und <m>m_2(s)</m>, die den Wellenfunktionen <m>f_1(x)</m> und <m>f_2(x)</m> zugeordnet sind, fastperiodisch sind, so ist es auch ihre Summe <m>m_1(s) + m_2(s)</m>. Zu jedem <m>\varepsilon \gt 0</m> gibt es also ein <m>l \gt 0</m>, und nunmehr in jedem Intervall der Länge <m>l</m> mindestens ein <m>\tau</m> derart, daß
+        <md>
+            <mrow>|m_1(s + \tau) + m_2(s + \tau) - m_1(s) - m_2(s)| \leqq \frac{\varepsilon^2}{6}</mrow>
+        </md>
+        für alle <m>s</m> erfüllt ist. Daraus für <m>s = 0</m>:
+        <md>
+            <mrow>m_1(\tau) + m_2(\tau) \leqq \frac{\varepsilon^2}{6}.</mrow>
+        </md>
+    </p>
+    <p>
+        Andererseits gibt es ein <m>L_0</m>, so daß für alle <m>L \geqq L_0</m>, alle <m>x</m> und alle <m>s</m>
+        <md>
+            <mrow>\left| \frac{1}{L} \int_x^{x+L} |f_\nu(\xi + s) - f_\nu(\xi)|^2 \, d\xi - m_\nu(s) \right| \leqq \frac{\varepsilon^2}{6} \qquad (\nu = 1, 2)</mrow>
+        </md>
+        <!-- page 350 (PDF 356) -->
+        zutrifft, daher
+        <md>
+            <mrow>\frac{1}{L} \int_x^{x+L} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \amp \leqq 2 \left| \frac{1}{L} \int_x^{x+L} |f_1(\xi + \tau) - f_1(\xi)|^2 \, d\xi - m_1(\tau) \right|</mrow>
+            <mrow>\amp \quad + 2 \left| \frac{1}{L} \int_x^{x+L} |f_2(\xi + \tau) - f_2(\xi)|^2 \, d\xi - m_2(\tau) \right| + 2 (m_1(\tau) + m_2(\tau)) \leqq \varepsilon^2.</mrow>
+        </md>
+        Nach Satz <xref ref="schmidt-1928-satz-1" text="custom">1</xref> ist also <m>f(x)</m> eine Wellenfunktion.
+    </p>
+    <p>
+        Aus den Sätzen <xref ref="schmidt-1928-satz-3" text="custom">3</xref> und <xref ref="schmidt-1928-satz-4" text="custom">4</xref> folgt, wenn <m>f_1(x)</m> und <m>f_2(x)</m> Wellenfunktionen sind, die Existenz von <m>\mathfrak{M}\{(f_1(x) + f_2(x))^2\}</m> und <m>\mathfrak{M}\{(f_1(x) - f_2(x))^2\}</m>, daraus weiter wegen <m>4 f g = (f + g)^2 - (f - g)^2</m> der
+    </p>
+    <!-- Original: Satz 5. (run into the preceding sentence) -->
+    <theorem xml:id="schmidt-1928-satz-5">
+        <statement>
+            <p>
+                Wenn <m>f_1(x)</m> und <m>f_2(x)</m> Wellenfunktionen sind, dann existieren
+                <md>
+                    <mrow>\mathfrak{M}\{f_1(x) \cdot f_2(x)\} \quad \textit{und} \quad \mathfrak{M}\{|f_1(x) \cdot f_2(x)|\}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Für jede Wellenfunktion <m>f(x)</m> existiert insbesondere
+        <md>
+            <mrow>a(\lambda) = \mathfrak{M}\{f(x) e^{-i \lambda x}\} \qquad (\lambda \text{ reell}).</mrow>
+        </md>
+        Aus der für beliebige <m>b_1, \ldots, b_n</m> und reelle paarweise verschiedene <m>\mu_1, \ldots, \mu_n</m> gültigen Identität
+        <md>
+            <mrow>\mathfrak{M}\Bigl\{\Bigl|f(x) - \sum_{\nu=1}^{n} b_\nu e^{i \mu_\nu x}\Bigr|^2\Bigr\} = \mathfrak{M}\{|f(x)|^2\} - \sum_{\nu=1}^{n} |a(\mu_\nu)|^2 + \sum_{\nu=1}^{n} |b_\nu - a(\mu_\nu)|^2</mrow>
+        </md>
+        <!-- The page prints the old not-equal sign, an equals sign crossed by a vertical stroke. -->
+        erschließt man in bekannter Weise die Abzählbarkeit der Werte <m>\lambda</m>, für die <m>a(\lambda) \neq 0</m> ausfällt, und nennt diese Werte <m>\lambda_1, \lambda_2, \ldots</m> die <em>Fourierexponenten</em>, die Konstanten <m>a_1 = a(\lambda_1)</m>, <m>a_2 = a(\lambda_2), \ldots</m> die <em>Fourierkoeffizienten</em>, die Reihe <m>\sum_{\nu=1}^{\infty} a_\nu e^{i \lambda_\nu x}</m> die <em>Fourierreihe</em> von <m>f(x)</m>,
+        <md>
+            <mrow>f(x) \sim \sum_{\nu=1}^{\infty} a_\nu e^{i \lambda_\nu x}.</mrow>
+        </md>
+    </p>
+    <p>
+        Aus der obigen Identität folgt ferner die Konvergenz der Reihe <m>\sum_{\nu=1}^{\infty} |a_\nu|^2</m>, und die sog. <em>Besselsche Ungleichung</em>
+        <md>
+            <mrow>\sum_{\nu=1}^{\infty} |a_\nu|^2 \leqq \mathfrak{M}\{|f(x)|^2\}.</mrow>
+        </md>
+    </p>
+    <p>
+        Damit ist alles zusammengestellt, was erforderlich ist, um daran den Beweis von Herrn Weyl für die <em>Parsevalsche Gleichung</em> anzuknüpfen:
+    </p>
+    <!-- Original: Satz 6. -->
+    <theorem xml:id="schmidt-1928-satz-6">
+        <statement>
+            <p>
+                Für jede Wellenfunktion
+                <md>
+                    <mrow>f(x) \sim \sum_{\nu=1}^{\infty} a_\nu e^{i \lambda_\nu x}</mrow>
+                </md>
+                <!-- page 351 (PDF 357) -->
+                ist
+                <md>
+                    <mrow>\sum_{\nu=1}^{\infty} |a_\nu|^2 = \mathfrak{M}\{|f(x)|^2\}</mrow>
+                </md>
+                und <mdash/> damit gleichbedeutend <mdash/>
+                <md>
+                    <mrow>\lim_{n \to \infty} \mathfrak{M}\Bigl\{\Bigl|f(x) - \sum_{\nu=1}^{n} a_\nu e^{i \lambda_\nu x}\Bigr|^2\Bigr\} = 0.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+    </section>
+
+    <!-- Original: II. Abschnitt. (no title of its own; PreTeXt numbers it 2) -->
+    <section xml:id="schmidt-1928-abschnitt-II">
+    <title>Abschnitt</title>
+
+    <!-- Original: § 5. (PreTeXt numbers it 2.1) -->
+    <subsection xml:id="schmidt-1928-sec-5">
+    <title>Vorbereitungen</title>
+    <!-- Original: Hilfssatz. (unnumbered) -->
+    <lemma xml:id="schmidt-1928-hilfssatz">
+        <statement>
+            <p>
+                Wenn <m>f(x)</m> eine Wellenfunktion ist, so gibt es zu jedem <m>\varepsilon \gt 0</m> ein <m>L_0(\varepsilon) \gt 0</m>, und weiterhin zu jedem Paar <m>\varrho \gt 0</m>, <m>\sigma \gt 0</m> ein <m>\delta = \delta(\varepsilon, \varrho, \sigma)</m> von folgender Beschaffenheit: Aus jeder Wellenfunktion <m>F(x)</m>, die <m>f(x)</m> im Mittel mit der Genauigkeit <m>\delta</m> approximiert,
+                <md>
+                    <mrow>\mathfrak{M}\{|F(x) - f(x)|^2\} \leqq \delta^2,</mrow>
+                </md>
+                läßt sich mit Hilfe von Verschiebungszahlen <m>\tau_0, \ldots, \tau_{m-1}</m> der Funktion <m>f(x)</m>, die zu <m>\varrho</m> gehören, eine Wellenfunktion <m>G(x)</m> von der Form
+                <md>
+                    <mrow>G(x) = \frac{F(x + \tau_0) + \ldots + F(x + \tau_{m-1})}{m}</mrow>
+                </md>
+                gewinnen, für die
+                <md>
+                    <mrow>\mathfrak{M}\{|G(x) - f(x)|^2\} \leqq \sigma^2</mrow>
+                </md>
+                <em>und zugleich</em>
+                <md>
+                    <mrow>\frac{1}{L_0} \int_x^{x+L_0} |G(\xi) - f(\xi)|^2 \, d\xi \leqq \varepsilon^2</mrow>
+                </md>
+                für alle <m>x</m> zutrifft. Außerdem ist
+                <md>
+                    <mrow>\frac{1}{L_0} \int_x^{x+L_0} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq 2 \varepsilon^2</mrow>
+                </md>
+                für alle <m>x</m> und alle zu <m>\varepsilon</m> gehörigen Verschiebungszahlen von <m>f(x)</m> erfüllt.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Für jedes <m>\varepsilon \gt 0</m> möge <m>l(\varepsilon)</m> so beschaffen sein, daß in jedem Intervall der Länge <m>l</m> mindestens eine zu <m>\varepsilon</m> gehörige Verschiebungszahl von <m>f(x)</m> gelegen ist. Wegen der gleichmäßigen Existenz von <m>\mathfrak{M}\{|f(x + s) - f(x)|^2\}</m> kann man <m>\Lambda_0 = \Lambda_0(\varepsilon)</m> so wählen, daß
+                <md>
+                    <mrow>\frac{1}{\Lambda} \int_x^{x+\Lambda} |f(\xi + \tau) - f(\xi)|^2 \, d\xi \leqq 2 \varepsilon^2</mrow>
+                </md>
+                <!-- page 352 (PDF 358) -->
+                für alle <m>x</m>, alle <m>\Lambda \geqq \Lambda_0</m> und alle zu <m>\varepsilon</m> gehörigen Verschiebungszahlen von <m>f(x)</m> erfüllt ist. <mdash/> Nunmehr sei ein <m>\varepsilon \gt 0</m> gegeben. Die Zahl
+                <md>
+                    <mrow>L_0 = L_0(\varepsilon) = \operatorname{Max}\Bigl(\Lambda_0(\varepsilon), \Lambda_0\bigl(\tfrac{\varepsilon}{5}\bigr)\Bigr)</mrow>
+                </md>
+                wird sich als geeignet erweisen.
+            </p>
+            <p>
+                Zunächst ist die letzte Behauptung des Hilfssatzes offenbar erfüllt. <mdash/> Es seien <m>\varrho</m> und <m>\sigma</m> zwei weitere positive Zahlen. Ohne Verlust an Allgemeinheit darf <m>\varrho</m> unterhalb einer vorgegebenen Schranke angenommen werden; es sei
+                <md>
+                    <mrow>\varrho \leqq \frac{\sigma}{2} \quad \text{und} \quad \varrho \leqq \frac{\varepsilon}{5}.</mrow>
+                </md>
+            </p>
+            <p>
+                Die natürliche Zahl <m>k = k(\varepsilon, \varrho, \sigma)</m> werde so gewählt, daß
+                <md>
+                    <mrow>k L_0 \geqq l(\varrho)</mrow>
+                </md>
+                ausfällt. Endlich sei
+                <md>
+                    <mrow>\delta = \delta(\varepsilon, \varrho, \sigma) = \operatorname{Min}\Bigl(\frac{\varepsilon}{5k}, \frac{\sigma}{2}\Bigr),</mrow>
+                </md>
+                und <m>F(x)</m> eine Wellenfunktion, die <m>f(x)</m> mit der Genauigkeit <m>\delta</m> approximiert. Für ein passendes <m>L</m>, das oberhalb <m>2 k L_0</m> angenommen werden kann, und alle <m>x</m> ist dann
+                <md>
+                    <mrow>\frac{1}{L} \int_x^{x+L} |F(\xi) - f(\xi)|^2 \, d\xi \leqq 2 \delta^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Die natürliche Zahl <m>m</m> werde gemäß
+                <md>
+                    <mrow>2 m k L_0 \leqq L \lt 2 (m + 1) k L_0</mrow>
+                </md>
+                bestimmt, und nunmehr seien <m>\tau_0, \ldots, \tau_{m-1}</m> zu <m>\varrho</m>, also gewiß auch zu <m>\frac{\varepsilon}{5}</m> gehörige Verschiebungszahlen von <m>f(x)</m> aus den Intervallen
+                <md>
+                    <mrow>2 \mu k L_0 \leqq \tau_\mu \lt 2 \mu k L_0 + l(\varrho) \qquad (\mu = 0, \ldots, m - 1),</mrow>
+                </md>
+                insbesondere <m>\tau_0 = 0</m>, und es werde <m>\tau_m = L</m> gesetzt<!-- Original: footnote 9 --><fn xml:id="schmidt-1928-fn-9">Natürlich braucht <m>\tau_m</m> keine Verschiebungszahl zu sein.</fn>. Es ist dann
+                <md>
+                    <mrow>\tau_{\mu+1} - \tau_\mu \gt L_0 \qquad (\mu = 0, \ldots, m - 1)</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>4 m k L_0 \gt L.</mrow>
+                </md>
+            </p>
+            <p>
+                Ich behaupte: Die Wellenfunktion
+                <md>
+                    <mrow>G(x) = \frac{1}{m} \sum_{\mu=0}^{m-1} F(x + \tau_\mu)</mrow>
+                </md>
+                leistet das Verlangte. In der Tat erhält man
+                <!-- page 353 (PDF 359) -->
+                <md>
+                    <mrow>\amp \frac{1}{L_0} \int_x^{x+L_0} |G(\xi) - f(\xi)|^2 \, d\xi</mrow>
+                    <mrow>\amp \leqq \frac{2}{m} \sum_{\mu=0}^{m-1} \frac{1}{L_0} \int_x^{x+L_0} |f(\xi + \tau_\mu) - f(\xi)|^2 \, d\xi + \frac{2}{m} \sum_{\mu=0}^{m-1} \frac{1}{L_0} \int_x^{x+L_0} |F(\xi + \tau_\mu) - f(\xi + \tau_\mu)|^2 \, d\xi</mrow>
+                    <mrow>\amp \leqq 4 \Bigl(\frac{\varepsilon}{5}\Bigr)^2 + \frac{8k}{4 m k L_0} \sum_{\mu=0}^{m-1} \int_x^{x+\tau_{\mu+1}-\tau_\mu} |F(\xi + \tau_\mu) - f(\xi + \tau_\mu)|^2 \, d\xi</mrow>
+                    <mrow>\amp \leqq 4 \Bigl(\frac{\varepsilon}{5}\Bigr)^2 + \frac{8k}{L} \sum_{\mu=0}^{m-1} \int_{x+\tau_\mu}^{x+\tau_{\mu+1}} |F(\xi) - f(\xi)|^2 \, d\xi</mrow>
+                    <mrow>\amp = 4 \Bigl(\frac{\varepsilon}{5}\Bigr)^2 + \frac{8k}{L} \int_x^{x+L} |F(\xi) - f(\xi)|^2 \, d\xi \leqq 4 \Bigl(\frac{\varepsilon}{5}\Bigr)^2 + 16 k \delta^2 \lt \varepsilon^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Ferner ist
+                <md>
+                    <mrow>\amp \mathfrak{M}\{|G(x) - f(x)|^2\} = \mathfrak{M}\Bigl\{\Bigl|\frac{1}{m} \sum_{\mu=0}^{m-1} (F(x + \tau_\mu) - f(x))\Bigr|^2\Bigr\}</mrow>
+                    <mrow>\amp \leqq \mathfrak{M}\Bigl\{\frac{1}{m} \sum_{\mu=0}^{m-1} |F(x + \tau_\mu) - f(x)|^2\Bigr\}</mrow>
+                    <mrow>\amp \leqq \frac{2}{m} \sum_{\mu=0}^{m-1} \mathfrak{M}\{|F(x + \tau_\mu) - f(x + \tau_\mu)|^2\} + \frac{2}{m} \sum_{\mu=0}^{m-1} \mathfrak{M}\{|f(x + \tau_\mu) - f(x)|^2\}</mrow>
+                    <mrow>\amp \leqq 2 \delta^2 + 2 \varrho^2 \leqq \frac{\sigma^2}{2} + \frac{\sigma^2}{2} = \sigma^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Damit ist der Hilfssatz bewiesen. Der Approximationssatz des nächsten Paragraphen wird sich nun als Folge aus dem Satze <xref ref="schmidt-1928-satz-7" text="custom">7</xref> ergeben.
+            </p>
+        </proof>
+    </lemma>
+    <!-- Original: Satz 7. -->
+    <theorem xml:id="schmidt-1928-satz-7">
+        <statement>
+            <p>
+                Wenn die Folge von Wellenfunktionen <m>f_1(x), f_2(x), \ldots</m> <em>im Mittel</em> gegen die Wellenfunktion <m>f(x)</m> konvergiert, dann kann man daraus eine Folge von Wellenfunktionen <m>g_1(x), g_2(x), \ldots</m> gewinnen, die <em>im Mittel scharf</em> gegen <m>f(x)</m> konvergiert. Dies gelingt mit Funktionen <m>g_\nu(x)</m> von der Form
+                <md>
+                    <mrow>g_\nu(x) = \frac{1}{m_\nu} \sum_{\mu=1}^{m_\nu} f_{n_\nu}(x + c_\mu^{(\nu)}).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweise seien allgemein für jedes Tripel <m>\varepsilon \gt 0</m>, <m>\varrho \gt 0</m>, <m>\sigma \gt 0</m> die Zahlen <m>L_0 = L_0(\varepsilon)</m> und <m>\delta = \delta(\varepsilon, \varrho, \sigma)</m> so bestimmt, daß die Aussage des Hilfssatzes für <m>f(x)</m> gültig ist. Nachdem <m>\varepsilon_1, \varepsilon_2, \ldots</m> als positive monotone Nullfolge gewählt ist,
+        <md>
+            <mrow>\varepsilon_1 \gt \varepsilon_2 \gt \ldots \to 0,</mrow>
+        </md>
+        <!-- page 354 (PDF 360) -->
+        seien <m>L_1, L_2, \ldots</m> erklärt durch
+        <md>
+            <mrow>L_1 = L_0\Bigl(\frac{\varepsilon_1}{4}\Bigr), \qquad L_2 = L_0\Bigl(\frac{\varepsilon_2}{4}\Bigr), \ \ldots, \qquad L_\nu = L_0\Bigl(\frac{\varepsilon_\nu}{4}\Bigr), \ \ldots.</mrow>
+        </md>
+        Für jedes <m>\nu</m> werde ferner der Reihe nach gesetzt
+        <md>
+            <mrow xml:id="schmidt-1928-eq-12" number="yes">\begin{aligned} \delta_1^{(\nu)} \amp = \delta\Bigl(\frac{\varepsilon_1}{4}, \frac{\varepsilon_\nu}{4\nu}, 1\Bigr) \\ \delta_2^{(\nu)} \amp = \delta\Bigl(\frac{\varepsilon_2}{4}, \frac{\varepsilon_\nu}{4\nu}, \delta_1^{(\nu)}\Bigr) \\ \amp \ldots\ldots\ldots\ldots \\ \delta_{\nu-1}^{(\nu)} \amp = \delta\Bigl(\frac{\varepsilon_{\nu-1}}{4}, \frac{\varepsilon_\nu}{4\nu}, \delta_{\nu-2}^{(\nu)}\Bigr) \\ \delta_\nu^{(\nu)} \amp = \delta\Bigl(\frac{\varepsilon_\nu}{4}, \frac{\varepsilon_\nu}{4\nu}, \delta_{\nu-1}^{(\nu)}\Bigr). \end{aligned}</mrow>
+        </md>
+    </p>
+    <p>
+        Ein beliebiges <m>\nu</m> werde jetzt festgehalten. Die oberen Indizes<!-- The "d" and the dot of the "i" of "Indizes" are broken in the print (PDF 360). --> <m>\nu</m> in <xref ref="schmidt-1928-eq-12"/> können dann vorläufig fortgelassen werden. Für einen passenden Index <m>n</m> ist voraussetzungsgemäß
+        <md>
+            <mrow>\mathfrak{M}\{|f_n(x) - f(x)|^2\} \leqq \delta_\nu^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Anwendung des Hilfssatzes auf <m>F(x) = f_n(x)</m> liefert eine Wellenfunktion <m>G(x) = f_{n\nu}(x)</m>, die den Bedingungen
+        <md>
+            <mrow>\frac{1}{L_\nu} \int_x^{x+L_\nu} |f_{n\nu}(\xi) - f(\xi)|^2 \, d\xi \leqq \Bigl(\frac{\varepsilon_\nu}{4}\Bigr)^2</mrow>
+        </md>
+        für alle <m>x</m>, und zugleich
+        <md>
+            <mrow>\mathfrak{M}\{|f_{n\nu}(x) - f(x)|^2\} \leqq \delta_{\nu-1}^2</mrow>
+        </md>
+        genügt. Auf <m>F(x) = f_{n\nu}(x)</m> läßt sich der Hilfssatz erneut anwenden. Es entsteht <m>G(x) = f_{n,\nu-1}(x)</m> mit
+        <md>
+            <mrow>\frac{1}{L_{\nu-1}} \int_x^{x+L_{\nu-1}} |f_{n,\nu-1}(\xi) - f(\xi)|^2 \, d\xi \leqq \Bigl(\frac{\varepsilon_{\nu-1}}{4}\Bigr)^2</mrow>
+        </md>
+        und zugleich
+        <md>
+            <mrow>\mathfrak{M}\{|f_{n,\nu-1}(x) - f(x)|^2\} \leqq \delta_{\nu-2}^2.</mrow>
+        </md>
+        Und so fort. Beim vorletzten Schritt hat man <m>f_{n2}(x)</m> mit
+        <md>
+            <mrow>\frac{1}{L_2} \int_x^{x+L_2} |f_{n2}(\xi) - f(\xi)|^2 \, d\xi \leqq \Bigl(\frac{\varepsilon_2}{4}\Bigr)^2</mrow>
+        </md>
+        und zugleich
+        <md>
+            <mrow>\mathfrak{M}\{|f_{n2}(x) - f(x)|^2\} \leqq \delta_1^2;</mrow>
+        </md>
+        schließlich <m>f_{n1}(x)</m> mit
+        <md>
+            <mrow>\frac{1}{L_1} \int_x^{x+L_1} |f_{n1}(\xi) - f(\xi)|^2 \, d\xi \leqq \Bigl(\frac{\varepsilon_1}{4}\Bigr)^2.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- page 355 (PDF 361) -->
+        Die Wellenfunktion
+        <md>
+            <mrow>g(x) = f_{n1}(x)</mrow>
+        </md>
+        hat folgende Eigenschaft: <em>Es ist</em>
+        <md>
+            <mrow xml:id="schmidt-1928-eq-13" number="yes">\frac{1}{L_\kappa} \int_x^{x+L_\kappa} |g(\xi) - f(\xi)|^2 \, d\xi \leqq \varepsilon_\kappa^2</mrow>
+        </md>
+        <em>für alle <m>x</m> und für jeden Index <m>\kappa = 1, \ldots, \nu</m> erfüllt.</em> Denn für <m>\kappa = 1</m> stimmt das mit dem Ergebnis des letzten Schrittes überein. Für <m>\kappa = 2</m> kann man so schließen: <m>g(x)</m> ist von der Form
+        <md>
+            <mrow>g(x) = \frac{1}{m} \sum_{\mu=0}^{m-1} f_{n2}(x + \tau_\mu),</mrow>
+        </md>
+        wo <m>\tau_0, \ldots, \tau_{m-1}</m> Verschiebungszahlen von <m>f(x)</m> sind, die zu <m>\frac{\varepsilon_\nu}{4\nu}</m>, also wegen <m>\frac{\varepsilon_\nu}{4\nu} \lt \frac{\varepsilon_2}{4}</m> auch zu <m>\frac{\varepsilon_2}{4}</m> gehören. Unter Benutzung der letzten Aussage des Hilfssatzes erhält man
+        <md>
+            <mrow>\amp \frac{1}{L_2} \int_x^{x+L_2} |g(\xi) - f(\xi)|^2 \, d\xi \leqq \frac{1}{m} \sum_{\mu=0}^{m-1} \frac{1}{L_2} \int_x^{x+L_2} |f_{n2}(\xi + \tau_\mu) - f(\xi)|^2 \, d\xi</mrow>
+            <mrow>\amp \leqq \frac{2}{m} \sum_{\mu=0}^{m-1} \frac{1}{L_2} \int_x^{x+L_2} |f(\xi + \tau_\mu) - f(\xi)|^2 \, d\xi + \frac{2}{m} \sum_{\mu=0}^{m-1} \frac{1}{L_2} \int_x^{x+L_2} |f_{n2}(\xi + \tau_\mu) - f(\xi + \tau_\mu)|^2 \, d\xi</mrow>
+            <mrow>\amp \leqq 4 \Bigl(\frac{\varepsilon_2}{4}\Bigr)^2 + 2 \Bigl(\frac{\varepsilon_2}{4}\Bigr)^2 \lt \varepsilon_2^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Eine ähnliche Erwägung wie im Falle <m>\kappa = 2</m> führt auch allgemein <m>(2 \leqq \kappa \leqq \nu)</m> zum Ziele: <m>g(x)</m> ist von der Form
+        <md>
+            <mrow>g(x) = \frac{1}{m} \sum_{\mu=0}^{m-1} f_{n\kappa}(x + \tau_\mu),</mrow>
+        </md>
+        wo jede der Zahlen <m>\tau_0, \ldots, \tau_{m-1}</m> eine Summe von Verschiebungszahlen von <m>f(x)</m> ist, die zu <m>\frac{\varepsilon_\nu}{4\nu}</m> gehören<!-- Original: footnote 10 --><fn xml:id="schmidt-1928-fn-10">Z. B. erhält man für <m>\kappa = 3</m>: <m>g(x) = \frac{1}{m_1} \sum_{\mu=0}^{m_1-1} f_{n2}(x + \tau_\mu^{(1)}) = \frac{1}{m_1 \cdot m_2} \sum_{\mu=0}^{m_1-1} \sum_{\nu=0}^{m_2-1} f_{n3}(x + \tau_\mu^{(1)} + \tau_\nu^{(2)})</m>.<!-- The formula is set on a line of its own inside the footnote. The superscript of the last tau is blurred in the print and could be read as (8); it is read as (2), matching m_2 in the same sum. --></fn>; die Anzahl der Summanden ist <m>\kappa - 1</m>, die Zahlen <m>\tau_0, \ldots, \tau_{m-1}</m> sind also Verschiebungszahlen von <m>f(x)</m>, die zu <m>(\kappa - 1) \frac{\varepsilon_\nu}{4\nu}</m>, also wegen <m>(\kappa - 1) \frac{\varepsilon_\nu}{4\nu} \lt \frac{\varepsilon_\kappa}{4}</m> auch zu <m>\frac{\varepsilon_\kappa}{4}</m> gehören. Alles weitere verläuft genau analog zum Falle <m>\kappa = 2</m>.
+    </p>
+    <p>
+        <!-- page 356 (PDF 362) -->
+        Ferner hat <m>g(x)</m>, wie sich nach dem letzten Schritt, <m>\kappa = \nu</m>, ergibt, die Form
+        <md>
+            <mrow>g(x) = \frac{1}{m} \sum_{\mu=1}^{m} f_n(x + c_\mu).</mrow>
+        </md>
+        Für jedes <m>\nu = 1, 2, \ldots</m> erhält man eine solche Funktion
+        <md>
+            <mrow>g_\nu(x) = \frac{1}{m_\nu} \sum_{\mu=1}^{m_\nu} f_{n_\nu}(x + c_\mu^{(\nu)}).</mrow>
+        </md>
+        Ich behaupte: Die so entstehende Folge von Wellenfunktionen <m>g_1(x), g_2(x), \ldots</m> konvergiert im Mittel scharf gegen <m>f(x)</m>. Bestimmt man nämlich zu gegebenem <m>\varepsilon \gt 0</m> den Index <m>n</m> so, daß <m>\varepsilon_n \leqq \varepsilon</m> ist, so sind <m>L_n</m> und dieses <m>n</m> solche Werte von <m>L(\varepsilon)</m> und <m>n(\varepsilon)</m>, wie sie in der Definition der scharfen Konvergenz im Mittel gegen eine Wellenfunktion gefordert werden. <em>Denn in bezug auf jeden Index <m>\nu \geqq n</m> spielt <m>n</m> selbst die Rolle eines <m>\kappa</m> in</em> <xref ref="schmidt-1928-eq-13"/>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 6. (PreTeXt numbers it 2.2) -->
+    <subsection xml:id="schmidt-1928-sec-6">
+    <title>Die trigonometrische Approximation für Wellenfunktionen</title>
+    <!-- Original: Satz 8. (the approximation theorem stated in the introduction) -->
+    <theorem xml:id="schmidt-1928-satz-8">
+        <statement>
+            <p>
+                Zu jeder Wellenfunktion
+                <md>
+                    <mrow>f(x) \sim \sum_{\nu=1}^{\infty} a_\nu e^{i \lambda_\nu x}</mrow>
+                </md>
+                gibt es eine Folge von trigonometrischen Polynomen der Form
+                <md>
+                    <mrow>Q_n(x) = \sum_{\nu=1}^{k_n} b_\nu^{(n)} e^{i \lambda_\nu x} \qquad (n = 1, 2, \ldots),</mrow>
+                </md>
+                die <em>im Mittel scharf</em> gegen <m>f(x)</m> konvergiert.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Dieser Satz folgt unmittelbar aus den Sätzen <xref ref="schmidt-1928-satz-6" text="custom">6</xref> und <xref ref="schmidt-1928-satz-7" text="custom">7</xref>. Bedeuten nämlich <m>P_k(x)</m> die Abschnitte der Fourierreihe von <m>f(x)</m>,
+        <md>
+            <mrow>P_k(x) = \sum_{\nu=1}^{k} a_\nu e^{i \lambda_\nu x} \qquad (k = 1, 2, \ldots),</mrow>
+        </md>
+        so konvergiert die Folge von Wellenfunktionen <m>f_1(x) = P_1(x)</m>, <m>f_2(x) = P_2(x), \ldots</m> im Mittel gegen <m>f(x)</m> (Satz <xref ref="schmidt-1928-satz-6" text="custom">6</xref>), und der Satz <xref ref="schmidt-1928-satz-7" text="custom">7</xref> liefert die Funktionenfolge
+        <md>
+            <mrow>g_n(x) = Q_n(x) \amp = \frac{1}{m_n} \sum_{\mu=1}^{m_n} P_{k_n}(x + c_\mu^{(n)}) = \sum_{\nu=1}^{k_n} \Bigl(\frac{1}{m_n} \sum_{\mu=1}^{m_n} a_\nu e^{i \lambda_\nu c_\mu^{(n)}}\Bigr) e^{i \lambda_\nu x}</mrow>
+            <mrow>\amp = \sum_{\nu=1}^{k_n} b_\nu^{(n)} e^{i \lambda_\nu x} \qquad (n = 1, 2, \ldots),</mrow>
+        </md>
+        die im Mittel scharf gegen <m>f(x)</m> konvergiert.
+    </p>
+    <p>
+        (Eingegangen am 15. 1. 1928.)
+    </p>
+    </subsection>
+    </section>
+
 </chapter>
