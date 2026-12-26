@@ -1,0 +1,17 @@
+entry: brunn-1928
+decisions:
+  - pdf_page: 643
+    where: "opening continuation, first line ('ganz im Innern von')"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the scan shows a small stray speck raised between 'Innern' and 'von', not a full stop; the clause runs on ('im Innern von P_rho liegt'), so a stop would be meaningless. Transcription kept."
+  - pdf_page: 643
+    where: "last paragraph, 'bei vollständiger, strenger Darstellung'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "at 300 dpi the mark is a comma with a faint speck of ink above it; a semicolon between two coordinate adjectives would make no sense, and the OCR also reads a comma. Comma kept."
+summary: "Both findings were minor punctuation readings on page 643 caused by specks of ink in the scan, and both are rejected. The second reviewer found nothing, and the transcription is unchanged."
