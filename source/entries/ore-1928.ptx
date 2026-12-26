@@ -1,8 +1,1266 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ore-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Abriß einer arithmetischen Theorie der Galoisschen Körper. (Erste Mitteilung.)</title>
+    <!-- Byline as printed: "Von Öystein Ore in New Haven (Conn.) (U. S. A.)." -->
     <author>Öystein Ore</author>
+
+    <!-- The two chapters (Kapitel 1, 2) each restart the numbering of their §§, of their
+         displays (1), (2), ... and of their Sätze.  The displays are therefore labelled by
+         hand (\tag) throughout, and each Satz carries its printed number as its title. -->
+
+    <introduction>
+    <!-- page 650 (PDF 656) -->
     <p>
-        Not yet transcribed (printed pages 650-673).
+        Die vorliegende Abhandlung enthält eine neue arithmetische Theorie der Galoisschen Körper, welche wesentlich mehr als die bekannte Hilbertsche Theorie<fn xml:id="ore-1928-fn-1">D. Hilbert, <articletitle>Grundzüge einer Theorie des Galoisschen Zahlkörpers</articletitle>. <pubtitle>Nachrichten d. Königl. Ges. d. Wiss. zu Göttingen</pubtitle> 1894, S. 224<ndash/>236. Man vgl. auch den Bericht von Hilbert im <pubtitle>Jahresbericht der D. Mathematikervereinigung</pubtitle> 4. Die gleichzeitige Arbeit von Dedekind, <articletitle>Zur Theorie der Ideale</articletitle>, <pubtitle>Gött. Nachrichten</pubtitle> 1894, S. 271<ndash/>277 ist hier zu erwähnen.</fn> leistet, und gleichzeitig einen weiteren Einblick in die Struktur der Hilbertschen Gruppen gewährt. Ich habe diese Theorie schon vor längerer Zeit entwickelt, aber da sie eng mit meinen Arbeiten über die Arithmetik der allgemeinen algebraischen Körper<fn xml:id="ore-1928-fn-2">Öystein Ore, <articletitle>Über den Zusammenhang zwischen den definierenden Gleichungen und der Idealtheorie in algebraischen Körpern, erste und zweite Mitteilung</articletitle>. <pubtitle>Math. Annalen</pubtitle> 96 (1926), S. 313<ndash/>352 und 97 (1927), S. 569<ndash/>598. Diese beiden Arbeiten werden im folgenden mit Ore I und Ore II bezeichnet.</fn> zusammenhängt, habe ich sie vor dem Erscheinen dieser Abhandlungen nicht veröffentlichen wollen. Die Methode gestattet eine Reihe von Anwendungen auf die arithmetischen Probleme der Galoisschen Körper, gegenseitige Reduktion von Galoisschen Gleichungen, zusammengesetzte Galoissche Körper, Existenz der Einheitswurzeln im Körper; speziell ergeben sich für Abelsche und zyklische Körper mehrere interessante Resultate, worauf ich hier doch nicht eingehe.
     </p>
+    <p>
+        Wie in den eben erwähnten Arbeiten über allgemeine Körper ist die Methode, die arithmetischen Eigenschaften des Körpers direkt aus den
+        <!-- page 651 (PDF 657) -->
+        Eigenschaften der definierenden Gleichung abzuleiten. Bei Galoisschen Körpern besteht aber der folgende Hauptsatz, der sich als ein Schlüssel zur ganzen Arithmetik dieser Körper erweist: <em>Wenn <m>\mathfrak{P}</m> ein beliebiges Primideal ist, so kann man das volle Restsystem</em> <m>\pmod{\mathfrak{P}^{\alpha}}</m> (<m>\alpha</m> <em>beliebig groß</em>) <em>durch sukzessive Adjunktionen der Wurzeln von irreduziblen binomischen und trinomischen Normalkongruenzen gewinnen.</em>
+    </p>
+    <p>
+        Man zeigt auch leicht, daß dies die einfachst möglichen Normalkongruenzen sind; der trinomische Fall tritt nur dann ein, wenn höhere Verzweigungsgruppen auftreten.
+    </p>
+    <p>
+        In der vorliegenden ersten Mitteilung werden zunächst in <xref ref="ore-1928-kap-1" text="custom">Kapitel 1</xref> die Hilbertschen und Speiserschen Resultate über die Zerlegungsgruppe erwähnt, dann folgen kurz die Eigenschaften vom Zerlegungs-, Trägheits- und ersten Verzweigungskörper, und die Struktur der Faktorgruppe <m>G_Z/G_V</m> wird vollständig abgeleitet, wodurch der reguläre Fall erledigt ist. Zuletzt wird eine später nützliche Anwendung gemacht, indem die notwendige und hinreichende Bedingung für die Existenz einer <m>p</m>-ten Einheitswurzel <m>\pmod{\mathfrak{P}^{\alpha}}</m> angegeben wird.
+    </p>
+    <p>
+        In <xref ref="ore-1928-kap-2" text="custom">Kap. 2</xref> werden dann die Vorbereitungen für den Beweis des Hauptsatzes und für die Behandlung des irregulären Falles gemacht. Die aufgestellten Sätze haben aber, wie es mir scheint, auch an sich Interesse. Für Relativkörper vom Primzahlgrad wird die Existenz der Normalkongruenzen bewiesen, und zuletzt wird für die spätere Anwendung der Fall eines relativ-zyklischen Körpers eingehend studiert.
+    </p>
+    <p>
+        In der zweiten Mitteilung soll dann der Hauptsatz aufgestellt und zum Studium des irregulären Falles angewandt werden.
+    </p>
+    <p>
+        Man hätte aus diesen Untersuchungen leicht die Hilbertsche Theorie über den Zusammenhang zwischen den Eigenschaften der Primideale und ihrer zugehörigen Gruppen ableiten können, um aber die Darstellung möglichst kurz zu machen, werden die Hilbertschen Resultate überall als bekannt vorausgesetzt.
+    </p>
+    <p>
+        Ich bemerke zuletzt, daß es mir eine der wichtigsten Aufgaben der arithmetischen Idealtheorie zu sein scheint, auch für allgemeine Körper eine entsprechende, auf Normalkongruenzen bauende Theorie zu schaffen. Eine Reihe von noch ungelösten Problemen würden dadurch ihre Beantwortung finden. Im regulären Falle leitet man die Lösung leicht aus den Henselschen Resultaten<fn xml:id="ore-1928-fn-3">Vgl. K. Hensel, <pubtitle>Zur Theorie der algebraischen Zahlen I</pubtitle>, Kap. 8, § 6. Leipzig 1908.</fn> ab, in dem schwierigeren irregulären Falle bilden meine Sätze in <xref ref="ore-1928-kap-2" text="custom">Kapitel 2</xref> eine Lösung im einfachsten Falle, wo die Irregularitätsordnung gleich 1 ist.
+    </p>
+    </introduction>
+
+    <!-- page 652 (PDF 658) -->
+    <!-- Original: Kapitel 1. -->
+    <section xml:id="ore-1928-kap-1">
+    <title>Zerlegungskörper, Trägheitskörper und Regularkörper</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="ore-1928-kap-1-sec-1">
+    <title>Übersicht über die Hilbertschen Gruppen</title>
+    <p>
+        Im folgenden sollen die Eigenschaften eines allgemeinen Galoisschen Körpers <m>K</m> vom Grade <m>N</m> studiert werden. Es sei <m>G</m> die entsprechende endliche Gruppe von der Ordnung <m>N</m>. Weiter sei <m>p</m> eine beliebige Primzahl und <m>\mathfrak{P}</m> ein Primidealteiler von <m>p</m>. Wenn dann <m>\mathfrak{P}</m> die Ordnungszahl <m>e</m> und Gradzahl <m>f</m> hat, so wird bekanntlich
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-1">p = (\mathfrak{P}_1 \dots \mathfrak{P}_g)^e, \qquad N\mathfrak{P}_i = p^f, \qquad N = efg. \tag{1}</mrow>
+        </md>
+    </p>
+    <p>
+        Dem Primideal <m>\mathfrak{P}</m> entspricht nach Hilbert eine Reihe von ineinander geschachtelten Untergruppen von <m>G</m>, welche in der folgenden Weise definiert sind:
+    </p>
+    <p>
+        I. Die <em>Zerlegungsgruppe</em> <m>G_Z</m> besteht aus der Gesamtheit der Substitutionen <m>Z</m> in <m>G</m>, wofür, wenn <m>\omega</m> eine beliebige Zahl in <m>\mathfrak{P}</m> ist, auch immer die Zahl <m>Z:\omega</m> in <m>\mathfrak{P}</m> enthalten ist. Der Zerlegungsgruppe <m>G_Z</m> entspricht ein Unterkörper <m>K_Z</m> von <m>K</m>, der als <em>Zerlegungskörper</em> von <m>P</m> bezeichnet wird.<!-- As printed: an italic P, not the Fraktur 𝔓 (PDF 658). -->
+    </p>
+    <p>
+        II. Die <em>Trägheitsgruppe</em> <m>G_T</m> besteht aus allen Substitutionen <m>T</m> in <m>G</m>, wofür, für jede Zahl <m>\omega</m> in <m>K</m>
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-2">T:\omega \equiv \omega \pmod{\mathfrak{P}}. \tag{2}</mrow>
+        </md>
+        Die Trägheitsgruppe ist ein Normalteiler der Zerlegungsgruppe, und die Faktorgruppe <m>G_Z/G_T</m> ist zyklisch von der Ordnung <m>f</m>. Die Ordnung von <m>G_T</m> ist somit gleich <m>e</m>.
+    </p>
+    <p>
+        Der entsprechende Körper <m>K_T</m> heißt der <em>Trägheitskörper</em> und ist ein Relativkörper vom Grade <m>f</m> zu <m>K_Z</m>, während <m>K</m> ein Relativkörper vom Grade <m>e</m> zu <m>K_T</m> ist.
+    </p>
+    <p>
+        III. Die <em>Verzweigungsgruppen</em>. Die <em>erste Verzweigungsgruppe</em> <m>G_{V_1}</m> besteht aus allen Substitutionen <m>V_1</m> in <m>G</m>, wofür, für alle <m>\omega</m> in <m>K</m>
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-3">V_1:\omega \equiv \omega \pmod{\mathfrak{P}^2}. \tag{3}</mrow>
+        </md>
+        <m>G_{V_1}</m> ist ein Normalteiler von <m>G_Z</m> und <m>G_T</m>. Wenn die Ordnungszahl <m>e</m> von <m>\mathfrak{P}</m> die Form <m>e = e_0 p^s</m> hat, wobei <m>(e_0, p) = 1</m>, so ist die Faktorgruppe <m>G_T/G_{V_1}</m> zyklisch von der Ordnung <m>e_0</m>, und die erste Verzweigungsgruppe <m>G_{V_1}</m> hat daher die Ordnung <m>p^s</m>. Der entsprechende <em>erste Verzweigungskörper</em> <m>K_{V_1}</m> ist ein Relativkörper vom Grade <m>e_0</m> zu <m>K_T</m>, während <m>K</m> ein Relativkörper vom Grade <m>p^s</m> in bezug auf <m>K_{V_1}</m> ist.
+    </p>
+    <p>
+        <!-- page 653 (PDF 659) -->
+        Der schwierige Fall tritt ein, wenn die Ordnungszahl <m>e</m> von <m>\mathfrak{P}</m> wirklich durch <m>p</m> teilbar ist, so daß <m>G_{V_1}</m> nicht die Einheitsgruppe ist. Die Primzahl <m>p</m> wird in diesem Falle als <em>irregulär</em> bezeichnet.
+    </p>
+    <p>
+        Es sei nun in <xref ref="ore-1928-k1-eq-3" text="custom">(3)</xref> <m>\mathfrak{P}^{\mu_1}</m> die höchste Potenz, wofür die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-4">V_1:\omega \equiv \omega \pmod{\mathfrak{P}^{\mu_1}} \tag{4}</mrow>
+        </md>
+        für alle Substitutionen in <m>G_{V_1}</m> besteht. Diejenigen Substitutionen <m>V_2</m> in <m>G_{V_1}</m>, wofür noch
+        <md>
+            <mrow>V_2:\omega \equiv \omega \pmod{\mathfrak{P}^{\mu_1+1}}</mrow>
+        </md>
+        für alle <m>\omega</m>, bilden die <em>zweite Verzweigungsgruppe</em> <m>G_{V_2}</m>, woraus man in entsprechender Weise die höheren Verzweigungsgruppen <m>G_{V_i}</m> ableitet.
+    </p>
+    <p>
+        Man erhält so eine Reihe von eingeschachtelten Untergruppen
+        <md>
+            <!-- The mark after G_{V_2} looks like a full stop on the page (PDF 659); read as a comma. -->
+            <mrow xml:id="ore-1928-k1-eq-5">G_{V_1}, G_{V_2}, \dots, G_{V_k}, G_{V_{k+1}} = 1, \tag{5}</mrow>
+        </md>
+        wobei allgemein <m>G_{V_i}</m> ein Normalteiler von <m>G_Z</m>, <m>G_T</m> und allen vorangehenden Verzweigungsgruppen ist. Jeder Gruppe <m>G_{V_i}</m> ist eine Zahl <m>\mu_i</m> zugeordnet, so daß für eine beliebige Substitution <m>V_i</m> in <m>G_{V_i}</m> die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-6">V_i:\omega \equiv \omega \pmod{\mathfrak{P}^{\mu_i}} \tag{6}</mrow>
+        </md>
+        für alle <m>\omega</m> in <m>K</m> besteht, während dieselbe Kongruenz <m>\pmod{\mathfrak{P}^{\mu_i+1}}</m> nicht für alle <m>V_i</m> richtig bleibt. Die Zahl <m>\mu_i</m> soll die <em>Verzweigung</em> von <m>G_{V_i}</m> heißen, und man hat offenbar
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-7">\mu_1 \lt \mu_2 \lt \dots \lt \mu_k. \tag{7}</mrow>
+        </md>
+        Es gibt also keine von der Einheitssubstitution verschiedene Substitution, so daß
+        <md>
+            <mrow>V:\omega \equiv \omega \pmod{\mathfrak{P}^{\mu_k+1}}</mrow>
+        </md>
+        für alle <m>\omega</m> in <m>K</m>.
+    </p>
+    <p>
+        Herr A. Speiser<fn xml:id="ore-1928-fn-4">A. Speiser, <articletitle>Die Zerlegungsgruppe</articletitle>. <pubtitle>Journ. f. Math.</pubtitle> 149 (1919), S. 174<ndash/>188.</fn> hat zwei interessante Sätze über die Verzweigungen bewiesen: Es ist
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-8">\mu_k \leqq \frac{e}{p-1} + 1 \tag{8}</mrow>
+        </md>
+        und weiter
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-9">\mu_1 \equiv \mu_2 \equiv \dots \equiv \mu_k \pmod{p}. \tag{9}</mrow>
+        </md>
+        Die Speisersche Ungleichung ist, wie wir sehen werden, eine andere Form der allgemeinen Dedekind-Henselschen Ungleichung für die Differentenexponenten bei irregulären Primzahlen (vgl. Ore I, Kap. 3, Satz 10<!-- XREF: Ore I (Math. Annalen 96), not in this book -->); wir werden auch eine obere Grenze für jedes <m>\mu_i</m> angeben. Die Kongruenz <xref ref="ore-1928-k1-eq-9" text="custom">(9)</xref> hat eine besondere Bedeutung für die Form der Normalkongruenzen.
+    </p>
+    <p>
+        <!-- page 654 (PDF 660) -->
+        Die Faktorgruppe <m>G_{V_i}/G_{V_{i+1}}</m> ist Abelsch von der Ordnung <m>p^{s_i}</m> und Typus <m>\overbrace{p, p, \dots, p}^{s_i}</m>. Dabei ist natürlich
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-10">s = s_1 + s_2 + \dots + s_k, \tag{10}</mrow>
+        </md>
+        und weiter leitet man leicht die einschränkende Bedingung<fn xml:id="ore-1928-fn-5">Diese Bedingung kommt schon bei Hilbert vor. Man vgl. die Abhandlung in den <pubtitle>Gött. Nachrichten</pubtitle>, S. 233.</fn>
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-11">s_i \leqq f \qquad (i = 1, 2, \dots, k) \tag{11}</mrow>
+        </md>
+        ab. Die Ordnung einer Gruppe <m>G_{V_i}</m> ist somit <m>p^{s_i + \dots + s_k}</m>.
+    </p>
+    <p>
+        Aus den hier erwähnten Resultaten folgt sofort der Hauptsatz von Hilbert, daß die Zerlegungsgruppe meta-zyklisch ist.
+    </p>
+    <p>
+        Der <m>i</m>-ten Verzweigungsgruppe <m>G_{V_i}</m> entspricht weiter der <em><m>i</m>-te Verzweigungskörper</em> <m>K_{V_i}</m>, der ein Relativkörper vom Grade <m>p^{s_{i-1}}</m> zu <m>K_{V_{i-1}}</m> ist, während <m>K</m> ein Relativkörper vom Grade <m>p^{s_i + \dots + s_k}</m> zu <m>K_{V_i}</m> ist. Speziell hat man <m>K_{V_{k+1}} = K</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="ore-1928-kap-1-sec-2">
+    <title>Der Zerlegungskörper</title>
+    <p>
+        Es sei nun
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-12">F(x) = 0 \tag{12}</mrow>
+        </md>
+        die irreduzible Galoissche Gleichung <m>N</m>-ten Grades, welche <m>K</m> definiert, und weiter sei <m>\omega</m> eine beliebige der Wurzeln dieser Gleichung. Wir werden im folgenden alle auftretenden algebraischen Zahlen als ganz voraussetzen. Aus der Primidealzerlegung <xref ref="ore-1928-k1-eq-1" text="custom">(1)</xref> folgen dann sofort die Tatsachen<fn xml:id="ore-1928-fn-6">Man vgl. Ore II, Einleitung.<!-- XREF: Ore II (Math. Annalen 97), not in this book --></fn>:
+    </p>
+    <p>
+        Das Polynom <m>F(x)</m> in <xref ref="ore-1928-k1-eq-12" text="custom">(12)</xref> hat die Zerlegung
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-13">F(x) \equiv \Phi_1(x) \dots \Phi_g(x) \pmod{p^{\alpha}} \tag{13}</mrow>
+        </md>
+        in irreduzible Faktoren <m>\pmod{p^{\alpha}}</m>, wobei <m>\alpha \gt \delta</m> ist, wenn die Diskriminante von <m>F(x)</m> genau durch <m>p^{\delta}</m> teilbar ist. Weiter ist die Zerlegung <xref ref="ore-1928-k1-eq-13" text="custom">(13)</xref> <m>\pmod{p^{\alpha-\delta}}</m> eindeutig, und die Faktoren <m>\Phi_i(x)</m> sind alle vom selben Grade <m>ef</m>.
+    </p>
+    <p>
+        Jedem Faktor <m>\Phi_i(x)</m> in <xref ref="ore-1928-k1-eq-13" text="custom">(13)</xref> entspricht ein Primideal <m>\mathfrak{P}_i</m> in <xref ref="ore-1928-k1-eq-1" text="custom">(1)</xref> in der Weise, daß
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-14">\Phi_i(\omega) \equiv 0 \left(\operatorname{mod} \mathfrak{P}_i^{e\left(\alpha - \frac{\delta}{2}\right)}\right), \tag{14}</mrow>
+        </md>
+        während alle Zahlen <m>\Phi_j(\omega)</m>, <m>j \neq i</m> durch feste, von <m>\alpha</m> unabhängige Potenzen von <m>\mathfrak{P}_i</m> teilbar sind.
+    </p>
+    <p>
+        Es sei nun <m>\Phi(x)</m> ein beliebiger irreduzibler Faktor in <xref ref="ore-1928-k1-eq-13" text="custom">(13)</xref> und <m>\mathfrak{P}</m> das entsprechende Primideal, so daß nach <xref ref="ore-1928-k1-eq-14" text="custom">(14)</xref> die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-15">\Phi(\omega) \equiv 0 \left(\operatorname{mod} \mathfrak{P}^{e\left(\alpha - \frac{\delta}{2}\right)}\right) \tag{15}</mrow>
+        </md>
+        <!-- page 655 (PDF 661) -->
+        besteht. Wenn dann
+        <md>
+            <mrow>Z_1, Z_2, \dots, Z_{ef}</mrow>
+        </md>
+        die Substitutionen der Zerlegungsgruppe und
+        <md>
+            <mrow>\omega = \omega_1, \omega_2, \dots, \omega_{ef}</mrow>
+        </md>
+        die entsprechenden konjugierten Zahlen zu <m>\omega</m> sind, so folgen aus <xref ref="ore-1928-k1-eq-15" text="custom">(15)</xref> die Kongruenzen
+        <md>
+            <mrow>\Phi(\omega_i) \equiv 0 \left(\operatorname{mod} \mathfrak{P}^{e\left(\alpha - \frac{\delta}{2}\right)}\right) \qquad (i = 1, 2, \dots, ef),</mrow>
+        </md>
+        woraus man ohne Schwierigkeit den folgenden Satz ableitet<fn xml:id="ore-1928-fn-7">Man vgl. die Arbeit von F. Hüttig: <articletitle>Arithmetische Theorie eines Galoisschen Körpers</articletitle>. Diss. Marburg 1907.</fn>:
+    </p>
+    <!-- Original: Satz 1. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Wenn <m>\Phi(x)</m> ein irreduzibler Faktor in der Zerlegung <xref ref="ore-1928-k1-eq-13" text="custom">(13)</xref> <m>\pmod{p^{\alpha}}</m> und <m>\mathfrak{P}</m> das entsprechende Primideal ist, so hat <m>\Phi(x)</m> die Zerlegung
+                <md>
+                    <mrow>\Phi(x) \equiv (x - \omega_1) \dots (x - \omega_{ef}) \pmod{\mathfrak{P}^{e(\alpha-\delta)}},</mrow>
+                </md>
+                wobei <m>\omega_1 \dots \omega_{ef}</m> gewisse der Wurzeln der Gleichung <xref ref="ore-1928-k1-eq-12" text="custom">(12)</xref> sind. Die Zerlegungsgruppe ist die Gruppe der Vertauschungen dieser Wurzeln.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es sollen nun kurz die Eigenschaften des Zerlegungskörpers <m>K_Z</m> erwähnt werden. In <m>K_Z</m> zerfällt bekanntlich, wie man auch leicht aus diesen Untersuchungen hätte ableiten können, die Primzahl <m>p</m> in der folgenden Weise:
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-16">p = \mathfrak{P}_Z \mathfrak{Q}_Z, \quad (\mathfrak{P}_Z, \mathfrak{Q}_Z) = 1, \quad N_Z(\mathfrak{P}_Z) = p, \tag{16}</mrow>
+        </md>
+        während <m>\mathfrak{P}_Z</m> in <m>K</m> die Zerlegung
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-17">\mathfrak{P}_Z = \mathfrak{P}^e, \quad n_Z(\mathfrak{P}) = \mathfrak{P}_Z^f \tag{17}</mrow>
+        </md>
+        hat, wobei <m>n_Z</m> die Relativnorm in bezug auf <m>K_Z</m> bezeichnet.
+    </p>
+    <p>
+        Da nach <xref ref="ore-1928-k1-eq-16" text="custom">(16)</xref> <m>\mathfrak{P}_Z</m> ein Primideal ersten Grades ist, so wird jede Zahl in <m>K_Z</m> <m>\pmod{\mathfrak{P}_Z}</m> kongruent einer rationalen Zahl, und da <m>p</m> genau die erste Potenz von <m>\mathfrak{P}_Z</m> enthält, folgt leicht:
+    </p>
+    <!-- Original: Satz 2. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Jede Zahl <m>\omega_Z</m> im Zerlegungskörper genügt für ein beliebig hohes <m>\alpha</m> einer Kongruenz
+                <md>
+                    <mrow>\omega_Z \equiv a \left(\operatorname{mod} \mathfrak{P}_Z^{\alpha} = \operatorname{mod} \mathfrak{P}^{e\alpha}\right),</mrow>
+                </md>
+                wobei <m>a</m> rational ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Zahl <m>a</m> hängt natürlich von <m>\alpha</m> ab. Da wir im folgenden die Zahlen in <m>K</m> nur für Moduln untersuchen werden, welche Potenzen von <m>\mathfrak{P}</m> sind, <em>können wir dabei die Zahlen im Zerlegungskörper als rational voraussetzen.</em>
+    </p>
+    <p>
+        <!-- page 656 (PDF 662) -->
+        Bilden wir nun die Gleichung <m>\Phi_0(x) = 0</m> <m>ef</m>-ten Grades mit Koeffizienten in <m>K_Z</m>, welcher eine Zahl <m>\omega</m> in <m>K</m> genügt, so wird offenbar
+        <md>
+            <mrow>\Phi_0(x) = (x - \omega_1) \dots (x - \omega_{ef}),</mrow>
+        </md>
+        und daher nach <xref ref="ore-1928-k1-satz-1" text="custom">Satz 1</xref> und <xref ref="ore-1928-k1-satz-2" text="custom">Satz 2</xref>
+        <md>
+            <!-- As printed: an italic P in the modulus, not the Fraktur 𝔓 (PDF 662). -->
+            <mrow xml:id="ore-1928-k1-eq-18">\Phi_0(x) \equiv \Phi(x) \pmod{P_Z^{\alpha-\delta}}, \tag{18}</mrow>
+        </md>
+        wobei wie früher <m>\Phi(x)</m> der rationale, <m>\pmod{p^{\alpha}}</m> irreduzible Faktor in <xref ref="ore-1928-k1-eq-13" text="custom">(13)</xref> ist, dem <m>\mathfrak{P}</m> entspricht.
+    </p>
+    <p>
+        Zuletzt soll noch erwähnt werden, daß man die Zahl <m>\omega</m> so wählen kann, daß
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-19">\Phi(x) = \varphi(x)^e + p\, M(x), \quad M(x) \not\equiv 0 \;(\operatorname{modd} p, \varphi(x)) \tag{19}</mrow>
+        </md>
+        wird, wobei <m>\varphi(x)</m> eine Primfunktion <m>\pmod{p}</m> <m>f</m>-ten Grades ist. (Ore I, Kap. 3, Satz 3<!-- XREF: Ore I (Math. Annalen 96), not in this book -->).
+    </p>
+    </subsection>
+
+    <!-- Original: § 3. -->
+    <subsection xml:id="ore-1928-kap-1-sec-3">
+    <title>Der Trägheitskörper</title>
+    <p>
+        Es sollen weiter kurz die wichtigsten Eigenschaften der Trägheitsgruppe <m>G_T</m> und Trägheitskörper <m>K_T</m> erwähnt werden.
+    </p>
+    <p>
+        Es sei <m>\Phi_0(x) = 0</m> die Gleichung in <m>K_Z</m> <m>ef</m>-ten Grades, welcher eine beliebige Zahl <m>\omega</m> genügt; nach <xref ref="ore-1928-k1-eq-18" text="custom">(18)</xref> und <xref ref="ore-1928-k1-eq-19" text="custom">(19)</xref> folgt, daß man <m>\omega</m> so wählen kann, daß
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-20">\Phi_0(x) \equiv (x - \omega)^e (x - \omega^p)^e \dots (x - \omega^{p^{f-1}})^e \pmod{\mathfrak{P}} \tag{20}</mrow>
+        </md>
+        ist. Da nun <m>G_T</m> aus denjenigen Substitutionen <m>T</m> besteht, wofür immer
+        <md>
+            <mrow>T:\omega \equiv \omega \pmod{\mathfrak{P}},</mrow>
+        </md>
+        erhält man sofort aus <xref ref="ore-1928-k1-eq-20" text="custom">(20)</xref>:
+    </p>
+    <p>
+        Wenn <m>Z</m> eine Substitution in <m>G_Z</m> bezeichnet, welche <m>\omega</m> in <m>\omega^p \pmod{P}</m><!-- As printed: "(mod P)" with a Latin P in heavier type, not the Fraktur 𝔓 (PDF 662). --> überführt, so hat <m>G_Z</m> die Form
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-21">G_Z = Z^i G_T \qquad (i = 0, 1, \dots, f-1), \tag{21}</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-22">Z^f = T_1, \quad T_2 Z = Z T_3; \tag{22}</mrow>
+        </md>
+        <m>T_1, T_2, T_3</m> bezeichnen Substitutionen in der Trägheitsgruppe.
+    </p>
+    <p>
+        Der Trägheitskörper <m>K_T</m> ist ein Relativkörper <m>f</m>-ten Grades zu <m>K_Z</m>, und das Primideal <m>P_Z</m><!-- As printed: an italic P, not the Fraktur 𝔓 (PDF 662). --> in <xref ref="ore-1928-k1-eq-16" text="custom">(16)</xref> hat in <m>K_T</m> die Zerlegung
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-23">\mathfrak{P}_Z = \mathfrak{P}_T, \quad N_{Z/T}(\mathfrak{P}_T) = \mathfrak{P}_Z^f, \tag{23}</mrow>
+        </md>
+        und daher ist in <m>K</m>
+        <md>
+            <mrow>\mathfrak{P}_T = \mathfrak{P}^e, \quad n_T(\mathfrak{P}) = \mathfrak{P}_T.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- page 657 (PDF 663) -->
+        Es folgt hieraus, was wir für die spätere Anwendung bemerken, daß das Primideal <m>\mathfrak{P}_T</m> in jedem Körper zwischen <m>K_T</m> und <m>K</m> in gleiche Primideale ersten Grades in bezug auf <m>K_T</m> zerfallen muß.
+    </p>
+    <p>
+        Aus der Primidealzerlegung <xref ref="ore-1928-k1-eq-23" text="custom">(23)</xref> folgt, daß <m>K_T</m> ein <em>Gradkörper</em> <m>f</m>-ten Grades in bezug auf <m>K_Z</m> ist, und man leitet daraus die folgenden Tatsachen ab<fn xml:id="ore-1928-fn-8">Man vgl. Ore II, Kap. I, § 1<!-- XREF: Ore II (Math. Annalen 97), not in this book --> oder K. Hensel, loc. cit. Kap. 8, §§ 2<ndash/>4.</fn>:
+    </p>
+    <!-- Original: Satz 3. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-3">
+        <title>3</title>
+        <statement>
+            <p>
+                Man kann eine Zahl <m>\tau</m> im Trägheitskörper so bestimmen, daß <m>\tau</m> eine primitive Wurzel der Kongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-24">x^{p^f - 1} \equiv 1 \pmod{\mathfrak{P}^{e\alpha}} \tag{24}</mrow>
+                </md>
+                ist, wobei <m>\alpha</m> beliebig groß gewählt werden kann. Durch die Substitution <m>Z</m> in <m>G_Z</m> geht <m>\tau</m> in <m>\tau^p \pmod{\mathfrak{P}^{e\alpha}}</m> über.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Bezeichnung primitiv in diesem Satze bedeutet, daß <m>p^{f-1}</m><!-- As printed: "p^{f-1}", the whole f-1 set as the exponent; the exponent of (24) is p^f - 1 (PDF 663). --> der kleinste Exponent ist, wofür <m>\tau</m> einer Kongruenz <xref ref="ore-1928-k1-eq-24" text="custom">(24)</xref> genügt.
+    </p>
+    <p>
+        Für jede nicht durch <m>\mathfrak{P}</m> teilbare Zahl <m>\omega</m> in <m>K</m> besteht dann eine Kongruenz
+        <md>
+            <mrow>\omega \equiv \tau^a \pmod{\mathfrak{P}},</mrow>
+        </md>
+        und wenn <m>\pi</m> eine <em>Primzahl in <m>K</m></em> in bezug auf <m>\mathfrak{P}</m> bezeichnet, d. h. eine Zahl, welche genau die erste Potenz von <m>\mathfrak{P}</m> enthält, so läßt sich <m>\omega</m> immer in der Form
+        <md>
+            <mrow>\omega \equiv a_0(\tau) + a_1(\tau)\pi + \dots + a_{e-1}(\tau)\pi^{e-1} \pmod{\mathfrak{P}^{e\alpha}}</mrow>
+        </md>
+        darstellen, wobei alle <m>a_i(\tau)</m> Zahlen in <m>K_T</m> sind. Die Primzahl <m>\pi</m> genügt in <m>K_T</m> einer Gleichung <m>F_T(x) = 0</m> <m>e</m>-ten Grades, wo <m>F_T(x)</m> die Form
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-25">F_T(x) \equiv x^e + p c_1(\tau) x^{e-1} + \dots + p c_e(\tau) \pmod{\mathfrak{P}^{e\alpha}} \tag{25}</mrow>
+        </md>
+        hat, und wo <m>c_e(\tau) \not\equiv 0 \pmod{\mathfrak{P}}</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 4 (printed without a full stop) -->
+    <subsection xml:id="ore-1928-kap-1-sec-4">
+    <title>Der reguläre Fall</title>
+    <p>
+        Wir werden nun den regulären Fall erledigen, wo die Ordnungszahl <m>e</m> nicht durch <m>p</m> teilbar ist. Nach <xref ref="ore-1928-kap-1-sec-1" text="custom">§ 1</xref> folgt, daß in diesem Falle die erste Verzweigungsgruppe <m>G_{V_1}</m> gleich der Einheitsgruppe ist, so daß der erste Verzweigungskörper <m>K_{V_1}</m> mit <m>K</m> identisch ist. Wir hätten dies auch leicht aus den folgenden Untersuchungen ableiten können.
+    </p>
+    <p>
+        Nach <xref ref="ore-1928-k1-eq-25" text="custom">(25)</xref> genügt die Primzahl <m>\pi</m> der Kongruenz
+        <md>
+            <mrow>\pi^e + p c_e(\tau) \equiv 0 \pmod{\mathfrak{P}^{e+1}},</mrow>
+        </md>
+        oder wenn
+        <md>
+            <mrow>c_e(\tau) \equiv \tau^a \pmod{\mathfrak{P}}</mrow>
+        </md>
+        <!-- page 658 (PDF 664) -->
+        ist, erhält man
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-26">\pi^e + p\tau^a \equiv 0 \pmod{\mathfrak{P}^{e+1}}. \tag{26}</mrow>
+        </md>
+        Wenn daher <m>\mathfrak{P}^{e+\gamma}</m> die höchste Potenz von <m>\mathfrak{P}</m> ist, wofür die Kongruenz <xref ref="ore-1928-k1-eq-26" text="custom">(26)</xref> besteht, kann man
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-27">\pi^e + p\tau^a \equiv \pi^{e+\gamma}\omega \pmod{\mathfrak{P}^{e+\gamma+1}} \tag{27}</mrow>
+        </md>
+        setzen. Wir werden nun aber zeigen, daß man eine neue Primzahl <m>\pi'</m> in <m>K</m> so bestimmen kann, daß die Kongruenz <xref ref="ore-1928-k1-eq-26" text="custom">(26)</xref> auch mindestens <m>\pmod{\mathfrak{P}^{e+\gamma+1}}</m> besteht. Man braucht nur <m>\pi' = \pi(1 + \omega_1 \pi^{\gamma})</m> zu setzen und erhält zur Bestimmung von <m>\omega_1</m>
+        <md>
+            <mrow>\pi'^e + p\tau^a \equiv \pi^e(1 + e\omega_1 \pi^{\gamma}) + p\tau^a \equiv 0 \pmod{\mathfrak{P}^{e+\gamma+1}}</mrow>
+        </md>
+        oder nach <xref ref="ore-1928-k1-eq-27" text="custom">(27)</xref>
+        <md>
+            <mrow>e\omega_1 + \omega \equiv 0 \pmod{\mathfrak{P}},</mrow>
+        </md>
+        woraus <m>\omega_1</m> immer bestimmt werden kann. Wir haben daher bewiesen<fn xml:id="ore-1928-fn-9">Man vgl. K. Hensel, loc. cit. Kap. 8, § 6.</fn>:
+    </p>
+    <!-- Printed in italic, without a heading, as its own paragraph (PDF 664). -->
+    <proposition xml:id="ore-1928-k1-prop-binomisch">
+        <statement>
+            <p>
+                Man kann die Primzahl <m>\pi</m> so wählen, daß sie einer binomischen Kongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-28">x^e + p\tau^a \equiv 0 \pmod{\mathfrak{P}^{e\alpha}} \tag{28}</mrow>
+                </md>
+                für ein beliebig hohes, festes <m>\alpha</m> genügt.
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Die Kongruenz <xref ref="ore-1928-k1-eq-28" text="custom">(28)</xref> hat offenbar <m>e</m> verschiedene Wurzeln, welche man erhält, wenn man auf <m>\pi</m> die Substitutionen in <m>G_T</m> ausübt. Die Form dieser Wurzeln ist einfach bestimmbar; denn wenn <m>\pi'</m> eine von <m>\pi</m> verschiedene Wurzel von <xref ref="ore-1928-k1-eq-28" text="custom">(28)</xref> ist, so folgt
+        <md>
+            <mrow>\left(\frac{\pi'}{\pi}\right)^e \equiv 1 \pmod{\mathfrak{P}^{e(\alpha-1)}},</mrow>
+        </md>
+        <!-- The h of "daher" is broken on the page and reads "daner" (PDF 664). -->
+        und daher hat die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-29">x^e \equiv 1 \pmod{\mathfrak{P}^{e\alpha}} \tag{29}</mrow>
+        </md>
+        für ein beliebig hohes <m>\alpha</m> genau <m>e</m> verschiedene Wurzeln. Dies ist aber bekanntlich nur dann möglich, wenn <m>e</m> ein Teiler von <m>p^f - 1</m> ist, und wir haben daher die Hilbertsche Bedingung abgeleitet:
+    </p>
+    <!-- Printed in italic, without a heading, as its own paragraph (PDF 664). -->
+    <proposition xml:id="ore-1928-k1-prop-hilbert">
+        <statement>
+            <p>
+                Wenn <m>e \not\equiv 0 \pmod{p}</m> ist, besteht im Galoisschen Körper für jedes Primideal die Bedingung
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-30">p^f - 1 \equiv 0 \pmod{e}. \tag{30}</mrow>
+                </md>
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Nach <xref ref="ore-1928-k1-eq-30" text="custom">(30)</xref> können wir <m>b = \frac{p^f - 1}{e}</m> setzen, wo <m>b</m> ganz ist, und die Wurzeln der Kongruenz <xref ref="ore-1928-k1-eq-29" text="custom">(29)</xref> sind
+        <md>
+            <mrow>1, \tau^b, \tau^{2b}, \dots, \tau^{p^f - 1 - b},</mrow>
+        </md>
+        <!-- page 659 (PDF 665) -->
+        und die Kongruenz <xref ref="ore-1928-k1-eq-28" text="custom">(28)</xref> hat folglich die Wurzeln
+        <md>
+            <mrow>\pi, \tau^b \pi, \dots, \tau^{p^f - 1 - b}\pi.</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn daher <m>T</m> eine Substitution in <m>G_T</m> ist, welche <m>\pi</m> in <m>\tau^b \pi \pmod{\mathfrak{P}^{e\alpha}}</m> überführt, so wird <m>T^e = 1</m>, und man hat
+        <md>
+            <mrow>G_T = T^j \qquad (j = 0, 1, \dots, e-1).</mrow>
+        </md>
+    </p>
+    <p>
+        Wendet man aber auf <m>\pi</m> eine Substitution <m>Z</m> in <m>G_T</m><!-- As printed: "G_T" (PDF 665); Z is the substitution of G_Z in Satz 3. --> an, wobei <m>Z</m> nach <xref ref="ore-1928-k1-satz-3" text="custom">Satz 3</xref> die Zahl <m>\tau</m> in <m>\tau^p</m> überführt, so sei
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-31">\pi' = Z:\pi \equiv \tau^{\lambda}\pi \pmod{\mathfrak{P}^2} \tag{31}</mrow>
+        </md>
+        gesetzt. Die Zahl <m>\pi'</m> genügt nach <xref ref="ore-1928-k1-eq-28" text="custom">(28)</xref> der Kongruenz
+        <md>
+            <mrow>\pi'^e + p\tau^{pa} \equiv 0 \pmod{\mathfrak{P}^{e\alpha}},</mrow>
+        </md>
+        woraus nach <xref ref="ore-1928-k1-eq-31" text="custom">(31)</xref>
+        <md>
+            <mrow>\pi^e + p\tau^{pa - e\lambda} \equiv 0 \pmod{\mathfrak{P}^{e+1}}</mrow>
+        </md>
+        folgt, und diese Kongruenz ist nur dann in <m>K</m> lösbar, wenn
+        <md>
+            <mrow>pa - e\lambda \equiv a \pmod{p^f - 1}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\lambda = \frac{a(p-1)}{e}</mrow>
+        </md>
+        eine ganze Zahl ist.
+    </p>
+    <!-- Original: Satz 4. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-4">
+        <title>4</title>
+        <statement>
+            <p>
+                Im regulären Falle, <m>e \not\equiv 0 \pmod{p}</m>, kann man das volle Restsystem <m>\pmod{\mathfrak{P}^{e\alpha}}</m> in <m>K</m> erhalten, wenn man die Wurzel einer binomischen Kongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-32">x^e + p\tau^a \equiv 0 \pmod{\mathfrak{P}^{e\alpha}} \tag{32}</mrow>
+                </md>
+                zum Trägheitskörper adjungiert. Dabei müssen die Zahlen
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-33">b = \frac{p^f - 1}{e}, \quad \lambda = \frac{a(p-1)}{e} \tag{33}</mrow>
+                </md>
+                ganz sein.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Aus der Normalkongruenz <xref ref="ore-1928-k1-eq-32" text="custom">(32)</xref> leitet man sofort die Konstitution der ganzen Verzweigungsgruppe im regulären Falle ab. Nach <xref ref="ore-1928-k1-eq-21" text="custom">(21)</xref> folgt sofort
+        <md>
+            <mrow>G_Z = Z^i T^j \quad (i = 0, 1, \dots, f-1,\ j = 0, 1, \dots, e-1).</mrow>
+        </md>
+        Nach <xref ref="ore-1928-k1-eq-22" text="custom">(22)</xref> ist hier <m>Z^f</m> eine Substitution in <m>G_T</m>, die wir einfach bestimmen können. Aus <xref ref="ore-1928-k1-eq-31" text="custom">(31)</xref> folgt durch Wiederholung
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-34">Z^i:\pi \equiv \pi\tau^{\frac{p^i - 1}{p-1}\lambda} \pmod{\mathfrak{P}^2} \tag{34}</mrow>
+        </md>
+        oder wenn man den Wert <xref ref="ore-1928-k1-eq-33" text="custom">(33)</xref> für <m>\lambda</m>, <m>i = f</m> in <xref ref="ore-1928-k1-eq-34" text="custom">(34)</xref> einführt, erhält man
+        <md>
+            <mrow>Z^f:\pi \equiv \pi\tau^{ab} \pmod{\mathfrak{P}^2},</mrow>
+        </md>
+        so daß <m>Z^f = T^a</m> sein muß. Dadurch ist auch die gruppentheoretische Bedeutung der Konstante <m>a</m> in <xref ref="ore-1928-k1-eq-32" text="custom">(32)</xref> erklärt.
+    </p>
+    <p>
+        <!-- page 660 (PDF 666) -->
+        Weiter folgt leicht
+        <md>
+            <mrow>Z^{-1}:\pi \equiv \pi\tau^{-\lambda p^{f-1}} \pmod{\mathfrak{P}^2},</mrow>
+        </md>
+        so daß
+        <md>
+            <mrow>Z^{-1} T Z:\pi \equiv \pi\tau^{pb} \equiv T^p:\pi \pmod{\mathfrak{P}^2}</mrow>
+        </md>
+        wird. Wir fassen diese Resultate in dem folgenden Satze zusammen:
+    </p>
+    <!-- Original: Satz 5. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-5">
+        <title>5</title>
+        <statement>
+            <p>
+                Im regulären Falle ist die Zerlegungsgruppe vom Typus
+                <md>
+                    <mrow>G_Z = Z^i T^j \qquad (i = 0, 1, \dots, f-1,\ j = 0, 1, \dots, e-1),</mrow>
+                </md>
+                wobei
+                <md>
+                    <mrow>Z^f = T^a, \qquad T^e = 1, \qquad Z^{-1} T Z = T^p,</mrow>
+                </md>
+                und <m>a</m> die in <xref ref="ore-1928-k1-satz-4" text="custom">Satz 4</xref> vorkommende Konstante ist, und daher <m>p^f - 1 \equiv a(p-1) \equiv 0 \pmod{e}</m>.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+
+    <!-- Original: § 5. -->
+    <subsection xml:id="ore-1928-kap-1-sec-5">
+    <title>Der Regularkörper</title>
+    <p>
+        Wir gehen nun zum schwierigeren Falle über, wo <m>e</m> durch <m>p</m> teilbar ist, und setzen
+        <md>
+            <mrow>e = e_0 p^s, \qquad e_0 \not\equiv 0 \pmod{p}.</mrow>
+        </md>
+        Die Verzweigungsgruppe <m>G_{V_1}</m> hat in diesem Falle die Ordnung <m>p^s</m>, und der erste Verzweigungskörper <m>K_{V_1}</m> ist ein Relativkörper vom Grade <m>e_0</m> zum Trägheitskörper. Nach einer früheren Bemerkung muß dann das Primideal <m>\mathfrak{P}_T</m> in <xref ref="ore-1928-k1-eq-23" text="custom">(23)</xref> die Zerlegung
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-35">\mathfrak{P}_T = \mathfrak{P}_{V_1}^{e_0}, \qquad N_{T/V_1}(\mathfrak{P}_{V_1}) = \mathfrak{P}_T \tag{35}</mrow>
+        </md>
+        haben, und weiter ist
+        <md>
+            <mrow>\mathfrak{P}_{V_1} = \mathfrak{P}^{p^s}, \qquad n_{V_1}(\mathfrak{P}) = \mathfrak{P}_{V_1}.</mrow>
+        </md>
+    </p>
+    <p>
+        Da nach <xref ref="ore-1928-k1-eq-35" text="custom">(35)</xref> die Primzahl <m>p</m> in <m>K_{V_1}</m> regulär ist, werden wir im folgenden <m>K_{V_1} = K_0</m> setzen, und <m>K_0</m> als <em>Regularkörper</em> bezeichnen.
+    </p>
+    <p>
+        Es sei nun <m>\pi_0</m> eine Primzahl in <m>K_0</m>, d. h. eine Zahl, welche genau die erste Potenz von <m>\mathfrak{P}_0 = \mathfrak{P}_{V_1}</m> enthält. Dann kann man nach <xref ref="ore-1928-kap-1-sec-4" text="custom">§ 4</xref> die Zahl <m>\pi_0</m> so wählen, daß sie einer Kongruenz
+        <md>
+            <mrow>\pi_0^{e_0} + p\tau^{a_0} \equiv 0 \pmod{\mathfrak{P}_0^{e\alpha}}</mrow>
+        </md>
+        genügt, und genau wie in <xref ref="ore-1928-kap-1-sec-4" text="custom">§ 4</xref> leitet man den folgenden Satz ab:
+    </p>
+    <!-- Original: Satz 6. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-6">
+        <title>6</title>
+        <statement>
+            <p>
+                Man kann die Primzahl <m>\pi_0</m> im Regularkörper so bestimmen, daß <m>\pi_0</m> der Kongruenz
+                <md>
+                    <!-- The exponent of τ is read as a_0, the constant named a_0 again in Satz 8; in this small type it could also be α_0 (PDF 666). -->
+                    <mrow xml:id="ore-1928-k1-eq-36">x^{e_0} + p\tau^{a_0} \equiv 0 \pmod{\mathfrak{P}^{e\alpha}} \tag{36}</mrow>
+                </md>
+                für ein beliebig hohes <m>\alpha</m> genügt; dabei müssen auch die Zahlen
+                <md>
+                    <mrow xml:id="ore-1928-k1-eq-37">b_0 = \frac{p^f - 1}{e_0}, \qquad \lambda = \frac{a_0(p-1)}{e_0} \tag{37}</mrow>
+                </md>
+                ganz sein.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- page 661 (PDF 667) -->
+        Wenn <m>\delta_0 = (p-1, e_0)</m> ist, kann man statt der letzten Bedingung <xref ref="ore-1928-k1-eq-37" text="custom">(37)</xref>
+        <md>
+            <mrow>a_0 \equiv 0 \left(\operatorname{mod} \frac{e_0}{\delta_0}\right)</mrow>
+        </md>
+        schreiben.
+    </p>
+    <p>
+        Die Wurzeln der Kongruenz <xref ref="ore-1928-k1-eq-36" text="custom">(36)</xref> sind
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-38">\pi_0, \tau^{b_0}\pi_0, \dots, \tau^{p^f - 1 - b_0}\pi_0, \tag{38}</mrow>
+        </md>
+        während <m>\pi_0</m> durch die Substitution <m>Z</m> in <m>\tau^{\lambda}\pi_0 \pmod{\mathfrak{P}^{e\alpha}}</m> übergeht.
+    </p>
+    <p>
+        Jede Zahl in <m>K</m> kann in der Form
+        <md>
+            <mrow>\omega \equiv A_0^{(0)} + A_1^{(0)}\pi + \dots + A_{p^s - 1}^{(0)}\pi^{p^s - 1} \pmod{\mathfrak{P}^{e\alpha}}</mrow>
+        </md>
+        dargestellt werden, wo die Koeffizienten <m>A_i^{(0)}</m> Zahlen im Regularkörper sind. Die Primzahl <m>\pi</m> genügt in <m>K_0</m> einer Gleichung <m>F_0(x) = 0</m> <m>p^s</m>-ten Grades, wo
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-39">F_0(x) \equiv x^{p^s} + \pi_0 C_1^{(0)} x^{p^s - 1} + \dots + \pi_0 C_{p^s}^{(0)} \pmod{\mathfrak{P}^{e\alpha}} \tag{39}</mrow>
+        </md>
+        und <m>C_{p^s}^{(0)} \not\equiv 0 \pmod{\mathfrak{P}_0}</m>. Bildet man die Gleichung einer anderen Primzahl <m>\pi' = \pi\tau^{\beta}</m>, so kann man offenbar den Exponenten <m>\beta</m> so wählen, daß
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-40">C_{p^s}^{(0)} \equiv -1 \pmod{\mathfrak{P}} \tag{40}</mrow>
+        </md>
+        ist. Wir werden im folgenden immer voraussetzen, daß diese Bedingung erfüllt ist.
+    </p>
+    <p>
+        Dann wird nach <xref ref="ore-1928-k1-eq-39" text="custom">(39)</xref>
+        <md>
+            <mrow>\pi_0 \equiv \pi^{p^s} \pmod{\mathfrak{P}^{p^s + 1}},</mrow>
+        </md>
+        und es folgt sofort, daß, wenn <m>T</m> die Zahl <m>\pi_0</m> in <m>\pi_0 \tau^{b_0}</m> überführt, so wird
+        <md>
+            <mrow>Z:\pi \equiv \pi\tau^{\lambda'}, \qquad T:\pi \equiv \pi\tau^{b'} \pmod{\mathfrak{P}^2},</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>\lambda' \equiv \lambda_0 p^{-s}, \qquad b' \equiv b_0 p^{-s} \pmod{p^f - 1}.</mrow>
+        </md>
+    </p>
+    <p>
+        Wie in <xref ref="ore-1928-kap-1-sec-4" text="custom">§ 4</xref> beweist man das Analogon zum <xref ref="ore-1928-k1-satz-5" text="custom">Satz 5</xref>:
+    </p>
+    <!-- Original: Satz 7. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-7">
+        <title>7</title>
+        <statement>
+            <p>
+                Die Zerlegungsgruppe hat den Typus
+                <md>
+                    <!-- The page shows a stray mark before the minus sign of "e - 1" (PDF 667). -->
+                    <mrow>G_Z = Z^i T^j G_{V_1} \qquad (i = 0, 1, \dots, f-1,\ j = 0, 1, \dots, e-1),</mrow>
+                </md>
+                wobei
+                <md>
+                    <mrow>Z^f = T^{a_0} V_1^{(0)}, \qquad T^{e_0} = V_2^{(0)}, \qquad Z^{-1} T Z = T^p V_3^{(0)}.</mrow>
+                </md>
+                Die Substitutionen <m>V_1^{(0)}, V_2^{(0)}, V_3^{(0)}</m> sind alle in der ersten Verzweigungsgruppe <m>G_{V_1}</m> enthalten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Man könnte auch zufügen, daß
+        <md>
+            <mrow>V_1^{(0)} Z = Z V_2^{(0)}, \qquad V_3^{(0)} T = T V_4^{(0)}</mrow>
+        </md>
+        ist, indem <m>G_{V_1}</m> ein Normalteiler von <m>G_Z</m> und <m>G_T</m> ist.
+    </p>
+    </subsection>
+
+    <!-- page 662 (PDF 668) -->
+    <!-- Original: § 6. -->
+    <subsection xml:id="ore-1928-kap-1-sec-6">
+    <title>Die Einheitswurzeln <m>\pmod{\mathfrak{P}^{e\alpha}}</m></title>
+    <p>
+        Wir sollen zuletzt, für eine spätere Anwendung, einen Satz über die Einheitswurzeln in <m>K</m> beweisen. Wir sagen, daß eine Zahl <m>\varepsilon_0</m> eine Einheitswurzel <m>\pmod{\mathfrak{P}^{e\alpha}}</m> ist, wenn <m>\varepsilon_0</m> einer Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-41">x^q - 1 \equiv 0 \pmod{\mathfrak{P}^{e\alpha}} \tag{41}</mrow>
+        </md>
+        genügt. Für mehrere wichtige Probleme der Arithmetik der algebraischen Körper ist es von Bedeutung, zu wissen, welche Einheitswurzeln <m>\pmod{\mathfrak{P}^{e\alpha}}</m> im Körper vorkommen.
+    </p>
+    <p>
+        Aus <xref ref="ore-1928-k1-satz-3" text="custom">Satz 3</xref> folgt, daß die Kongruenz <xref ref="ore-1928-k1-eq-41" text="custom">(41)</xref> sicher lösbar ist, wenn <m>q</m> ein Teiler von <m>p^f - 1</m> ist. Nach einer Bemerkung, die man Hensel<fn xml:id="ore-1928-fn-10">K. Hensel, <articletitle>Die multiplikative Darstellung der algebraischen Zahlen für den Bereich eines beliebigen Primteilers</articletitle>. <pubtitle>Journ. f. Math.</pubtitle> 146 (1916), S. 189<ndash/>215, § 5.</fn> verdankt, folgt, daß die Kongruenz <xref ref="ore-1928-k1-eq-41" text="custom">(41)</xref> sonst nur in dem Falle eine Lösung haben kann, wo <m>q</m> eine Potenz von <m>p</m> ist.
+    </p>
+    <p>
+        Mittels der hier gewonnenen Resultate kann man einfach die notwendige und hinreichende Bedingung dafür angeben, daß <m>K</m> eine <m>p</m>-te Einheitswurzel enthält. Später soll auch die allgemeine Bedingung für eine <m>p^r</m>-te Einheitswurzel <m>\pmod{\mathfrak{P}^{e\alpha}}</m> aufgestellt werden.
+    </p>
+    <p>
+        Wenn die Kongruenz
+        <md>
+            <mrow>x^p - 1 \equiv 0 \pmod{\mathfrak{P}^{e\alpha}}</mrow>
+        </md>
+        eine Lösung <m>\varepsilon_0 \neq 1</m> hat, kann man <m>\varepsilon_0 = 1 + \eta_0</m> setzen, und erhält zur Bestimmung von <m>\eta_0</m>
+        <md>
+            <mrow>\eta_0^{p-1} + \binom{p}{1}\eta_0^{p-2} + \dots + p \equiv 0 \pmod{\mathfrak{P}^{e\alpha}}.</mrow>
+        </md>
+        Wie in <xref ref="ore-1928-kap-1-sec-4" text="custom">§ 4</xref> zeigt man, daß diese Kongruenz dann und nur dann lösbar ist, wenn die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k1-eq-42">\eta_0^{p-1} + p \equiv 0 \pmod{\mathfrak{P}^{e+1}} \tag{42}</mrow>
+        </md>
+        lösbar ist, was die von Wahlin<fn xml:id="ore-1928-fn-11">G. E. Wahlin, <articletitle>The Equation <m>x^e - A = 0 (p)</m></articletitle>.<!-- The exponent in the title is a small round letter, read as e; it could be q (PDF 668). --> <pubtitle>Journ. f. Math.</pubtitle> 145 (1915), S. 114<ndash/>138, § 3.</fn> und Hensel<fn xml:id="ore-1928-fn-12">Man vgl. die eben zitierte Arbeit von Hensel, § 5.</fn> aufgestellte Bedingung ist.
+    </p>
+    <p>
+        Bei den Galoisschen Körpern kann man aber eine noch einfachere Bedingung erhalten. Aus <xref ref="ore-1928-k1-eq-42" text="custom">(42)</xref> folgt sofort, daß <m>e</m> und somit auch <m>e_0</m> durch <m>p - 1</m> teilbar sein muß, und man kann daher
+        <md>
+            <mrow>\eta_0 \equiv \tau^{a'} \pi_0^{\frac{e_0}{p-1}} \left(\operatorname{mod} \mathfrak{P}^{\frac{e}{p-1}+1}\right)</mrow>
+        </md>
+        <!-- page 663 (PDF 669) -->
+        setzen, woraus man leicht nach <xref ref="ore-1928-k1-satz-6" text="custom">Satz 6</xref> zur Bestimmung von <m>a'</m>
+        <md>
+            <mrow>a_0 \equiv -(p-1)a' \pmod{p^f - 1}</mrow>
+        </md>
+        erhält. Dies zeigt, daß <m>a_0</m> durch <m>p - 1</m> teilbar sein muß, und daß
+        <md>
+            <mrow>a' \equiv -\frac{a_0}{p-1} \pmod{k_0}</mrow>
+        </md>
+        ist, wobei
+        <md>
+            <mrow>k_0 = \frac{p^f - 1}{p-1}</mrow>
+        </md>
+        gesetzt wird. Wir haben daher bewiesen:
+    </p>
+    <!-- Original: Satz 8. (Kapitel 1) -->
+    <theorem xml:id="ore-1928-k1-satz-8">
+        <title>8</title>
+        <statement>
+            <p>
+                Die notwendige und hinreichende Bedingung, daß <m>K</m> eine <m>p</m>-te Einheitswurzel <m>\pmod{\mathfrak{P}^{e\alpha}}</m> enthält, ist
+                <md>
+                    <mrow>e_0 \equiv 0, \qquad a_0 \equiv 0 \pmod{p-1},</mrow>
+                </md>
+                wobei <m>a_0</m> die in der Normalkongruenz <xref ref="ore-1928-k1-eq-36" text="custom">(36)</xref> vorkommende Konstante ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wie man leicht sieht, sind die <m>p</m> Einheitswurzeln im Regularkörper enthalten, und weiter
+        <md>
+            <mrow>\varepsilon_0^{(0)} = 1, \quad \varepsilon_0^{(1)} \equiv 1 + \tau^{-\frac{a_0}{p-1}} \pi_0^{\frac{e_0}{p-1}}, \quad \varepsilon_0^{(2)} \equiv 1 + 2\tau^{-\frac{a_0}{p-1}} \pi_0^{\frac{e_0}{p-1}}, \quad \dots</mrow>
+            <mrow>\left(\operatorname{mod} \mathfrak{P}^{\frac{e}{p-1}+1}\right).</mrow>
+        </md>
+    </p>
+    </subsection>
+    </section>
+
+    <!-- Original: Kapitel 2. -->
+    <section xml:id="ore-1928-kap-2">
+    <title>Hilfssätze über irreguläre Relativkörper vom Primzahlgrade</title>
+
+    <!-- Original: § 1. (Kapitel 2) -->
+    <subsection xml:id="ore-1928-kap-2-sec-1">
+    <title>Bestimmung der Relativdifferente</title>
+    <p>
+        Für die weiteren Untersuchungen sind einige Hilfssätze über irreguläre Körper vom Relativgrade <m>p</m> notwendig, und diese sollen nun hier aufgestellt werden.
+    </p>
+    <p>
+        Es sei <m>k</m> ein beliebiger Körper, und <m>K</m> ein Relativkörper zu <m>k</m> vom Relativgrade <m>p</m>, wobei wie früher <m>p</m> eine Primzahl bezeichnet. Weiter sei <m>\mathfrak{p}</m> ein beliebiger Primidealteiler von <m>p</m> in <m>k</m>, so daß man
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-1">p = \mathfrak{p}^e \mathfrak{q}, \qquad N(\mathfrak{p}) = p^f \tag{1}</mrow>
+        </md>
+        hat; die Zahl <m>\tau</m> in <m>k</m> kann dann immer so gewählt werden, daß
+        <md>
+            <mrow>\tau^{p^f} - 1 \equiv 0 \pmod{\mathfrak{p}^{e\alpha}},</mrow>
+        </md>
+        und jede nicht durch <m>\mathfrak{p}</m> teilbare Zahl in <m>k</m> ist <m>\pmod{\mathfrak{p}}</m> kongruent einer Potenz von <m>\tau</m>. Es soll nun vorausgesetzt werden, daß das Primideal <m>\mathfrak{p}</m> in <m>K</m> eine Primidealzerlegung von der Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-2">\mathfrak{p} = \mathfrak{P}^p, \qquad N_k(\mathfrak{P}) = \mathfrak{p} \tag{2}</mrow>
+        </md>
+        <!-- page 664 (PDF 670) -->
+        hat, so daß das Primideal <m>\mathfrak{P}</m> die Relativordnung <m>p</m> und Relativgrad <m>1</m> hat. Weiter sei <m>\pi_0</m> eine Primzahl in bezug auf <m>\mathfrak{p}</m> in <m>k</m>, und <m>\pi</m> eine Primzahl in bezug auf <m>\mathfrak{P}</m> in <m>K</m>.
+    </p>
+    <p>
+        Es folgt dann leicht, daß die Zahl <m>\pi</m> für ein beliebig hohes <m>\alpha</m> einer Kongruenz<fn xml:id="ore-1928-fn-13">Für die folgenden Resultate muß ich auf Ore, I u. II verweisen.<!-- XREF: Ore I and Ore II (Math. Annalen 96, 97), not in this book --></fn>
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-3">f(x) = x^p + \pi_0 \alpha_{p-1} x^{p-1} + \dots + \pi_0 \alpha_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{3}</mrow>
+        </md>
+        genügt, wobei die Zahlen <m>\alpha_i</m> alle in <m>k</m> enthalten sind, und wo weiter <m>\alpha_0 \equiv -1 \pmod{\mathfrak{p}}</m> vorausgesetzt werden kann. Wenn der Koeffizient <m>\alpha_i</m> genau durch <m>\mathfrak{p}^{a_i}</m> teilbar ist, kann man
+        <md>
+            <mrow>\alpha_i \equiv \pi_0^{a_i} \beta_i \pmod{\mathfrak{p}^{\alpha}}</mrow>
+        </md>
+        setzen, wobei <m>\beta_i \not\equiv 0 \pmod{\mathfrak{p}}</m> ist, und die Kongruenz <xref ref="ore-1928-k2-eq-3" text="custom">(3)</xref> nimmt dann die Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-4">f(x) \equiv x^p + \pi_0^{a_{p-1}+1} \beta_{p-1} x^{p-1} + \dots + \pi_0^{a_1+1} \beta_1 x + \pi_0 \beta_0 \equiv 0 \tag{4}</mrow>
+            <mrow>\pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        an.
+    </p>
+    <p>
+        Bei diesen Untersuchungen spielt die Relativdifferente <m>\mathfrak{d}</m> von <m>K</m> in bezug auf <m>k</m> eine wichtige Rolle. Aus einem allgemeinen Satze folgt, daß <m>\mathfrak{d}</m> genau durch <m>\mathfrak{P}^{p-1+\rho}</m> teilbar ist, wobei ich <m>\rho</m> die <em>relative Supplementzahl</em> von <m>\mathfrak{P}</m> in bezug auf <m>k</m> genannt habe. Aus der Dedekind-Henselschen Ungleichung für Relativkörper folgt dann
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-5">1 \leqq \rho \leqq ep. \tag{5}</mrow>
+        </md>
+        Wie wir sehen werden, fallen die folgenden Untersuchungen in zwei Teile, je nachdem <m>\rho</m> den Maximalwert <m>pe</m> hat, oder <m>\rho \lt pe</m> ist.
+    </p>
+    <p>
+        Die Zahl <m>f'(\pi)</m> enthält genau dieselbe Potenz von <m>\mathfrak{P}</m> wie die Relativdifferente <m>\mathfrak{d}</m>, und man kann daraus die Supplementzahl <m>\rho</m> bestimmen. Differentiiert man ein Glied <m>\pi_0^{a_i+1}\beta_i x^i</m>, in <xref ref="ore-1928-k2-eq-4" text="custom">(4)</xref> erhält man für <m>x = \pi</m>
+        <md>
+            <mrow>i\pi_0^{a_i+1}\beta_i \pi^{i-1},</mrow>
+        </md>
+        und wenn <m>i \lt p</m> ist, wird diese Zahl genau durch <m>\mathfrak{P}^{p-1+a_i p+i}</m> teilbar. Das erste Glied <m>x^p</m> ergibt bei der Differentiation die Zahl <m>p\pi^{p-1}</m>, welche genau durch <m>\mathfrak{P}^{p-1+pe}</m> teilbar ist.
+    </p>
+    <p>
+        Wenn daher für alle <m>i</m>
+        <md>
+            <!-- The mark after "1" in "(i = 1, 2, ...)" looks like a full stop on the page (PDF 670); read as a comma. -->
+            <mrow xml:id="ore-1928-k2-eq-6">a_i p + i \gt pe \qquad (i = 1, 2, \dots, p-1), \tag{6}</mrow>
+        </md>
+        so wird <m>\rho</m> den Maximalwert <m>ep</m> haben. Wenn dagegen die Ungleichung <xref ref="ore-1928-k2-eq-6" text="custom">(6)</xref> nicht für alle <m>i</m> richtig bleibt, so sei <m>a_r p + r</m> der kleinste Wert von <m>a_i p + i</m>. Dann ist offenbar
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-7">\rho = a_r p + r. \tag{7}</mrow>
+        </md>
+        Wir werden nun die beiden Fälle getrennt behandeln.
+    </p>
+    </subsection>
+
+    <!-- page 665 (PDF 671) -->
+    <!-- Original: § 2. (Kapitel 2) -->
+    <subsection xml:id="ore-1928-kap-2-sec-2">
+    <title>Der binomische Fall: <m>\rho = ep</m></title>
+    <p>
+        Wenn <m>\rho = ep</m> ist, so soll gezeigt werden, daß man die Primzahl <m>\pi</m> so wählen kann, daß die Kongruenz <xref ref="ore-1928-k2-eq-4" text="custom">(4)</xref> sich auf eine einfache Normalform reduziert.
+    </p>
+    <p>
+        Nach <xref ref="ore-1928-k2-eq-6" text="custom">(6)</xref> genügt die Zahl <m>\pi</m> in diesem Falle der Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-8">\pi^p + \pi_0 \beta_0 \equiv 0 \pmod{\mathfrak{P}^{p(e+1)+1}}, \tag{8}</mrow>
+        </md>
+        und es sei <m>\mathfrak{P}^{p(e+1)+\gamma}</m> die höchste Potenz von <m>\mathfrak{P}</m>, wofür diese Kongruenz besteht, so daß man
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-9">\pi^p + \pi_0 \beta_0 \equiv \omega_0 \pi^{p(e+1)+\gamma} \pmod{\mathfrak{P}^{p(e+1)+\gamma+1}} \tag{9}</mrow>
+        </md>
+        setzen kann, wobei <m>\omega_0 \not\equiv 0 \pmod{\mathfrak{P}}</m> als eine Zahl in <m>k</m> vorausgesetzt werden kann.
+    </p>
+    <p>
+        Wir zeigen nun, daß man eine neue Zahl
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-10">\pi' = \pi(1 + \omega_1 \pi^{\gamma}) \tag{10}</mrow>
+        </md>
+        in <m>K</m> so bestimmen kann, daß <m>\pi'</m> auch für die höhere Potenz <m>\mathfrak{P}^{(e+1)p+\gamma+1}</m> einer binomischen Kongruenz <xref ref="ore-1928-k2-eq-8" text="custom">(8)</xref> genügt, wobei aber im allgemeinen die Konstante <m>\beta_0</m> einen anderen Wert hat.
+    </p>
+    <p>
+        Um dies zu beweisen, multiplizieren wir die Kongruenz <xref ref="ore-1928-k2-eq-9" text="custom">(9)</xref> mit <m>(1 + \omega_1 \pi^{\gamma})^p</m> und erhalten nach <xref ref="ore-1928-k2-eq-10" text="custom">(10)</xref>
+        <md>
+            <mrow>\pi'^p + \pi_0 \beta_0 (1 + \omega_1 \pi^{\gamma})^p \equiv \omega_0 \pi^k \pmod{\mathfrak{P}^{k+1}},</mrow>
+        </md>
+        wobei der Kürze wegen <m>k = (e+1)p + \gamma</m> geschrieben worden ist. Führt man hier die Potenzierung aus, kommt
+        <md>
+            <mrow>\pi'^p + \pi_0 \beta_0 + \pi_0 \beta_0 \omega_1^p \pi^{\gamma p} + \omega_1 \pi_0 p \beta_0 \pi^{\gamma} \equiv \omega_0 \pi^k \pmod{\mathfrak{P}^{k+1}}.</mrow>
+        </md>
+        Da die beiden Glieder <m>\omega_0 \pi^k</m> und <m>\omega_1 \pi_0 p \beta_0 \pi^{\gamma}</m> dieselbe Potenz von <m>\mathfrak{P}</m> enthalten, kann man offenbar <m>\omega_1</m> in <m>k</m> so bestimmen, daß
+        <md>
+            <mrow>\omega_1 \pi_0 \beta_0 p \pi^{\gamma} \equiv \omega_0 \pi^k \pmod{\mathfrak{P}^{k+1}},</mrow>
+        </md>
+        und wir erhalten daher
+        <md>
+            <mrow>\pi'^p + \pi_0 \beta_0 + \pi_0 \beta_0 \omega_1^p \pi^{\gamma p} \equiv 0 \pmod{\mathfrak{P}^{k+1}},</mrow>
+        </md>
+        oder da nach <xref ref="ore-1928-k2-eq-9" text="custom">(9)</xref>
+        <md>
+            <mrow>\pi^p \equiv -\pi_0 \beta_0 \pmod{\mathfrak{P}^k}</mrow>
+        </md>
+        ist, erhält man sicher
+        <md>
+            <mrow>\pi_0 \beta_0 \omega_1^p \pi^{\gamma p} \equiv \pm \pi_0^{\gamma+1} \beta_0^{\gamma+1} \omega_1^p \pmod{\mathfrak{P}^{k+1}},</mrow>
+        </md>
+        wo das rechtsstehende Glied in <m>k</m> enthalten ist, und die gewünschte Kongruenz für <m>\pi'</m> wird daher
+        <md>
+            <mrow>\pi'^p + \pi_0 \beta_0 (1 \pm \omega_1^p \pi_0^{\gamma} \beta_0^{\gamma}) \equiv 0 \pmod{\mathfrak{P}^{k+1}}.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- page 666 (PDF 672) -->
+        Wie wir sehen, können wir in der Kongruenz für <m>\pi'</m> dasselbe <m>\beta_0</m> wie in <xref ref="ore-1928-k2-eq-8" text="custom">(8)</xref> anwenden, sobald
+        <md>
+            <mrow>p + \gamma p \gt p(e+1) + \gamma</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\gamma \geqq \left[\frac{pe}{p-1}\right] + 1 = \left[\frac{\rho}{p-1}\right] + 1</mrow>
+        </md>
+        ist.
+    </p>
+    <!-- Original: Satz 1. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Wenn die Supplementzahl <m>\rho</m> den Maximalwert <m>pe</m> hat, kann man für ein beliebig hohes <m>\alpha</m> eine solche Primzahl <m>\pi</m> in <m>K</m> finden, daß <m>\pi</m> einer binomischen Kongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k2-eq-11">x^p + \pi_0 \beta_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{11}</mrow>
+                </md>
+                genügt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Man kann dabei auch annehmen, daß <m>\beta_0</m> die Form
+        <md>
+            <mrow>\pi_0 \beta_0 = \pi_0 + \alpha_2 \pi_0^2 + \dots + \alpha_{\nu} \pi_0^{\nu}</mrow>
+        </md>
+        hat, wobei <m>\nu \leqq e + 1 + \frac{1}{p}\left[\frac{\rho}{p-1}\right]</m> ist.
+    </p>
+    <p>
+        Zuletzt soll auch noch untersucht werden, ob man mehrere Primzahlen <m>\pi</m> in <m>K</m> bestimmen kann, welche binomische Normalkongruenzen genügen, d. h. ob man eine andere Primzahl <m>\pi'</m> in <m>K</m> finden kann, so daß <m>\pi'</m> einer binomischen Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-12">x^p + \pi_0 \beta_0' \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{12}</mrow>
+        </md>
+        genügt.
+    </p>
+    <p>
+        Man kann dann
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-13">\pi' = \pi(\alpha_0 + A\pi^{\gamma}) \tag{13}</mrow>
+        </md>
+        setzen, wobei <m>\alpha_0 \not\equiv 0 \pmod{\mathfrak{p}}</m> eine Zahl in <m>k</m> ist, während <m>A \not\equiv 0 \pmod{\mathfrak{P}}</m> eine Zahl in <m>K</m> ist. Weiter kann man dabei voraussetzen, daß <m>\gamma</m> nicht durch <m>p</m> teilbar ist. Denn wäre <m>\gamma = p\gamma_1</m>, würde man aus der Kongruenz <xref ref="ore-1928-k2-eq-11" text="custom">(11)</xref> für <m>\pi</m>
+        <md>
+            <mrow>\pi^{\gamma} \equiv \pm \beta_0^{\gamma_1} \pi_0^{\gamma_1} \pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        erhalten, und wenn dies in <xref ref="ore-1928-k2-eq-13" text="custom">(13)</xref> eingesetzt würde, könnte man ein neues <m>\alpha_0</m> so wählen, daß <m>\gamma</m> einen höheren Wert habe.
+    </p>
+    <p>
+        Nimmt man nun in <xref ref="ore-1928-k2-eq-13" text="custom">(13)</xref> die <m>p</m>-te Potenz von <m>\pi'</m>, erhält man
+        <md>
+            <mrow>\pi'^p \equiv -\pi_0 \beta_0' \equiv -\beta_0 \pi_0 (\alpha_0 + A\pi^{\gamma})^p \pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        und folglich ist
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-14">(\alpha_0 + A\pi^{\gamma})^p = \alpha_0^p + A^p \pi^{\gamma p} + p\alpha_0^{p-1} A\pi^{\gamma} + \dots \tag{14}</mrow>
+        </md>
+        eine Zahl in <m>k</m> <m>\pmod{\mathfrak{P}^{\alpha}}</m>.
+    </p>
+    <p>
+        <!-- page 667 (PDF 673) -->
+        Wenn nun
+        <md>
+            <mrow>\pi^{\gamma} A = \gamma_0 \pi^{\gamma} + \gamma_1 \pi^{\gamma+1} + \dots \pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        ist, so wird
+        <md>
+            <mrow>\pi^{\gamma p} A^p \equiv \gamma_0^p \pi^{\gamma p} + \gamma_1^p \pi^{(\gamma+1)p} + \dots \pmod{\mathfrak{P}^{ep+p\gamma+1}}</mrow>
+        </md>
+        oder wenn man aus <xref ref="ore-1928-k2-eq-11" text="custom">(11)</xref> den Wert von <m>\pi^p</m> einführt, erhält man
+        <md>
+            <mrow>\pi^{\gamma p} A^p \equiv \mu_0 \pmod{\mathfrak{P}^{ep+\gamma p+1}},</mrow>
+        </md>
+        wobei <m>\mu_0</m> eine Zahl in <m>k</m> ist. Aus <xref ref="ore-1928-k2-eq-14" text="custom">(14)</xref> erhält man dann, daß die Zahl
+        <md>
+            <mrow>p\alpha_0^{p-1} A\pi^{\gamma} + \dots \pmod{\mathfrak{P}^{ep+p\gamma+1}}</mrow>
+        </md>
+        kongruent einer Zahl in <m>k</m> sein muß, und dies ist sicher nicht möglich, indem <m>\gamma</m> nach unserer Voraussetzung nicht durch <m>p</m> teilbar ist. Nach <xref ref="ore-1928-k2-eq-13" text="custom">(13)</xref> erhalten wir folglich <m>\pi' = \alpha_0 \pi</m>.
+    </p>
+    <!-- Original: Satz 2. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Es sei <m>\rho = ep</m> und weiter <m>\pi</m> eine Primzahl in <m>K</m>, welche der Normalkongruenz <xref ref="ore-1928-k2-eq-11" text="custom">(11)</xref> genügt. Jede andere Primzahl <m>\pi'</m>, welche einer binomischen Kongruenz genügt, hat dann die Form <m>\pi' = \alpha_0 \pi</m>, wo <m>\alpha_0</m> eine Zahl in <m>k</m> ist, und die entsprechende Normalkongruenz ist daher
+                <md>
+                    <mrow>x^p + \alpha_0^p \beta_0 \pi_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+
+    <!-- Original: § 3. (Kapitel 2) -->
+    <subsection xml:id="ore-1928-kap-2-sec-3">
+    <title>Der trinomische Fall: <m>\rho \lt pe</m></title>
+    <p>
+        Wir gehen nun zu dem schwierigeren Falle über, wo
+        <md>
+            <mrow>1 \leqq \rho \lt pe</mrow>
+        </md>
+        ist, und wie wir sehen werden, sind die Verhältnisse dabei etwas verwickelter, indem die Normalkongruenz nicht binomisch, sondern trinomisch wird.
+    </p>
+    <p>
+        Wenn <m>\rho</m> die Form <xref ref="ore-1928-k2-eq-7" text="custom">(7)</xref> hat, so folgt sofort aus <xref ref="ore-1928-k2-eq-4" text="custom">(4)</xref>, wenn <m>x = \pi</m> gesetzt wird
+        <md>
+            <mrow>\pi^p + \pi_0^{a_r+1} \beta_r \pi^r + \beta_0 \pi_0 \equiv 0 \pmod{\mathfrak{P}^{p(a_r+1)+r+1}},</mrow>
+        </md>
+        oder wenn
+        <md>
+            <mrow>a_r = c, \qquad cp + r = \rho, \qquad \beta_r \equiv \tau^b \pmod{\mathfrak{P}}</mrow>
+        </md>
+        gesetzt wird, kann man die Kongruenz in der Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-15">\pi^p + \pi_0^{c+1} \tau^b \pi^r + \beta_0 \pi_0 \equiv 0 \pmod{\mathfrak{P}^{p+\rho+1}} \tag{15}</mrow>
+        </md>
+        schreiben.
+    </p>
+    <p>
+        Es sei nun
+        <md>
+            <mrow>k = p(c+1) + r + \gamma = p + \rho + \gamma</mrow>
+        </md>
+        <!-- page 668 (PDF 674) -->
+        der größte Exponent, wofür die Kongruenz <xref ref="ore-1928-k2-eq-15" text="custom">(15)</xref> besteht, so daß man
+        <md>
+            <!-- The subscript 0 of the second π is broken to a dot on the page (PDF 674). -->
+            <mrow xml:id="ore-1928-k2-eq-16">\pi^p + \pi_0^{c+1} \tau^b \pi^r + \beta_0 \pi_0 \equiv \omega_0 \pi^k \pmod{\mathfrak{P}^{k+1}} \tag{16}</mrow>
+        </md>
+        setzen kann. Es soll dann wie früher gezeigt werden, daß man eine neue Primzahl
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-17">\pi' = \pi(1 + \omega_1 \pi^{\gamma}) \tag{17}</mrow>
+        </md>
+        so bestimmen kann, daß für <m>\pi'</m> eine trinomische Kongruenz <xref ref="ore-1928-k2-eq-15" text="custom">(15)</xref> auch für den höheren Modul <m>\mathfrak{P}^{k+1}</m> bestehen wird, wobei aber im allgemeinen die Konstante <m>\beta_0</m> einen anderen Wert haben wird. Wenn man nämlich die Kongruenz <xref ref="ore-1928-k2-eq-16" text="custom">(16)</xref> mit <m>(1 + \omega_1 \pi^{\gamma})^p</m> multipliziert, erhält man nach <xref ref="ore-1928-k2-eq-17" text="custom">(17)</xref>
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-18">\pi'^p + \pi_0^{c+1} \tau^b \pi'^r (1 + \omega_1 \pi^{\gamma})^{p-r} + \pi_0 \beta_0 (1 + \omega_1 \pi^{\gamma})^p \equiv \omega_0 \pi^k \tag{18}</mrow>
+            <mrow>\pmod{\mathfrak{P}^{k+1}}.</mrow>
+        </md>
+        Wir werden nun diese Kongruenz wesentlich reduzieren; es ist offenbar
+        <md>
+            <!-- A stray mark follows the subscript 0 of the third π on the page (PDF 674). -->
+            <mrow xml:id="ore-1928-k2-eq-19">\pi_0^{c+1} \tau^b \pi'^r (1 + \omega_1 \pi^{\gamma})^{p-r} \equiv \pi_0^{c+1} \tau^b \pi'^r + \pi_0^{c+1} \omega_1 (p-r) \tau^b \pi^{\gamma+r} \tag{19}</mrow>
+            <mrow>\pmod{\mathfrak{P}^{k+1}}.</mrow>
+        </md>
+        und wir werden nun <m>\omega_1</m> dadurch bestimmen, daß
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-20">\pi_0^{c+1} \omega_1 (p-r) \tau^b \pi^{\gamma+r} \equiv \omega_0 \pi^k \pmod{\mathfrak{P}^{k+1}} \tag{20}</mrow>
+        </md>
+        gesetzt wird. Dies ist natürlich immer möglich, indem beide Seiten dieselbe Potenz von <m>\mathfrak{P}</m> enthalten. Wird nun <xref ref="ore-1928-k2-eq-20" text="custom">(20)</xref> in <xref ref="ore-1928-k2-eq-19" text="custom">(19)</xref> eingeführt, erhält man nach <xref ref="ore-1928-k2-eq-18" text="custom">(18)</xref> die einfachere Kongruenz für <m>\pi'</m>
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-21">\pi'^p + \pi_0^{c+1} \tau^b \pi'^r + \pi_0 \beta_0 (1 + \omega_1 \pi^{\gamma})^p \equiv 0 \pmod{\mathfrak{P}^{k+1}}. \tag{21}</mrow>
+        </md>
+    </p>
+    <p>
+        Nach der Voraussetzung über <m>\rho</m> ist aber
+        <md>
+            <mrow>\pi_0 \beta_0 (1 + \omega_1 \pi^{\gamma})^p \equiv \pi_0 \beta_0 + \pi_0 \beta_0 \omega_1^p \pi^{\gamma p} \pmod{\mathfrak{P}^{k+1}}.</mrow>
+        </md>
+        und nach <xref ref="ore-1928-k2-eq-16" text="custom">(16)</xref> folgt leicht
+        <md>
+            <mrow>\pi_0 \pi^{\gamma p} \equiv \pm \beta_0^{\gamma} \pi_0^{\gamma+1} \pmod{\mathfrak{P}^{k+1}},</mrow>
+        </md>
+        so daß
+        <md>
+            <mrow>\pi_0 \beta_0 (1 + \omega_1 \pi^{\gamma})^p \equiv \pi_0 \beta_0 (1 \pm \omega_1^p \beta_0^{\gamma} \pi_0^{\gamma}) \pmod{\mathfrak{P}^{k+1}}</mrow>
+        </md>
+        wird. Nach <xref ref="ore-1928-k2-eq-21" text="custom">(21)</xref> erhält man daraus die gewünschte trinomische Kongruenz für <m>\pi'</m>
+        <md>
+            <!-- The exponent in the modulus is faintly inked: the letter shows no ascender and looks like an e; read as k+1, as in every modulus above it and as the argument needs (PDF 674). -->
+            <mrow xml:id="ore-1928-k2-eq-22">\pi'^p + \pi_0^{c+1} \tau^b \pi'^r + \pi_0 \beta_0 (1 \pm \omega_1^p \beta_0^{\gamma} \pi_0^{\gamma}) \equiv 0 \pmod{\mathfrak{P}^{k+1}}. \tag{22}</mrow>
+        </md>
+    </p>
+    <p>
+        Wie man sieht, kann man in <xref ref="ore-1928-k2-eq-22" text="custom">(22)</xref> dasselbe <m>\beta_0</m> wie in <xref ref="ore-1928-k2-eq-15" text="custom">(15)</xref> anwenden, sobald
+        <md>
+            <mrow>\gamma p + p \gt p + \rho + \gamma</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\gamma \geqq \left[\frac{\rho}{p-1}\right] + 1</mrow>
+        </md>
+        ist<!-- As printed: no full stop after "ist" (PDF 674). -->
+    </p>
+    <!-- page 669 (PDF 675) -->
+    <!-- Original: Satz 3. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-3">
+        <title>3</title>
+        <statement>
+            <p>
+                Wenn die Supplementzahl die Form
+                <md>
+                    <mrow>\rho = cp + r \lt ep, \qquad 1 \leqq r \leqq p - 1</mrow>
+                </md>
+                hat, kann man für ein beliebig hohes <m>\alpha</m> eine Primzahl <m>\pi</m> in <m>K</m> bestimmen, welche einer trinomischen Normalkongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k2-eq-23">x^p + \pi_0^{c+1} \tau^b x^r + \pi_0 \beta_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{23}</mrow>
+                </md>
+                genügt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Dabei kann man auch wie früher annehmen, daß <m>\pi_0 \beta_0</m> die Form
+        <md>
+            <mrow>\pi_0 \beta_0 = \pi_0 + \alpha_2 \pi_0^2 + \dots + \alpha_{\nu} \pi_0^{\nu}</mrow>
+        </md>
+        hat, wobei <m>\nu \leqq 1 + \frac{1}{p}\left[\frac{\rho p}{p-1}\right]</m> ist.
+    </p>
+    <p>
+        Wir werden nun auch in diesem Falle untersuchen, welche andere Primzahlen in <m>K</m> einer trinomischen Normalkongruenz genügen können, und welche Form die entsprechende Kongruenz hat. Diese Untersuchung ist für die spätere Anwendung auf Galoissche Körper besonders wichtig.
+    </p>
+    <p>
+        Wir nehmen also an, daß eine Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-24">x^p + \pi_0^{c+1} \tau^{b'} \gamma_0' x^r + \beta_0' \pi_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{24}</mrow>
+        </md>
+        für ein beliebig hohes <m>\alpha</m> lösbar sei; dabei kann man auch voraussetzen, daß
+        <md>
+            <mrow>\beta_0' \equiv \gamma_0' \equiv 1 \pmod{\mathfrak{p}}</mrow>
+        </md>
+        ist. Wie man aber leicht sieht, ist es in diesem Falle möglich, eine Zahl <m>\gamma_0</m> in <m>k</m> so zu bestimmen, daß <m>\gamma_0^{p-r} \equiv \gamma_0' \pmod{\mathfrak{P}^{\alpha}}</m>, und wenn man dann in <xref ref="ore-1928-k2-eq-24" text="custom">(24)</xref> <m>\gamma_0 x</m> an der Stelle von <m>x</m> schreibt, erhält man eine Kongruenz von der einfacheren Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-25">x^p + \pi_0^{c+1} \tau^{b'} x^r + \beta_0' \pi_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}. \tag{25}</mrow>
+        </md>
+    </p>
+    <p>
+        Wir werden also untersuchen, wann diese Kongruenz eine Lösung besitzt, wenn man schon weiß, daß die Kongruenz <xref ref="ore-1928-k2-eq-23" text="custom">(23)</xref> in <m>K</m> lösbar ist, und die Wurzel <m>\pi</m> hat.
+    </p>
+    <p>
+        Es folgt leicht, daß eine Lösung von <xref ref="ore-1928-k2-eq-25" text="custom">(25)</xref> die Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-26">\pi' = \pi(1 + A\pi^{\gamma}) \pmod{\mathfrak{P}^{\alpha}}, \qquad \gamma \geqq 1 \tag{26}</mrow>
+        </md>
+        haben muß, wobei <m>A \not\equiv 0 \pmod{\mathfrak{P}}</m> vorausgesetzt wird. Daraus erhält man sofort
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-27">\pi'^p \equiv \pi^p + A^p \pi^{(\gamma+1)p} \pmod{\mathfrak{P}^{ep+p+\gamma}}. \tag{27}</mrow>
+        </md>
+        Wird hier
+        <md>
+            <!-- The closing parenthesis is broken on the page (PDF 675). -->
+            <mrow>A\pi^{\gamma+1} \equiv \lambda_0 \pi^{\gamma+1} + \lambda_1 \pi^{\gamma+2} + \dots \pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        <!-- page 670 (PDF 676) -->
+        gesetzt, so leitet man weiter die Kongruenz
+        <md>
+            <!-- As printed: the second term also has the exponent p(γ+1) (PDF 676). -->
+            <mrow>A^p \pi^{(\gamma+1)p} \equiv \lambda_0^p \pi^{p(\gamma+1)} + \lambda_1^p \pi^{p(\gamma+1)} + \dots \pmod{\mathfrak{P}^{ep+p\gamma+1}}</mrow>
+        </md>
+        ab, und da sicher <m>p\gamma + 1 \geqq p + \gamma</m> ist, besteht diese Kongruenz auch <m>\pmod{\mathfrak{P}^{ep+\gamma+p+1}}</m>. Nach der Definition von <m>\pi</m> ist aber
+        <md>
+            <mrow>\pi^{p(\gamma+1)} \amp \equiv \pm \pi_0^{\gamma+1} \beta_0^{\gamma+1} \pmod{\mathfrak{P}^{p+\rho+(\gamma+1)p}}</mrow>
+            <mrow>\pi^{p(\gamma+2)} \amp \equiv \pm \pi_0^{\gamma+2} \beta_0^{\gamma+2} \pmod{\mathfrak{P}^{p+\rho+(\gamma+1)p}}</mrow>
+            <mrow>\amp \ldots \ldots \ldots \ldots \ldots \ldots \ldots \ldots</mrow>
+        </md>
+        so daß man zuletzt für <m>A^p \pi^{(\gamma+1)p}</m> die Kongruenz
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-28">A^p \pi^{(\gamma+1)p} \equiv \pi_0^{\gamma+1} \mu_0 \pmod{\mathfrak{P}^{p+\rho+\gamma+1}} \tag{28}</mrow>
+        </md>
+        erhält, wobei <m>\mu_0</m> eine Zahl in <m>k</m> ist.
+    </p>
+    <p>
+        Wird nun <xref ref="ore-1928-k2-eq-28" text="custom">(28)</xref> in <xref ref="ore-1928-k2-eq-27" text="custom">(27)</xref> eingesetzt, so folgt
+        <md>
+            <mrow>\pi'^p \equiv \pi^p + \pi_0^{\gamma+1} \mu_0 \pmod{\mathfrak{P}^{p+\rho+\gamma+1}},</mrow>
+        </md>
+        und wenn hier die Werte von <m>\pi'^p</m> und <m>\pi^p</m> nach <xref ref="ore-1928-k2-eq-25" text="custom">(25)</xref> und <xref ref="ore-1928-k2-eq-23" text="custom">(23)</xref> eingeführt werden, gewinnt man die wichtige Kongruenz
+        <md>
+            <!-- The exponent of the first π_0 is read as c, the same small glyph as the c of π_0^{c+1} in (30) on this page (PDF 676). -->
+            <mrow xml:id="ore-1928-k2-eq-29">\beta_0' - \beta_0 \equiv \pi_0^c (\tau^b \pi^r - \tau^{b'} \pi'^r) - \pi_0^{\gamma} \mu_0 \pmod{\mathfrak{P}^{\rho+\gamma+1}}, \tag{29}</mrow>
+        </md>
+        wodurch die Verbindung zwischen <m>\beta_0</m> und <m>\beta_0'</m> bestimmt ist.
+    </p>
+    <p>
+        Die Kongruenz <xref ref="ore-1928-k2-eq-29" text="custom">(29)</xref> zeigt, daß die Zahl
+        <md>
+            <mrow>\tau^b \pi^r - \tau^{b'} \pi'^r \pmod{\mathfrak{P}^{r+\gamma+1}}</mrow>
+        </md>
+        kongruent einer Zahl in <m>k</m> sein muß, und dies ist nach <xref ref="ore-1928-k2-eq-26" text="custom">(26)</xref> nur dann möglich, wenn <m>b = b'</m> ist. Weiter muß daher
+        <md>
+            <mrow>\pi^r (1 + A\pi^{\gamma})^r - \pi^r \pmod{\mathfrak{P}^{r+\gamma+1}}</mrow>
+        </md>
+        eine Zahl in <m>k</m> sein, woraus man sofort den Schluß zieht, daß <m>\pi^{r+\gamma} A \pmod{\mathfrak{P}^{r+\gamma+1}}</m> eine Zahl in <m>k</m> ist. Dies ist aber offenbar nur dann möglich, wenn die Bedingung <m>r + \gamma \equiv 0 \pmod{p}</m> erfüllt ist.
+    </p>
+    <p>
+        Wird nun <m>b = b'</m>, <m>r + \gamma = p\gamma_1</m> in <xref ref="ore-1928-k2-eq-29" text="custom">(29)</xref> eingeführt, so folgt nach einer leichten Umformung
+        <md>
+            <mrow>\beta_0' \equiv \beta_0 - \pi_0^{\gamma} \mu_0 - \pi_0^{c+\gamma_1} \nu_0 \pmod{\mathfrak{P}^{\rho+\gamma+1}},</mrow>
+        </md>
+        wobei <m>\nu_0</m> eine Zahl in <m>k</m> ist. Wie man leicht sieht, ist hier <m>\gamma \gt c + \gamma_1</m> solange <m>\gamma \lt \left[\frac{\rho}{p-1}\right]</m> ist, und nach einer früheren Bemerkung kann man immer dies voraussetzen.<!-- The letters "tz" of "voraussetzen" have not printed (PDF 676). -->
+    </p>
+    <!-- Original: Satz 4. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-4">
+        <title>4</title>
+        <statement>
+            <p>
+                Wenn eine trinomische Normalkongruenz
+                <md>
+                    <mrow xml:id="ore-1928-k2-eq-30">x^p + \pi_0^{c+1} \tau^{b'} x^r + \beta_0' \pi_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{30}</mrow>
+                </md>
+                <!-- page 671 (PDF 677) -->
+                gleichzeitig mit der Kongruenz <xref ref="ore-1928-k2-eq-23" text="custom">(23)</xref> in <m>K</m> lösbar sein soll, so muß <m>b' = b</m> sein, und wenn
+                <md>
+                    <mrow>\beta_0' - \beta_0 = \pi_0^{\gamma} \alpha_0, \qquad \alpha_0 \not\equiv 0 \pmod{\mathfrak{p}}, \qquad \gamma \lt \left[\frac{\rho}{p-1}\right]</mrow>
+                </md>
+                ist, so muß die Bedingung <m>\gamma + r \equiv 0 \pmod{p}</m> erfüllt sein. Die Lösung der Kongruenz <xref ref="ore-1928-k2-eq-30" text="custom">(30)</xref> wird dann die Form <m>\pi' = \pi(1 + A\pi^{\gamma})</m> haben.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+
+    <!-- Original: § 4. (Kapitel 2) -->
+    <subsection xml:id="ore-1928-kap-2-sec-4">
+    <title>Anwendung auf relativ-zyklische Körper</title>
+    <p>
+        Im folgenden werden wir diese Resultate überhaupt nur in dem Falle anwenden, wo der Körper <m>K</m> ein relativ-zyklischer in bezug auf <m>k</m> ist, und es soll daher dieser Fall mehr eingehend behandelt werden.
+    </p>
+    <p>
+        Wir betrachten zunächst den binomischen Fall, wo <m>\rho = ep</m> ist. Wenn dann <m>K</m> in bezug auf <m>k</m> relativ-zyklisch ist, muß die Normalkongruenz
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-31">x^p + \beta_0 \pi_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}} \tag{31}</mrow>
+        </md>
+        außer <m>\pi</m> noch <m>p - 1</m> andere Wurzeln in <m>K</m> besitzen. Die Bedingung dafür können wir aber leicht ableiten. Wenn nämlich <m>\pi'</m> eine von <m>\pi</m> verschiedene Wurzel von <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> ist, so folgt sofort
+        <md>
+            <mrow>\left(\frac{\pi'}{\pi}\right)^p \equiv 1 \pmod{\mathfrak{P}^{\alpha}},</mrow>
+        </md>
+        und <m>K</m> muß daher die <m>p</m>-ten Einheitswurzeln <m>\pmod{\mathfrak{P}^{\alpha}}</m> enthalten. Wir haben daher bewiesen:
+    </p>
+    <!-- Original: Satz 5. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-5">
+        <title>5</title>
+        <statement>
+            <p>
+                Die notwendige und hinreichende Bedingung, daß die Kongruenz <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> <m>p</m> Wurzeln in <m>K</m> besitzt, ist, daß <m>K</m> eine primitive <m>p</m>-te Einheitswurzel <m>\pmod{\mathfrak{P}^{\alpha}}</m> enthält.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wenn <m>\varepsilon</m> eine Lösung der Kongruenz
+        <md>
+            <mrow>x^p - 1 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}</mrow>
+        </md>
+        ist, so sind die Wurzeln von <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> durch
+        <md>
+            <!-- As printed: "ε π^2" for the third root (PDF 677). -->
+            <mrow>\pi, \varepsilon\pi, \varepsilon\pi^2, \dots, \varepsilon^{p-1}\pi</mrow>
+        </md>
+        gegeben. Wie in <xref ref="ore-1928-kap-1-sec-6" text="custom">Kap. 1, § 6</xref> folgt leicht, daß die Zahl <m>e</m> durch <m>p - 1</m> teilbar sein muß, so daß
+        <md>
+            <mrow>\frac{\rho}{p-1} = \frac{ep}{p-1}</mrow>
+        </md>
+        eine ganze Zahl ist. Weiter soll noch bemerkt werden, daß nach <xref ref="ore-1928-kap-2-sec-2" text="custom">Kap. 2, § 2</xref> kann die Zahl <m>\pi_0 \beta_0</m> in <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> eindeutig in der Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-32">\pi_0 \beta_0 = \pi_0 + \tau^{a_2} \pi_0^2 + \dots + \tau^{a_{\frac{\rho}{p-1}+1}} \pi_0^{\frac{\rho}{p-1}+1} \tag{32}</mrow>
+        </md>
+        geschrieben werden, wobei natürlich einige Glieder fehlen können.
+    </p>
+    <p>
+        <!-- page 672 (PDF 678) -->
+        Zuletzt soll noch der trinomische Fall behandelt werden. Wir schreiben im folgenden die Normalkongruenz in einer leicht abgeänderten Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-33">f(x) = x^p - \frac{1}{r} \tau^b \pi_0^{c+1} x^r - \pi_0 \beta_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}, \tag{33}</mrow>
+        </md>
+        und es soll daher untersucht werden, wann diese Kongruenz <m>p</m> Wurzeln in <m>K</m> hat<!-- As printed: no full stop after "hat" (PDF 678). -->
+    </p>
+    <p>
+        Wenn <m>\pi'</m> eine von <m>\pi</m> verschiedene Lösung ist, kann man <m>\pi' = \pi + A</m> setzen, und erhält zur Bestimmung von <m>A</m> die Kongruenz
+        <md>
+            <!-- The "!" after the 1 in the last denominator is worn and looks like an apostrophe (PDF 678). -->
+            <mrow xml:id="ore-1928-k2-eq-34">A^{p-1} + \frac{f^{(p-1)}(\pi)}{(p-1)!} A^{p-2} + \dots + \frac{f'(\pi)}{1!} \equiv 0 \pmod{\mathfrak{P}^{\alpha}}, \tag{34}</mrow>
+        </md>
+        und diese Kongruenz muß dann <m>p - 1</m> Wurzeln in <m>K</m> besitzen. In <xref ref="ore-1928-k2-eq-34" text="custom">(34)</xref> ist allgemein ein Koeffizient <m>f^{(i)}(\pi)</m> durch <m>\mathfrak{P}^{p+\rho-i}</m> oder eine höhere Potenz von <m>\mathfrak{P}</m> teilbar, während <m>f'(\pi)</m> genau durch <m>\mathfrak{P}^{p+\rho-1}</m> teilbar ist.
+    </p>
+    <p>
+        Es folgt daher, daß <m>A</m> durch <m>\mathfrak{P}</m> teilbar sein muß, und wenn <m>A</m> genau die Potenz <m>\mathfrak{P}^{\nu}</m> enthält, so zeigt man leicht, daß <m>\nu</m> aus der Bedingung
+        <md>
+            <mrow>\nu(p-1) = p - 1 + \rho</mrow>
+        </md>
+        bestimmt wird. Daraus folgt, daß die Supplementzahl <m>\rho</m> durch <m>p - 1</m> teilbar ist, so daß man
+        <md>
+            <mrow>\nu = 1 + \frac{\rho}{p-1}</mrow>
+        </md>
+        setzen kann.
+    </p>
+    <p>
+        Aus <xref ref="ore-1928-k2-eq-34" text="custom">(34)</xref> erhält man dann
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-35">A^{p-1} + f'(\pi) \equiv 0 \pmod{\mathfrak{P}^{p+\rho}}, \tag{35}</mrow>
+        </md>
+        und wie man durch Induktion zeigen kann, wird die Kongruenz <xref ref="ore-1928-k2-eq-34" text="custom">(34)</xref> für alle <m>\alpha</m> in <m>K</m> lösbar, und hat <m>p - 1</m> Wurzeln, sobald die Kongruenz <xref ref="ore-1928-k2-eq-35" text="custom">(35)</xref> diese Eigenschaft hat.
+    </p>
+    <p>
+        Es ist aber nach <xref ref="ore-1928-k2-eq-33" text="custom">(33)</xref>
+        <md>
+            <!-- As printed: the exponent of π_0 is c-1, with a plain minus sign (PDF 678). -->
+            <mrow>f'(\pi) \equiv -\tau^b \pi_0^{c-1} \pi^{r-1} \equiv -\tau^b \pi^{p+\rho-1} \pmod{\mathfrak{P}^{p+\rho}},</mrow>
+        </md>
+        und wenn man weiter
+        <md>
+            <mrow>A \equiv \tau^{\lambda} \pi^{\nu} \pmod{\mathfrak{P}^{\nu+1}}</mrow>
+        </md>
+        setzt, nimmt die Kongruenz <xref ref="ore-1928-k2-eq-35" text="custom">(35)</xref> die einfachere Form
+        <md>
+            <!-- The final 1 of the first exponent p+ρ-1 is broken to a dot on the page (PDF 678). -->
+            <mrow>\tau^{(p-1)\lambda} \pi^{p+\rho-1} \equiv \tau^b \pi^{p+\rho-1} \pmod{\mathfrak{P}^{p+\rho}}</mrow>
+        </md>
+        an. Wenn aber diese Kongruenz lösbar sein soll, muß <m>b</m> durch <m>p-1</m> teilbar sein, und die <m>p - 1</m> Werte von <m>\lambda</m> sind durch
+        <md>
+            <mrow>\lambda \equiv \frac{b}{p-1} \left(\operatorname{mod} \frac{p^f - 1}{p-1}\right)</mrow>
+        </md>
+        bestimmt.
+    </p>
+    <!-- page 673 (PDF 679) -->
+    <!-- Original: Satz 6. (Kapitel 2) -->
+    <theorem xml:id="ore-1928-k2-satz-6">
+        <title>6</title>
+        <statement>
+            <p>
+                Die notwendige und hinreichende Bedingung, daß die Kongruenz
+                <md>
+                    <!-- As printed: nothing between the congruence sign and "(mod 𝔓^α)" (PDF 679). -->
+                    <mrow>x^p - \frac{1}{r} \tau^b \pi_0^{c+1} x^r - \pi_0 \beta_0 \equiv \pmod{\mathfrak{P}^{\alpha}}</mrow>
+                </md>
+                <m>p</m> Wurzeln in <m>K</m> haben soll, ist durch
+                <md>
+                    <mrow>\rho = cp + r \equiv 0, \qquad b \equiv 0 \pmod{p-1}</mrow>
+                </md>
+                gegeben.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wie man leicht sieht, haben dann die Wurzeln die Form
+        <md>
+            <mrow xml:id="ore-1928-k2-eq-36">\pi, \pi + \tau^{\frac{b}{p-1}} \pi^{\nu}, \pi + 2\tau^{\frac{b}{p-1}} \pi^{\nu}, \dots \pmod{\mathfrak{P}^{\nu+1}}, \tag{36}</mrow>
+        </md>
+        wo wie früher <m>\nu = 1 + \frac{\rho}{p-1}</m> gesetzt worden ist. Weiter folgt auch wie früher, daß man in der Normalkongruenz <m>\beta_0</m> in der Form <xref ref="ore-1928-k2-eq-32" text="custom">(32)</xref> darstellen kann.
+    </p>
+    <p>
+        (Eingegangen am 23. 1. 1928.)
+    </p>
+    </subsection>
+    </section>
 </chapter>
