@@ -334,7 +334,7 @@
             <p>
                 Zu zeigen ist: aus <m>P \subset \mathfrak{K}(F^*; \varepsilon)</m> folgt <m>P \subset \mathfrak{K}(F; \varepsilon)</m>. Sei also <m>P</m> ein Punkt von <m>\mathfrak{K}(F^*; \varepsilon)</m>; dann gibt es nach Definition ein <m>\delta^* = \delta^*(P) > 0</m> derart, daß
                 <md>
-                    <mrow xml:id="rado-1928-eq-7star">P \subset \mathfrak{P}(\bar{F}; \varepsilon) \quad \text{für} \quad [F^*, \bar{F}] \lt \delta^* \tag{7^*}</mrow>
+                    <mrow xml:id="rado-1928-eq-7star">P \subset \mathfrak{P}(\bar{F}; \varepsilon) \quad \text{für} \quad [F^*, \bar{F}] \lt \delta^* \tag{$7^*$}</mrow>
                 </md>
                 gilt. Es sei nun <m>F_*</m> irgendeine der Bedingung <m>[F, F_*] \lt \delta^*</m> genügende Fläche. Aus der Erklärung der Distanz folgt dann, daß <m>F_*</m> eine Darstellung
                 <md>
