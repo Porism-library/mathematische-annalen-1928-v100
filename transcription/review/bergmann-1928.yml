@@ -1,0 +1,10 @@
+entry: bergmann-1928
+decisions:
+  - pdf_page: 411
+    where: "§ 1, proof, item IV, first line: 'Funktionselement von φ_{νμ}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the second subscript is a clean italic u with no descender, so the page prints φ_{νu}. The transcription had silently mended it to μ; now kept as printed with an As-printed comment, per the misprint rule."
+summary: "One finding (claude): φ_{νμ} in item IV prints as φ_{νu}; set back to the printed reading with an As-printed comment. Codex reported nothing; no other changes."

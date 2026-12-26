@@ -249,8 +249,8 @@
             Da <m>\operatorname*{limes}_{(\nu\mu)\to\infty} \dfrac{1}{k_{\nu\mu}} = 0</m> ist, so folgt nach dem oben benutzten Satz, daß <m>\operatorname*{limes}_{(\nu\mu)\to\infty} \theta_{\nu\mu}(X, Z) = 0</m> ist, so daß auch in diesem Falle ein Widerspruch gegen die ursprüngliche Annahme entsteht.
         </p>
         <p>
-            <!-- The subscript of phi prints as "u", the descender of mu missing (zoomed at 600 dpi); read as mu. -->
-            IV. Es soll gezeigt werden, daß das Funktionselement von <m>\varphi_{\nu\mu}</m> die Gestalt
+            <!-- As printed: the second subscript of phi is a clean italic u (no descender), for mu. -->
+            IV. Es soll gezeigt werden, daß das Funktionselement von <m>\varphi_{\nu u}</m> die Gestalt
             <md>
                 <mrow xml:id="bergmann-1928-eq-32">\sum_{(nm)=1}^{(nm)=\infty} O_{\nu\mu,nm}\, a_{nm} X^n Z^m \tag{32}</mrow>
             </md>
