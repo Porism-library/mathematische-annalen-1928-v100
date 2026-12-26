@@ -1,0 +1,24 @@
+entry: shoda-1928
+decisions:
+  - pdf_page: 687
+    pdf_pages: [687, 690]
+    where: "every \\simeq in the entry (VI, § 2, PDF 687; footnote 16, PDF 690)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: VI prints 𝔰_12^(1) ≃ 𝔰_21^(1), and footnote 16 prints ℜ_e ≃ ℜ_1 ≃ 𝔊(m, p) and ℜ_κ ≃ ℜ̄_λ. Each is a tilde over a single bar, clearly ≃ and not to be confused with any glyph the conventions name. \\simeq is right, and no book-wide rule is needed."
+  - pdf_page: 688
+    where: "§ 3, first paragraph, last sentence: '{𝔬|𝔬|𝔯} wird einfach mit {𝔬|𝔯} bezeichnet'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The zoom shows a rule above the whole second {𝔬|𝔯}, braces included, as well as the usual underline. No other Strahl is overlined and the mark does not change the sense, so it is taken as a stray rule and not written. A comment now records what the page shows."
+  - pdf_page: 690
+    where: "footnote 14 (to Satz 6), 'Der Ring 𝔬 in Anmerkung ...)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the raised number after 'Anmerkung' matches the '15' that opens footnote 15 on the same page, not the '13' of PDF 689 (whose second digit is the rounded 3). The page misprints 15 for 13, and the transcription had silently set it right. It is now kept as printed, '15)', with an As-printed comment. The xref still goes to footnote 13, the note the author means (it defines 𝔬 and 𝔯_x)."
+summary: "Two of the three findings were real and are fixed. The page misprints footnote 14's reference to note 13 as '15', which is now kept as printed with a comment and still links to note 13. A stray overline on PDF 688 is now recorded in a comment. The ≃ flagged by the worker's checks is the sign the page prints, so that finding is rejected."
