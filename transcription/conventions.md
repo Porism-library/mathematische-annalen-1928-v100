@@ -1,0 +1,21 @@
+# Transcription conventions: Mathematische Annalen, Band 100
+
+One reading of every glyph for the whole book, so that entries transcribed separately agree.
+Started from the survey's glyph census; reviewers add rules and settle open ones here.
+
+The places in the scan these rules were read from are pictured in the catalog: `surveys/mathematische-annalen-1928-v100-glyphs.png`.
+
+## Glyphs
+
+- **a / α**: italic a has a closed, round bowl with an upright right stem ending in a short tail; α is wider and lower, open on the right, its two strokes crossing into small horns at the right Write: `a, \alpha`. (see PDF 651)
+- **u / μ**: italic u is open at the top with a right stem; μ has a long descender on the left (as subscripts in a double sum the descender is still visible) Write: `u, \mu`. (see PDF 705)
+- **v / ν**: italic v (a coordinate, with u) has a rounded bottom and a curl at the top right; ν (a summation index) comes to a point at the bottom, its left arm curved and heavier Write: `v, \nu`. (see PDF 451, 536, 705)
+- **s / σ / o**: σ is a round bowl with a horizontal flick at the top right; italic s is an open S-curve; o is a plain closed oval with no flick Write: `s, \sigma, o`. (see PDF 536)
+- **ε / ϑ / τ**: epsilon is the open two-bowl form (ɛ), never the set-membership sign (no ∈ seen in the volume); theta is the looped script form ϑ; τ has a curled stem and no left foot Write: `\varepsilon, \vartheta, \tau`. (see PDF 340)
+- **ξ η ζ τ**: Greek coordinates as defined in words in bergmann-1928: ξ with three stacked curves, η with long right descender, ζ a single curve with tail, τ Write: `\xi, \eta, \zeta, \tau`. (see PDF 405)
+- **≦ / ≤ / ⩽**: the less/greater-or-equal signs have two horizontal bars under the angle (≦, ≧); no single-bar or slanted-bar form was seen Write: `\leqq, \geqq`. (see PDF 270, 705)
+- **ℜ (real part)**: real part is a Fraktur R, not an italic R and not the abbreviation Re Write: `\Re`. (see PDF 203)
+- **Fraktur letters**: Fraktur capitals and lower case (𝔄, 𝔅, 𝔉, 𝔊, 𝔐, 𝔓, 𝔭, ...) are distinct symbols from the italic ones and must be kept Write: `\mathfrak{A}, \mathfrak{B}, \mathfrak{F}, \mathfrak{p}`. (see PDF 230, 405, 651, 758)
+- **𝔊 / 𝔖**: Fraktur G and Fraktur S are much alike in this type (hartogs-1928 uses the domain 𝔊, 𝔊_ν and the strips 𝔖_1, 𝔖_2 a line apart); 𝔊 has a closed lower bowl with a stroke into it at the right, 𝔖 is an open S-curve. Settle each from the text where the letter is introduced ('Gebiet 𝔊', 'Streifen 𝔖') Write: `\mathfrak{G}, \mathfrak{S}`. (see PDF 223)
+- **upright sans-serif P**: Jarník writes Landau's lattice-point remainder as an upright sans-serif P (P_Q(x)), unlike the italic A_Q, J_Q beside it Write: `\mathsf{P}`. (see PDF 705)
+- **sloped Greek capitals**: Greek capitals in formulas are printed sloped (Φ_i in ackermann-1928); whether to write the slanted (var) form or the plain upright capital is a house decision Write: `\Phi (or \varPhi)`. (see PDF 651) **Not settled: a reviewer decides; until then, flag each occurrence.**
