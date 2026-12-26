@@ -1,0 +1,31 @@
+entry: holder-1928
+decisions:
+  - pdf_page: 445
+    where: "§ 1, sentence after the symmetric form, 'erwähnt wird, aber'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed in, the mark after 'wird' looks like a full stop: either a comma whose tail is lost or a misprint. The sentence goes on with lowercase 'aber', so the comma stays, and a comment now records what the page shows."
+  - pdf_page: 445
+    where: "§ 2, first paragraph, 'ζ_1, ζ_2, ..., ζ_n, die'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The mark after ζ_n is like a full stop with perhaps a faint tail. The relative clause 'die zugleich' follows, so the comma stays, and a comment now records what the page shows."
+  - pdf_page: 450
+    where: "Fig. 1, image description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The figure shows four arrows from +i: one to the upper left, two to the lower left, one to the lower right. The vertical line is the axis and has no arrowhead. The description said five arrows, three of them to the lower left; it now says four and two."
+  - pdf_page: 450
+    where: "Footnote 7, first integral, denominator ψ(z)"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Zoomed in, the argument in the first denominator is a z, clearly unlike the x in the second denominator '(x)'. The transcription keeps ψ(z) as printed, with an 'As printed' comment, as the misprint convention asks."
+summary: "Fixed three things: two punctuation marks on PDF 445 that print like full stops are kept as commas, now with comments saying what the page shows, and the arrow count in the Fig. 1 description is corrected. Rejected the ψ(z) finding in footnote 7: the page prints z, and the transcription already keeps it with a comment."
