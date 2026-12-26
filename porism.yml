@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: mathematische-annalen-1928-v100
+scan: {provider: internet-archive, provider_id: "sim_mathematische-annalen_1928_100", sha256: 3cb58372c40b2a9d65619fd94403f686bacf986ab057920c9297148c678fa6ed}
