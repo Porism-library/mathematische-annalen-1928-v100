@@ -1,8 +1,456 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="nagy-1928-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Züge der ebenen Kurven vom Maximal-Klassenindex</title>
+    <!-- Byline as printed: "Von Julius v. Sz. Nagy in Klausenburg." -->
     <author>Julius v. Sz. Nagy</author>
+
+    <!-- page 179 (PDF 185) -->
+    <!-- Original: 1. -->
+    <section xml:id="nagy-1928-2-sec-1">
+    <title>Einleitung</title>
     <p>
-        Not yet transcribed (printed pages 179-187).
+        Unter einer <em>Kurve</em> verstehen wir eine völlig stetige und geschlossene ebene Kurve. Die Klasse bzw. der Klassenindex der Kurve ist die größte<!-- The page shows "größte" with its last letters worn (PDF 185). --> bzw. die kleinste Anzahl der Tangenten der Kurve, die von einem beliebigen Punkte der Ebene ausgehen.
     </p>
+    <p>
+        Bilden die Punkte der Ebene, aus denen <m>n - 2</m> Tangenten an die Kurve <m>C</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex gehen, <m>k</m> zusammenhängende Gebiete <m>T_1, T_2, \ldots, T_k</m> mit den Zusammenhängen <m>p_1 + 1, p_2 + 1, \ldots, p_k + 1</m>, so definiert man das Geschlecht <m>p</m> der Kurve <m>C</m> durch die Gleichung
+        <md>
+            <mrow>p = p_1 + p_2 + \cdots + p_k - k + 1.</mrow>
+        </md>
+        Ist <m>k = 1</m>, so ist die Kurve <m>C</m> irreduzibel; ist aber <m>k \gt 1</m>, so zerfällt sie in <m>k</m> irreduzible Kurven <m>C_1, C_2, \ldots, C_k</m>. Die Kurve <m>C_h</m> besteht aus den Zügen der Kurve <m>C</m>, von denen das Gebiet <m>T_h</m> begrenzt wird<fn xml:id="nagy-1928-2-fn-1">J. v. Sz. Nagy, <q><articletitle>Über Kurven vom Maximal-Klassenindex</articletitle>. <articletitle>Über Kurven vom Maximalindex</articletitle></q>, <pubtitle>Math. Annalen</pubtitle> 89 (1923), S. 32<ndash/>75; 90 (1924), S. 152<ndash/>153. Vgl. § 21<!-- XREF: Math. Annalen 89, not in this book -->, <pubtitle>Math. Annalen</pubtitle> 89, S. 69<ndash/>71.</fn>.
+    </p>
+    <p>
+        Bezeichnet <m>t</m> die Anzahl der singulären Tangenten der Kurve <m>C</m> (welche mit der Ausnahme höchstens einer Wendetangente alle Doppeltangenten sind), so besteht die Gleichung
+        <md>
+            <mrow>p = \frac{(n - 1)(n - 2)}{2} - t.</mrow>
+        </md>
+        Das Geschlecht <m>p</m> läßt sich auch durch diese Gleichung definieren<fn xml:id="nagy-1928-2-fn-2">J. v. Sz. Nagy, <q><articletitle>Über die charakteristischen Zahlen einer Kurve vom Maximal-Klassenindex</articletitle></q>, <pubtitle>Math. Annalen</pubtitle> 100, S. <xref ref="nagy-1928" text="custom">164</xref>.</fn>.
+    </p>
+    <p>
+        Eine einzügige Kurve vom Maximal-Klassenindex ist nach der ersten
+        <!-- page 180 (PDF 186) -->
+        Definition des Geschlechtes vom Geschlechte 0 oder 1. In dieser Arbeit werden die folgenden wichtigeren Sätze bewiesen.
+    </p>
+    <!-- Original: unnumbered italic statement (the result of Satz V below). -->
+    <theorem xml:id="nagy-1928-2-preview-1">
+        <statement>
+            <p>
+                Eine in <m>k</m> irreduzible Kurven zerfallende Kurve vom Maximal-Klassenindex und vom Geschlechte <m>p</m> hat <m>p + k - 1</m> Züge vom Geschlechte 1 und <m>k</m> oder <m>k - 1</m> Züge vom Geschlechte 0.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: unnumbered italic statement (the result of Satz XI below). -->
+    <theorem xml:id="nagy-1928-2-preview-2">
+        <statement>
+            <p>
+                Bilden die Kurven <m>C_1</m> und <m>C_2</m> vom Klassenindex <m>i_1</m> bzw. <m>i_2</m> eine irreduzible Kurve vom Maximal-Klassenindex, so haben sie <m>i_1 i_2</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: unnumbered italic statement (the result of Satz XIII below). -->
+    <theorem xml:id="nagy-1928-2-preview-3">
+        <statement>
+            <p>
+                Bilden die Kurven <m>C_1</m> <m>n_1</m>-ter und <m>C_2</m> <m>n_2</m>-ter Klasse vom Maximal-Klassenindex eine Kurve <m>n_1 + n_2</m>-ter Klasse vom Maximal-Klassenindex, so haben sie <m>n_1 \cdot n_2</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="nagy-1928-2-sec-2">
+    <title>Über die Geschlechter der Züge der irreduziblen Kurven vom Maximal-Klassenindex</title>
+    <p>
+        Für die irreduziblen Kurven vom Maximal-Klassenindex gilt der Satz:
+    </p>
+    <!-- Original: I. -->
+    <theorem xml:id="nagy-1928-2-satz-I">
+        <title>I</title>
+        <statement>
+            <!-- The parenthesis is printed upright in the italic statement; em keeps it upright. -->
+            <p>
+                Jede irreduzible Kurve <m>C</m> vom Maximal-Klassenindex und vom Geschlechte <m>p</m> besteht aus <m>p</m> Zügen <em>(vom Maximal-Klassenindex und)</em> vom Geschlechte 1 und noch aus einem oder keinem Zuge vom Geschlechte 0.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Das ebene Gebiet <m>T</m>, aus dessen Punkten die minimale Anzahl der Tangenten an die Kurve <m>C</m> geht, ist <m>p + 1</m>-fach zusammenhängend. Dieses Gebiet hat also entweder <m>p</m> oder <m>p + 1</m> Ränder.
+    </p>
+    <p>
+        Jeder Zug der Kurve ist ein Rand des Gebietes <m>T</m> (ausgenommen nur den eventuellen Zug mit Wendetangente, der mit seiner Wendetangente zusammen einen Rand bildet). Bewegt sich nämlich ein Punkt in der Ebene, so kann sich die Anzahl der Tangenten, die an die Kurve gehen, nur dann verändern, wenn der Punkt die Kurve (oder ihre Wendetangente) überschreitet. Überschreitet der Punkt einen Zug von der konvexen Seite, so nimmt die Anzahl der Tangenten um zwei ab. Die Punkte der konkaven Seite von jedem Zuge gehören also dem Gebiete <m>T</m> an. Hat ein Zug eine Wendetangente, so ist er eine unpaare Kurve, weil er nur eine Wendetangente hat. Die Ebene wird von dem Zuge mit Wendetangente in ein einfach zusammenhängendes Gebiet verwandelt. Dieses Gebiet wird von der Wendetangente in zwei einfach zusammenhängende Gebiete zerteilt. Ein einfach zusammenhängendes Gebiet hat nur einen Rand. Daraus folgt, daß der betreffende Zug mit seiner Wendetangente zusammen einen Rand bildet. In unserem Falle hat also die Kurve <m>C</m> entweder <m>p</m> oder <m>p + 1</m> Ränder.
+    </p>
+    <p>
+        Jeder Zug einer Kurve vom Maximal-Klassenindex ist wieder vom Maximal-Klassenindex. Der Satz ist also bewiesen, wenn wir zeigen, daß die Kurve <m>C</m> höchstens einen Zug vom Geschlechte 0 hat und weder <m>p + 1</m> noch <m>p - 1</m> Züge vom Geschlechte 1 haben kann.
+    </p>
+    <p>
+        <!-- page 181 (PDF 187) -->
+        Hat die Kurve <m>C</m> zwei Züge <m>C_1</m> und <m>C_2</m> vom Geschlechte 0, so liegen die einfach zusammenhängenden Gebiete <m>T_1</m> und <m>T_2</m>, aus deren Punkten die minimale Anzahl der Tangenten an den Zug <m>C_1</m> bzw. <m>C_2</m> geht, entweder außerhalb voneinander, oder es liegt das eine Gebiet im Innern des anderen. (Ein dritter Fall kann nicht vorkommen, weil eine Kurve vom Maximal-Klassenindex keinen Doppelpunkt hat und weil sie von der eventuellen einzigen Wendetangente außerhalb des Wendepunktes nicht geschnitten wird). In beiden möglichen Fällen liegen die Punkte der konkaven Seite der Kurven <m>C_1</m> und <m>C_2</m> in zwei durch einen Zug der Kurve <m>C</m> voneinander getrennten Gebieten. Zwei Punkte, welche auf der konkaven Seite der Kurven <m>C_1</m> bzw. <m>C_2</m> und in genügender Nähe dieser Züge liegen, liegen auch im Gebiete <m>T</m>. Das Gebiet <m>T</m> ist also nicht zusammenhängend und die Kurve <m>C</m> ist <mdash/> gegen unsere Annahme <mdash/> reduzibel. Aus diesem Widerspruch folgt, daß die Kurve <m>C</m> höchstens einen Zug vom Geschlechte 0 haben kann.
+    </p>
+    <p>
+        Das Gebiet <m>G_h</m>, aus dessen Punkten an den Zug <m>C_h</m> vom Geschlechte 1 die maximale Anzahl der Tangenten gezogen werden kann, ist einfach zusammenhängend. Die Punkte auf der konkaven Seite des Zuges <m>C_h</m> liegen außerhalb des Gebietes <m>G_h</m>. Das zusammenhängende Gebiet <m>T</m> hat Punkte außerhalb von <m>G_h</m>, es kann also keinen Punkt im Gebiet <m>G_h</m> haben. Daraus folgt, daß kein Zug von <m>C</m> im Gebiete <m>G_h</m> liegen kann. Hätte die Kurve <m>C</m> <m>p + 1</m> Züge vom Geschlechte 1, so könnte man das Gebiet <m>T</m> aus der projektiven Ebene durch Herausschneiden <m>p + 1</m> einfach zusammenhängender Gebiete herstellen. Das so erhaltene Gebiet ist <m>p + 2</m>-fach zusammenhängend und deshalb wäre die Kurve vom Geschlechte <m>p + 1</m>. Hätte die Kurve einen Zug <m>C_0</m> vom Geschlechte 0 und <m>p - 1</m> Züge vom Geschlechte 1, so könnte man das Gebiet <m>T</m> aus dem einfach zusammenhängenden Gebiete <m>T_0</m>, aus dessen Punkten an den Zug <m>C_0</m> die minimale Anzahl der Tangenten gezogen werden kann, durch Herausheben <m>p - 1</m> einfach zusammenhängender Gebiete herstellen. Das Gebiet <m>T</m> wäre dann <m>p</m>-fach zusammenhängend und die Kurve <m>C</m> wäre vom Geschlechte <m>p - 1</m>. Damit ist der Satz <xref ref="nagy-1928-2-satz-I" text="custom">I</xref> bewiesen.
+    </p>
+    <p>
+        Aus dem Satze <xref ref="nagy-1928-2-satz-I" text="custom">I</xref> folgt der Satz:
+    </p>
+    <!-- Original: II. -->
+    <theorem xml:id="nagy-1928-2-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Das Geschlecht einer irreduziblen Kurve vom Maximal-Klassenindex ist gleich der Summe der Geschlechter ihrer Züge.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="nagy-1928-2-sec-3">
+    <title>Über die Geschlechter der Züge der reduziblen Kurven vom Maximal-Klassenindex</title>
+    <p>
+        Für reduzible Kurven vom Maximal-Klassenindex gilt der Satz:
+    </p>
+    <!-- Original: III. -->
+    <theorem xml:id="nagy-1928-2-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Eine in <m>k</m> irreduzible Kurven zerfallende Kurve vom Maximal-Klassenindex hat entweder <m>k - 1</m> oder <m>k</m> Züge vom Geschlecht 0.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- page 182 (PDF 188) -->
+        Für den Beweis dieses Satzes zeigen wir erst, daß eine Kurve <m>C</m> vom Maximal-Klassenindex mit den Zügen <m>C_1, C_2, \ldots, C_k</m>, welche alle vom Geschlechte 1 sind, nicht reduzibel sein kann.
+    </p>
+    <p>
+        <!-- The old not-equal sign (= crossed by a vertical stroke, worn so that it looks like a heavy +) is written \neq here and on PDF 189 and 191. -->
+        Jeder Zug <m>C_h</m> vom Geschlechte 1 bestimmt ein einfach zusammenhängendes Gebiet <m>G_h</m>, aus dessen Punkten an den Zug die maximale Anzahl der Tangenten gezogen werden kann. Tritt man aus dem Gebiet <m>G_h</m> heraus, so vermindert sich die Anzahl der Tangenten, die an den Zug <m>C_h</m> (und damit an die Kurve <m>C</m>) gezogen werden können, um zwei. Daraus folgt, daß kein Gebiet <m>G_j</m> im Innern eines anderen Gebietes <m>G_h</m> <m>(h \neq j)</m> liegen kann. Widrigenfalls könnte man aus zwei Gebieten von <m>G_1, G_2, \ldots, G_k</m> nacheinander austreten, ohne inzwischen in eines der Gebiete <m>G_1, G_2, \ldots, G_k</m> einzutreten. Die Kurve <m>C</m> wäre also nicht vom Maximal-Klassenindex. Da die Gebiete <m>G_j</m> außerhalb voneinander liegen, ist das Gebiet <m>T</m> zusammenhängend und mithin die Kurve <m>C</m> irreduzibel.
+    </p>
+    <p>
+        Damit ist bewiesen, daß eine reduzible Kurve vom Maximal-Klassenindex wenigstens einen Zug vom Geschlechte 0 hat. Zerfällt die reduzible Kurve <m>C</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex in die <m>k</m> irreduziblen Kurven <m>C_1, C_2, \ldots, C_k</m> <m>n_1</m>-ter, <m>n_2</m>-ter, <m>\ldots</m>, <m>n_k</m>-ter Klasse, so bilden je zwei dieser Kurven wieder eine reduzible Kurve vom Maximal-Klassenindex.
+    </p>
+    <p>
+        Die Kurven <m>C_h</m> und <m>C_j</m> bilden eine reduzible Kurve <m>C_{hj}</m> <m>n_h + n_j</m>-ter Klasse. Die Kurve <m>C_{hj}</m> ist vom Maximal-Klassenindex. Widrigenfalls gäbe es einen Punkt in der Ebene, aus dem man an die Kurve <m>C_{hj}</m> <m>n_h + n_j - 4 - 2q</m> <m>(q \geqq 0)</m>, an die übrigen <m>k - 2</m> Kurven <m>C_m</m> <m>(m = 1, 2, \ldots, k;\ m \neq h, m \neq j)</m> höchstens <m>n_m</m>, an die Kurve <m>C</m> höchstens <m>n_1 + n_2 + \cdots + n_k - 4 - 2q = n - 4 - 2q</m> Tangenten ziehen könnte. Die Kurve <m>C</m> wäre also nicht vom Maximal-Klassenindex.
+    </p>
+    <p>
+        Daraus folgt der Satz <xref ref="nagy-1928-2-satz-III" text="custom">III</xref>, denn je zwei von den Kurven <m>C_1, C_2, \ldots, C_k</m> haben wenigstens einen Zug vom Geschlechte 0. Die Kurve <m>C</m> hat also mindestens <m>k - 1</m> Züge vom Geschlechte 0, sie hat aber nach dem Satze <xref ref="nagy-1928-2-satz-I" text="custom">I</xref> höchstens <m>k</m> Züge vom Geschlechte 0.
+    </p>
+    <p>
+        Aus den Sätzen <xref ref="nagy-1928-2-satz-I" text="custom">I</xref>, <xref ref="nagy-1928-2-satz-II" text="custom">II</xref>, <xref ref="nagy-1928-2-satz-III" text="custom">III</xref> und aus der Definition des Geschlechtes folgen die Sätze:
+    </p>
+    <!-- Original: IV. -->
+    <theorem xml:id="nagy-1928-2-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Hat eine Kurve vom Maximal-Klassenindex <m>k</m> Züge vom Geschlechte 0, so zerfällt sie entweder in <m>k</m> oder in <m>k + 1</m> irreduzible Kurven.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: V. -->
+    <theorem xml:id="nagy-1928-2-satz-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Jede in <m>k</m> irreduzible Kurven zerfallende Kurve vom Maximal-Klassenindex und vom Geschlechte <m>p</m> besteht aus <m>p + k - 1</m> Zügen vom Geschlechte 1 und entweder aus <m>k</m> oder <m>k - 1</m> Zügen vom Geschlechte 0.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: VI. -->
+    <theorem xml:id="nagy-1928-2-satz-VI">
+        <title>VI</title>
+        <statement>
+            <p>
+                Ist <m>k</m> die Differenz zwischen der Anzahl der Züge vom Geschlechte 1 und dem Geschlechte <m>p</m> einer Kurve vom Maximal-Klassenindex, so zerfällt die Kurve in <m>k + 1</m> irreduzible Kurven.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 183 (PDF 189) -->
+    <!-- Original: VII. -->
+    <theorem xml:id="nagy-1928-2-satz-VII">
+        <title>VII</title>
+        <statement>
+            <p>
+                Ist die Summe der Geschlechter der Züge von einer Kurve vom Maximal-Klassenindex größer als das Geschlecht der Kurve, so zerfällt die Kurve gewiß.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: VIII. -->
+    <theorem xml:id="nagy-1928-2-satz-VIII">
+        <title>VIII</title>
+        <statement>
+            <p>
+                Das Geschlecht einer aus <m>m_1</m> Zügen vom Geschlechte 1 und aus <m>m_0</m> Zügen vom Geschlechte 0 bestehenden Kurve vom Maximal-Klassenindex ist entweder <m>m_1 - m_0</m> oder <m>m_1 - m_0 + 1</m>.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="nagy-1928-2-sec-4">
+    <title>Die Anzahl der gemeinsamen Tangenten der Züge von einer irreduziblen Kurve vom Maximal-Klassenindex</title>
+    <p>
+        Ist <m>C</m> eine aus den <m>r</m> Zügen <m>C_1, C_2, \ldots, C_r</m> bestehende irreduzible Kurve vom Maximal-Klassenindex, so ist das zugehörige Gebiet <m>T</m> zusammenhängend. Aus einem beliebigen Punkte der Ebene geht die maximale Anzahl der Tangenten höchstens an <em>einen</em> Zug der irreduziblen Kurve <m>C</m>. Dasselbe gilt auch für die Kurve <m>C_{hj}</m>, die aus den Zügen <m>C_h</m> und <m>C_j</m> der Kurve <m>C</m> besteht, woraus folgt, daß die Kurve <m>C_{hj}</m> irreduzibel und vom Maximal-Klassenindex ist. Bedeuten <m>i, i_h, i_{hj}</m> bzw. <m>p, p_h, p_{hj}</m> die Klassenindizes bzw. die Geschlechter der Kurven <m>C, C_h, C_{hj}</m> <m>(h, j = 1, 2, \ldots, r;\ h \neq j)</m>, so ist die Kurve <m>C_{hj}</m> von <m>n_{nj} = i_h + i_j + 2</m>-ter<!-- As printed: n_{nj}, the first subscript an n without ascender (zoomed at 600 dpi, PDF 189); n_{hj} in the display below. --> Klasse und vom Geschlechte <m>p_{hj} = p_h + p_j</m> (Satz <xref ref="nagy-1928-2-satz-II" text="custom">II</xref>).
+    </p>
+    <p>
+        Sind <m>t_{hj}, t_h</m> bzw. <m>t_j</m> die Anzahlen der singulären Tangenten für die Kurven <m>C_{hj}, C_h</m> bzw. <m>C_j</m> und ist <m>\bar{t}_{hj}</m> die Anzahl der gemeinsamen Tangenten der Züge <m>C_h</m> und <m>C_j</m>, so bestehen (auf Grund der Definition des Geschlechtes einer Kurve vom Maximal-Klassenindex mit gegebener Klasse und gegebener Anzahl der singulären Tangenten) die folgenden Gleichungen:
+        <md>
+            <mrow>t_{hj} = \frac{(n_{hj} - 1)(n_{hj} - 2)}{2} - p_{hj} = \frac{(i_h + i_j + 1)(i_h + i_j)}{2} - p_h - p_j,</mrow>
+            <mrow>t_h = \frac{(i_h + 1) \cdot i_h}{2} - p_h, \qquad t_j = \frac{(i_j + 1) \cdot i_j}{2} - p_j, \qquad t_{hj} = t_h + t_j + \bar{t}_{hj}.</mrow>
+        </md>
+        Aus diesen Gleichungen ergibt sich:
+        <md>
+            <mrow>\bar{t}_{hj} = t_{hj} - t_h - t_j = \frac{(i_h + i_j + 1)(i_h + i_j)}{2} - \frac{(i_h + 1) i_h}{2} - \frac{(i_j + 1) i_j}{2} = i_h \cdot i_j.</mrow>
+        </md>
+        Daraus folgt der Satz:
+    </p>
+    <!-- Original: IX. -->
+    <theorem xml:id="nagy-1928-2-satz-IX">
+        <title>IX</title>
+        <statement>
+            <p>
+                Zwei Züge einer irreduziblen Kurve vom Maximal-Klassenindex haben <m>i_h \cdot i_j</m> gemeinsame Tangenten, wenn <m>i_h</m> und <m>i_j</m> die Klassenindizes der zwei Züge sind.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Der Zug <m>C_1</m> hat also mit den übrigen <m>r - 1</m> Zügen der Kurve
+        <md>
+            <mrow>i_1 i_2 + i_1 i_3 + \cdots + i_1 i_r = i_1 (i_2 + i_3 + \cdots + i_r) = i_1 (i - i_1)</mrow>
+        </md>
+        gemeinsame Tangenten. Es gilt also der Satz:
+    </p>
+    <!-- page 184 (PDF 190) -->
+    <!-- Original: X. -->
+    <theorem xml:id="nagy-1928-2-satz-X">
+        <title>X</title>
+        <statement>
+            <p>
+                Ein Zug vom Klassenindex <m>i_h</m> der irreduziblen Kurve <m>C</m> vom Maximal-Klassenindex mit dem Klassenindex <m>i</m> hat mit den übrigen Zügen der Kurve <m>C</m> <m>i_h (i - i_h)</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Man kann aus dem Satze <xref ref="nagy-1928-2-satz-IX" text="custom">IX</xref> auch den folgenden Satz ableiten:
+    </p>
+    <!-- Original: XI. -->
+    <theorem xml:id="nagy-1928-2-satz-XI">
+        <title>XI</title>
+        <statement>
+            <p>
+                Bilden die Kurven <m>C'</m> und <m>C''</m> vom Klassenindex <m>i'</m> bzw. <m>i''</m> zusammen eine irreduzible Kurve vom Maximal-Klassenindex, so haben sie <m>i' \cdot i''</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Kurven <m>C'</m> und <m>C''</m> bilden eine irreduzible Kurve vom Maximal-Klassenindex, daraus folgt, daß auch die Kurven <m>C'</m> und <m>C''</m> irreduzible Kurven vom Maximal-Klassenindex sind. Besteht die Kurve <m>C'</m> bzw. <m>C''</m> aus den Zügen <m>C'_1, C'_2, \ldots, C'_r</m> bzw. aus den Zügen <m>C''_1, C''_2, \ldots, C''_s</m>, deren Klassenindizes <m>i'_1, i'_2, \ldots, i'_r</m> bzw. <m>i''_1, i''_2, \ldots, i''_s</m> sind, so bestehen die Gleichungen
+        <md>
+            <mrow>i' = i'_1 + i'_2 + \cdots + i'_r \quad \text{und} \quad i'' = i''_1 + i''_2 + \cdots + i''_s.</mrow>
+        </md>
+    </p>
+    <p>
+        Der Zug <m>C'_h</m> hat mit der Kurve <m>C''</m>
+        <md>
+            <mrow>i'_h\, i''_1 + i'_h\, i''_2 + \cdots + i'_h\, i''_s = i'_h \cdot i''</mrow>
+        </md>
+        gemeinsame Tangenten. Die Kurve <m>C''</m> hat also mit der Kurve <m>C'</m>
+        <md>
+            <mrow>i''\, i'_1 + i''\, i'_2 + \cdots + i''\, i'_r = i' \cdot i''</mrow>
+        </md>
+        gemeinsame Tangenten. Damit ist der Satz <xref ref="nagy-1928-2-satz-XI" text="custom">XI</xref> bewiesen.
+    </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="nagy-1928-2-sec-5">
+    <title>Die Anzahl der gemeinsamen Tangenten der irreduziblen Kurven, in welche eine reduzible Kurve vom Maximal-Klassenindex zerfällt</title>
+    <p>
+        <!-- As printed: no "in" before the list of curves (PDF 190). -->
+        Zerfällt die Kurve <m>C</m> vom Maximal-Klassenindex <m>C_1, C_2, \ldots, C_k</m> und bedeuten <m>n, n_1, n_2, \ldots, n_k</m> bzw. <m>p, p_1, p_2, \ldots, p_k</m> die Klassen bzw. die Geschlechter der Kurven <m>C, C_1, C_2, \ldots, C_k</m>, so bestehen die Gleichungen
+        <md>
+            <mrow>n = n_1 + n_2 + \cdots + n_k \quad \text{und} \quad p = p_1 + p_2 + \cdots + p_k - k + 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Kurven <m>C_h</m> und <m>C_j</m> bilden zusammen eine Kurve <m>C_{hj}</m> <m>n_{hj} = n_h + n_j</m>-ter Klasse und vom Maximal-Klassenindex mit dem Geschlechte <m>p_{hj} = p_h + p_j - 1</m>, also bestehen auch die Gleichungen
+        <md>
+            <mrow>t_{hj} = \frac{(n_{hj} - 1)(n_{hj} - 2)}{2} - p_{hj} = \frac{(n_h + n_j - 1)(n_h + n_j - 2)}{2} - (p_h + p_j - 1),</mrow>
+            <!-- As printed: t_i, the subscript short with no descender, unlike the t_j and C_j beside it (zoomed at 600 dpi, PDF 190). -->
+            <mrow>t_h = \frac{(n_h - 1)(n_h - 2)}{2} - p_h, \quad t_j = \frac{(n_j - 1)(n_j - 2)}{2} - p_j, \quad t_{hj} = t_h + t_i + \bar{t}_{hj},</mrow>
+        </md>
+        wo <m>t_{hj}, t_h</m> bzw. <m>t_j</m> die Anzahl der singulären Tangenten der Kurve <m>C_{hj}, C_h</m> bzw. <m>C_j</m> bedeuten, <m>\bar{t}_{hj}</m> die Anzahl der gemeinsamen Tangenten der Kurven <m>C_h</m> und <m>C_i</m><!-- As printed: C_i, the subscript with no descender (zoomed at 600 dpi, PDF 190). --> ist.
+    </p>
+    <p>
+        <!-- page 185 (PDF 191) -->
+        Aus den vorigen Gleichungen folgt die Gleichung
+        <md>
+            <mrow>\bar{t}_{hj} = t_{hj} - t_h - t_j = n_h \cdot n_j.</mrow>
+        </md>
+        Es gilt also der folgende Satz:
+    </p>
+    <!-- Original: XII. -->
+    <theorem xml:id="nagy-1928-2-satz-XII">
+        <title>XII</title>
+        <statement>
+            <p>
+                Zerfällt die Kurve <m>C</m> <m>n</m>-ter Klasse vom Maximal-Klassenindex in die irreduziblen Kurven <m>C_1, C_2, \ldots, C_k</m> von den Klassen <m>n_1, n_2, \ldots, n_k</m>, so hat die Kurve <m>C_h</m> mit der Kurve <m>C_j</m> <m>n_h \cdot n_j</m>, mit den übrigen <m>k - 1</m> Kurven <m>C_l</m> <m>(l = 1, 2, \ldots, k;\ l \neq h)</m> <m>n_h (n - n_h)</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Durch einen ähnlichen Beweisgang, wie bei dem Beweise des Satzes <xref ref="nagy-1928-2-satz-XI" text="custom">XI</xref>, läßt sich der folgende Satz ableiten:
+    </p>
+    <!-- Original: XIII. -->
+    <theorem xml:id="nagy-1928-2-satz-XIII">
+        <title>XIII</title>
+        <statement>
+            <p>
+                Bilden die Kurven <m>C'</m> und <m>C''</m> <m>n'</m>-ter bzw. <m>n''</m>-ter Klasse vom Maximal-Klassenindex eine Kurve <m>C</m> <m>n' + n''</m>-ter Klasse vom Maximal-Klassenindex, so haben die Kurven <m>C'</m> und <m>C''</m> <m>n' \cdot n''</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="nagy-1928-2-sec-6">
+    <title>Die Anzahl der gemeinsamen Tangenten einer reduziblen Kurve vom Maximal-Klassenindex</title>
+    <p>
+        Für jede Kurve vom Maximal-Klassenindex gilt der Satz:
+    </p>
+    <!-- Original: XIV. -->
+    <theorem xml:id="nagy-1928-2-satz-XIV">
+        <title>XIV</title>
+        <statement>
+            <!-- The parenthesis is printed upright in the italic statement; em keeps it upright. "wird" has a broken r on the page (PDF 191). -->
+            <p>
+                Sind <m>C_1</m> und <m>C_2</m> zwei Züge einer Kurve <m>C</m> vom Maximal-Klassenindex und gehen <m>m_1</m> und <m>m_2</m> Tangenten aus einem Punkte des Gebietes <m>G</m>, das von den zwei Zügen <em>(und von der eventuellen einzigen Wendetangente des einen Zuges)</em> begrenzt wird, an den Zug <m>C_1</m> bzw. <m>C_2</m>, so haben die Züge <m>C_1</m> und <m>C_2</m> <m>m_1 \cdot m_2</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wenn man aus einem Punkte <m>P</m> des Gebietes <m>G</m> die konkaven bzw. die konvexen Seiten beider Züge erreichen kann, so bilden die Züge <m>C_1</m> und <m>C_2</m> eine irreduzible bzw. reduzible Kurve vom Maximal-Klassenindex. Für diese zwei Fälle ist der Satz <xref ref="nagy-1928-2-satz-XIV" text="custom">XIV</xref> mit den Sätzen <xref ref="nagy-1928-2-satz-IX" text="custom">IX</xref> und <xref ref="nagy-1928-2-satz-XIII" text="custom">XIII</xref> schon bewiesen. Es bleibt nur der Fall übrig, wo man aus dem Punkte <m>P</m> die konkave Seite des einen und die konvexe des anderen Zuges erreichen kann.
+    </p>
+    <p>
+        Wenn man aus dem Punkte <m>P</m> die konvexe Seite des Zuges <m>C_1</m> <m>n_1</m>-ter Klasse und vom Klassenindex <m>i_1</m> und die konkave Seite des Zuges <m>C_2</m> <m>n_2</m>-ter Klasse und vom Klassenindex <m>i_2</m> erreichen kann, so können <m>n_1</m> bzw. <m>n_2 - 2 = i_2</m> Tangenten aus <m>P</m> an den Zug <m>C_1</m> bzw. <m>C_2</m> gezogen werden.
+    </p>
+    <p>
+        Aus einem Punkte der Ebene kann man entweder die konkaven oder die konvexen Seiten der Elementarbögen einer Kurve <m>C</m> vom Maximal-Klassenindex erreichen, ohne sie zu überschreiten. Es muß also im Gebiete <m>G</m> wenigstens einen Zug <m>C_3</m> der Kurve <m>C</m> geben, von dem das Gebiet <m>G</m> in zwei Gebiete <m>G_1</m> und <m>G_2</m> so zerteilt wird, daß man aus einem Punkte des Gebietes <m>G_1</m> bzw. <m>G_2</m> die konvexen Seiten der Züge <m>C_1</m> und <m>C_3</m> bzw.
+        <!-- page 186 (PDF 192) -->
+        die konkaven Seiten der Züge <m>C_2</m> und <m>C_3</m> erreichen kann, ohne einen der Züge <m>C_1, C_2</m> und <m>C_3</m> überschreiten zu müssen.
+    </p>
+    <p>
+        Ist <m>n_3</m> bzw. <m>i_3</m> die Klasse bzw. der Klassenindex der Kurve <m>C_3</m>, so bilden die Züge <m>C_2</m> und <m>C_3</m> eine irreduzible Kurve <m>C_{23}</m> <m>n_{23} = i_2 + i_3 + 2 = i_2 + n_3</m>-ter Klasse vom Maximal-Klassenindex. Die Kurve <m>C_{23}</m> und der Zug <m>C_1</m> bilden eine reduzible Kurve <m>u_1 + n_{23}</m>-ter<!-- As printed: u_1, the letter open at the top like a u, unlike the n of n_{23} beside it (zoomed at 600 dpi, PDF 192). --> Klasse vom Maximal-Klassenindex.
+    </p>
+    <p>
+        Die aus den Zügen <m>C_1 C_3</m>, <m>C_1 C_2</m> bzw. <m>C_1 C_2 C_3</m> bestehenden Kurven sind vom Maximal-Klassenindex, weil die projektive Ebene von jeder dieser Kurven (und von der eventuellen einzigen Wendetangente) in Gebiete so zerteilt wird, daß man aus einem Punkte der Ebene entweder die konkaven oder die konvexen Seiten jeder der drei Kurven erreichen kann, ohne sie zu überschreiten.
+    </p>
+    <p>
+        Bedeutet <m>t_2, t_3</m> bzw. <m>t_{23}</m> die Anzahl der gemeinsamen Tangenten des Zuges <m>C_1</m> mit der Kurve <m>C_2, C_3</m> bzw. <m>C_{23}</m>, so bestehen die Gleichungen
+        <md>
+            <mrow>t_{23} = n_1 \cdot n_{23} = n_1 (i_2 + n_3), \qquad t_3 = n_1 \cdot n_3 \quad \text{und} \quad t_{23} = t_2 + t_3.</mrow>
+        </md>
+        Aus diesen Gleichungen folgt die Gleichung <m>t_2 = n_1 i_2</m>. Damit ist der Satz <xref ref="nagy-1928-2-satz-XIV" text="custom">XIV</xref> bewiesen.
+    </p>
+    <p>
+        Aus einem Punkte des Gebietes <m>G</m> gehen ebenso viele Tangenten an den Zug <m>C_1</m> bzw. <m>C_2</m>, wie aus einem Punkte des Zuges <m>C_2</m> an <m>C_1</m> bzw. aus einem Punkte von <m>C_1</m> an <m>C_2</m> gehen. Der Satz <xref ref="nagy-1928-2-satz-XIV" text="custom">XIV</xref> läßt sich also auf folgende Weise ausdrücken:
+    </p>
+    <!-- Original: XV. -->
+    <theorem xml:id="nagy-1928-2-satz-XV">
+        <title>XV</title>
+        <statement>
+            <p>
+                Sind <m>C_1</m> und <m>C_2</m> Züge einer Kurve vom Maximal-Klassenindex und gehen <m>m_1</m> Tangenten aus einem Punkte des Zuges <m>C_2</m> an <m>C_1</m> und <m>m_2</m> Tangenten aus einem Punkte des Zuges <m>C_1</m> an <m>C_2</m>, so haben die Züge <m>C_1</m> und <m>C_2</m> <m>m_1 \cdot m_2</m> gemeinsame Tangenten.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Aus den Sätzen <xref ref="nagy-1928-2-satz-XIV" text="custom">XIV</xref> und <xref ref="nagy-1928-2-satz-XV" text="custom">XV</xref> folgen die Sätze:
+    </p>
+    <!-- Original: XVI. -->
+    <theorem xml:id="nagy-1928-2-satz-XVI">
+        <title>XVI</title>
+        <statement>
+            <p>
+                Sind <m>C_1</m> und <m>C_2</m> zwei Züge einer Kurve vom Maximal-Klassenindex, so haben sie entweder <m>(n_1 - 2)(n_2 - 2)</m>, oder <m>(n_1 - 2) \cdot n_2</m>, oder <m>n_1 (n_2 - 2)</m>, oder <m>n_1 \cdot n_2</m> gemeinsame Tangenten, wenn <m>n_1</m> und <m>n_2</m> die Klassen der Züge <m>C_1</m> und <m>C_2</m> bedeuten.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: XVII. -->
+    <theorem xml:id="nagy-1928-2-satz-XVII">
+        <title>XVII</title>
+        <statement>
+            <p>
+                Ist die Anzahl der gemeinsamen Tangenten von zwei Zügen einer Kurve <m>C</m> vom Maximal-Klassenindex größer als das Produkt der Klassenindizes der Züge, so ist die Kurve <m>C</m> reduzibel.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="nagy-1928-2-sec-7">
+    <title>Kurven vom Maximalindex</title>
+    <p>
+        Hat eine Kurve <m>\Gamma</m> <m>n</m>-ter Ordnung vom Maximalindex <m>d</m> singuläre Punkte (unter denen höchstens eine Spitze vorkommen kann), so kann man das Geschlecht der Kurve durch die Gleichung
+        <md>
+            <mrow>p = \frac{(n - 1)(n - 2)}{2} - d</mrow>
+        </md>
+        <!-- page 187 (PDF 193) -->
+        definieren. Die aus mehreren Zügen bestehende Kurve <m>\Gamma</m> zerfällt dann in die Kurven <m>\Gamma_1, \Gamma_2, \ldots, \Gamma_k</m> <m>n_1</m>-, <m>n_2</m>-, <m>\ldots</m>, <m>n_k</m>-ter Ordnung, wenn
+        <md>
+            <mrow>n = n_1 + n_2 + \cdots + n_k</mrow>
+        </md>
+        ist und die Kurven <m>\Gamma_1, \Gamma_2, \ldots, \Gamma_k</m> zusammen jeden Zug der Kurve <m>\Gamma</m> enthalten und zwar jeden Zug nur einmal. Wenn das Zerfallen der Kurve <m>\Gamma</m> bei keinerlei Einteilung der Züge eintritt, so ist die Kurve irreduzibel.
+    </p>
+    <p>
+        Auf Grund der Sätze <xref ref="nagy-1928-2-satz-I" text="custom">I</xref><ndash/><xref ref="nagy-1928-2-satz-XVII" text="custom">XVII</xref> kann man für die Kurven vom Maximalindex die folgenden wichtigeren Sätze aussprechen:
+    </p>
+    <!-- Original: XVIII. -->
+    <theorem xml:id="nagy-1928-2-satz-XVIII">
+        <title>XVIII</title>
+        <statement>
+            <p>
+                Jede Kurve vom Maximalindex und vom Geschlechte <m>p</m> besteht aus <m>p</m> Zügen vom Geschlechte 1 und aus einem oder keinem Zuge vom Geschlechte 0.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: XIX. -->
+    <theorem xml:id="nagy-1928-2-satz-XIX">
+        <title>XIX</title>
+        <statement>
+            <p>
+                Zerfällt eine Kurve vom Maximalindex und vom Geschlechte <m>p</m> in <m>k</m> irreduzible Kurven, so hat sie <m>p + k - 1</m> Züge vom Geschlechte 1 und <m>k</m> oder <m>k - 1</m> Züge vom Geschlechte 0.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: XX. -->
+    <theorem xml:id="nagy-1928-2-satz-XX">
+        <title>XX</title>
+        <statement>
+            <p>
+                Bilden die Kurven <m>\Gamma_1</m> und <m>\Gamma_2</m> zusammen eine irreduzible Kurve vom Maximalindex, so ist die Anzahl ihrer Schnittpunkte gleich dem Produkt ihrer Indizes.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: XXI. -->
+    <theorem xml:id="nagy-1928-2-satz-XXI">
+        <title>XXI</title>
+        <statement>
+            <p>
+                Bilden die Kurven <m>\Gamma_1</m> <m>n_1</m>-ter und <m>\Gamma_2</m> <m>n_2</m>-ter Ordnung vom Maximalindex eine Kurve <m>n_1 + n_2</m>-ter Ordnung vom Maximalindex, so haben sie <m>n_1 \cdot n_2</m> gemeinsame Punkte.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: XXII. -->
+    <theorem xml:id="nagy-1928-2-satz-XXII">
+        <title>XXII</title>
+        <statement>
+            <p>
+                Sind <m>\Gamma_1</m> und <m>\Gamma_2</m> zwei Züge einer Kurve vom Maximalindex und wird der Zug <m>\Gamma_1</m> bzw. <m>\Gamma_2</m> von einer Tangente des anderen Zuges in <m>m_1</m> bzw. <m>m_2</m> Punkten geschnitten, so haben die zwei Züge <m>m_1 m_2</m> gemeinsame Punkte.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Date of receipt, printed centred at the end of the article. -->
+    <p>
+        (Eingegangen am 12. 4. 1927.)
+    </p>
+    </section>
 </chapter>
