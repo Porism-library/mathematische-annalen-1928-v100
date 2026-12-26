@@ -1,8 +1,312 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="szasz-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Fourierschen Reihen gewisser Funktionenklassen</title>
+    <!-- Byline as printed: "Von Otto Szász in Frankfurt a. M." -->
     <author>Otto Szász</author>
+
+    <!-- page 530 (PDF 536) -->
+    <!-- Original: § 1. (no title) -->
+    <section xml:id="szasz-1928-sec-1">
+    <title/>
     <p>
-        Not yet transcribed (printed pages 530-536).
+        <m>f(x)</m> sei eine integrierbare Funktion mit der Fourierschen Reihe
+        <!-- A speck above the summation sign of (1) is not part of the formula. -->
+        <md>
+            <mrow xml:id="szasz-1928-eq-1" number="yes">f(x) \sim \frac{a_0}{2} + \sum_{\nu=1}^{\infty} (a_\nu \cos \nu x + b_\nu \sin \nu x);</mrow>
+        </md>
+        ferner sei
+        <md>
+            <mrow>s_0 = \frac{a_0}{2}, \quad s_n = \frac{a_0}{2} + \sum_{1}^{n} (a_\nu \cos \nu x + b_\nu \sin \nu x) \qquad (n = 1, 2, 3, \dots),</mrow>
+            <mrow>\sigma_n = \frac{s_0 + s_1 + \dots + s_{n-1}}{n} \qquad (n = 1, 2, 3, \dots).</mrow>
+        </md>
     </p>
+    <p>
+        Vor einigen Jahren hatte ich den Satz bewiesen<fn xml:id="szasz-1928-fn-1">Szász, <xref ref="szasz-1928-bib-1" text="custom">1</xref>, insbes. § 3<!-- XREF: Szász 1922 (Literatur 1), not in this book -->. <mdash/> <xref ref="szasz-1928-eq-L" text="custom">(L)</xref> ist offenbar eine Verallgemeinerung der Lipschitzbedingung vom Grade <m>\alpha</m> auf quadratische Integralmittelwerte. Vor kurzem erhielt ich die Korrekturbogen einer Arbeit von Hardy und Littlewood (<xref ref="szasz-1928-bib-2" text="custom">2</xref>), worin über solche Funktionenklassen (vgl. <xref ref="szasz-1928-eq-Lp" text="custom">Lp</xref>) interessante Sätze bewiesen werden. <mdash/> Die Nummern beziehen sich auf die am Schlusse angeführte Literatur.</fn>:
+    </p>
+    <!-- The earlier result that follows is set in the page's ordinary upright type, as text, with no heading and no italics; it is kept as a paragraph, not a theorem (a theorem here would also take number 1 from the counter, so that Satz 1 and Satz 2 printed as 2 and 3). -->
+    <p xml:id="szasz-1928-satz-alt">
+                Es sei <m>\lambda \gt 0</m>, <m>0 \lt \alpha \lt 1</m> und
+                <md>
+                    <mrow xml:id="szasz-1928-eq-L">\int_0^{2\pi} [f(x + 2t) + f(x - 2t) - 2f(x)]^2\, dx \leqq \lambda t^{2\alpha} \quad \text{für } t \gt 0, \tag{L}</mrow>
+                </md>
+                dann ist die Reihe <m>\sum_1^{\infty} (a_\nu^2 + b_\nu^2)^{\frac{1}{2}k}</m> für <m>k \gt \frac{2}{2\alpha + 1}</m> konvergent; dagegen gibt es der Bedingung <xref ref="szasz-1928-eq-L" text="custom">(L)</xref> genügende Funktionen, für die <m>\sum (a_\nu^2 + b_\nu^2)^{\frac{1}{2\alpha + 1}}</m> divergiert <m>\left(\text{also } k = \frac{1}{2\alpha + 1}\right)</m>.
+    </p>
+    <!-- page 531 (PDF 537) -->
+    <p>
+        Der Beweis beruhte auf der Ungleichung
+        <md>
+            <mrow xml:id="szasz-1928-eq-2" number="yes">\int_0^{2\pi} [\sigma_n(x) - f(x)]^2\, dx \lt \frac{\lambda \varrho_1}{n^{2\alpha}} \qquad (n = 1, 2, 3, \dots),</mrow>
+        </md>
+        <!-- Original: the mark of footnote 2 stands at the end of display (2), after its comma. -->
+        <fn xml:id="szasz-1928-fn-2"><m>\varrho_1</m> hängt nur von <m>\alpha</m> ab; die später auftretenden <m>\varrho_2, \dots</m> hängen von <m>\alpha</m> und einem Parameter <m>p</m> ab.</fn> die aus <xref ref="szasz-1928-eq-L" text="custom">(L)</xref> hergeleitet wurde.
+    </p>
+    <p>
+        Im folgenden verallgemeinere ich dieses Resultat; der Beweisgang bedeutet auch für den eben zitierten Satz eine Vereinfachung. Ich beweise zunächst den
+    </p>
+    <!-- Original: Satz 1. (letterspaced run-in heading, statement in italics) -->
+    <theorem xml:id="szasz-1928-satz-1">
+        <statement>
+            <p>
+                Es sei <m>\lambda \gt 0</m>, <m>p \gt 1</m>, <m>-\frac{1}{p} \lt \alpha \lt 1</m> und
+                <md>
+                    <mrow xml:id="szasz-1928-eq-Lp">\int_0^{2\pi} |f(x + 2t) + f(x - 2t) - 2f(x)|^p\, dx \leqq \lambda t^{\alpha p}, \quad t \gt 0; \tag{Lp}</mrow>
+                </md>
+                dann ist
+                <md>
+                    <mrow xml:id="szasz-1928-eq-2p">\int_0^{2\pi} |\sigma_n(x) - f(x)|^p\, dx \lt \varrho_2 \lambda n^{-\alpha p} \qquad (n = 1, 2, 3, \dots). \tag{2p}</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Setzt man zur Abkürzung
+        <md>
+            <mrow>f(x + 2t) + f(x - 2t) - 2f(x) = \varphi(t, x) = \varphi,</mrow>
+        </md>
+        so ist bekanntlich
+        <md>
+            <mrow>\sigma_n(x) - f(x) = \frac{1}{n\pi} \int_0^{\frac{\pi}{2}} \left(\frac{\sin nt}{\sin t}\right)^2 \varphi(t, x)\, dt;</mrow>
+        </md>
+        ferner ist<fn xml:id="szasz-1928-fn-3">Infolge einer Bemerkung des Herrn Fejér ist nämlich <!-- The two formulas of this footnote are displayed in the original; PreTeXt allows no display in a footnote, so they are inline here. --><m>|\sin nt| \leqq n \sin t \quad \text{und} \quad nt\, |\sin nt| \leqq nt \leqq \frac{\pi}{2} n \sin t</m>, laso<!-- As printed: "laso", a misprint for "also" (PDF 537, zoomed). --> <m>(1 + nt)\, |\sin nt| \leqq \left(1 + \frac{\pi}{2}\right) n \sin t \lt \pi n \sin t</m>.</fn>
+        <md>
+            <mrow>\left(\frac{\sin nt}{\sin t}\right)^2 \lt \left(\frac{\pi n}{1 + nt}\right)^2, \quad 0 \lt t \lt \frac{\pi}{2},</mrow>
+        </md>
+        also
+        <md>
+            <mrow>|\sigma_n(x) - f(x)| \leqq \pi n \int_0^{\frac{\pi}{2}} (1 + nt)^{-2} |\varphi(t, x)|\, dt,</mrow>
+        </md>
+        oder für irgendein reelles <m>\beta</m>
+        <md>
+            <mrow>|\sigma_n(x) - f(x)| \leqq \pi n \int_0^{\frac{\pi}{2}} (1 + nt)^{\beta - 1} |\varphi(t, x)| \cdot (1 + nt)^{-\beta - 1}\, dt.</mrow>
+        </md>
+    </p>
+    <!-- page 532 (PDF 538) -->
+    <p>
+        Wir wenden nun die bekannte Ungleichung an:
+        <md>
+            <mrow>\left| \int_a^b g(t)\, h(t)\, dt \right|^p \leqq \int_a^b |g(t)|^p\, dt \cdot \left(\int_a^b |h(t)|^{\frac{p}{p-1}}\, dt\right)^{p-1}, \quad p \gt 1;</mrow>
+        </md>
+        dann wird
+        <md>
+            <mrow>|\sigma_n(x) - f(x)|^p \leqq (\pi n)^p \int_0^{\frac{\pi}{2}} (1 + nt)^{p(\beta - 1)} |\varphi|^p\, dt \cdot \left(\int_0^{\frac{\pi}{2}} (1 + nt)^{-\frac{p(\beta + 1)}{p - 1}}\, dt\right)^{p-1},</mrow>
+        </md>
+        und wegen <xref ref="szasz-1928-eq-Lp" text="custom">(Lp)</xref>
+        <!-- The label (3) is printed level with the gap between the first two lines. In the second line the p of the exponent's denominator p - 1 is broken in the print (it looks like a reversed c); read as p, as in the line above. -->
+        <md>
+            <mrow xml:id="szasz-1928-eq-3" number="yes">\int_0^{2\pi} |\sigma_n(x) - f(x)|^p\, dx</mrow>
+            <mrow>\leqq \lambda (\pi n)^p \int_0^{\frac{\pi}{2}} (1 + nt)^{p(\beta - 1)} \cdot t^{\alpha p}\, dt \cdot \left(\int_0^{\frac{\pi}{2}} (1 + nt)^{-\frac{p(\beta + 1)}{p - 1}}\, dt\right)^{p-1},</mrow>
+            <mrow>\alpha p \gt -1.</mrow>
+        </md>
+    </p>
+    <p>
+        Nun sei (man beachte, daß <m>\alpha \lt 1</m>)
+        <md>
+            <mrow>-\frac{1}{p} \lt \beta \lt 1 - \alpha - \frac{1}{p}, \quad \text{z. B. } \beta = \frac{1 - \alpha}{2} - \frac{1}{p};</mrow>
+        </md>
+        dann ist
+        <md>
+            <mrow>\int_0^{\frac{\pi}{2}} (1 + nt)^{p(\beta - 1)} \cdot t^{\alpha p}\, dt = n^{-1-\alpha p} \int_0^{n\frac{\pi}{2}} (1 + \tau)^{p(\beta - 1)} \cdot \tau^{\alpha p}\, d\tau \lt \varrho_3 n^{-1-\alpha p}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\int_0^{\frac{\pi}{2}} (1 + nt)^{-\frac{p(\beta + 1)}{p - 1}}\, dt = \frac{1}{n} \int_0^{n\frac{\pi}{2}} (1 + \tau)^{-\frac{p(\beta + 1)}{p - 1}}\, d\tau \lt \frac{\varrho_4}{n},</mrow>
+        </md>
+        also nach <xref ref="szasz-1928-eq-3" text="custom">(3)</xref>
+        <md>
+            <mrow>\int_0^{2\pi} |\sigma_n(x) - f(x)|^p\, dx \lt \varrho_2 \lambda n^{-\alpha p}. \quad \text{Qu. e. d.}</mrow>
+        </md>
+    </p>
+    <p>
+        Je größer <m>p</m> ist, desto schärfer ist die Voraussetzung <xref ref="szasz-1928-eq-Lp" text="custom">(Lp)</xref>, aber auch die Ungleichung <xref ref="szasz-1928-eq-2p" text="custom">(2p)</xref>; für <m>p = 2</m> ist hierin die Ungleichung (16)<!-- XREF: Szász 1922 (Literatur 1), inequality (16), not in this book --> meiner Arbeit <xref ref="szasz-1928-bib-1" text="custom">1</xref>. enthalten. Man beachte, daß allgemein
+        <md>
+            <mrow>\left(\frac{1}{2\pi} \int_0^{2\pi} |F(x)|^{\gamma}\, dx\right)^{\frac{1}{\gamma}} \leqq \left(\frac{1}{2\pi} \int_0^{2\pi} |F(x)|^{\delta}\, dx\right)^{\frac{1}{\delta}}, \quad 0 \lt \gamma \lt \delta.</mrow>
+        </md>
+    </p>
+    </section>
+
+    <!-- page 533 (PDF 539) -->
+    <!-- Original: § 2. (no title) -->
+    <section xml:id="szasz-1928-sec-2">
+    <title/>
+    <p>
+        Es sei jetzt <m>1 \lt p \leqq 2</m>; die Anwendung eines Hausdorffschen Satzes<fn xml:id="szasz-1928-fn-4">F. Hausdorff, <xref ref="szasz-1928-bib-3" text="custom">3</xref>.</fn> auf die Fouriersche Reihe
+        <md>
+            <mrow>f(x) - \sigma_n(x) \sim \sum_{\nu=1}^{n-1} \frac{\nu}{n} (a_\nu \cos \nu x + b_\nu \sin \nu x) + \sum_{\nu=n}^{\infty} (a_\nu \cos \nu x + b_\nu \sin \nu x)</mrow>
+        </md>
+        ergibt unmittelbar
+        <md>
+            <mrow>\left(n^{\frac{p}{1-p}} \sum_1^{n-1} \nu^{\frac{p}{p-1}} |c_\nu|^{\frac{p}{p-1}} + \sum_n^{\infty} |c_\nu|^{\frac{p}{p-1}}\right)^{p-1} \lt \varrho_5 \int_0^{2\pi} |\sigma_n(x) - f(x)|^p\, dx,</mrow>
+            <mrow>c_\nu = a_\nu - i b_\nu;</mrow>
+        </md>
+        also nach <xref ref="szasz-1928-eq-2p" text="custom">(2p)</xref>
+        <md>
+            <mrow xml:id="szasz-1928-eq-4" number="yes">n^{\frac{p}{1-p}} \sum_1^{n-1} \nu^{\frac{p}{p-1}} |c_\nu|^{\frac{p}{p-1}} + \sum_n^{\infty} |c_\nu|^{\frac{p}{p-1}} \lt \varrho_6 \lambda' n^{-\frac{\alpha p}{p-1}}, \qquad \left(\lambda' = \lambda^{\frac{1}{p-1}}\right),</mrow>
+        </md>
+        und insbesondere
+        <md>
+            <mrow xml:id="szasz-1928-eq-4p">\sum_n^{\infty} |c_\nu|^{\frac{p}{p-1}} \lt \varrho_6 \lambda' n^{-\frac{\alpha p}{p-1}}. \tag{4'}</mrow>
+        </md>
+    </p>
+    <p>
+        Ich wende nun die bekannte Ungleichung an
+        <md>
+            <mrow>\frac{1}{k} \sum_1^k u_\nu \leqq \left(\frac{1}{k} \sum_1^k u_\nu^{\gamma}\right)^{\frac{1}{\gamma}}, \quad \gamma \geqq 1, \quad u_\nu \geqq 0;</mrow>
+        </md>
+        dann ist für <m>n_2 \gt n_1</m>, <m>\gamma = \frac{p}{p-1} \cdot \frac{1}{k}</m>
+        <md>
+            <mrow>\frac{1}{n_2 - n_1} \sum_{1+n_1}^{n_2} |c_\nu|^k \leqq \left(\frac{1}{n_2 - n_1} \sum_{1+n_1}^{n_2} |c_\nu|^{\frac{p}{p-1}}\right)^{\frac{(p-1)k}{p}}, \quad k \leqq \frac{p}{p-1},</mrow>
+        </md>
+        und nach <xref ref="szasz-1928-eq-4p" text="custom">(4')</xref>
+        <md>
+            <mrow>\frac{1}{n_2 - n_1} \sum_{1+n_1}^{n_2} |c_\nu|^k \lt \left[\frac{1}{n_2 - n_1} \varrho_6 \lambda' n_1^{-\frac{\alpha p}{p-1}}\right]^{\frac{(p-1)k}{p}}.</mrow>
+        </md>
+        Es ist also
+        <md>
+            <mrow>\sum_{1+n_1}^{n_2} |c_\nu|^k \lt (n_2 - n_1)^{1 - \frac{(p-1)k}{p}} (\varrho_6 \lambda')^{\frac{(p-1)k}{p}} n_1^{-\alpha k};</mrow>
+        </md>
+        ich setze hier <m>n_1 = 2^{\mu}</m>, <m>n_2 = 2^{\mu+1}</m>, dann wird
+        <md>
+            <mrow xml:id="szasz-1928-eq-5" number="yes">\sum_{1+2^{\mu}}^{2^{\mu+1}} |c_\nu|^k \lt 2^{\mu\left(1 - \frac{p-1}{p}k\right) - \alpha\mu k} (\varrho_6 \lambda')^{\frac{p-1}{p}k} \qquad (\mu = 1, 2, 3, \dots).</mrow>
+        </md>
+    </p>
+    <!-- page 534 (PDF 540) -->
+    <p>
+        Nun sei <m>\alpha \gt 0</m> und <m>1 - \frac{p-1}{p} k - \alpha k \lt 0</m>, das heißt
+        <md>
+            <mrow>\frac{p}{p - 1 + \alpha p} \lt k;</mrow>
+        </md>
+        dann folgt aus <xref ref="szasz-1928-eq-5" text="custom">(5)</xref> die Konvergenz der Reihe <m>\sum |c_\nu|^k</m>. Somit gilt der
+    </p>
+    <!-- Original: Satz 2. (letterspaced run-in heading, statement in italics) -->
+    <theorem xml:id="szasz-1928-satz-2">
+        <statement>
+            <p>
+                Es sei <m>1 \lt p \leqq 2</m>, <m>0 \lt \alpha \lt 1</m>, und
+                <md>
+                    <mrow>\int_0^{2\pi} |f(x + 2t) + f(x - 2t) - 2f(x)|^p\, dx = O(t^{\alpha p});</mrow>
+                </md>
+                dann ist die mit den Fourierschen Koeffizienten <m>c_\nu</m> gebildete Reihe <m>\sum |c_\nu|^k</m> konvergent für <m>k \gt \frac{p}{p(1 + \alpha) - 1}</m>.<fn xml:id="szasz-1928-fn-5">Unter der weiteren Voraussetzung <m>\alpha p \gt 1</m><!-- A speck like a centred dot follows "> 1" on the page; not part of the text. --> bei Hardy und Littlewood, <xref ref="szasz-1928-bib-2" text="custom">2</xref>, Theorem 8.</fn>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Für <m>k = \frac{p}{p(1 + \alpha) - 1}</m> kann die Reihe divergieren; sei z. B.
+        <md>
+            <mrow>f(x) = |x|^{\alpha - \frac{1}{p}}, \quad -\pi \lt x \lt \pi;</mrow>
+        </md>
+        dann ist offenbar <m>\alpha p - 1 \gt -1</m>, und<fn xml:id="szasz-1928-fn-6">Vgl. Hardy und Littlewood, <xref ref="szasz-1928-bib-2" text="custom">2</xref>.</fn>
+        <md>
+            <mrow>\int_{-\pi}^{\pi} |\varphi(t, x)|^p\, dx = O(t^{\alpha p}),</mrow>
+        </md>
+        während die Fourierschen Koeffizienten im Falle <m>\alpha p \neq 1</m><!-- The page prints the old not-equal sign, = with a vertical stroke through it (PDF 540, zoomed at 600 dpi). --> die Größenordnung <m>\nu^{\frac{1}{p} - \alpha - 1}</m> haben, so daß <m>\sum |c_\nu|^{\frac{p}{(1 + \alpha)p - 1}}</m> divergiert.
+    </p>
+    <p>
+        Für den Fall <m>\alpha p = 1</m>, also <m>k = 1</m> liefert ein Beispiel die Funktion
+        <md>
+            <mrow>f(x) = 1 \quad \text{für} \quad 0 \lt x \lt \pi \qquad f(x) = -1 \quad \text{für} \quad -\pi \lt x \lt 0.</mrow>
+        </md>
+        Jetzt ist offenbar
+        <md>
+            <mrow>\int_{-\pi}^{\pi} |\varphi(t, x)|^p\, dx = O(t),</mrow>
+        </md>
+        und die Fourierschen Koeffizienten haben die Größenordnung <m>\frac{1}{\nu}</m>, somit ist <m>\sum |c_\nu|</m> divergent.
+    </p>
+    <!-- Original: Korollar zu Satz 2. (letterspaced run-in heading, statement in upright type) -->
+    <corollary xml:id="szasz-1928-korollar">
+        <title>zu Satz 2</title>
+        <statement>
+            <p>
+                Sei <m>f(x)</m> absolut stetig und <m>|f'(x)|^p</m> integrierbar; dann ist <xref ref="szasz-1928-eq-Lp" text="custom">(Lp)</xref> mit <m>\alpha = 1</m> erfüllt, so daß <!-- A speck like a centred dot stands before the summation sign on the page; not part of the text. --><m>\sum |c_\nu|^k</m> für <m>k \gt \frac{p}{2p - 1}</m> konvergiert.
+            </p>
+        </statement>
+    </corollary>
+    <p>
+        Es ist nämlich
+        <md>
+            <mrow>\varphi(t, x) = \int_0^{2t} [f'(x + \tau) - f'(x - \tau)]\, d\tau,</mrow>
+        </md>
+        <!-- page 535 (PDF 541) -->
+        also
+        <md>
+            <mrow>|\varphi(t, x)|^p \leqq (2t)^{p-1} \int_0^{2t} |f'(x + \tau) - f'(x - \tau)|^p\, d\tau</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\int_0^{2\pi} |\varphi(t, x)|^p\, dx \leqq (2t)^{p-1} \int_0^{2t} \left(\int_0^{2\pi} |f'(x + \tau) - f'(x - \tau)|^p\, dx\right) d\tau = O(t^p).</mrow>
+        </md>
+        Qu. e. d.
+    </p>
+    <p>
+        <!-- The first s of "Insbesondere" is damaged in the print (it looks like r); read as s. -->
+        Insbesondere ist <m>\sum |c_\nu|</m> konvergent <m>\left(\text{wegen } \frac{p}{2p - 1} \lt 1\right)</m>; dies hat schon Herr Tonelli mit Hilfe des Hausdorffschen Satzes bewiesen<fn xml:id="szasz-1928-fn-7">Tonelli, <xref ref="szasz-1928-bib-4" text="custom">4</xref>.</fn>; auch das obige Korollar kann auf diese Weise gewonnen werden.
+    </p>
+    <!-- Original: Zusatz. (letterspaced run-in heading, statement in upright type); classed as a corollary, as hartogs-1928 does with its Zusatz -->
+    <corollary xml:id="szasz-1928-zusatz">
+        <statement>
+            <p>
+                Die Bedingung <xref ref="szasz-1928-eq-L" text="custom">(L)</xref> ist gleichbedeutend mit
+                <md>
+                    <mrow>\sum_{\nu=1}^{n} \nu^4 |c_\nu|^2 = \lambda O(n^{4 - 2\alpha}).</mrow>
+                </md>
+            </p>
+        </statement>
+    </corollary>
+    <p>
+        Zunächst kann man nämlich für <xref ref="szasz-1928-eq-L" text="custom">(L)</xref> schreiben
+        <md>
+            <mrow xml:id="szasz-1928-eq-Lprime">16\pi \sum |c_\nu|^2 \sin^4 \nu t \leqq \lambda t^{2\alpha}, \quad t \gt 0; \tag{L'}</mrow>
+        </md>
+        <!-- Original: the mark of footnote 8 stands at the end of display (L'), after its semicolon. -->
+        <fn xml:id="szasz-1928-fn-8">Vgl. Szász, <xref ref="szasz-1928-bib-1" text="custom">1</xref>, S. 148.</fn> hieraus folgt für <m>t = \frac{\pi}{2n}</m>, <m>n \gt 1</m>,
+        <md>
+            <mrow>\sum_1^n |c_\nu|^2 \sin^4 \nu \frac{\pi}{2n} \lt \lambda \varrho_7 n^{-2\alpha},</mrow>
+        </md>
+        und wegen <m>\sin x \gt \frac{2}{\pi} x</m>, <m>0 \lt x \lt \frac{\pi}{2}</m>,
+        <md>
+            <mrow xml:id="szasz-1928-eq-6" number="yes">\sum_1^n \nu^4 |c_\nu|^2 \lt \lambda \varrho_8 n^{4 - 2\alpha}, \quad n \gt 1.</mrow>
+        </md>
+        Umgekehrt, wenn <xref ref="szasz-1928-eq-6" text="custom">(6)</xref> gilt, so sei bei gegebenem <m>0 \lt t \lt 1</m>
+        <md>
+            <mrow>\frac{1}{t} \leqq n \lt \frac{1}{t} + 1 \lt \frac{2}{t};</mrow>
+        </md>
+        dann ist
+        <md>
+            <mrow>\sum_1^n |c_\nu|^2 \sin^4 \nu t \leqq \sum_1^n |c_\nu|^2 \nu^4 t^4 \lt \lambda \varrho_8 t^4 n^4 \cdot n^{-2\alpha} \lt \lambda \varrho_9 n^{-2\alpha}</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\sum_{\nu=n+1}^{n+s} |c_\nu|^2 \sin^4 \nu t \leqq \sum_{n+1}^{n+s} |c_\nu|^2.</mrow>
+        </md>
+        Setzt man nun zur Abkürzung
+        <md>
+            <mrow>\sum_1^n |c_\nu|^2 \cdot \nu^4 = u_n,</mrow>
+        </md>
+        <!-- page 536 (PDF 542) -->
+        so ist
+        <md>
+            <mrow>\sum_{n+1}^{n+s} |c_\nu|^2 \amp = \sum_{n+1}^{n+s} (u_\nu - u_{\nu-1}) \nu^{-4}</mrow>
+            <mrow>\amp = -\frac{u_n}{(n+1)^4} + \sum_{n+1}^{n+s-1} u_\nu \left(\frac{1}{\nu^4} - \frac{1}{(\nu+1)^4}\right) + \frac{u_{n+s}}{(n+s)^4} \lt \lambda \varrho_{10} n^{-2\alpha},</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\sum_{n+1}^{n+s} |c_\nu|^2 \lt \lambda \varrho_{10} t^{2\alpha} \qquad (s = 1, 2, 3, \dots).</mrow>
+        </md>
+        Somit ist mit Rücksicht auf <xref ref="szasz-1928-eq-Lprime" text="custom">(L')</xref> der <xref ref="szasz-1928-zusatz" text="custom">Zusatz</xref> bewiesen.
+    </p>
+    </section>
+
+    <!-- Original heading: "Literatur." (letterspaced).  The items are numbered 1-4 on the page, as PreTeXt numbers them. -->
+    <references xml:id="szasz-1928-references">
+        <title>Literatur</title>
+        <biblio type="raw" xml:id="szasz-1928-bib-1">O. Szász, <articletitle>Über den Konvergenzexponenten der Fourierschen Reihen gewisser Funktionenklassen</articletitle>, <pubtitle>Sitzungsber. d. Akademie München</pubtitle> 1922, S. 135<ndash/>150.</biblio>
+        <biblio type="raw" xml:id="szasz-1928-bib-2">G. H. Hardy und J. E. Littlewood, <articletitle>A convergence criterion for Fourier series</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 28 (1928), S. 612<ndash/>634.</biblio>
+        <biblio type="raw" xml:id="szasz-1928-bib-3">F. Hausdorff, <articletitle>Eine Ausdehnung des Parsevalschen Satzes über Fourierreihen</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 16 (1923), S. 163<ndash/>169.</biblio>
+        <biblio type="raw" xml:id="szasz-1928-bib-4">L. Tonelli, <articletitle>Sulla convergenza assoluta delle serie di Fourier</articletitle>, <pubtitle>Atti della Reale Accad. Naz. dei Lincei</pubtitle> 1925, serie 6, Rendic. Classe di Scienze fisiche, mat. e nat. 2, p. 145<ndash/>149.</biblio>
+    </references>
+
+    <conclusion>
+    <p>
+        (Eingegangen am 17. 7. 1928.<!-- As printed: no closing parenthesis (PDF 542, zoomed at 600 dpi). -->
+    </p>
+    </conclusion>
 </chapter>
