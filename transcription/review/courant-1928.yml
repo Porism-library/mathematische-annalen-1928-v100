@@ -1,0 +1,82 @@
+entry: courant-1928
+decisions:
+  - pdf_page: 38
+    where: "Byline, H. Lewy in Göttingen"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book's entries all give the author names in <author> and keep the full printed byline, place included, in the comment 'Byline as printed' (so does gruss-1928). The place is recorded there."
+  - pdf_page: 43
+    where: "I § 1, 2., paragraph before display (6), '(vgl. 5)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page prints '(vgl. 5)' without parentheses around the 5. The only thing numbered 5 in § 1 is formula (5), Green's formula summed over G_h', which is what the sentence is about. It is now an xref to courant-1928-I-eq-5 with the printed text '5'."
+  - pdf_page: 48
+    where: "footnote 7"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page's three displayed formulas are all in footnote 7 (y = Σ c u, c = ΣΣ g u, K = ...). A PreTeXt footnote cannot hold a display, so they are set inline, and the existing comment already says they are displays in the original. The main text on this page has no displays."
+  - pdf_page: 51
+    pdf_pages: [51, 64, 65, 76]
+    where: "page references 'S. 38', 'S. 51 ff.', 'S. 53', 'S. 34', 'S. 63'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Each xref points to the division that holds the cited page, and the cited passage is in that division (e.g. S. 38 is the uniqueness argument of I § 2, 1, which starts on p. 37 and continues on p. 38). These targets are right. The reviewer marked the finding low-confidence and left it to judgement. No change."
+  - pdf_page: 53
+    where: "I § 4, 1., 'gehörige Gittergebiet G sei die Randwertaufgabe'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a plain G with no subscript h. The transcription had supplied G_h; now G as printed, with an 'As printed' comment, consistent with the same slip kept on PDF 59 and 62."
+  - pdf_page: 55
+    where: "I § 4, 1., 'eine Teilfolge unserer Funktionen u_h so auswählen'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["w_h", "u_h"]
+    note: "The page clearly prints u_h; the transcription had w_h."
+  - pdf_page: 67
+    where: "II § 2, opening"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "'Die im § 1 betrachteten Verhältnisse legen folgende Überlegungen nahe.' stands as a paragraph of its own, and 'Ebenso wie …' starts a new indented paragraph. The paragraph is now split there."
+  - pdf_page: 67
+    where: "II § 2, 'im allgemeinen nicht gegen die Lösung'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'nicht' is printed in italic; now <em>nicht</em>."
+  - pdf_page: 71
+    where: "II § 4, 'für ein kubisches achsenparalleles Gitter'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'kubisches' is printed in italic; now <em>kubisches</em>."
+  - pdf_page: 73
+    where: "II § 5, end, '(Vgl. den nächsten Paragraphen.)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "A reference to § 6 within this entry, and every other division reference in the entry is an xref. It now links to courant-1928-II-s6, keeping the printed words."
+  - pdf_page: 80
+    where: "II § 8, 'die Quadrate aller auf und zwischen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'aller' is printed in italic; now <em>aller</em>."
+summary: "Eight findings fixed: u_h for w_h (PDF 55), the printed plain G restored (PDF 53), three italic words, one paragraph split and two references linked. Three rejected: the byline place is book practice, the footnote displays on PDF 48 are a PreTeXt limit, and the page-reference targets are right. No open questions."
