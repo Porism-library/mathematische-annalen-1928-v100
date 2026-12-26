@@ -41,7 +41,7 @@
         <md>
             <mrow>f(a+0) \int_a^{\xi} \varphi(x)\, dx + f(b-0) \int_{\xi}^b \varphi(x)\, dx</mrow>
         </md>
-        der Formel, die am häufigsten erwähnt wird, aber für das Folgende nicht in Betracht kommt.
+        der Formel, die am häufigsten erwähnt wird,<!-- PDF page 445: the mark after "wird" prints like a full stop, a comma with its tail lost or a misprint; the sentence goes on with "aber", so a comma is kept. --> aber für das Folgende nicht in Betracht kommt.
     </p>
     <p>
         Es scheint nun noch nicht bemerkt worden zu sein, daß der Mittelwertssatz in den beiden Formen <xref ref="holder-1928-eq-2"/> und <xref ref="holder-1928-eq-3"/> auch dann gültig ist, wenn zwar <m>f(x)</m> nach wie vor eine monotone und beschränkte reelle Funktion, aber <m>\varphi(x)</m> eine <em>komplexe</em>, im Riemannschen Sinne integrierbare<fn xml:id="holder-1928-fn-1">Dies soll heißen, daß die aus einer Teilung des Intervalls hervorgehende Summe <m>\sum \Delta_\nu D_\nu</m> für unendliche Verkleinerung der Intervallteile <m>\Delta</m> gegen Null geht, wobei <m>D_\nu</m> die obere Grenze der Absolutbeträge der Differenzen bedeutet für irgend zwei im Intervall <m>\Delta_\nu</m> genommene Werte der Funktion.</fn> Funktion des im <em>reellen</em> Intervall <m>a \ldots b</m> beweglichen Argumentes bedeutet.
@@ -52,7 +52,7 @@
     <section xml:id="holder-1928-sec-2">
     <title>Komplexe Mittelwerte</title>
     <p>
-        Für diese Verallgemeinerung des Satzes kommt es vor allem darauf an, was unter einem <q>Mittelwert</q> von komplexen Größen zu verstehen ist. Denkt man sich eine Anzahl von komplexen Zahlen <m>\zeta_1, \zeta_2, \ldots, \zeta_n</m>, die zugleich durch Punkte der komplexen Zahlenebene vorgestellt sind, und bildet man aus ihnen mit Hilfe der reell positiven und von Null verschiedenen <q>Gewichte</q> <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m> den Ausdruck
+        Für diese Verallgemeinerung des Satzes kommt es vor allem darauf an, was unter einem <q>Mittelwert</q> von komplexen Größen zu verstehen ist. Denkt man sich eine Anzahl von komplexen Zahlen <m>\zeta_1, \zeta_2, \ldots, \zeta_n</m>,<!-- PDF page 445: the mark after zeta_n prints like a full stop, a comma with its tail lost or a misprint; the relative clause "die zugleich" follows, so a comma is kept. --> die zugleich durch Punkte der komplexen Zahlenebene vorgestellt sind, und bildet man aus ihnen mit Hilfe der reell positiven und von Null verschiedenen <q>Gewichte</q> <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m> den Ausdruck
         <md>
             <mrow xml:id="holder-1928-eq-6" number="yes">\frac{\alpha_1 \zeta_1 + \alpha_2 \zeta_2 + \ldots + \alpha_n \zeta_n}{\alpha_1 + \alpha_2 + \ldots + \alpha_n},</mrow>
         </md>
@@ -211,7 +211,7 @@
         <figure xml:id="holder-1928-fig-1">
             <caption/>
             <image source="holder-1928-figure-1">
-                <description><p>The unit circle in the complex plane, its centre at the origin 0, with the real axis labelled <q>+reell. A</q> and the point <q>+i</q> marked at the top of the circle on the imaginary axis. From +i five arrows run to points of the circle: one to the upper left part of the circle, three to points of its lower half on the left of the imaginary axis, and one to a point of its lower half on the right.</p></description>
+                <description><p>The unit circle in the complex plane, its centre at the origin 0, with the real axis labelled <q>+reell. A</q> and the point <q>+i</q> marked at the top of the circle on the imaginary axis. From +i four arrows run to points of the circle: one to the upper left part of the circle, two to points of its lower half on the left of the imaginary axis, and one to a point of its lower half on the right.</p></description>
             </image>
         </figure>
         <figure xml:id="holder-1928-fig-2">
