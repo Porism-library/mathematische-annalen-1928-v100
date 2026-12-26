@@ -1,0 +1,156 @@
+entry: hartogs-1928
+decisions:
+  - pdf_page: 218
+    where: "footnote 3, 'Bull. sc. math.'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'Bull. sc. math.' (Bulletin des sciences mathématiques); 'sc' is the journal's abbreviation, not OCR damage."
+  - pdf_page: 222
+    pdf_pages: [222, 223]
+    where: "Hilfssatz II, 'denselben' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in den-/selben removed; the word is joined before the page comment, as the skill's rule on repaired hyphenation requires."
+  - pdf_page: 223
+    where: "§ 2, repeated footnote mark 9) after 'gleichmäßig'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "A repeated footnote mark pointing back to an earlier footnote is settled by the standing rules: it is kept as a comment, not set again."
+  - pdf_page: 226
+    pdf_pages: [226, 227]
+    where: "end of § 3, 'Grenzfunktion' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in Grenz-/funktion removed; word joined."
+  - pdf_page: 235
+    where: "§ 4, repeated footnote mark 30)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote mark; the standing rules keep it as a comment."
+  - pdf_page: 236
+    where: "§ 5, property 4, repeated footnote mark 31)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote mark; the standing rules keep it as a comment."
+  - pdf_page: 236
+    where: "§ 5, 'Beweis für die Umkehrung', 'nicht selbst schon gegen φ_n(z) konvergiert'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The zoom shows φ_n (the subscript has no descender, unlike the μ of 𝔉_μ above it). The transcription had silently corrected it to φ_μ. It is now kept as printed, with an 'As printed' comment."
+  - pdf_page: 237
+    where: "§ 5, repeated footnote marks 19) and 20)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote marks pointing back to earlier footnotes; the standing rules keep them as comments."
+  - pdf_page: 238
+    where: "footnote 37, paragraph breaks"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A PreTeXt fn cannot hold separate paragraphs; the breaks are already recorded by comments."
+  - pdf_page: 245
+    pdf_pages: [245, 246]
+    where: "§ 7, small-type example, 'einfache' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in ein-/fache removed; word joined."
+  - pdf_page: 247
+    where: "§ 7, repeated footnote marks 52) and 53)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote marks; the standing rules keep them as comments."
+  - pdf_page: 253
+    where: "§ 8, case 3c, repeated footnote mark 69) after 𝔗_2"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote mark; the standing rules keep it as a comment."
+  - pdf_page: 254
+    where: "§ 8, case 5c, repeated footnote mark 69) after 𝔗_n"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote mark; the standing rules keep it as a comment."
+  - pdf_page: 254
+    pdf_pages: [254, 255]
+    where: "§ 8, case 5c, 'hinweg' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in hin-/weg removed; word joined."
+  - pdf_page: 257
+    where: "§ 9, repeated footnote marks 62) and 80)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote marks; the standing rules keep them as comments."
+  - pdf_page: 258
+    where: "§ 9, repeated footnote mark 79) (twice)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote marks; the standing rules keep them as comments."
+  - pdf_page: 258
+    pdf_pages: [258, 259]
+    where: "§ 9, proof of first Teilsatz, 'innerhalb' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in inner-/halb removed; word joined."
+  - pdf_page: 260
+    where: "footnote 83, 'vgl. Fußnote 53)'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: reference
+    note: "The tiny footnote numeral is barely legible even at maximum zoom, but nothing on the page supports 55. The sense decides it: footnote 53 allows restricting H-Gebiete to bounded ones, which is what fn 83 cites; footnote 55 is about complementary domains. The xref now points to fn 53, with a comment."
+  - pdf_page: 262
+    where: "§ 10, Bedingung A reformulation, 'deren jede relativ zu Γ̄ (bzw. zu 𝔆)'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "At the tightest zoom a separate bar sits above this Γ. The sense agrees: the parenthesis says 'keinen Punkt von Γ̄'. Now \\overline{\\Gamma}, and the old 'no bar visible' comment is removed."
+  - pdf_page: 263
+    pdf_pages: [263, 264]
+    where: "§ 10, last paragraph, 'abgeschlossenen' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Page-break hyphen in ab-/geschlossenen removed; word joined."
+  - pdf_page: 269
+    where: "§ 11, repeated footnote mark 97)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Repeated footnote mark; the standing rules keep it as a comment."
+summary: "Ten fixes: six page-break hyphens joined, the printed φ_n restored on PDF 236 with an 'As printed' comment, footnote 83's cross-reference corrected to fn 53, and a missing overbar on Γ added on PDF 262. The other findings were rejected: repeated footnote marks are settled by the standing rules, PreTeXt footnotes cannot hold separate paragraphs, and 'Bull. sc. math.' is printed as transcribed."
