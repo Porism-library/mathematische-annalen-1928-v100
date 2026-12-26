@@ -1,0 +1,63 @@
+entry: hurewicz-1928
+decisions:
+  - pdf_page: 624
+    where: "footnote 1, the three cited titles"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints all three titles in „…“ quotation marks. By conventions.md they now stay inside the element as <articletitle><q>…</q></articletitle>."
+  - pdf_page: 627
+    where: "§ 2, 'Mazurkiewicz hat neuerdings' and footnote 9"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints the proper name Mazurkiewicz correctly. 'mazurkiewiez' is the OCR's misreading, not the transcription's."
+  - pdf_page: 628
+    where: "§ 3, 'Wir werden im nächsten Abschnitt'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The phrase points to § 4 of this entry. It is now an xref to hurewicz-1928-sec-4, matching the entry's other internal links (§ 2, Anhang). The wording is unchanged."
+  - pdf_page: 630
+    where: "footnote 17, 'Loc cit 6)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["6", "5"]
+    note: "In the full-size photograph (zoom fn17-digit-photo3) the superscript is a 5. It has a short upright stroke and a flat flag at the top right, with an open bowl below. That is the same shape as the 5 of '15)' in footnote 16a (zoom fn16a-ref-15). It is not the 6 of the '16)' marker, which has a curved hook at the top and no flag (zoom fn16-marker-6). It is not a 9 either, since its bowl is at the bottom. The reference now reads 5) and links to footnote 5 (Menger, Monatshefte 33, S. 158 ff.). The comment's doubt about the digit is removed; the note that no stop follows 'cit' stays, since the photograph confirms it. The decision rests on the print; the mathematics does not decide between 5 and 6, which both cite Menger, Monatshefte 33."
+  - pdf_page: 631
+    where: "§ 4, 'so daß U_i ⊃ A_i (i = 1, 2, …, m)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints an angular '>' (the same shape as in 'ε > 0' and 'r' > r' on this page), not the round inclusion sign of footnote 22. It is now kept as printed, \\gt, with an As-printed comment saying that ⊃ is meant."
+  - pdf_page: 634
+    pdf_pages: [634, 635, 636, 637]
+    where: "footnote 26a and Menger's relation: Satz 1′ (1′), footnote 27 (twice), list item 1 on PDF 635, a′) on PDF 636, item 1 on PDF 637"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\subseteq", "\\Subset"]
+    note: "Footnote 26a defines a special sign for 'the closure of W lies in U'. It is a doubled curved inclusion sign with no bar (⋐), not ⊆. All 8 occurrences are now written \\Subset."
+  - pdf_page: 634
+    pdf_pages: [634, 635, 636, 638, 639]
+    where: "Anhang, the printed references to Satz 1, Satz 1′ and Satz 2"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Each reference that prints a number ('Satz 1', 'Satzes 1'', 'Sätze 1 und 1'', 'Satz 2', …) is now an xref with custom text to hurewicz-1928-satz-1, -satz-1p or -satz-2. The printed wording is unchanged. Unnumbered mentions ('des Satzes') stay plain."
+  - pdf_page: 639
+    where: "footnote 31, second paragraph 'Es seien in einem separablen Raum'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does start a new paragraph. A PreTeXt fn cannot hold paragraphs, so the two are joined, and the existing comment records where the second begins."
+summary: "Six decisions are fixes: the quotation marks in the footnote 1 titles, footnote 17's 'Loc cit 6)', which the full-size photograph shows is 5), Menger's ⋐ sign (written as ⊆ in 8 places), a misprinted '>' on PDF 631 now kept as printed, and xrefs for 'nächsten Abschnitt' and the numbered Satz references. Rejected: Mazurkiewicz (correct on the page) and the footnote 31 paragraph break (PreTeXt limit). No questions remain open."
