@@ -1,8 +1,423 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="krull-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Galoissche Theorie der unendlichen algebraischen Erweiterungen</title>
+    <!-- Byline as printed: "Von Wolfgang Krull in Freiburg i. Br." -->
     <author>Wolfgang Krull</author>
+
+    <introduction>
+    <!-- page 687 (PDF 693) -->
     <p>
-        Not yet transcribed (printed pages 687-698).
+        Der Hauptsatz der Galoisschen Theorie besagt im wesentlichen, daß (bei algebraischen Erweiterungen <q>erster Art</q><fn xml:id="krull-1928-fn-1">Die algebraischen Erweiterungen erster Art sind nach E. Steinitz (<articletitle>Algebraische Theorie der Körper</articletitle>, <pubtitle>J. f. Math.</pubtitle> 130 (1908), S. 167<ndash/>308) dadurch ausgezeichnet, daß nur Nullstellen irreduzibler Polynome mit lauter verschiedenen Wurzeln adjungiert werden.<!-- The volume, year and last page are read as "130 (1908)" and "308" in worn bold type (PDF 693); see the notes. --></fn>) die Untergruppen der Abbildungsgruppe <m>\Gamma</m> eines Normalkörpers <m>\mathfrak{N}</m> eindeutig umkehrbar den Unterkörpern von <m>\mathfrak{N}</m> entsprechen <mdash/> falls <m>\mathfrak{N}</m> über seinem Grundkörper <m>\mathfrak{K}_0</m> endlich ist, d. h. aus <m>\mathfrak{K}_0</m> durch Adjunktion von endlich viel Elementen erzeugt werden kann. Ist dagegen <m>\mathfrak{N}</m> über <m>\mathfrak{K}_0</m> unendlich, verliert, wie aus einem von Dedekind<fn xml:id="krull-1928-fn-2">Dedekind, <articletitle>Über die Permutationen des Körpers aller algebraischen Zahlen</articletitle>; <pubtitle>Abhandlungen d. Gesellschaft d. Wissenschaften z. Göttingen</pubtitle> 1901 (Festschrift). Bei Dedekind handelt es sich an der betr. Stelle um den Körper aller <m>p^n</m>-ten Einheitswurzeln (<m>p</m> feste Primzahl, <m>n = 1, 2, \dots</m>). <mdash/> In Zukunft wird die Dedekindsche Arbeit kurz mit <q>D.</q> zitiert.</fn> angegebenen Beispiel zu ersehen, die eineindeutige Zuordnung zwischen Untergruppen und Unterkörpern ihre Allgemeingültigkeit. Im folgenden wird gezeigt, wie dem hier vorliegenden Übelstand abgeholfen werden kann. Der dabei benutzte Grundgedanke findet sich andeutungsweise schon bei Dedekind, nämlich in der Bemerkung, daß die Gesamtheit der Abbildungen eines (speziellen) unendlichen Normalkörpers <q>gewissermaßen eine stetige Mannigfaltigkeit</q> bilde.
     </p>
+    <p>
+        Wir machen die Abbildungsgruppe <m>\Gamma</m> eines (beliebigen) unendlichen Normalkörpers <m>\mathfrak{N}</m> durch Einführung eines geeigneten Umgebungsbegriffs zu einem topologischen Raum und erhalten dann eineindeutiges Entsprechen zwischen den Unterkörpern von <m>\mathfrak{N}</m> und den im Sinne der Topologie abgeschlossenen Untergruppen von <m>\Gamma</m>. Insbesondere ergibt sich, daß die
+        <!-- page 688 (PDF 694) -->
+        Gesamtheit der Abbildungen aus <m>\Gamma</m>, die den Invariantenkörper einer beliebigen Untergruppe <m>\Delta</m> von <m>\Gamma</m> elementeweis ungeändert lassen, gerade mit der abgeschlossenen Hülle von <m>\Delta</m> identisch ist. Daß es in der Abbildungsgruppe <m>\Gamma</m> eines beliebigen unendlichen Normalkörpers <m>\mathfrak{N}</m> stets nichtabgeschlossene Untergruppen gibt, folgt im allgemeinen Fall auf Grund des Hauptsatzes im wesentlichen aus körpertheoretischen Überlegungen.
+    </p>
+    <p>
+        Besonders einfach gestalten sich die Verhältnisse, falls der gegebene Normalkörper <m>\mathfrak{N}</m> über seinem Grundkörper abzählbar ist. Die Abbildungsgruppe <m>\Gamma</m> ist hier als Raum kompakt und metrisierbar, die Existenz von nichtabgeschlossenen Untergruppen ergibt sich aus elementaren topologischen Betrachtungen, und es besitzt jede abgeschlossene Untergruppe von <m>\Gamma</m> ein System von höchstens abzählbar unendlich viel Erzeugenden. (Dabei ist allerdings der Begriff des Erzeugendensystems allgemeiner zu fassen als üblich.)
+    </p>
+    <p>
+        Die Handlichkeit der eingeführten Begriffsbildungen wird schließlich noch an einem Beispiel gezeigt. Nennen wir eine Abbildungsgruppe mit einer einzigen Erzeugenden ideal-zyklisch<fn xml:id="krull-1928-fn-3">Wegen des Wortes <q>idealzyklisch</q> vgl. Anm. <xref ref="krull-1928-fn-13" text="custom">13</xref>). <q>Erzeugende</q> ist auch hier in dem am Schlusse von <xref ref="krull-1928-sec-1" text="custom">§ 1</xref> präzisierten verallgemeinerten Sinn aufzufassen.</fn>, so gilt der Satz, daß der Normalkörper <m>\mathfrak{N}</m> dann und nur dann eine ideal-zyklische Abbildungsgruppe besitzt, wenn jeder endliche Unterkörper von <m>\mathfrak{N}</m> im üblichen Sinne zyklisch ist; ferner zeigt es sich, daß jede ideal-zyklische Gruppe dargestellt werden kann als direktes Produkt von höchstens abzählbar unendlich viel speziellen ideal-zyklischen Gruppen, die isomorph sind entweder zur Additionsgruppe des Restklassensystems nach einer Primzahlpotenz oder zur Additionsgruppe der ganzen <m>p</m>-adischen Zahlen.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="krull-1928-sec-1">
+    <title>Der allgemeine Fall <m>\mathfrak{U}</m></title>
+    <p>
+        Bei unsern Untersuchungen gehen wir von einem Grundkörper <m>\mathfrak{K}_0</m> aus, der in allen auftretenden Körpern als Unterkörper enthalten sein soll; die Bezeichnung <q>normal</q> bezieht sich stets auf das Verhältnis zu <m>\mathfrak{K}_0</m>. Ein Körper heißt endlich, abzählbar unendlich, beliebig (algebraisch über <m>\mathfrak{K}_0</m>), wenn er aus <m>\mathfrak{K}_0</m> durch Adjunktion einer Menge relativ zu <m>\mathfrak{K}_0</m> algebraischer Elemente von endlicher, abzählbar unendlicher, beliebiger Mächtigkeit entsteht. Endliche Normalkörper bezeichnen wir mit <m>\mathfrak{E}</m>, abzählbar unendliche mit <m>\mathfrak{A}</m>, beliebige mit <m>\mathfrak{U}</m> (oder gelegentlich auch mit <m>\mathfrak{N}</m>). Für die Permutationen (Isomorphismen, Automorphismen) eines Normalkörpers verwenden wir das Wort <q>Abbildungen</q>. Abbildungen werden mit kleinen, Abbildungsgruppen und Abbildungssysteme mit großen griechischen Buchstaben bezeichnet.
+    </p>
+    <p>
+        <!-- page 689 (PDF 695) -->
+        Nach Steinitz hat man bei beliebigem Ausgangskörper <m>\mathfrak{K}_0</m> zwischen algebraischen Erweiterungen erster und zweiter Art zu unterscheiden<!-- The page prints the footnote mark "1)" again here, a second reference to footnote 1. --> <xref ref="krull-1928-fn-1" text="custom">1)</xref>, und es ist bekannt, daß zur Erkenntnis des Aufbaus eines Erweiterungskörpers zweiter Art die Galoissche Theorie allein nicht ausreicht. Wir beschränken uns daher im folgenden ausschließlich auf Erweiterungen erster Art.
+    </p>
+    <p>
+        Es sei jetzt <m>\mathfrak{U}</m> ein fester Normalkörper über <m>\mathfrak{K}_0</m>, <m>\Gamma</m> sei die Galoissche Gruppe seiner Abbildungen. Zu jedem Unterkörper <m>\mathfrak{K}</m> von <m>\mathfrak{U}</m> gibt es eine eindeutig bestimmte Untergruppe <m>\Delta(\mathfrak{K})</m> von <m>\Gamma</m>, nämlich die größte Untergruppe von <m>\Gamma</m>, die die Eigenschaft hat, daß ihre sämtlichen Abbildungen den Körper <m>\mathfrak{K}</m> elementeweis ungeändert lassen; entsprechend bestimmt jede Untergruppe <m>\Delta</m> von <m>\Gamma</m> eindeutig einen <q>Invariantenkörper</q> <m>\mathfrak{K}(\Delta)</m>, nämlich den größten Unterkörper von <m>\mathfrak{K}</m><!-- As printed: "von 𝔎" (PDF 695). -->, dessen Elemente bei sämtlichen Abbildungen von <m>\Delta</m> ungeändert bleiben. Ist nun <m>\mathfrak{U} = \mathfrak{E}</m>, so gelten die <q>reziproken Gleichungen</q>
+        <md>
+            <!-- Original: (1) and (2); each formula is underlined on the page. -->
+            <mrow xml:id="krull-1928-eq-1" number="yes">\underline{\mathfrak{K}(\Delta(\mathfrak{K})) = \mathfrak{K}},</mrow>
+            <mrow xml:id="krull-1928-eq-2" number="yes">\underline{\Delta(\mathfrak{K}(\Delta)) = \Delta},</mrow>
+        </md>
+        <!-- The page sets the mark of footnote 4 in display (1), after its comma; PreTeXt allows no footnote in a display, so it hangs here, after the display. --><fn xml:id="krull-1928-fn-4">Formel <xref ref="krull-1928-eq-1"/> gilt nur für Erweiterungen erster Art. Der Beweis von Formel <xref ref="krull-1928-eq-1"/> kann am einfachsten nach dem Vorbild von D. § 6<!-- XREF: Dedekind's paper (footnote 2), not in this book --> geführt werden, nur muß man im allgemeinen Falle die Wohlordenbarkeit einer beliebigen algebraischen Erweiterung an Stelle der Abzählbarkeit einer algebraischen Erweiterung eines algebraischen Zahlkörpers benutzen.</fn>
+        und man erhält eine eindeutige umkehrbare Zuordnung zwischen den Unterkörpern von <m>\mathfrak{U}</m> und den Untergruppen von <m>\Gamma</m>, eine Zuordnung, deren Existenz eben den Hauptsatz der gewöhnlichen Galoisschen Theorie ausmacht. Ist hingegen <m>\mathfrak{U}</m> nicht endlich, so bleibt, wie von Dedekind<!-- The page prints the footnote mark "2)" again here, a second reference to footnote 2. --> <xref ref="krull-1928-fn-2" text="custom">2)</xref> gezeigt wurde, zwar die Gleichung <xref ref="krull-1928-eq-1"/> richtig, die Gleichung <xref ref="krull-1928-eq-2"/> aber verliert ihre Allgemeingültigkeit, es wird im allgemeinen <m>\Delta(\mathfrak{K}(\Delta))</m> eine echte Obergruppe von <m>\Delta</m> darstellen. Es erhebt sich also im Falle eines unendlichen <m>\mathfrak{U}</m> die Frage nach einer unabhängigen Charakterisierung derjenigen Untergruppen <m>\Delta</m> von <m>\Gamma</m>, die der Gleichung <m>\Delta(\mathfrak{K}(\Delta)) = \Delta</m> genügen. Ist <m>\mathfrak{E}</m> irgendein in <m>\mathfrak{U}</m> enthaltener endlicher Normalkörper, so vermittelt jede Abbildung <m>\gamma</m> von <m>\mathfrak{U}</m> eine Abbildung von <m>\mathfrak{E}</m>, die mit <m>\gamma_{\mathfrak{E}}</m> bezeichnet werden möge. Offenbar gilt die Gleichung <m>(\gamma \cdot \delta)_{\mathfrak{E}} = \gamma_{\mathfrak{E}} \cdot \delta_{\mathfrak{E}}</m>, und daraus folgt, daß die Gesamtheit derjenigen Abbildungen von <m>\mathfrak{E}</m>, die durch die Abbildungen einer Untergruppe <m>\Delta</m> von <m>\Gamma</m> vermittelt werden, eine Abbildungsgruppe von <m>\mathfrak{E}</m> darstellt, für die wir zweckmäßig die Schreibweise <m>\Delta_{\mathfrak{E}}</m> benutzen. Ist <m>\gamma_{\mathfrak{E}}</m> irgendeine feste Abbildung von <m>\mathfrak{E}</m>, so verstehen wir unter <m>\Phi(\gamma_{\mathfrak{E}})</m><fn xml:id="krull-1928-fn-5">Die Systeme <m>\Phi(\gamma_{\mathfrak{E}})</m> bilden die Nebengruppen bei der Zerlegung von <m>\Gamma</m> nach <m>\Delta(\mathfrak{E})</m>.</fn> dasjenige Teilsystem von <m>\Gamma</m>, das aus allen den Abbildungen <m>\delta</m> besteht,<!-- The mark after "besteht" is faint and looks like a period; read as a comma (PDF 695). --> die der Gleichung <m>\gamma_{\mathfrak{E}} = \delta_{\mathfrak{E}}</m> genügen. <em>Wir fassen nun die Elemente von <m>\Gamma</m> als
+        <!-- page 690 (PDF 696) -->
+        Punkte eines topologischen Raumes auf und ordnen dem Punkt <m>\gamma</m> als Umgebungen die sämtlichen Punktmengen <m>\Phi(\gamma_{\mathfrak{E}})</m> für beliebigen in <m>\mathfrak{U}</m> enthaltenen <m>\mathfrak{E}</m> zu.</em>
+    </p>
+    <p>
+        Auf diese Weise wird <m>\Gamma</m> zu einem brauchbaren topologischen Raum, denn es gelten die folgenden Tatsachen<fn xml:id="krull-1928-fn-6">In der Bezeichnung der Axiome schließe<!-- The word is worn on the page (PDF 696). --> ich mich an F. Hausdorff, <pubtitle>Grundzüge der Mengenlehre</pubtitle>, 2. Aufl., an.</fn>:
+    </p>
+    <p>
+        a) Der Punkt <m>\gamma</m> ist nach Definition von <m>\Phi(\gamma_{\mathfrak{E}})</m> in jeder seiner Umgebungen enthalten <mdash/> <em>Umgebungsaxiom A</em>.
+    </p>
+    <p>
+        b) Der Vereinigungskörper <m>\mathfrak{E}_1 + \mathfrak{E}_2</m> zweier endlicher Normalkörper <m>\mathfrak{E}_1</m> und <m>\mathfrak{E}_2</m> stellt selbst einen endlichen Normalkörper dar, und man verifiziert leicht, daß <m>\Phi(\gamma_{\mathfrak{E}_1 + \mathfrak{E}_2})</m> gleich ist dem Durchschnitt von <m>\Phi(\gamma_{\mathfrak{E}_1})</m> und <m>\Phi(\gamma_{\mathfrak{E}_2})</m>. Der Durchschnitt zweier Umgebungen ist also stets selbst eine Umgebung. <mdash/> <em>Umgebungsaxiom B.</em><fn xml:id="krull-1928-fn-7">Es sei hervorgehoben, daß unter b) und c) mehr bewiesen ist, als die Hausdorffschen Axiome B. und C. fordern: B. verlangt nur, daß der Durchschnitt zweier Umgebungen von <m>\gamma</m> eine Umgebung von <m>\gamma</m> <em>enthält</em>, nicht, daß er selbst eine Umgebung <em>ist</em>, wie für unsern Raum unter b) gezeigt wird. Nach C. soll jeder Punkt <m>\delta</m> einer Umgebung <m>\Phi</m> von <m>\gamma</m> eine Umgebung <m>\Psi</m> besitzen, die ganz in <m>\Phi</m> liegt. Unter c) dagegen wird die viel weitergehende Tatsache bewiesen, daß in <m>\Gamma</m> eine Umgebung von <m>\gamma</m> auch Umgebung jedes der in ihr enthaltenen Punkte ist.<!-- The footnote has three paragraphs on the page (the first ending "fordern:", the second "B. verlangt ...", the third "Nach C. ..."); a footnote holds no paragraphs, so they run on here. --></fn>
+    </p>
+    <p>
+        c) Ist <m>\delta</m> ein Punkt der Umgebung <m>\Phi(\gamma_{\mathfrak{E}})</m> von <m>\gamma</m>, so ist <m>\delta_{\mathfrak{E}} = \gamma_{\mathfrak{E}}</m>, <m>\Phi(\gamma_{\mathfrak{E}})</m> ist also auch Umgebung von <m>\delta</m>, jede Umgebung stellt eine offene Punktmenge dar. <mdash/> <em>Umgebungsaxiom C.</em><!-- The page prints the mark of footnote 7 here as well, after "C." (both marks are "7)"); the one footnote is attached to the first mark, after "B.". -->
+    </p>
+    <p>
+        d) Sind <m>\gamma</m> und <m>\delta</m> verschiedene Punkte von <m>\Gamma</m>, so gibt es mindestens einen <m>\mathfrak{E}</m>, für den <m>\gamma_{\mathfrak{E}} \neq \delta_{\mathfrak{E}}</m><!-- The page prints the old not-equal sign, which here looks like a heavy plus sign; set as \neq. --> ausfällt, und dann haben wir in <m>\Phi(\gamma_{\mathfrak{E}})</m> und <m>\Phi(\delta_{\mathfrak{E}})</m> zwei elementefremde Untermengen von <m>\Gamma</m>, deren eine eine Umgebung von <m>\gamma</m>, deren andere eine Umgebung von <m>\delta</m> ist. <mdash/> <em>Trennungsaxiom</em>.
+    </p>
+    <p>
+        Auf die Gültigkeit eines Abzählbarkeitsaxioms und auf die Metrisierbarkeit von <m>\Gamma</m> können wir nur im Falle <m>\mathfrak{U} = \mathfrak{A}</m> rechnen, auf den wir in <xref ref="krull-1928-sec-3" text="custom">§ 3</xref> zurückkommen. Vorerst brauchen wir bloß die Tatsache, daß mit Hilfe der Umgebungen in <m>\Gamma</m> die Begriffe des <em>Häufungspunktes</em> (Hp.) und der <em>abgeschlossenen Punktmenge</em> in üblicher Weise definiert werden können.
+    </p>
+    <!-- Original: Hauptsatz 1. -->
+    <theorem xml:id="krull-1928-hauptsatz-1">
+        <title>Hauptsatz 1</title>
+        <statement>
+            <p>
+                Jede Untergruppe <m>\Delta(\mathfrak{K})</m> aus <m>\Gamma</m> ist abgeschlossen, umgekehrt genügt jede abgeschlossene Untergruppe <m>\Delta^*</m> von <m>\Gamma</m> der Gleichung <m>\Delta(\mathfrak{K}(\Delta^*)) = \Delta^*</m>. Die Unterkörper von <m>\mathfrak{U}</m> entsprechen also eindeutig umkehrbar den abgeschlossenen Untergruppen von <m>\Gamma</m>.<fn xml:id="krull-1928-fn-8">Man beachte, daß der Hauptsatz auch für <m>\mathfrak{U} = \mathfrak{E}</m> gilt; denn dann ist <m>\Gamma</m> endlich und jede Untergruppe abgeschlossen.</fn>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- page 691 (PDF 697) -->
+        a) Es sei <m>\delta^*</m> ein Hp. von <m>\Delta(\mathfrak{K})</m>. Zu jedem Element <m>a</m> aus <m>\mathfrak{K}</m> gibt es einen <m>a</m> enthaltenden <m>\mathfrak{E}</m>, und nach Definition des Hp. muß es in <m>\Delta</m> ein der Gleichung <m>\delta_{\mathfrak{E}} = \delta^*_{\mathfrak{E}}</m> genügendes <m>\delta</m> geben. <m>a</m> bleibt daher nach der Definition von <m>\Delta(\mathfrak{K})</m> bei der Abbildung <m>\delta^*</m> ungeändert, d. h. <m>\delta^*</m> läßt den ganzen Körper <m>\mathfrak{K}</m> in Ruhe und gehört mithin zu <m>\Delta(\mathfrak{K})</m>. <mdash/> <m>\Delta(\mathfrak{K})</m> ist abgeschlossen.
+    </p>
+    <p>
+        b) Es sei <m>\Delta^*</m> abgeschlossen, <m>\mathfrak{K} = \mathfrak{K}(\Delta^*)</m>, <m>\mathfrak{E}</m> beliebig, <m>\mathfrak{K}_{\mathfrak{E}}</m> sei der Durchschnitt von <m>\mathfrak{K}</m> und <m>\mathfrak{E}</m>. <m>\mathfrak{K}_{\mathfrak{E}}</m> ist offenbar der Invariantenkörper der durch <m>\Delta^*</m> vermittelten Abbildungsgruppe <m>\Delta^*_{\mathfrak{E}}</m> von <m>\mathfrak{E}</m>, d. h. als Unterkörper von <m>\mathfrak{E}</m> genügt <m>\mathfrak{K}_{\mathfrak{E}}</m> der Gleichung <m>\mathfrak{K}_{\mathfrak{E}} = \mathfrak{K}(\Delta^*_{\mathfrak{E}})</m>, und daraus ergibt sich wegen der Endlichkeit von <m>\mathfrak{E}</m> weiter <m>\Delta^*_{\mathfrak{E}} = \Delta(\mathfrak{K}_{\mathfrak{E}})</m>.<fn xml:id="krull-1928-fn-9">Hierbei ist <m>\Delta^*_{\mathfrak{E}}</m> als Untergruppe der Gesamtabbildungsgruppe <m>\Gamma_{\mathfrak{E}}</m> von <m>\mathfrak{E}</m> aufgefaßt.</fn> Ist daher <m>\delta^*</m> ein Element aus <m>\Gamma</m>, das <m>\mathfrak{K}</m> und damit jeden <m>\mathfrak{K}_{\mathfrak{E}}</m> elementeweis ungeändert läßt, so muß <m>\delta^*_{\mathfrak{E}}</m> stets in <m>\Delta^*_{\mathfrak{E}}</m> enthalten sein, d. h. <m>\delta^*</m> ist Hp. von <m>\Delta^*</m> und gehört wegen der Abgeschlossenheitsvoraussetzung zu dieser Gruppe, die folglich der Gleichung <m>\Delta^* = \Delta(\mathfrak{K}(\Delta^*))</m> genügt.
+    </p>
+    <p>
+        Durch a) und b) ist der Beweis des Hauptsatzes bereits erledigt.
+    </p>
+    <p>
+        Gleichzeitig mit <m>\delta</m> ist stets auch <m>\delta^{-1}</m> und gleichzeitig mit <m>\gamma</m> und <m>\delta</m> stets auch <m>\gamma \cdot \delta</m> Hp. der Gruppe <m>\Delta</m>. Die abgeschlossene Hülle <m>\Delta^*</m> einer Gruppe <m>\Delta</m> ist daher selbst Gruppe, und aus Hauptsatz <xref ref="krull-1928-hauptsatz-1" text="custom">1</xref> folgt unmittelbar:
+    </p>
+    <!-- Original: Satz 1. -->
+    <theorem xml:id="krull-1928-satz-1">
+        <statement>
+            <p>
+                Die abgeschlossene Hülle <m>\Delta^*</m> der Gruppe <m>\Delta</m> ist die größte Untergruppe von <m>\Gamma</m>, die den zu <m>\Delta</m> gehörigen Invariantenkörper <m>\mathfrak{K}(\Delta)</m> elementeweis ungeändert läßt.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz 2. -->
+    <theorem xml:id="krull-1928-satz-2">
+        <statement>
+            <p>
+                Über abgeschlossene Gruppen gelten die folgenden Tatsachen:
+                <ol marker="a)">
+                    <li>
+                        Jede unendliche Untergruppe von <m>\Gamma</m> ist in sich dicht, jede abgeschlossene unendliche Untergruppe ist also perfekt.
+                    </li>
+                    <li>
+                        Ist <m>\Delta</m> kommutativ, so ist auch die abgeschlossene Hülle <m>\Delta^*</m> von <m>\Delta</m> kommutativ.
+                    </li>
+                    <li>
+                        Eine abgeschlossene Gruppe <m>\Delta^*</m> ist durch die Gesamtheit der Gruppen <m>\Delta^*_{\mathfrak{E}}</m> eindeutig bestimmt.
+                    </li>
+                    <li>
+                        Die abgeschlossene Gruppe <m>\Delta^*</m> ist dann und nur dann invariant in <m>\Gamma</m>, wenn für jedes <m>\mathfrak{E}</m> die Gruppe <m>\Delta^*_{\mathfrak{E}}</m> invariant ist in <m>\Gamma_{\mathfrak{E}}</m>.
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        a) Es genügt zu zeigen, daß das Einheitselement <m>\varepsilon</m> Hp. in <m>\Delta</m> ist, d. h. daß es zu jedem <m>\mathfrak{E}</m> in <m>\Delta</m> eine Abbildung <m>\delta \neq \varepsilon</m><!-- Old not-equal sign (a heavy plus), set as \neq. --> gibt, die <m>\mathfrak{E}</m> elementeweis ungeändert läßt. Das folgt aber unmittelbar aus dem Umstand, daß die Abbildungsgruppe <m>\Gamma_{\mathfrak{E}}</m> von <m>\mathfrak{E}</m> endlich ist,<!-- The mark after "ist" looks like a period; read as a comma (PDF 697). --> daß es also unter den unendlich vielen Elementen von <m>\Delta</m> sicher zwei verschiedene gibt, die dieselbe Abbildung von <m>\mathfrak{E}</m> vermitteln.
+    </p>
+    <p>
+        b) Man beachte, daß die Elemente <m>\gamma</m> und <m>\delta</m> dann und nur dann vertauschbar sind, wenn für jeden <m>\mathfrak{E}</m> die Gleichung <m>\gamma_{\mathfrak{E}} \cdot \delta_{\mathfrak{E}} = \delta_{\mathfrak{E}} \cdot \gamma_{\mathfrak{E}}</m> gilt!
+    </p>
+    <p>
+        <!-- page 692 (PDF 698) -->
+        c) Die Behauptung folgt aus der Tatsache, daß durch die <m>\Delta^*_{\mathfrak{E}}</m> die isolierten Punkte und die Hp. von <m>\Delta^*</m> eindeutig bestimmt sind.
+    </p>
+    <p>
+        d) Ist jedes <m>\Delta^*_{\mathfrak{E}}</m> invariant in <m>\Gamma_{\mathfrak{E}}</m>, so ergibt sich aus der Gleichung <m>(\beta^{-1} \cdot \alpha \cdot \beta)_{\mathfrak{E}} = \beta_{\mathfrak{E}}^{-1} \cdot \alpha_{\mathfrak{E}} \cdot \beta_{\mathfrak{E}}</m>, daß für beliebige <m>\alpha</m> aus <m>\Delta^*</m> und beliebige <m>\beta</m> aus <m>\Gamma</m> das Element <m>\beta^{-1} \cdot \alpha \cdot \beta</m> stets einen Hp. von <m>\Delta^*</m> darstellt, also zu <m>\Delta^*</m> gehört. <m>\Delta^*</m> ist daher invariant in <m>\Gamma</m>. Der Beweis der Umkehrung ist trivial.
+    </p>
+    <p>
+        Die Bedeutung des Invarianzkriteriums von Satz <xref ref="krull-1928-satz-2" text="custom">2d)</xref> liegt darin, daß die abgeschlossenen invarianten Untergruppen von <m>\Gamma</m> eindeutig umkehrbar den Normalunterkörpern von <m>\mathfrak{U}</m> entsprechen.
+    </p>
+    <p>
+        Wir schließen den Paragraphen mit einer Definition, die vor allem in <xref ref="krull-1928-sec-3" text="custom">§ 3</xref> und <xref ref="krull-1928-sec-4" text="custom">§ 4</xref> wichtig sein wird:
+    </p>
+    <!-- Original: unnumbered definition in italics, without a heading (PDF 698) -->
+    <definition xml:id="krull-1928-def-erzeugende">
+        <statement>
+            <p>
+                Die Elementemenge <m>M</m> aus <m>\Gamma</m> heißt ein <q>volles System von Erzeugenden</q> der abgeschlossenen Gruppe <m>\Delta^*</m>, wenn <m>\Delta^*</m> die abgeschlossene Hülle der kleinsten Gruppe <m>\Delta</m> ist, die die sämtlichen Elemente von <m>M</m> enthält.
+            </p>
+        </statement>
+    </definition>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="krull-1928-sec-2">
+    <title>Existenz von nichtabgeschlossenen Untergruppen</title>
+    <p>
+        Es soll jetzt gezeigt werden, daß <m>\Gamma</m>, falls unendlich, stets nichtabgeschlossene Untergruppen enthält. Im allgemeinen Fall muß der Beweis dieser Tatsache im wesentlichen auf Grund von körpertheoretischen Überlegungen geführt werden.
+    </p>
+    <!-- Original: Hilfssatz 1. -->
+    <lemma xml:id="krull-1928-hilfssatz-1">
+        <statement>
+            <p>
+                Ist <m>\mathfrak{U}_1</m> ein Normalunterkörper von <m>\mathfrak{U}</m>, <m>\gamma_{\mathfrak{U}_1}</m> eine Abbildung von <m>\mathfrak{U}_1</m>, so gibt es für <m>\mathfrak{U}_1 \neq \mathfrak{U}</m><!-- Old not-equal sign (a heavy plus), set as \neq. --> stets mindestens zwei verschiedene Abbildungen von <m>\mathfrak{U}</m>, die gerade die Abbildung <m>\gamma_{\mathfrak{U}_1}</m> von <m>\mathfrak{U}_1</m> vermitteln.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Der Beweis kann im wesentlichen nach Dedekindschem Vorbild geführt werden<fn xml:id="krull-1928-fn-10">Vgl. D. § 4, Satz IV.<!-- XREF: Dedekind's paper (footnote 2), not in this book --></fn>; nur muß man an Stelle der Abzählbarkeit der algebraischen Zahlen die Wohlordenbarkeit von <m>\mathfrak{U}</m> zu Hilfe nehmen.
+    </p>
+    <!-- Original: Hilfssatz 2. -->
+    <lemma xml:id="krull-1928-hilfssatz-2">
+        <statement>
+            <p>
+                Die Abbildungsgruppe <m>\Gamma</m> eines unendlichen Normalkörpers ist niemals abzählbar.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Der Beweis folgt nach bekannten Schlüssen aus Hilfssatz <xref ref="krull-1928-hilfssatz-1" text="custom">1</xref> sowie aus der Tatsache, daß zwischen <m>\mathfrak{U}</m> und dem Grundkörper eine abzählbare Kette <m>\mathfrak{U}_1, \mathfrak{U}_2, \mathfrak{U}_3, \dots</m> von Normalkörpern eingeschaltet werden kann, bei der <m>\mathfrak{U}_{i+1}</m> jeweils einen echten Oberkörper von <m>\mathfrak{U}_i</m> darstellt.
+    </p>
+    <!-- Original: Hauptsatz 2. -->
+    <theorem xml:id="krull-1928-hauptsatz-2">
+        <title>Hauptsatz 2</title>
+        <statement>
+            <p>
+                Die Abbildungsgruppe <m>\Gamma</m> eines unendlichen Normalkörpers <m>\mathfrak{U}</m> enthält stets nichtabgeschlossene Untergruppen.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- page 693 (PDF 699) -->
+        Da <m>\Gamma</m> unendlich ist, gibt es mindestens eine abzählbare Untergruppe <m>\Delta</m>, die nach Hilfssatz <xref ref="krull-1928-hilfssatz-2" text="custom">2</xref> sicher von ihrer abgeschlossenen Hülle <m>\Delta^*</m> verschieden ist, weil nach Satz <xref ref="krull-1928-satz-1" text="custom">1</xref> die Gruppe <m>\Delta^*</m> die Abbildungsgruppe von <m>\mathfrak{U}</m> über dem Grundkörper <m>\mathfrak{K}(\Delta)</m> darstellt.
+    </p>
+    </section>
+
+    <!-- Original: § 3. (its footnote 11 is on the heading "Der Fall 𝔄"; PreTeXt allows no footnote in a title, so it hangs on the first words of the section) -->
+    <section xml:id="krull-1928-sec-3">
+    <title>Der Fall <m>\mathfrak{A}</m></title>
+    <p>
+        Wir untersuchen<fn xml:id="krull-1928-fn-11">Ursprünglich hatte ich bei meinen Untersuchungen nur den Fall <m>\mathfrak{U} = \mathfrak{A}</m> im Auge. Auf die Möglichkeit der Verallgemeinerung auf beliebige Erweiterungen machte mich J. v. Neumann aufmerksam.</fn> jetzt den Fall <m>\mathfrak{U} = \mathfrak{A}</m> genauer, der z. B. immer dann vorliegt, wenn wir es mit algebraischen Zahlkörpern zu tun haben. In <m>\mathfrak{U}</m> gibt es eine, und damit unendlich viele <q><em>Körperfundamentalfolgen <m>\{\mathfrak{E}_i\}</m></em></q> mit den folgenden Eigenschaften: 1. <m>\mathfrak{E}_{i+1}</m> ist Erweiterungskörper von <m>\mathfrak{E}_i</m>. 2. <m>\mathfrak{A}</m> ist Vereinigungskörper der sämtlichen <m>\mathfrak{E}_i</m> <m>(\mathfrak{A} = \mathfrak{E}_1 + \mathfrak{E}_2 + \mathfrak{E}_3 + \dots)</m>. Für die weiteren Untersuchungen von <xref ref="krull-1928-sec-3" text="custom">§ 3</xref> legen wir eine feste Fundamentalfolge <m>\{\mathfrak{E}_i\}</m> zugrunde und bezeichnen mit <m>\gamma_i^{(k)}</m> <m>(\kappa = 1, 2, \dots, r_i)</m><!-- As printed: the superscript is an italic k (with an ascender), the running index in the parentheses a Greek kappa (PDF 699). --> (statt mit <m>\gamma_{\mathfrak{E}_i}^{(k)}</m>) die endlich viel verschiedenen Abbildungen von <m>\mathfrak{E}_i</m>. Das System <m>\Sigma</m> der abzählbar unendlich viel Umgebungen <m>\Phi(\gamma_i^{(k)})</m> <m>(i = 1, 2, \dots)</m> bildet ein <q>volles Umgebungssystem</q> im Hausdorffschen Sinne, d. h. <em>der Raum <m>\Gamma</m> genügt dem zweiten Abzählbarkeitsaxiom.</em> In Zukunft werden außer den <m>\Phi(\gamma_i^{(k)})</m> keine weiteren Umgebungen benutzt.
+    </p>
+    <p>
+        Eine <em>Umgebungsfolge</em> <m>\{\Phi(\gamma_i^{(k_i)})\}</m> <m>(i = 1, 2, \dots)</m> heißt <q><em>Fundamentalfolge</em></q>, wenn <m>\Phi(\gamma_{i+1}^{(k_{i+1})})</m> stets in <m>\Phi(\gamma_i^{(k_i)})</m> enthalten ist, d. h. wenn <m>\gamma_i^{(k_i)}</m> jeweils die durch <m>\gamma_{i+1}^{(k_{i+1})}</m> vermittelte Abbildung von <m>\mathfrak{E}_i</m> darstellt.
+    </p>
+    <!-- Original: Satz 3. -->
+    <theorem xml:id="krull-1928-satz-3">
+        <statement>
+            <p>
+                Die Punkte <m>\gamma</m> von <m>\Gamma</m> entsprechen eindeutig umkehrbar den Umgebungsfundamentalfolgen <m>\{\Phi(\gamma_i^{(k_i)})\}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Ist einerseits <m>\gamma</m> aus <m>\Gamma</m> gegeben, und bedeutet <m>\gamma_i^{(k_i)}</m> die durch <m>\gamma</m> vermittelte Abbildung von <m>\mathfrak{E}_i</m>, so stellt <m>\{\Phi(\gamma_i^{(k_i)})\}</m> eine durch <m>\gamma</m> eindeutig bestimmte Umgebungsfundamentalfolge dar; ist andrerseits <m>\{\Phi(\gamma_i^{(k_i)})\}</m> vorgelegt, so liefert die Abbildungsfolge <m>\{\gamma_i^{(k_i)}\}</m> der Körper <m>\mathfrak{E}_i</m> eine bestimmte Abbildung <m>\gamma</m> von <m>\mathfrak{A}</m>, die ihrerseits für jedes <m>i</m> gerade die Abbildung <m>\gamma_i^{(k_i)}</m> von <m>\mathfrak{E}_i</m> vermittelt.
+    </p>
+    <!-- Original: Satz 4. -->
+    <theorem xml:id="krull-1928-satz-4">
+        <statement>
+            <p>
+                Der Raum <m>\Gamma</m> ist kompakt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es sei <m>\mathfrak{U}</m> irgendeine unendliche Untermenge von <m>\Gamma</m>. Da es nur endlich viel verschiedene Abbildungen <m>\gamma_1^{(k)}</m> gibt, muß eine unendliche Untermenge <m>\mathfrak{U}_1</m> von <m>\mathfrak{U}</m> existieren, deren Punkte sämtlich in ein und derselben festen Umgebung <m>\Phi(\gamma_1^{(k_1)})</m> liegen. Ebenso muß <m>\mathfrak{U}_1</m> eine unendliche Untermenge <m>\mathfrak{U}_2</m> besitzen, die ganz in einer festen (in <m>\Phi(\gamma_1^{(k_1)})</m> enthaltenen) Umgebung
+        <!-- page 694 (PDF 700) -->
+        <m>\Phi(\gamma_2^{(k_2)})</m> liegt usw. Man sieht, es gibt eine Umgebungsfundamentalfolge <m>\{\Phi(\gamma_i^{(k_i)})\}</m>, deren Glieder sämtlich unendlich viel Elemente von <m>\mathfrak{U}</m> enthalten, und der durch <m>\{\Phi(\gamma_i^{(k_i)})\}</m> nach Satz <xref ref="krull-1928-satz-3" text="custom">3</xref> bestimmte Punkt <m>\gamma</m> ist Hp. von <m>\mathfrak{U}</m>.
+    </p>
+    <!-- Original: Satz 5. -->
+    <theorem xml:id="krull-1928-satz-5">
+        <statement>
+            <p>
+                Jede perfekte Untermenge von <m>\Gamma</m> ist nicht abzählbar.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Beweis auf Grund von Satz <xref ref="krull-1928-satz-3" text="custom">3</xref> nach der vom <m>n</m>-dimensionalen Kontinuum her geläufigen Methode. Kombiniert man Satz <xref ref="krull-1928-satz-5" text="custom">5</xref> mit Satz <xref ref="krull-1928-satz-2" text="custom">2a</xref>, so ergibt sich sofort, daß jede abzählbare Untergruppe von <m>\Gamma</m> nicht abgeschlossen ist. <em>Hauptsatz <xref ref="krull-1928-hauptsatz-2" text="custom">2</xref> kann daher für <m>\mathfrak{U} = \mathfrak{A}</m> ohne Benutzung des Wohlordnungssatzes mit ganz einfachen topologischen Überlegungen bewiesen werden.</em>
+    </p>
+    <!-- Original: unnumbered definition in italics, without a heading (PDF 700) -->
+    <definition xml:id="krull-1928-def-abstand">
+        <statement>
+            <p>
+                Liegen die Punkte <m>\gamma</m> und <m>\gamma'</m> in ein und derselben Umgebung <m>\Phi(\gamma_{i-1}^{(k_{i-1})})</m>, aber in verschiedenen Umgebungen <m>\Phi(\gamma_i^{(k)})</m> und <m>\Phi(\gamma_i^{(l)})</m>, so soll <m>i^{-1}</m> als der <q>Abstand <m>|\gamma - \gamma'|</m></q> von <m>\gamma</m> und <m>\gamma'</m> bezeichnet werden<fn xml:id="krull-1928-fn-12">Unter <m>\Phi(\gamma_0^{(1)})</m> versteht man zweckmäßig den Gesamtraum <m>\Gamma</m>. Der Abstand eines Punktes von sich selbst ist gleich 0 zu setzen.</fn>.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        Man verifiziert leicht, daß bei dieser Abstandsdefinition die Dreiecksungleichung in der Form <m>|\alpha - \gamma| \leqq \max(|\alpha - \beta|, |\beta - \gamma|)</m> erfüllt ist, daß also durch unsere Festsetzung <m>\Gamma</m> zu einem brauchbaren metrischen Raum gemacht wird. Als den <em>absoluten Betrag</em> eines Elementes <m>\gamma</m> aus <m>\Gamma</m> bezeichnet man zweckmäßig seinen Abstand von der Identität <m>\varepsilon</m>.
+    </p>
+    <p>
+        Nennen wir eine Folge mit einem einzigen Hp. <em>konvergent</em>, so gilt:
+    </p>
+    <!-- Original: Satz 6. -->
+    <theorem xml:id="krull-1928-satz-6">
+        <statement>
+            <p>
+                Die Folge <m>\{\gamma^{(k)}\}</m> ist dann und nur dann konvergent, wenn das <q>Cauchysche Konvergenzkriterium</q> erfüllt ist, d. h. wenn <m>|\gamma^{(k)} - \gamma^{(l)}|</m><!-- The closing bar is broken on the page, only its top showing (PDF 700). --> (<m>k \geqq l</m>, sonst beliebig) mit wachsendem <m>k</m> gegen 0 geht.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Beweis ohne wesentliche Schwierigkeit nach üblichem Schema. Um zu zeigen, daß das Kriterium notwendig ist, braucht man Satz <xref ref="krull-1928-satz-4" text="custom">4</xref>, um zu zeigen, daß es hinreicht, Satz <xref ref="krull-1928-satz-3" text="custom">3</xref>.
+    </p>
+    <p>
+        Ein <em>unendliches Produkt</em> <m>\gamma^{(1)} \cdot \gamma^{(2)} \cdot \gamma^{(3)} \cdot \dots</m> heiße <em>konvergent</em> mit dem Grenzwert <m>\gamma</m>, wenn die Folge <m>\{\delta^{(i)} = \gamma^{(1)} \cdot \gamma^{(2)} \cdot \dots \cdot \gamma^{(i)}\}</m> gegen <m>\gamma</m> konvergiert.
+    </p>
+    <!-- Original: Satz 4. (As printed: a second "Satz 4", between Satz 6 and Satz 7; PDF 700) -->
+    <theorem xml:id="krull-1928-satz-4b">
+        <statement>
+            <p>
+                Das unendliche Produkt <m>\gamma^{(1)} \cdot \gamma^{(2)} \cdot \gamma^{(3)} \cdot \dots</m> konvergiert dann und nur dann, wenn die Folge <m>\{\gamma^{(i)}\}</m> gegen die Identität konvergiert.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Beweis nach bekannten Mustern. Daß die Bedingung hinreicht, folgt aus der Tatsache, daß in <m>\Gamma</m> der absolute Betrag eines Produktes nie größer ist als der absolute Betrag des absolut größten Faktors.
+    </p>
+    <p>
+        Unter dem <q>gewöhnlichen 1. Gruppenpostulat</q> wollen wir die Tatsache verstehen, daß in einer Gruppe <m>\Delta</m> mit <m>\gamma</m> und <m>\delta</m> stets auch das Produkt <m>\gamma \cdot \delta</m> vorkommen muß, das <q><em>verschärfte 1. Gruppenpostulat</em></q> dagegen soll identisch sein mit der folgenden Forderung:
+    </p>
+    <!-- page 695 (PDF 701) -->
+    <!-- Original: unnumbered postulate in italics, without a heading (PDF 701) -->
+    <axiom xml:id="krull-1928-postulat">
+        <statement>
+            <p>
+                Sind <m>\gamma^{(1)}, \gamma^{(2)}, \gamma^{(3)}, \dots</m> irgendwelche endlich oder abzählbar unendlich viele Elemente aus <m>\Delta</m>, so enthält <m>\Delta</m> auch das Produkt <m>\gamma^{(1)} \cdot \gamma^{(2)} \cdot \gamma^{(3)} \cdot \dots</m> sofern nur dasselbe bei unendlich viel Komponenten (in einem vorher zu präzisierenden Sinn) konvergiert.
+            </p>
+        </statement>
+    </axiom>
+    <p>
+        Eine Untergrugpe<!-- As printed: "Untergrugpe" (PDF 701). --> von <m>\Gamma</m>, die dem verschärften 1. Gruppenpostulat genügt, soll <q><em>scharfe Untergruppe</em></q> heißen.
+    </p>
+    <!-- Original: Satz 7. -->
+    <theorem xml:id="krull-1928-satz-7">
+        <statement>
+            <p>
+                Die scharfen Untergruppen von <m>\Gamma</m> sind identisch mit den abgeschlossenen Untergruppen.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        a) Ist <m>\gamma^{(1)} \cdot \gamma^{(2)} \cdot \gamma^{(3)} \cdot \dots</m> ein konvergentes Produkt von Elementen aus <m>\Delta</m> mit dem Grenzwert <m>\gamma</m>, so ist <m>\gamma</m> Hp. von <m>\Delta</m>. <mdash/> Die abgeschlossenen Untergruppen von <m>\Gamma</m> sind also scharfe Untergruppen.
+    </p>
+    <p>
+        b) Ist <m>\gamma</m> Hp. von <m>\Delta</m>, <m>\{\delta^{(i)}\}</m> eine Folge aus <m>\Delta</m> mit dem Grenzwert <m>\gamma</m>, <m>\gamma^{(i)} = \delta^{(i-1)^{-1}} \cdot \delta^{(i)}</m> <m>(\delta^{(0)} = \varepsilon)</m>, so ist <m>\gamma = \gamma^{(1)} \cdot \gamma^{(2)} \cdot \gamma^{(3)} \cdot \dots</m>, die scharfen Untergruppen aus <m>\Gamma</m> sind also abgeschlossen.
+    </p>
+    <!-- Original: Hauptsatz 3. -->
+    <theorem xml:id="krull-1928-hauptsatz-3">
+        <title>Hauptsatz 3</title>
+        <statement>
+            <p>
+                Um den eineindeutigen Zusammenhang zwischen den Unterkörpern von <m>\mathfrak{A}</m> und den Untergruppen von <m>\Gamma</m> herzustellen, genügt es, bei der Gruppendefinition an Stelle des gewöhnlichen 1. Gruppenpostulates das verschärfte 1. Gruppenpostulat (mit dem oben auseinandergesetzten Konvergenzbegriff) zugrunde zu legen.
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: Satz 8. -->
+    <theorem xml:id="krull-1928-satz-8">
+        <statement>
+            <p>
+                Jede scharfe Untergruppe <m>\Delta</m> von <m>\Gamma</m> besitzt (im Sinne von <xref ref="krull-1928-sec-1" text="custom">§ 1</xref>) ein volles System von höchstens abzählbar unendlich viel Erzeugenden.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es seien <m>\Phi(\gamma_i^{(l)})</m> <m>(i = 1, 2, \dots;\ l = l_1, l_2, \dots, l_{m_i})</m> diejenigen unter den Umgebungen <m>\Phi(\gamma_i^{(k)})</m>, in denen Punkte von <m>\Delta</m> vorkommen, <m>\gamma^{(i, l)}</m> sei jeweils ein in <m>\Phi(\gamma_i^{(l)})</m> vorkommendes Element aus <m>\Delta</m>. Dann bilden offenbar die abzählbar unendlich viel Elemente <m>\gamma^{(i, l)}</m> ein volles System von Erzeugenden von <m>\Delta</m>. <mdash/> Man erkennt schließlich noch leicht die Richtigkeit der folgenden Tatsache:
+    </p>
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 701) -->
+    <fact xml:id="krull-1928-fact-erzeugende">
+        <statement>
+            <p>
+                Ist <m>\mathfrak{U}</m> ein volles System von Erzeugenden der scharfen Gruppe <m>\Delta</m>, so besteht <m>\Delta</m> aus allen endlichen und konvergent unendlichen Produkten, die<!-- The d of "die" is broken on the page and reads like "lie" (PDF 701). --> man aus den Elementen von <m>\mathfrak{U}</m> und ihren Reziproken bilden kann.
+            </p>
+        </statement>
+    </fact>
+    </section>
+
+    <!-- Original: § 4. (its footnote 13 is on the heading "Ideal-zyklische Abbildungsgruppen"; PreTeXt allows no footnote in a title, so it hangs on the first words of the section) -->
+    <section xml:id="krull-1928-sec-4">
+    <title>Ideal-zyklische Abbildungsgruppen</title>
+    <p>
+        Die Abbildungsgruppe<fn xml:id="krull-1928-fn-13">Ich spreche von <q>idealzyklischen</q> Gruppen, weil die idealzyklischen Abbildungsgruppen ideale Abelsche Gruppen sind im Sinne von H. Prüfer: <articletitle><q>Theorie der Abelschen Gruppen: II. Ideale Gruppen</q></articletitle> (<pubtitle>Math. Zeitschr.</pubtitle> 22 (1925), S. 222<ndash/>249). Allgemeiner sind, soweit ich sehe, die sämtlichen Abelschen Abbildungsgruppen samt ihren <!-- the footnote continues on page 696 (PDF 702) --> abgeschlossenen Untergruppen im Prüferschen Sinne <q>ideal</q>, während den nichtabgeschlossenen Untergruppen diese Eigenschaft nicht zukommt. Doch wäre der hier vorliegende Zusammenhang noch genauer zu untersuchen. Die idealzyklischen Abbildungsgruppen sind sämtlich isomorph zu (echten oder unechten) Quotientengruppen der Additionsgruppe derjenigen <q>idealen Zahlen</q>, die H. Prüfer in der Arbeit: <articletitle><q>Begründung der algebraischen Zahlentheorie</q></articletitle> (<pubtitle>Math. Annalen</pubtitle> 94 (1925), S. 198<ndash/>243) den gewöhnlichen ganzen Zahlen zugeordnet hat. Man könnte die Theorie der idealzyklischen Abbildungsgruppen auf die Herstellung des Zusammenhanges mit der zuletzt erwähnten Prüferschen Arbeit gründen. Doch führt bei unserem Ausgangspunkt der im Text eingeschlagene Weg wohl rascher zum Ziel.<!-- The footnote has two paragraphs on the page (the second beginning "Die idealzyklischen Abbildungsgruppen ..."); a footnote holds no paragraphs, so they run on here. --></fn> <m>Z</m> eines Normalkörpers <m>\mathfrak{Z}</m> soll <q><em>ideal-zyklisch</em></q> heißen, wenn <m>\mathfrak{Z}</m><!-- As printed: the Fraktur 𝔃 (the field), where the group Z might be expected (PDF 701). --> (im Sinne von <xref ref="krull-1928-sec-3" text="custom">§ 3</xref>) durch ein einziges Element erzeugt
+        <!-- page 696 (PDF 702) -->
+        wird. Eine ideal-zyklische Gruppe ist nach Satz <xref ref="krull-1928-satz-2" text="custom">2</xref> stets kommutativ.<!-- A speck stands before "kommutativ" on the page (PDF 702). --> Ferner gilt:
+    </p>
+    <!-- Original: Satz 9. -->
+    <theorem xml:id="krull-1928-satz-9">
+        <statement>
+            <p>
+                Besitzt der Normalkörper <m>\mathfrak{Z}</m> eine ideal-zyklische Abbildungsgruppe <m>Z</m>, so ist jeder endliche Normalunterkörper von <m>\mathfrak{Z}</m>, d. h. in diesem Falle jeder endliche Unterkörper von <m>\mathfrak{Z}</m>, im üblichen Sinne zyklisch.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es sei <m>\gamma</m> irgendein erzeugendes Element von <m>Z</m>, <m>H</m> die Gruppe der positiven und negativen Potenzen von <m>\gamma</m>. Dann muß es in <m>H</m> stets ein Element geben, das eine beliebig vorgeschriebene Abbildung eines beliebig in <m>\mathfrak{Z}</m> enthaltenen <m>\mathfrak{E}</m> vermittelt. Daraus folgt aber, daß die Abbildungsgruppe von <m>\mathfrak{E}</m> zu einer Quotientengruppe von <m>H</m> isomorph und damit zyklisch ist, d. h. <m>\mathfrak{E}</m> stellt einen zyklischen Körper im üblichen Sinne dar. <mdash/> Es handelt sich jetzt um die Umkehrung von Satz <xref ref="krull-1928-satz-9" text="custom">9</xref>. Wir führen zu diesem Zweck die folgenden Abkürzungen und Begriffsbildungen ein:
+    </p>
+    <p>
+        <m>\mathfrak{Z}p^r</m> <m>(r = 1, 2, \dots)</m> möge einen endlichen zyklischen Körper vom Primzahlpotenzgrad <m>p^r</m> bedeuten; unter <m>\mathfrak{Z}p^\infty</m> hingegen möge ein abzählbar unendlicher Normalkörper verstanden werden, zu dem im Sinne von <xref ref="krull-1928-sec-3" text="custom">§ 3</xref> eine erzeugende Körperfundamentalfolge von der speziellen Gestalt <m>\{\mathfrak{E}_i = \mathfrak{Z}p^i\}</m> gehört. <m>\mathfrak{Z}p^\infty</m> besitzt außer den in der definierenden Fundamentalfolge auftretenden <m>\mathfrak{Z}p^i</m> keine weiteren nichttrivialen Unterkörper. In dem Symbol <m>\mathfrak{Z}p^r</m> kann in Zukunft <m>r</m> sowohl eine endliche positive Zahl als auch <m>\infty</m> bedeuten.
+    </p>
+    <p>
+        Wir nennen den Körper <m>\mathfrak{K}</m> das <em>direkte Produkt</em> der endlich oder abzählbar unendlich vielen Unterkörper <m>\mathfrak{K}_1, \mathfrak{K}_2, \mathfrak{K}_3, \dots</m><!-- A speck stands before "𝔎_1" on the page (PDF 702). --> und schreiben <m>\mathfrak{K} = \mathfrak{K}_1 \cdot \mathfrak{K}_2 \cdot \mathfrak{K}_3 \cdot \dots</m>, wenn erstens <m>\mathfrak{K}</m> Vereinigungskörper der <m>\mathfrak{K}_i</m> ist, und wenn zweitens <m>\mathfrak{K}_i</m> mit dem Vereinigungskörper der sämtlichen <m>\mathfrak{K}_k</m> <m>(k \neq i)</m><!-- Old not-equal sign (a heavy plus), set as \neq. --> nur den Grundkörper als Durchschnitt gemein hat.
+    </p>
+    <!-- Original: Satz 10. -->
+    <theorem xml:id="krull-1928-satz-10">
+        <statement>
+            <p>
+                Ist jeder endliche Unterkörper des Normalkörpers <m>\mathfrak{Z}</m> im üblichen Sinne zyklisch, so besitzt <m>\mathfrak{Z}</m> eine (eindeutig bestimmte) direkte Produktdarstellung <m>\mathfrak{Z} = \mathfrak{Z}p_1^{r_1} \cdot \mathfrak{Z}p_2^{r_2} \cdot \mathfrak{Z}p_3^{r_3} \cdot \dots</m>, wobei die Primzahlen <m>p_i</m> sämtlich verschieden sind.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        a) Es sei <m>\mathfrak{Z}_p</m> der Vereinigungskörper aller der endlichen Unterkörper von <m>\mathfrak{Z}</m>, deren Grad eine Potenz von <m>p</m> ist. Dann gilt die Gleichung
+        <!-- page 697 (PDF 703) -->
+        <m>\mathfrak{Z} = \mathfrak{Z}_{p_1} \cdot \mathfrak{Z}_{p_2} \cdot \mathfrak{Z}_{p_3} \cdot \dots</m><!-- The subscripts of the p's are blurred on the page and read as 1, 2, 3 (PDF 703). -->, weil jeder endliche zyklische Körper als direktes Produkt von zyklischen Körpern von Primzahlpotenzgrad dargestellt werden kann. (Das Produkt ist dabei nur über diejenigen Primzahlen <m>p</m> zu erstrecken, für die <m>\mathfrak{Z}</m> wirklich einen Unterkörper enthält,<!-- The mark after "enthält" looks like a period; read as a comma (PDF 703). --> dessen Grad eine positive Potenz von <m>p</m> ist.)
+    </p>
+    <p>
+        b) <m>\mathfrak{Z}_p</m> ist ein <m>\mathfrak{Z}p^r</m>, denn der Vereinigungskörper zweier endlicher zyklischer Körper <m>\mathfrak{Z}p^{n_1}</m> und <m>\mathfrak{Z}p^{n_2}</m> <m>(n_2 \geqq n_1)</m> ist dann und nur dann selbst zyklisch, wenn <m>\mathfrak{Z}p^{n_1}</m> in <m>\mathfrak{Z}p^{n_2}</m> enthalten ist. Durch a) und b) ist die Existenz der in Satz <xref ref="krull-1928-satz-10" text="custom">10</xref> geforderten Produktzerlegung bewiesen. Auch die Eindeutigkeit läßt sich ohne Schwierigkeit zeigen.
+    </p>
+    <!-- Original: Satz 11. -->
+    <theorem xml:id="krull-1928-satz-11">
+        <statement>
+            <p>
+                Satz <xref ref="krull-1928-satz-9" text="custom">9</xref> läßt sich umkehren, d. h. es gilt: Ein Normalkörper <m>\mathfrak{Z}</m> besitzt dann und nur dann eine idealzyklische Abbildungsgruppe <m>Z</m>, wenn jeder endliche Unterkörper von <m>\mathfrak{Z}</m> im üblichen Sinne zyklisch ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In der Tat, genügt <m>\mathfrak{Z}</m> der angegebenen Voraussetzung, so besitzt <m>\mathfrak{Z}</m> nach Satz <xref ref="krull-1928-satz-10" text="custom">10</xref> eine direkte Produktdarstellung <m>\mathfrak{Z} = \mathfrak{Z}p_1^{r_1} \cdot \mathfrak{Z}p_2^{r_2} \cdot \mathfrak{Z}p_3^{r_3} \cdot \dots</m>, und es gibt in <m>Z</m> ein Element <m>\gamma</m>, das für jedes <m>i</m> eine von der Identität verschiedene Abbildung des in <m>\mathfrak{Z}p_i^{r_i}</m> enthaltenen <m>\mathfrak{Z}p</m><!-- As printed: "𝔃p", without an index or exponent (PDF 703). --> vermittelt. Bedeutet <m>H</m> die Gruppe der positiven und negativen Vielfachen von <m>\gamma</m>, so gilt für <m>\mathfrak{E} = \mathfrak{Z}p_1^{\rho_1} \cdot \mathfrak{Z}p_2^{\rho_2} \cdot \dots \cdot \mathfrak{Z}p_\nu^{\rho_\nu}</m> <m>(\rho_i \leqq r_i;\ \nu \text{ endlich})</m> und damit für jeden in <m>\mathfrak{Z}</m> enthaltenen <m>\mathfrak{E}</m> die Gleichung <m>Z_{\mathfrak{E}} = H_{\mathfrak{E}}</m>;<fn xml:id="krull-1928-fn-14">Es wird also hier die Tatsache benutzt, daß das Element <m>\gamma_{\mathfrak{E}}</m> Erzeugendes der Abbildungsgruppe <m>Z_{\mathfrak{E}}</m> des endlichen zyklischen Körpers <m>\mathfrak{Z}_{\mathfrak{E}}</m> ist, wenn bei der Abbildung <m>\gamma_{\mathfrak{E}}</m> keiner der in <m>\mathfrak{Z}_{\mathfrak{E}}</m> enthaltenen zyklischen Körper vom Primzahlgrad elementeweis ungeändert bleibt.<!-- The subscripts in this footnote are tiny and read as Fraktur 𝔈, as in the text (PDF 703). --></fn> daraus folgt aber, daß <m>Z</m> mit der abgeschlossenen Hülle von <m>H</m> identisch und mithin idealzyklisch ist.
+    </p>
+    <p>
+        Satz <xref ref="krull-1928-satz-11" text="custom">11</xref> zeigte die Zweckmäßigkeit der folgenden Definition:
+    </p>
+    <!-- Original: unnumbered definition in italics, without a heading (PDF 703) -->
+    <definition xml:id="krull-1928-def-idealzyklisch">
+        <statement>
+            <p>
+                Ein Normalkörper <m>\mathfrak{Z}</m> soll dann und nur dann idealzyklisch heißen, wenn seine Abbildungsgruppe idealzyklisch ist.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        Unter <m>Zp^r</m> <m>(r = 1, 2, \dots)</m> wollen wir eine endliche zyklische Gruppe von der Primzahlpotenzordnung <m>p^r</m> verstehen, unter <m>Zp^\infty</m> hingegen eine Gruppe, die zur Additionsgruppe der ganzen <m>p</m>-adischen Zahlen isomorph ist. Ferner möge das ideale direkte Gruppenprodukt folgendermaßen definiert werden:
+    </p>
+    <p>
+        Die kommutative Gruppe <m>\Gamma</m> heißt <em>ideales direktes Produkt</em><fn xml:id="krull-1928-fn-15">Man vergleiche die <q>additive Zerlegung</q> der idealen Zahlen in § 7<!-- XREF: Prüfer, Begründung der algebraischen Zahlentheorie, Math. Annalen 94, not in this book --> der in Anm. <xref ref="krull-1928-fn-13" text="custom">13</xref>) an zweiter Stelle zitierten Prüferschen Arbeit.</fn> der endlich oder abzählbar unendlich vielen Untergruppen <m>\Gamma_1, \Gamma_2, \Gamma_3, \dots</m>, und wir schreiben <m>\Gamma = \Gamma_1 \cdot \Gamma_2 \cdot \Gamma_3 \cdot \dots</m>, wenn jedes Element aus <m>\Gamma</m> dargestellt werden kann als (endliches oder unendliches) Produkt je eines Elementes aus <m>\Gamma_i</m>, wenn umgekehrt das Produkt je eines Elementes aus <m>\Gamma_i</m> auch bei
+        <!-- page 698 (PDF 704) -->
+        unendlich viel Faktoren stets existiert und zu <m>\Gamma</m> gehört, und wenn schließlich (für jedes <m>i</m>) <m>\Gamma_i</m> zur Vereinigungsgruppe der sämtlichen <m>\Gamma_k</m> <m>(k \neq i)</m><!-- Old not-equal sign (a heavy plus), set as \neq. --> elementefremd ist.
+    </p>
+    <!-- Original: Satz 12. -->
+    <theorem xml:id="krull-1928-satz-12">
+        <statement>
+            <p>
+                Jede idealzyklische Abbildungsgruppe <m>Z</m> besitzt eine (eindeutig bestimmte) ideale direkte Punktzerlegung<!-- As printed: "Punktzerlegung" (PDF 704); the proof speaks of the "Produktzerlegung". --> <m>Z = Zp_1^{r_1} \cdot Zp_2^{r_2} \cdot Zp_3^{r_3} \cdot \dots</m>, wobei die Primzahlen <m>p_i</m> sämtlich verschieden sind<fn xml:id="krull-1928-fn-16">Die Additionsgruppe <m>Z^*</m> der zu den ganzen rationalen Zahlen nach Prüfer gehörigen idealen Zahlen besitzt den Typ: <m>Z^* = Z2^\infty \cdot Z3^\infty \cdot Z5^\infty \cdot \dots</m>. Daraus und aus Satz <xref ref="krull-1928-satz-12" text="custom">12</xref> ergibt sich sofort die in Anm. <xref ref="krull-1928-fn-13" text="custom">13</xref>) aufgestellte Behauptung über die Isomorphie der idealzyklischen Abbildungsgruppen mit den Quotientengruppen von <m>Z^*</m>.</fn>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        a) Es sei <m>\mathfrak{Z} = \mathfrak{Z}p_1^{r_1} \cdot \mathfrak{Z}p_2^{r_2} \cdot \mathfrak{Z}p_3^{r_3} \cdot \dots</m> die direkte Produktzerlegung des zu <m>Z</m> gehörigen Normalkörpers <m>\mathfrak{Z}</m>, <m>Z_{p_i}</m> sei die größte Untergruppe von <m>Z</m>, bei der die sämtlichen Körper <m>\mathfrak{Z}p_k^{r_k}</m> <m>(k \neq i)</m><!-- Old not-equal sign (a heavy plus), set as \neq. --> elementeweis ungeändert bleiben; dann ist <m>Z_{p_i}</m> zur Abbildungsgruppe von <m>\mathfrak{Z}p_i^{r_i}</m> isomorph, und es gilt die Gleichung <m>Z = Z_{p_1} \cdot Z_{p_2} \cdot Z_{p_3} \cdot \dots</m>.
+    </p>
+    <p>
+        b) Für endliches <m>r</m> ist offenbar die Abbildungsgruppe von <m>\mathfrak{Z}p^r</m> eine <m>Zp^r</m>. Wir zeigen noch, daß die Abbildungsgruppe <m>Z^*</m> von <m>\mathfrak{Z}p^\infty</m> eine <m>Zp^\infty</m> darstellt. Es sei <m>\gamma</m> ein erzeugendes Element von <m>Z^*</m>; dann sieht man zunächst leicht, daß es unter den <em>positiven</em> Potenzen von <m>\gamma</m> stets ein Element gibt, das eine beliebige vorgeschriebene Abbildung eines beliebigen endlichen Unterkörpers von <m>\mathfrak{Z}p^\infty</m> vermittelt, und daß daher jedes Element <m>\delta</m> aus <m>Z^*</m> im Sinne von <xref ref="krull-1928-sec-3" text="custom">§ 3</xref> als Grenzwert einer konvergenten Folge <m>\{\gamma^{n_i}\}</m> <m>(i = 1, 2, \dots;\ n_i \geqq 0)</m> dargestellt werden kann. Aus der speziellen Natur von <m>\mathfrak{Z}p^\infty</m> folgt weiter: Die Folge <m>\{\gamma^{n_i}\}</m> konvergiert dann und nur dann, wenn <m>n_i \equiv n_{i+1}</m> <m>(p^k)</m> für <m>i \geqq i_0(k)</m> <m>(k = 1, 2, \dots)</m>; die konvergenten Folgen <m>\{\gamma^{n_i}\}</m> und <m>\{\gamma^{m_i}\}</m> liefern dann und nur dann denselben Grenzwert, wenn <m>n_i \equiv m_i</m> <m>(p^k)</m> für <m>i \geqq i_0(k)</m>. Schließlich ist unmittelbar klar, daß <m>\delta_1 \cdot \delta_2 = \lim\{\gamma^{n_i + m_i}\}</m>, falls <m>\delta_1 = \lim\{\gamma^{n_i}\}</m>, <m>\delta_2 = \lim\{\gamma^{m_i}\}</m>. <mdash/> Die zusammengestellten Tatsachen zeigen: Jedem Element <m>\delta</m> aus <m>Z^*</m> kann eindeutig umkehrbar eine ganze <m>p</m>-adische Zahl <m>\tilde{n}</m> zugeordnet werden, mit deren Hilfe man zweckmäßig <m>\delta</m> in der symbolischen Form <m>\delta = \gamma^{\tilde{n}}</m> schreibt. Es gilt dann das Multiplikationsgesetz <m>\gamma^{\tilde{n}} \cdot \gamma^{\tilde{m}} = \gamma^{\tilde{n} + \tilde{m}}</m>.
+    </p>
+    <p>
+        Es ist damit die Isomorphie von <m>Z^*</m> zur Additionsgruppe der ganzen <m>p</m>-adischen Zahlen bewiesen, und die Existenz der in Satz <xref ref="krull-1928-satz-12" text="custom">12</xref> geforderten idealen direkten Produktzerlegung endgültig gesichert. Auch die Eindeutigkeit läßt sich leicht zeigen, und zwar entweder unmittelbar oder mit Hilfe der Eindeutigkeit der Zerlegung von Satz <xref ref="krull-1928-satz-10" text="custom">10</xref>.
+    </p>
+    <p>
+        (Eingegangen am 28. 12. 1927.)
+    </p>
+    </section>
 </chapter>
