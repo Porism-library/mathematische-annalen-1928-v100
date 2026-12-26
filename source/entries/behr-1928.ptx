@@ -728,9 +728,10 @@
             Bildung solcher belangloser Faktoren beitragen und können daher weggelassen
             werden. <xref ref="behr-1928-eq-49" text="custom">(49)</xref> geht dann über in
             <md>
-                <mrow xml:id="behr-1928-eq-50">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{n \cdot m}} \cdot \sum_{c}^{1,n} \frac{2^m!}{(2^m - c)!} \cdot \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \dots (\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n} \tag{50}</mrow>
+                <mrow xml:id="behr-1928-eq-50">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{n \cdot m}} \cdot \sum_{c}^{1,n} \frac{2^m!}{(2^m - c)!} \cdot \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \dots (\sigma_n \cdot {\ast}_n^{(c-1)})_{a} \tag{50}</mrow>
             </md>
-            <!-- In (50) the numerator 1 prints like a capital I (worn figure); at the right margin the last subscript shows only "a", its index n not visible. -->
+            <!-- In (50) the numerator 1 prints like a capital I (worn figure). -->
+            <!-- As printed: the last subscript in (50) is a bare "a" (blank paper follows it before the gutter); a_n is meant. -->
             wobei (nach <xref ref="behr-1928-eq-47" text="custom">(47)</xref>) <m>a_1 = 1</m>; <m>a_i \leqq 1 + \max(a_1, \dots, a_{i-1})</m>; <m>i = 1, 2, \dots, n</m>;
             <m>c \leqq 2^m</m>. Hierbei ist der obere Index von <m>{\ast}_i^{(c-1)}</m> nicht mit dem oberen
             Index <m>m</m> der linken Seite zu verwechseln, sondern es ist z.<nbsp/>B.
@@ -943,9 +944,9 @@
             Rekursion bestimmen, ergibt sich:
             <!-- The relation is printed as two separate signs, "<" and "=" (and "= >" below), with a space between; set here as \lt = and = \gt. -->
             <md>
-                <mrow xml:id="behr-1928-eq-66">\left\{ \begin{aligned} &amp;f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \\ &amp;= \sum_{u_{i2}} \sum_{u_{i3}} \dots \sum_{u_{im}} f^{(1)} \begin{Bmatrix} u_{12}, u_{22}, \dots, u_{n2} \\ a_1, a_2, \dots, a_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} u_{13}, u_{23}, \dots, u_{n3} \\ u_{12}, u_{22}, \dots, u_{n2} \end{Bmatrix} \dots \\ &amp;\times f^{(1)} \begin{Bmatrix} u_{1(r+1)}, u_{2(r+1)}, \dots, u_{n(r+1)} \\ u_{1r}, u_{2r}, \dots, u_{nr} \end{Bmatrix} \dots f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ u_{1m}, u_{2m}, \dots, u_{nm} \end{Bmatrix}. \end{aligned} \right. \tag{66}</mrow>
+                <mrow xml:id="behr-1928-eq-66">\left\{ \begin{aligned} &amp;f^{(m)} \begin{Bmatrix} o_1, u_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \\ &amp;= \sum_{u_{i2}} \sum_{u_{i3}} \dots \sum_{u_{im}} f^{(1)} \begin{Bmatrix} u_{12}, u_{22}, \dots, u_{n2} \\ a_1, a_2, \dots, a_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} u_{13}, u_{23}, \dots, u_{n3} \\ u_{12}, u_{22}, \dots, u_{n2} \end{Bmatrix} \dots \\ &amp;\times f^{(1)} \begin{Bmatrix} u_{1(r+1)}, u_{2(r+1)}, \dots, u_{n(r+1)} \\ u_{1r}, u_{2r}, \dots, u_{nr} \end{Bmatrix} \dots f^{(1)} \begin{Bmatrix} o_1, u_2, \dots, o_n \\ u_{1m}, u_{2m}, \dots, u_{nm} \end{Bmatrix}. \end{aligned} \right. \tag{66}</mrow>
             </md>
-            <!-- In (66) the o_2 in the first line, and the o_2 in the last factor, print with a broken top and look like u_2. -->
+            <!-- As printed: in (66) the first line and the last factor both print u_2 (open-topped, like the u's beside it) between o_1 and o_n; o_2 is meant. -->
             <md>
                 <mrow xml:id="behr-1928-eq-66a">u_{|r} = u_{|r}[n]; \qquad r = 2, 3, \dots, m; \tag{66a}</mrow>
                 <mrow>a_{|} \lt = u_{|1} \lt = u_{|2} \lt = u_{|3} \dots \lt = u_{|r} \dots \lt = u_{|m} \lt = o_{|}.</mrow>
