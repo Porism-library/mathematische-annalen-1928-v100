@@ -1,0 +1,10 @@
+entry: schmidt-1928
+decisions:
+  - pdf_page: 341
+    where: "introduction, \"eines Analogons des Satzes von Herrn Bohr\" and \"eines solchen Analogons\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Analogons\" (twice), the German genitive of \"Analogon\"; the text is German, so the English \"analogous\" does not apply."
+summary: "The reviewer found nothing; the one automated check (\"Analogons\" on PDF 341) is the correct German word as printed, so no change was made to the transcription."
