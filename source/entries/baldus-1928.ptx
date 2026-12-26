@@ -1,8 +1,289 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="baldus-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 321 (PDF 327) -->
+    <!-- Title as printed in two lines: "Zur Axiomatik der Geometrie. I." / "Über Hilberts Vollständigkeitsaxiom¹)." Footnote 1 hangs on the title in the original; PreTeXt allows no footnote in a title, so it is attached to the first word of No. 1. -->
     <title>Zur Axiomatik der Geometrie. I. Über Hilberts Vollständigkeitsaxiom</title>
+    <!-- Byline as printed: "Von Richard Baldus in Karlsruhe." -->
     <author>Richard Baldus</author>
+
+    <!-- Original: 1. -->
+    <section xml:id="baldus-1928-sec-1">
+    <title/>
     <p>
-        Not yet transcribed (printed pages 321-333).
+        <!-- Original: footnote 1 (on the title) --><fn xml:id="baldus-1928-fn-1">Bis auf Nr. <xref ref="baldus-1928-sec-8" text="custom">8</xref> und <xref ref="baldus-1928-sec-9" text="custom">9</xref> im wesentlichen, mit Ausnahme der Anmerkungen, vorgetragen auf der Kissinger Mathematikertagung, September 1927, vgl. <pubtitle>Jahresber. d. Deutsch. Mathem. Vergg.</pubtitle> 37 (1928), 2. Abt., S. 3. Auf Anregung von Herrn P. Bernays hin oder veranlaßt durch die neuesten Arbeiten der Herren P. Finsler und B. Baer<!-- As printed: "B. Baer" (R. Baer elsewhere in the article). --> sind zur ursprünglichen Fassung der vorliegenden Arbeit aus dem September 1927 Nr. <xref ref="baldus-1928-sec-8" text="custom">8</xref> und <xref ref="baldus-1928-sec-9" text="custom">9</xref>, sowie die Anmerkungen <xref ref="baldus-1928-fn-23" text="custom">23</xref>), <xref ref="baldus-1928-fn-24" text="custom">24</xref>), <xref ref="baldus-1928-fn-26" text="custom">26</xref>) hinzugekommen.<!-- The superscript numbers 23, 24, 26 are blurred in the scan; 24 is clear, 23 and 26 read so and fit the notes' contents (Finsler, Bernays, Baer). --></fn>Das am eingehendsten untersuchte und am weitesten bekannte Axiomensystem der Euklidischen Geometrie ist das von D. Hilbert in seinen berühmten <pubtitle><q>Grundlagen der Geometrie</q></pubtitle> entwickelte. Es bestand in der ursprünglichen Fassung, in der Festschrift zur Enthüllung des Göttinger Gauß-Weber-Denkmals (1899), aus folgenden fünf Axiomgruppen: I. Axiome der Verknüpfung, II. Axiome der Anordnung, III. Parallelenaxiom, IV. Axiome der Kongruenz, V. Archimedisches Axiom. Von der 2. Auflage (1903) an wurde das Parallelenaxiom hinter die Kongruenzaxiome geschoben, weiterhin wurde in der letzten Gruppe dem Archimedischen Axiom das Vollständigkeitsaxiom hinzugefügt, das nach Hilbert nun <q>den Schlußstein des ganzen Axiomensystems bildet</q><!-- Original: footnote 2 --><fn xml:id="baldus-1928-fn-2">D. Hilbert, <pubtitle><q>Grundlagen der Geometrie</q></pubtitle> (weiterhin kurz als <pubtitle><q>Grundlagen</q></pubtitle> zitiert), 4. bis 6. Auflage, S. 23.</fn>.
     </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="baldus-1928-sec-2">
+    <title/>
+    <p>
+        Der Wortlaut des Vollständigkeitsaxioms ist<!-- Original: footnote 3 --><fn xml:id="baldus-1928-fn-3"><pubtitle><q>Grundlagen</q></pubtitle>, S. 22.</fn>: <!-- As printed: the quotation has a closing mark after "erfüllt sind." but no opening mark; the q element supplies one at "V 2". --><q>V 2 (Axiom der Vollständigkeit). Die Elemente (Punkte, Geraden, Ebenen) der Geometrie bilden ein System von Dingen, welches bei Aufrechterhaltung sämtlicher genannten Axiome keiner Erweiterung mehr fähig ist, d. h.: zu dem System der Punkte, Geraden, Ebenen ist es nicht möglich, ein anderes System<!-- "System": letters damaged in the scan --> von Dingen hinzuzufügen, so daß in dem durch Zusammensetzung entstehenden System sämtliche aufgeführten Axiome I bis IV, V 1 erfüllt sind.</q> Gemeint
+        <!-- page 322 (PDF 328) -->
+        ist dabei nach Hilbert eine Erweiterung, bei der die früheren Axiome in der früheren Weise gültig bleiben sollen, d. h. ein Punkt, der vor der Erweiterung zwischen zwei Punkten liegt, soll dies auch nach der Erweiterung tun, kongruente Strecken und Winkel sollen kongruent bleiben usw.
+    </p>
+    <p>
+        Den Axiomen der 1. Auflage mußte das Vollständigkeitsaxiom hinzugefügt werden, weil dadurch erst jede Deutung des Axiomensystems notwendig zur Cartesischen analytischen Geometrie führt; man erspart damit die Einführung eines ausdrücklichen Stetigkeitsaxioms, z. B. des noch später zu nennenden Cantorschen Axioms.
+    </p>
+    <p>
+        Das Vollständigkeitsaxiom stellt die originellste Leistung Hilberts in der Axiomatik dar und ist außer in der Geometrie auch in den Axiomensystemen anderer mathematischer Gebiete aufgenommen worden<!-- Original: footnote 4 --><fn xml:id="baldus-1928-fn-4">So von Hilbert selbst schon vor der Geometrie, 1890, in der Arithmetik, vgl. <pubtitle><q>Grundlagen</q></pubtitle> S. 240; weiterhin auch in der Mengenlehre, vgl. P. Finsler, <articletitle><q>Über die Grundlegung der Mengenlehre. I. Teil</q></articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 25 (1926<!-- last digit of the year broken in the print; reads as 6 -->), S. 683<ndash/>713, insbesondere S. 691.</fn>. Um so merkwürdiger ist es, daß es in der Literatur, wenigstens soweit ich sie kenne, keine Stelle gibt, die über das von Hilbert selbst Gesagte mathematisch-axiomatisch wesentlich hinausgehend sich mit diesem merkwürdigen Axiom befaßte; man findet nur rein referierende Erwähnungen, ohne eigene Stellungnahme<!-- Original: footnote 5 --><fn xml:id="baldus-1928-fn-5">Eine Ausnahme macht M. Geiger, <pubtitle><q>Systematische Axiomatik der Euklidischen<!-- "li" damaged in the scan --> Geometrie</q></pubtitle>, Augsburg 1924, S. 271, in dem Anhange S. 265<ndash/>269, doch beziehen sich seine Bemerkungen mehr auf die Ästhetik der Axiomatik, während es uns hier auf das wirkliche, man könnte sagen praktische, Arbeiten mit den Axiomen ankommt.</fn>. Und doch läßt sich, wie wir erkennen werden, noch manches darüber sagen.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="baldus-1928-sec-3">
+    <title/>
+    <p>
+        Das Hilbertsche Vollständigkeitsaxiom fordert die Vollständigkeit der drei Systeme von gedachten Dingen, der Punkte, Geraden und Ebenen. <m>\{\mathfrak{A}\}</m> sei nun eine Deutung des Axiomensystems, die zwar in den Punkten vollständig, aber in den übrigen Elementen (Geraden, Ebenen) erweiterungsfähig sei. <m>\{\mathfrak{B}\}</m> sei eine solche aus <m>\{\mathfrak{A}\}</m> erweiterte Deutung, <m>g</m> eine ihrer nicht in <m>\{\mathfrak{A}\}</m> enthaltenen Geraden. Dann müßte <m>g</m> zufolge Axiom I 3 wenigstens zwei Punkte von <m>\{\mathfrak{B}\}</m> und damit auch von <m>\{\mathfrak{A}\}</m> enthalten, diese würden nach I 1 in <m>\{\mathfrak{A}\}</m> eine Gerade bestimmen, die auch Gerade von <m>\{\mathfrak{B}\}</m> wäre, und als solche nach I 2 mit <m>g</m> identisch sein müßte. Daher ist <m>\{\mathfrak{A}\}</m> in den Geraden und, wie man entsprechend erkennt, auch in den Ebenen nicht erweiterungsfähig<!-- Original: footnote 6 --><fn xml:id="baldus-1928-fn-6">Derselbe Beweis liefert den schärferen Satz: Enthalten zwei Deutungen der Hilbertschen Axiome der Verknüpfung dieselben Punkte und sind die Geraden (Ebenen) der einen von beiden Deutungen auch Gerade<!-- The page shows a point between "Gerade" and "(Ebenen)", a stray mark --> (Ebenen) in der anderen, dann enthalten die beiden Deutungen auch dieselben Geraden (Ebenen). Die Anwendung dieses Satzes auf die Geraden und Ebenen zeigt, daß die Deutungen identisch sind.</fn>. Die Systeme der Geraden und
+        <!-- page 323 (PDF 329) -->
+        Ebenen sind demnach vollständig, wenn das System der Punkte vollständig ist, d. h.:
+    </p>
+    <!-- Original: unnumbered statement in italics, page 323 -->
+    <theorem xml:id="baldus-1928-thm-points">
+        <statement>
+            <p>
+                Man kann Hilberts Vollständigkeitsaxiom dadurch verschärfen, daß man nur die Vollständigkeit der Punkte (nicht auch die der Geraden und Ebenen) fordert.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="baldus-1928-sec-4">
+    <title/>
+    <p>
+        Die axiomatische Frage, ob in der Euklidischen Geometrie das Parallelenaxiom aus den übrigen Axiomen beweisbar sei, hat in bekannter Weise zur Nichteuklidischen Geometrie im engsten Sinne, zur hyperbolischen Geometrie geführt, in welcher ein dem Euklidischen widersprechendes Parallelenaxiom gilt<!-- Original: footnote 7 --><fn xml:id="baldus-1928-fn-7">Bei R. Baldus, <pubtitle><q>Nichteuklidische Geometrie (Hyperbolische Geometrie der Ebene)</q></pubtitle>, Sammlung Göschen, Berlin und Leipzig 1927, 152 S. (weiterhin zitiert als <pubtitle><q>N. G.</q></pubtitle>) findet man S. 70 eine enge Fassung eines Nichteuklidischen Parallelenaxioms.</fn>, während alle übrigen Axiome der Euklidischen Geometrie beibehalten werden. Sucht man in möglichst weitgehender Anlehnung an Hilberts Axiomensystem der Euklidischen Geometrie ein Axiomensystem der hyperbolischen Geometrie, dann wird man naturgemäß das Parallelenaxiom noch weiter zurückschieben als Hilbert<!-- "ilbe" damaged in the scan -->, nämlich an das Ende des Axiomensystems, muß dann aber das Vollständigkeitsaxiom als Schlußstein weglassen und (vor dem Parallelenaxiom) ein Stetigkeitsaxiom verwenden, etwa das Cantorsche, das, kurz gesprochen, lautet: <q>Enthält eine Gerade eine unendliche Folge von Strecken, von denen jede innerhalb der vorhergehenden liegt, und konvergieren die Längen dieser Strecken gegen Null, dann gibt es einen Punkt, der innerhalb aller dieser Strecken liegt</q><!-- Original: footnote 8 --><fn xml:id="baldus-1928-fn-8"><pubtitle><q>N. G.</q></pubtitle>, S. 44<ndash/>45 enthält eine engere Fassung des Cantorschen Axioms, die, wie in einer späteren Note gezeigt werden wird, noch verschärft werden kann. Hier, wo es sich um die Betrachtung des Vollständigkeitsaxioms handelt, möge davon abgesehen werden.</fn>.
+    </p>
+    <p>
+        Man hat demnach nun folgende Reihenfolge der Axiomgruppen für die Euklidische Geometrie: I. Verknüpfung, II. Anordnung, III. Kongruenz, IV. Stetigkeit (Archimedisches und Cantorsches Axiom), V. Euklidisches Parallelenaxiom<!-- Original: footnote 9 --><fn xml:id="baldus-1928-fn-9">Enge Fassung <pubtitle><q>N. G.</q></pubtitle>, S. 55.</fn>. Setzt man an die Stelle<!-- the first l of "Stelle" is broken in the print and looks like i --> von V ein hyperbolisches Parallelenaxiom, dann erhält man statt der Euklidischen die hyperbolische Geometrie. <em>Diese Axiomgruppen</em> I <em>bis</em> IV <em>liefern daher den diesen beiden Geometrien gemeinsamen Teil, das ist in der Bezeichnung J. Bolyais die absolute Geometrie.</em>
+    </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="baldus-1928-sec-5">
+    <title/>
+    <p>
+        In der absoluten Geometrie kann man nun in bekannter Weise (rechtwinklige) Punktkoordinaten einführen, indem man zunächst in einer Geraden, der <m>X</m>-Achse, einen Koordinatenanfangspunkt <m>O</m> und einen von ihm verschiedenen Einheitspunkt <m>E</m> annimmt und irgendeinem Punkt <m>R</m>
+        <!-- page 324 (PDF 330) -->
+        der <m>X</m>-Achse als <m>x</m>-Koordinate die mit der Einheit <m>OE</m> gemessene Länge der Strecke <m>OR</m> zuordnet, und zwar mit dem positiven oder negativen Vorzeichen, je nachdem <m>R</m> auf der Halbgeraden <m>O \to E</m> liegt oder nicht. Nach dem Archimedischen Axiom gehört zu jedem Punkte der <m>X</m>-Achse ein reeller Koordinatenwert, nach dem Cantorschen Axiom erschöpfen diese Koordinatenwerte die reellen Zahlen (d. h. die unendlichen Dezimalbrüche). Die Beziehung zwischen den Punkten der <m>X</m>-Achse und den reellen Zahlen (einschließlich der Null) ist daher <em>ausnahmslos umkehrbar-eindeutig</em><!-- Original: footnote 10 --><fn xml:id="baldus-1928-fn-10">Weiterhin kurz als <q>ein-eindeutig</q> bezeichnet.</fn>. Nun wählt man eine Ebene durch die <m>X</m>-Achse als <m>(X, Y)</m>-Ebene und versieht ihre beiden durch die <m>X</m>-Achse getrennten Halbebenen mit entgegengesetzten Vorzeichen. Jetzt findet man zu irgendeinem Punkte <m>Q</m> der <m>(X, Y)</m>-Ebene ein reelles Zahlenpaar <m>(x, y)</m> von Koordinaten, indem man das Lot aus <m>Q</m> auf die <m>X</m>-Achse fällt, dessen <mdash/> immer existierender <mdash/> Fußpunkt <m>R</m> sei; die <m>x</m>-Koordinate von <m>R</m> ist auch die von <m>Q</m>, und die mit der Einheit <m>OE</m> gemessene Länge der Strecke <m>QR</m> ist die <m>y</m>-Koordinate von <m>Q</m> mit dem Vorzeichen der Halbebene, in der <m>Q</m> liegt. Damit sind die Punkte der <m>(X, Y)</m>-Ebene den Paaren reeller Zahlen <m>(x, y)</m> ein-eindeutig zugeordnet. Den durch die <m>(X, Y)</m><!-- The X here is printed upright (roman), the Y italic; elsewhere both are italic. -->-Ebene getrennten Halbräumen gibt man entgegengesetzte Vorzeichen und kann nun zu irgendeinem Punkte <m>P</m> des Raumes ein reelles Zahlentripel <m>(x, y, z)</m> von Koordinaten bestimmen, indem man das <mdash/> wieder immer existierende <mdash/> Lot <m>PQ</m> auf die <m>(X, Y)</m>-Ebene fällt; dieses liefert die <m>z</m>-Koordinate, während die <m>(x, y)</m>-Koordinaten von <m>Q</m> gleichzeitig zu <m>P</m> gehören. Daraus folgt:
+    </p>
+    <!-- Original: unnumbered statement in italics, page 324 -->
+    <theorem xml:id="baldus-1928-thm-coordinates">
+        <statement>
+            <p>
+                In der absoluten Geometrie lassen sich die Punkte des Raumes den Tripeln <m>(x, y, z)</m> reeller Zahlen ein-eindeutig zuordnen.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="baldus-1928-sec-6">
+    <title/>
+    <p>
+        Wegen der Ein-eindeutigkeit dieser Zuordnung bilden die Punkte der absoluten Geometrie ein vollständiges System, da ja jeder neu hinzudenkbare Punkt ein Zahlentripel beanspruchen würde, das schon vergeben ist. Dann folgt aber aus der Schlußweise von Nr. <xref ref="baldus-1928-sec-3" text="custom">3</xref> ohne weiteres, daß auch die Geraden und Ebenen der absoluten Geometrie vollständige Systeme bilden. Demnach gilt der dem Vollständigkeitsaxiom nachgebildete
+    </p>
+    <!-- Original: spaced run-in heading "Vollständigkeitssatz¹¹)." followed by an italic statement, page 324. Footnote 11 hangs on the heading; PreTeXt allows no footnote in a title, so it is attached to the start of the statement. -->
+    <theorem xml:id="baldus-1928-thm-completeness">
+        <title>Vollständigkeitssatz</title>
+        <statement>
+            <p>
+                <!-- Original: footnote 11 --><fn xml:id="baldus-1928-fn-11"><pubtitle><q>N. G.</q></pubtitle>, S. 51 ist der Vollständigkeitssatz für die absolute Geometrie der Ebene abgeleitet.</fn>Es ist nicht möglich, zu einer Deutung der Axiome der absoluten Geometrie (Nr. <xref ref="baldus-1928-sec-4" text="custom">4</xref>, I<ndash/>IV) irgendwelche Dinge (<q>Punkte</q>, <q>Gerade</q>, <q>Ebenen</q>) so hinzuzudenken, daß in der erweiterten Deutung wieder die Axiome der absoluten Geometrie gelten und daß die axiomatischen Beziehungen der Elemente (Punkte, Gerade, Ebenen) der ursprünglichen Deutung bei der Erweiterung erhalten bleiben.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="baldus-1928-sec-7">
+    <title/>
+    <p>
+        <!-- page 325 (PDF 331) -->
+        Wir hatten die absolute Geometrie gewonnen, indem wir das Parallelenaxiom und das Vollständigkeitsaxiom aus dem Hilbertschen System der Euklidischen Geometrie wegließen und das Cantorsche Axiom hinzufügten. Denkt man sich den soeben bewiesenen Vollständigkeitssatz der absoluten Geometrie wieder als Axiom eingeführt, dann folgt daraus in bekannter Weise die Aussage des Cantorschen Axioms und es ergibt sich damit, daß man die absolute Geometrie auch gewinnen kann, indem man aus dem Hilbertschen Axiomensystem nur das Parallelenaxiom wegläßt und, ohne Einführung des Cantorschen Axioms, das Vollständigkeitsaxiom beibehält. Da man aus der absoluten Geometrie, wie gesagt, die Euklidische durch Anfügung des Parallelenaxioms erhält, ergibt sich daraus:
+    </p>
+    <!-- Original: unnumbered statement in italics, page 325 -->
+    <theorem xml:id="baldus-1928-thm-parallel">
+        <statement>
+            <p>
+                Das Vollständigkeitsaxiom hat in Hilberts Axiomensystem der Euklidischen Geometrie nichts mit dem Parallelenaxiom zu tun, es braucht nicht den Schlußstein des Axiomensystems zu bilden, sondern kann vor das Parallelenaxiom und hinter die übrigen Axiome gesetzt werden<!-- Original: footnote 12 --><fn xml:id="baldus-1928-fn-12">Dasselbe gilt natürlich für die hyperbolische<!-- the o is broken in the print and looks like c --> Geometrie, wenn man statt des Euklidischen ein hyperbolisches Parallelenaxiom einführt.</fn>.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="baldus-1928-sec-8">
+    <title/>
+    <p>
+        Dieses Vorschieben des Vollständigkeitsaxioms ist gleichbedeutend mit einer Verschärfung der Hilbertschen Fassung, da aus dem Vordersatze das Parallelenaxiom weggelassen wird.
+    </p>
+    <p>
+        Im Anschluß an die hier vorliegenden Ausführungen macht mich Herr P. Bernays auf Grund einer Vorlesungsbemerkung von Herrn D. Hilbert darauf aufmerksam, daß man in dieser Verschärfung noch weiter gehen kann, <em>da man im Vordersatze des Vollständigkeitsaxioms nur die Axiome der Gruppen</em> I, II, <em>dazu die linearen Kongruenzaxiome</em> III 1<ndash/>3 <em>und das Archimedische Axiom aufzunehmen braucht.</em> Es genügt somit die Forderung der <em>linearen Vollständigkeit</em>, und das Vollständigkeitsaxiom hat auch mit der Winkelgeometrie nichts zu tun. Dies kann man z. B. in folgender Weise erkennen:
+    </p>
+    <p>
+        Zunächst müssen bei jeder Erweiterung einer Deutung der Axiome I nach Nr. <xref ref="baldus-1928-sec-3" text="custom">3</xref> neue <em>Punkte</em> auftreten. Nun liege eine Erweiterung einer Deutung der Axiomgruppen I, II vor. <em>Dann kann man stets eine alte Gerade mit einem neuen Punkte finden</em>: Denn sind <m>A, B, C, D</m> die vier alten, nicht in einer Ebene liegenden Punkte des Axioms I 8 und ist <m>N</m> ein neuer Punkt, dann liegt er entweder auf einer der sechs Verbindungsgeraden von zweien dieser vier Punkte, womit die gesuchte Gerade gefunden ist, oder er tut dies nicht. In diesem letzten Falle kann man sofort eine alte Ebene mit einem neuen Punkte finden, indem man die Ebene <m>ABN</m> betrachtet. In dieser liegt, wenn sie alte Ebene ist, die gesuchte Ebene vor. Ist sie aber neue Ebene, dann hat sie mit der alten
+        <!-- page 326 (PDF 332) -->
+        Ebene <m>BCD</m> nach I 7 noch einen weiteren <mdash/> nach I 8 nicht auf der Geraden <m>AB</m> liegenden <mdash/> Punkt gemeinsam und zwar einen neuen Punkt, da sonst <m>ABN</m> nach I 4 nicht neue Ebene wäre. Daher ist nun in <m>BCD</m> eine alte Ebene mit einem neuen Punkte gefunden.
+    </p>
+    <p>
+        Um nun eine alte Gerade mit einem neuen Punkte zu finden, betrachten wir die alte Ebene mit dem neuen Punkte. Nach I 3 enthält sie drei alte, nicht in einer Geraden liegende Punkte, sie mögen <m>P, Q, R</m> heißen, <m>X</m> sei ihr neuer Punkt. Liegt <m>X</m> auf einer der drei Geraden durch zwei alte Punkte, dann ist dies die gesuchte Gerade, andernfalls gibt es nach II 2 einen alten Punkt <m>S</m> zwischen <m>Q</m> und <m>R</m> und die Gerade <m>SX</m> ist entweder die gesuchte alte Gerade mit dem neuen Punkt oder sie ist eine neue Gerade. Im letzteren Falle kann sie <m>P</m> nicht enthalten und trifft daher nach dem Axiom von Pasch II 4 eine der alten Geraden <m>PQ</m> oder <m>PR</m> und zwar in einem neuen Punkte, da sonst <m>SX</m> nicht eine neue Gerade wäre. Damit ist in jedem Fall eine alte Gerade mit einem neuen Punkte gefunden.
+    </p>
+    <p>
+        Nun schließt man analog Nr. <xref ref="baldus-1928-sec-5" text="custom">5</xref> und <xref ref="baldus-1928-sec-6" text="custom">6</xref>: Liegt irgendeine Deutung der Axiomgruppen I, II und der Axiome III 1<ndash/>3 sowie des Archimedischen und des Cantorschen Axioms vor, dann kann diese nicht erweiterungsfähig sein, denn in einer solchen Erweiterung müßte nach dem soeben Gesagten eine alte Gerade mit einem neuen Punkt auftreten. In dieser könnte man, wie in Nr. <xref ref="baldus-1928-sec-5" text="custom">5</xref> in der <m>X</m>-Achse, eine Metrik einführen und die alten Punkte dieser Geraden würden schon die Zahlenreihe erschöpfen.
+    </p>
+    <p>
+        Daraus ergibt sich zunächst folgender, gegenüber der Fassung von Nr. <xref ref="baldus-1928-sec-6" text="custom">6</xref>
+    </p>
+    <!-- Original: spaced run-in heading "Verschärfter Vollständigkeitssatz:" followed by an italic statement, page 326 -->
+    <theorem xml:id="baldus-1928-thm-sharpened">
+        <title>Verschärfter Vollständigkeitssatz</title>
+        <statement>
+            <p>
+                Es ist nicht möglich, zu einer Deutung der Axiome der Verknüpfung, der Anordnung, der linearen Kongruenz sowie des Archimedischen und des Cantorschen Axioms irgendwelche Dinge (<q>Punkte</q>, <q>Gerade</q>, <q>Ebenen</q>) so hinzuzudenken, daß in der erweiterten Deutung wieder die genannten Axiome gelten und daß die durch sie in der ursprünglichen Deutung bestimmten Beziehungen bei der Erweiterung erhalten bleiben.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Weiterhin folgt nun aus einem zu Nr. <xref ref="baldus-1928-sec-7" text="custom">7</xref> analogen Schlusse, daß es genügt, im Vordersatze des Vollständigkeitsaxioms nach den Axiomgruppen I und II nur die Axiome III 1<ndash/>3 und das Archimedische Axiom aufzuführen.
+    </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="baldus-1928-sec-9">
+    <title/>
+    <p>
+        Die kongruenten Übertragungen, die durch die Kongruenzaxiome III gewährleistet werden, gestatten vielfach aus dem Verhalten bestimmter Elemente auf das Verhalten aller Elemente zu schließen, wodurch sich, wie der Verfasser gezeigt hat, Verschärfungen Hilbertscher Axiome der
+        <!-- page 327 (PDF 333) -->
+        späteren Gruppen ergeben: so genügt es, das Euklidische (wie auch das hyperbolische) Parallelenaxiom für einen bestimmten Punkt und eine bestimmte Gerade auszusprechen (statt für jeden Punkt und jede Gerade)<!-- Original: footnote 13 --><fn xml:id="baldus-1928-fn-13"><pubtitle><q>N. G.</q></pubtitle>, S. 55 (und 70).</fn> oder das Archimedische Axiom nur für eine bestimmte Halbgerade<!-- Original: footnote 14 --><fn xml:id="baldus-1928-fn-14">R. Baldus, <articletitle><q>Über das Archimedische Axiom</q></articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 26 (1927), S. 757<ndash/>761.</fn>. Ähnlich kann man hier schließen: Tritt in einer Erweiterung einer Deutung auf einer alten Geraden <m>g</m> ein neuer Punkt <m>N</m> auf, ist <m>A</m> ein alter Punkt von <m>g</m> und ist <m>h</m> eine andere alte Gerade mit dem alten Punkte <m>B</m>, dann erhält man durch Abtragung der Strecke <m>AN</m> auf <m>h</m> von <m>B</m> aus <mdash/> Axiom III 1 <mdash/> auch auf <m>h</m> einen neuen Punkt. Nach Nr. <xref ref="baldus-1928-sec-8" text="custom">8</xref> genügt es daher, durch das Vollständigkeitsaxiom das Auftreten eines neuen Punktes auf einer einzigen alten Geraden auszuschließen.
+    </p>
+    <p>
+        Das bisher Gesagte gibt zusammengefaßt folgendes gegenüber der Hilbertschen Fassung (Nr. <xref ref="baldus-1928-sec-2" text="custom">2</xref>)
+    </p>
+    <!-- Original: spaced run-in heading "Verschärftes Vollständigkeitsaxiom:" followed by an italic statement, page 327 -->
+    <axiom xml:id="baldus-1928-axiom-sharpened">
+        <title>Verschärftes Vollständigkeitsaxiom</title>
+        <statement>
+            <p>
+                <m>\mathfrak{A}</m> bezeichne die Gesamtheit der Axiome I, II, III 1<ndash/>4, V 1, <m>g</m> eine (irgendwie) bestimmte Gerade. Die Menge der Punkte von <m>g</m> ist bei Erfüllung der Axiome <m>\mathfrak{A}</m> nicht erweiterungsfähig, d. h. man kann zu einem System von Punkten, Geraden <mdash/> darunter <m>g</m> <mdash/>, Ebenen, welche die Axiome <m>\mathfrak{A}</m> erfüllen, nicht irgendwelche Dinge<!-- "ge" damaged in the scan --> als Punkte <mdash/> darunter einen neuen Punkt von <m>g</m> <mdash/>, Gerade, Ebenen derart hinzudenken, daß die durch die Axiome <m>\mathfrak{A}</m> festgelegten Beziehungen im ursprünglichen System bei der Erweiterung erhalten bleiben und daß im erweiterten System wieder die Axiome <m>\mathfrak{A}</m> gelten.
+            </p>
+        </statement>
+    </axiom>
+    <p>
+        Würde man, was wir vermeiden wollten, Hilberts Reihenfolge der Axiome durch Zerreißung der Axiomgruppen abändern, dann könnte man nach dem soeben Gesagten den Axiomgruppen I, II die linearen Kongruenzaxiome und das Archimedische Axiom folgen lassen und dann das soeben ausgesprochene Vollständigkeitsaxiom anschließen.
+    </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="baldus-1928-sec-10">
+    <title/>
+    <p>
+        Aus dem Vollständigkeitssatze von Nr. <xref ref="baldus-1928-sec-6" text="custom">6</xref> folgt nun eine bemerkenswerte Tatsache: Jede Deutung des Axiomensystems der absoluten Geometrie ist vollständig im Sinne des Vollständigkeitsaxioms. Führt man in zwei verschiedenen Deutungen der absoluten Geometrie rechtwinkelige Punktkoordinaten nach Nr. <xref ref="baldus-1928-sec-5" text="custom">5</xref> ein, dann sind die Punkte dieser Deutungen durch die Zahlentripel ein-eindeutig aufeinander bezogen. Und doch gibt es axiomatisch wesentlich verschiedene Deutungen, wie man sofort erkennt, indem man das Axiomensystem der absoluten Geometrie einmal im Euklidischen, ein anderes Mal im hyperbolischen Raume deutet. Diese beiden Deutungen sind zwar in den Punkten, aber nicht mit Erhaltung der
+        <!-- page 328 (PDF 334) -->
+        axiomatisch festgelegten Beziehungen in den Geraden und Ebenen ein-eindeutig aufeinander beziehbar, was schon aus dem Verhalten der Parallelen folgt<!-- Original: footnote 15 --><fn xml:id="baldus-1928-fn-15">Ausführlich spricht sich dies mit alleiniger Verwendung axiomatisch festgelegter Begriffe und Beziehungen folgendermaßen aus: Sind zwei Deutungen <m>\{\mathfrak{D}\}</m> und <m>\{\mathfrak{D}'\}</m> der absoluten Geometrie aufeinander isomorph abbildbar, dann müssen den Punkten einer Ebene <m>\alpha</m> die Punkte einer Ebene <m>\alpha'</m> entsprechen, einem Punkt <m>P</m> von <m>\alpha</m> entspricht ein Punkt <m>P'</m> von <m>\alpha'</m>, einer Geraden <m>g</m> von <m>\alpha</m>, die <m>P</m> nicht enthält, eine Gerade <m>g'</m> von <m>\alpha'</m>, die <m>P'</m> nicht enthält, einer Geraden <m>h</m> in <m>\alpha</m> durch <m>P</m> eine Gerade <m>h'</m> in <m>\alpha'</m> durch <m>P'</m>, einem Schnittpunkte von <m>h</m> mit <m>g</m> ein Schnittpunkt von <m>h'</m> mit <m>g'</m>. Ist <m>\{\mathfrak{D}\}</m> Euklidisch und wäre <m>\{\mathfrak{D}'\}</m> hyperbolisch, dann gibt es genau eine Gerade durch <m>P</m> in <m>\alpha</m>, welche mit <m>g</m> keinen Punkt gemeinsam hat, während in <m>\alpha'</m> mehrere Gerade durch <m>P'</m> mit <m>g'</m> keinen Punkt gemeinsam hätten, daher können diese beiden Deutungen nicht isomorph sein.</fn>. Nicht alle Deutungen des Axiomensystems der absoluten Geometrie sind daher (holoëdrisch) isomorph. D. h.:
+    </p>
+    <!-- Original: unnumbered statement in italics, page 328 -->
+    <theorem xml:id="baldus-1928-thm-not-isomorphic">
+        <statement>
+            <p>
+                Ein Axiomensystem kann im Sinne des Vollständigkeitsaxioms vollständig sein, ohne daß dessen sämtliche Deutungen isomorph sind, d. h. unter Erhaltung der axiomatisch festgelegten Begriffe und Beziehungen elementweise ein-eindeutig aufeinander beziehbar<!-- Original: footnote 16 --><fn xml:id="baldus-1928-fn-16">Sind Deutungen eines Axiomensystems vollständig im Sinne Hilberts, d. h. nicht erweiterungsfähig, dann brauchen sie nach dem soeben Gesagten nicht isomorph zu sein; nachdem die Bezeichnung <q>Vollständigkeitsaxiom</q> eingeführt ist, kann man daher die Wahl der Bezeichnung <q>vollständig</q> z. B. bei H. Weyl, <articletitle><q>Philosophie der Mathematik und Naturwissenschaft</q></articletitle> (im <pubtitle>Handbuch der Philosophie</pubtitle>), München und Berlin 1927, S. 162 nicht als sprachlich glücklichen Griff bezeichnen, wenn man auf S. 22 den Satz findet, <q>Ein Axiomensystem ist vollständig, wenn irgend zwei inhaltliche Interpretationen desselben notwendig isomorph sind</q>.</fn>.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="baldus-1928-sec-11">
+    <title/>
+    <p>
+        Erst nach Fortsetzung des Axiomensystems der absoluten Geometrie in einem Parallelenaxiom gelangt man in der Euklidischen wie in der hyperbolischen Geometrie zu den Gleichungen der Geraden und der Ebene, zur Trigonometrie und zum analytischen Erfassen aller axiomatischen Beziehungen sowie zu lauter isomorphen Deutungen.
+    </p>
+    <p>
+        Bezeichnet man ein Axiomensystem als <em>monomorph</em><!-- Original: footnote 17 --><fn xml:id="baldus-1928-fn-17">Hierfür finden sich in der Literatur auch noch andere Bezeichnungen, z. B. <q>kategorisch</q>, <q>vollständig</q>, vgl. Anm. <xref ref="baldus-1928-fn-16" text="custom">16</xref>). <!-- New paragraph in the original: --> Ein weiteres Beispiel eines vollständigen, polymorphen Systems mit einer unendlichen Menge von Elementen gab in der Kissinger Diskussion Fräulein E. Noether. Sie stellt mir folgende Ausführungen darüber zur Verfügung: Die algebraisch abgeschlossenen, absolut algebraischen Körper bilden <em>ohne</em> Angabe der Charakteristik ein Beispiel für vollständige, nicht isomorphe Bereiche. Dabei heißt ein Körper absolut algebraisch, wenn jedes seiner Elemente algebraisch ist in bezug auf den darin enthaltenen Primkörper, d. h. den aus dem Einheitselement abgeleiteten Körper. Ein Körper <m>\mathfrak{K}</m> heißt algebraisch abgeschlossen, wenn jedes Element eines beliebigen Erweiterungskörpers, das algebraisch in bezug auf <m>\mathfrak{K}</m> <mdash/> und folglich in bezug auf den Primkörper <mdash/> ist, zu <m>\mathfrak{K}</m> gehört; anders ausgedrückt: wenn jedes Polynom mit Ko<!-- footnote continues on page 329 (PDF 335) -->effizienten aus <m>\mathfrak{K}</m> in Linearfaktoren mit Koeffizienten aus <m>\mathfrak{K}</m> zerfällt. Die oben genannten Körper lassen sich also definieren: Jedes Element ist algebraisch in bezug auf den darin enthaltenen Primkörper und der Körper genügt dem Vollständigkeitsaxiom bezüglich dieser Forderung. Die Existenz dieser Körper ist durch Steinitz bewiesen <mdash/> bei beliebigem Primkörper. Da der Primkörper aber entweder dem Körper der rationalen Zahlen isomorph sein kann (Charakteristik Null) oder dem Restklassensystem nach einer Primzahl (Charakteristik <m>p</m>), so gibt es unendlich viele nicht isomorphe Interpretationen. Dagegen folgt aus einem weiteren Steinitzschen Satz (Fundamentalsatz der algebraisch abgeschlossenen Erweiterungen), daß bei Vorgabe der Charakteristik die Interpretation bis auf Isomorphie eindeutig ist. (Steinitz, <articletitle>Algebraische Theorie der Körper</articletitle>, <pubtitle>Crelle</pubtitle> 137.)</fn>, wenn es nur
+        <!-- page 329 (PDF 335) -->
+        noch isomorphe Deutungen zuläßt<!-- Original: footnote 18 --><fn xml:id="baldus-1928-fn-18">Isomorph heißt immer isomorph im Sinne des betreffenden Axiomensystems. So sind z. B. zwei affin aufeinander bezogene Ebenen für den Euklidischen Geometer, der nur die Axiomgruppen I, II eingeführt hat, aufeinander isomorph abgebildet, nach Einführung der Axiome III nicht mehr. <!-- New paragraph in the original: --> Hier ein Beispiel eines Axiomensystems, das eine <em>beliebige Zahl</em> von Deutungen zuläßt, deren jede <em>endlich viele</em> Elemente enthält, jede ist <em>vollständig</em> im Sinne des Vollständigkeitsaxioms, dabei sind <em>keine zwei dieser Deutungen isomorph</em>: <m>A_1, A_2, \ldots, A_n. \ldots</m><!-- As printed: a point, not a comma, after A_n ("A_n. ..."). --> seien die Elemente des Systems. Es gibt eine Beziehung <q><m>A_q</m> folgt auf <m>A_p</m></q> zwischen zwei Elementen, die folgenden Axiomen genügt: I. Folgt <m>A_q</m> auf <m>A_p</m>, dann folgt nicht auch <m>A_p</m> auf <m>A_q</m>. II. Jedes Element folgt genau einem und jedes Element hat genau ein ihm folgendes. Nimmt man einen orientierten Kreis, dann ist eine Gruppe von drei Punkten auf ihm eine mögliche Deutung, ebenso eine Gruppe von vier Punkten, von fünf usf. Man kann keine dieser Deutungen unter Erhaltung aller axiomatischen Beziehungen des <q>Folgens</q> erweitern, weiterhin lassen sich keine zwei der genannten Deutungen so ein-eindeutig aufeinander abbilden, daß bei der Abbildung alle Beziehungen<!-- the e after "Bezi" is broken in the print and looks like c --> des <q>Folgens</q> erhalten bleiben.</fn> (Satz von Nr. <xref ref="baldus-1928-sec-8" text="custom">8</xref>), dann ist damit gezeigt:
+    </p>
+    <!-- Original: unnumbered statement in italics, page 329 -->
+    <theorem xml:id="baldus-1928-thm-not-monomorphic">
+        <statement>
+            <p>
+                Das Axiomensystem der absoluten Geometrie ist vollständig im Sinne des Vollständigkeitsaxioms, aber nicht monomorph. Erst durch Hinzufügung eines (Euklidischen oder hyperbolischen) Parallelenaxioms wird das Axiomensystem monomorph.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Das ist die wirkliche Bedeutung des Parallelenaxioms.
+    </p>
+    <p>
+        Während andere Axiome der Euklidischen Geometrie innerhalb einzelner möglicher Deutungen selektiv wirken, den Geltungsbereich der vorangehenden Axiome einschränken, indem sie aus den weitesten Deutungen der vorhergehenden Axiome Teile als unbrauchbar ausscheiden, Deutungen verengern, schränkt das Parallelenaxiom keine Deutungen ein, sondern greift aus ihnen isomorphe heraus und verwirft die übrigen<!-- Original: footnote 19 --><fn xml:id="baldus-1928-fn-19">Man kann das Euklidische und das hyperbolische Parallelenaxiom so fassen, daß die beiden Axiome eine vollständige Disjunktion über die Parallelen ausdrücken, vgl. <pubtitle><q>N. G.</q></pubtitle> S. 55 und 70, sowie S. 72<ndash/>73. Damit zerfällt die Gesamtheit der Deutungen der absoluten Geometrie in die beiden Klassen der Euklidischen und der hyperbolischen Deutungen.</fn>.
+    </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="baldus-1928-sec-12">
+    <title/>
+    <p>
+        <!-- page 330 (PDF 336) -->
+        Polymorphe und monomorphe Axiomensysteme können sich in wesentlichen Punkten unterscheiden, z. B. das absolute und das Euklidische oder hyperbolische Axiomensystem in folgender Weise in der <em>Entscheidbarkeit</em>:
+    </p>
+    <p>
+        Die absolute Geometrie ist polymorph, sie läßt axiomatisch wesentlich verschiedene Deutungen zu. Es gibt in ihr Fragen, die <em>sicher nicht entscheidbar sind</em>, z. B. die nach der Zahl der Parallelen in einer Ebene zu einer Geraden durch einen Punkt, die nach der Winkelsumme des Dreiecks, überhaupt jede einem Parallelenaxiom äquivalente Frage. Die Axiomensysteme der Euklidischen oder hyperbolischen Geometrie dagegen sind monomorph, jede ihrer Deutungen kann außerdem <mdash/> was für die nun folgende Bemerkung wesentlich ist <mdash/> in analytischer Form gefaßt werden: daher <em>fällt hier die grundsätzliche geometrische Entscheidbarkeit mit der analytischen Entscheidbarkeit zusammen</em> und man wird die eine gleichzeitig mit der anderen bejahen oder bestreiten, je nachdem man Formalist oder Intuitionist ist<!-- Original: footnote 20 --><fn xml:id="baldus-1928-fn-20">Populär dargestellt in des Verfassers Schrift <pubtitle><q>Formalismus und Intuitionismus in der Mathematik</q></pubtitle>, Karlsruhe 1924, 45 S. <!-- New paragraph in the original: --> Die soeben durchgeführte Betrachtung soll selbstverständlich keine allgemeine Aussage über polymorphe und monomorphe Axiomensysteme liefern, sondern bezieht sich auf die speziellen Verhältnisse der absoluten und der Euklidischen Geometrie; diese sind zwar stark durch den polymorphen oder monomorphen Charakter, aber nicht allein durch ihn bestimmt.</fn>.
+    </p>
+    <p>
+        Ein zweiter Unterschied bezieht sich auf das <em>Operieren mit speziellen Deutungen</em>: Bei einem monomorphen System sind alle Deutungen isomorph. Solange es sich nur um Begriffe und Beziehungen handelt, die in dem betreffenden Axiomensystem gefaßt sind, kann man daher aus einer speziellen Deutung <em>auch mit Mitteln, die aus anderen Axiomensystemen stammen,</em> schließen, wie man es z. B. bei der Deutung der hyperbolischen Geometrie innerhalb der Euklidischen Einheitskugel tut, wenn man projektive oder Euklidische Sätze dabei in die hyperbolische Sprache übersetzt<!-- Original: footnote 21 --><fn xml:id="baldus-1928-fn-21">Vgl. <pubtitle><q>N. G.</q></pubtitle>, S. 144.</fn>. <em>In einer polymorphen Geometrie wie der absoluten wäre das unzulässig</em>, in ihr dürfte man beispielsweise aus der Deutung im Euklidischen Raume nicht auf die Winkelsumme im Dreiecke schließen.
+    </p>
+    <p>
+        Hiermit wollen wir die Betrachtungen über monomorphe und polymorphe Axiomensysteme verlassen und zum Vollständigkeitsaxiom zurückkehren.
+    </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="baldus-1928-sec-13">
+    <title/>
+    <p>
+        Wer das Hilbertsche Vollständigkeitsaxiom kennenlernt, fühlt sich angesichts der Allgemeinheit seiner Aussage unsicher, hat die Empfindung, daß es sich dem logischen Zugriff entzieht, in seiner Tragweite
+        <!-- page 331 (PDF 337) -->
+        nicht übersehen läßt. Hieraus entspringt auch die in Nr. <xref ref="baldus-1928-sec-2" text="custom">2</xref> erwähnte Zurückhaltung in seiner Behandlung. Geht man den logischen Gründen für dieses Gefühl nach, dann entdeckt man, daß sich von zwei Seiten her ernstliche axiomatische Einwände gegen das Vollständigkeitsaxiom erheben lassen:
+    </p>
+    <p>
+        Zunächst haben nach den <pubtitle><q>Grundlagen</q></pubtitle> S. 2 die Axiome der Geometrie die Aufgabe, die Beziehungen wie <q>zwischen</q>, <q>parallel</q>, <q>kongruent</q> usw. zwischen den gedachten Dingen, den Punkten, Geraden und Ebenen zu beschreiben. Das ist doch wohl so zu verstehen, daß die Axiome von den gedachten Dingen <em>und nur von diesen</em> handeln, so daß man z. B. bei der Untersuchung der Brauchbarkeit einer Deutung lediglich die bei der Deutung gedachten Dinge und nicht auch andere Dinge auf ihre formallogische Verträglichkeit mit den Axiomen hin zu prüfen hat. Demgegenüber fordert das Vollständigkeitsaxiom, daß man zu den gedachten Dingen keine anderen Dinge mehr hinzudenken kann, <em>es enthält demnach eine Aussage nicht nur über die gedachten Dinge, sondern über alle überhaupt denkbaren Dinge.</em> Um das Vollständigkeitsaxiom als Axiom erhalten zu können, müßte man daher <em>in den Axiomen auch Aussagen über andere als die in der betreffenden Deutung des Axiomensystems gedachten Dinge zulassen</em>, was den Axiomenbegriff in der Geometrie in bedenklicher und auch überflüssiger Weise erweitern würde<!-- Original: footnote 22 --><fn xml:id="baldus-1928-fn-22">In Kissingen hat Herr A. <em>Fraenkel</em><!-- the name is letter-spaced in the original --> in einer Besprechung darauf hingewiesen, daß die Mengenlehre nicht anders monomorph gemacht werden kann, als durch ein <q>Postulat</q> im Sinne Geigers, nämlich durch ein Beschränktheitsaxiom, gegen das ähnliche Einwände vorgebracht werden können, wie gegen das Vollständigkeitsaxiom. Solange dies nicht vermieden werden kann, ähnlich wie es in der Geometrie durch Hinzunahme des Cantorschen Axioms geschieht, ist die Geometrie in gewissem Sinn axiomatisch einfacher als die Mengenlehre, da ihre Axiome nur von den an der Spitze des Axiomensystems eingeführten Dingen zu handeln brauchen.</fn>.
+    </p>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="baldus-1928-sec-14">
+    <title/>
+    <p>
+        Dazu kommt noch ein anderer, systematisch-axiomatischer Nachteil: Die Aussage des Vollständigkeitsaxioms <q>Wenn die Axiome <m>A, B, C, \ldots, N</m> erfüllt sind, dann <ellipsis/></q> setzt die Geltung aller dieser genannten Axiome <m>A, B, C, \ldots, N</m> voraus. Wollte man nun prüfen, ob eines dieser Axiome, etwa <m>B</m>, von den übrigen Axiomen einschließlich des Vollständigkeitsaxioms unabhängig, das soll heißen, aus ihnen nicht beweisbar ist, dann müßte man in bekannter Weise das Axiomensystem <m>A</m>, non <m>B, C, \ldots, N</m> untersuchen, dazu das Vollständigkeitsaxiom <q>Wenn die Axiome <m>A</m>, non <m>B, C \ldots, N</m><!-- As printed: no comma after C here. --> erfüllt sind, dann <ellipsis/></q>. Das ist aber nun nicht mehr das frühere Vollständigkeitsaxiom, weil ja sein Vordersatz anders lautet, er enthält <q>non <m>B</m></q> statt <q><m>B</m></q>. Daher kann man in der bisher einzig bekannten Weise nur zeigen, daß im Vordersatze des Vollständigkeitsaxioms nicht genannte
+        <!-- page 332 (PDF 338) -->
+        Axiome von ihm unabhängig sind, z. B. nach unserer Nr. <xref ref="baldus-1928-sec-7" text="custom">7</xref> das Parallelenaxiom, <em>dagegen kann man von keinem im Vollständigkeitsaxiom genannten Axiom zeigen, daß es nicht aus ihm und den übrigen Axiomen folgt</em><!-- Original: footnote 23 --><fn xml:id="baldus-1928-fn-23">Herr Finsler weist <mdash/> und dagegen ist logisch nichts einzuwenden <mdash/> a. a. O. S. 699 eine enger gefaßte Unabhängigkeit seiner Axiome nach, nämlich die Unbeweisbarkeit jedes Axioms aus den vorhergehenden. Der Gefahr der Einführung überzähliger Axiome ist damit aber nicht begegnet, da ja auch ein vorhergehendes Axiom aus einem späteren beweisbar sein kann.</fn>.
+    </p>
+    </section>
+
+    <!-- Original: 15. -->
+    <section xml:id="baldus-1928-sec-15">
+    <title/>
+    <p>
+        Daß hier eine wirkliche Gefahr vorliegt, möge an zwei Beispielen gezeigt werden: Das Axiom I 8 lautet: <q>Es gibt wenigstens vier nicht in einer Ebene gelegene Punkte</q>. Angenommen, es erfüllte eine Deutung der Euklidischen Geometrie dieses Axiom nicht, dann könnte man die dabei gefundene ebene Geometrie durch Hinzudenken des übrigen Euklidischen Raumes erweitern, die Deutung wäre daher nicht vollständig, d. h. <em>das Axiom</em> I 8 <em>folgt aus dem Vollständigkeitsaxiom</em><!-- Original: footnote 24 --><fn xml:id="baldus-1928-fn-24">Ähnliche Überlegungen gelten für andere Existenzialaxiome in Verbindung mit einem Vollständigkeitsaxiom, z. B. für das Hilbertsche Axiom I 3. <!-- New paragraph in the original: --> Während so einerseits I 8 aus dem Vollständigkeitsaxiom folgt, kann man andererseits, wie Herr P. Bernays bemerkt, ohne in Widerspruch mit dem Vollständigkeitsaxiom zu geraten, an Stelle von I 8 ein gegenteiliges Axiom einführen. <q>Es gibt keine vier Punkte, die nicht komplanar sind.</q> <!-- New paragraph in the original: --> Auch auf einen andern Umstand sei in diesem Zusammenhange hingewiesen: Die Hinzufügung eines Vollständigkeitsaxioms zu einem Axiomensystem hat nur dann einen Sinn, wenn es unter allen möglichen Deutungen der bisherigen Axiome nicht mehr erweiterungsfähige gibt. Würde man z. B. das Axiom I 7, welches die Dreidimensionalität des Raumes ausspricht, weglassen, alle übrigen Axiome beibehalten und als neue Forderung hinzufügen, das System der Punkte solle endlich viele Dimensionen haben (ohne Angabe einer bestimmten Dimensionszahl), dann wäre jede Deutung dieses Axiomensystems durch Einbettung in einen höheren Raum erweiterungsfähig und es gäbe daher keine Deutung für das aus diesen Axiomen und dem Vollständigkeitsaxiom gebildete Axiomensystem. Auf einen analogen Fall bezieht sich der Einwand gegen Herrn Finslers a. a. O. aufgestelltes Axiomensystem bei R. Baer, <articletitle><q>Über ein Vollständigkeitsaxiom in der Mengenlehre</q></articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 27 (1928), S. 536<ndash/>539.</fn>.
+    </p>
+    <p>
+        Auch der Zusammenhang zwischen dem Archimedischen und dem Vollständigkeitsaxiom ist beachtenswert: In den <pubtitle><q>Grundlagen</q></pubtitle> S. 22/23 findet sich der Satz: <!-- lq/rq instead of q here: footnote 25 stands inside the quotation, and PreTeXt allows no fn inside q. --><lq/>Die Erfüllbarkeit des Vollständigkeitsaxioms ist wesentlich durch die Voranstellung des Archimedischen Axioms bedingt; in der Tat läßt sich zeigen, daß zu einem System von Punkten, Geraden und Ebenen, welche die Axiome I<ndash/>IV<!-- Original: footnote 25 --><fn xml:id="baldus-1928-fn-25">Verknüpfung, Anordnung, Kongruenz, Euklidisches Parallelenaxiom.</fn> erfüllen, stets noch auf mannigfache Weise solche Elemente hinzugefügt werden können, daß in dem durch Zusammensetzung entstehenden System die Axiome I<ndash/>IV ebenfalls sämtlich gültig sind; d. h. das Vollständigkeitsaxiom würde einen Widerspruch einschließen, wenn man den Axiomen I<ndash/>IV nicht noch das Archimedische
+        <!-- page 333 (PDF 339) -->
+        Axiom hinzufügt.<rq/> Das scheint zunächst nichts anderes zu bedeuten, als daß durch einen indirekten Beweis gezeigt wird, daß aus dem Vollständigkeitsaxiom und den übrigen Axiomen das Archimedische Axiom folgt. Tatsächlich ist aber noch folgende Auslegung möglich: Fügt man zu den Axiomen I<ndash/>IV kein Axiom über die Vergleichbarkeit von Strecken hinzu, dann ist jede Deutung erweiterungsfähig. Fügt man das Archimedische Axiom hinzu, dann gibt es vollständige Deutungen. Dabei bleibt noch die Möglichkeit bestehen, daß auch bei Fortsetzung der Axiome I<ndash/>IV in einem Nichtarchimedischen Axiom vollständige Deutungen denkbar sind<!-- Original: footnote 26 --><fn xml:id="baldus-1928-fn-26">Eine andere Auffassung über den logischen Inhalt des hier zitierten Satzes aus den <pubtitle><q>Grundlagen</q></pubtitle> findet man bei P. Finsler, <articletitle><q>Erwiderung auf die vorstehende Note des Herrn Baer</q></articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 27 (1928), S. 540<ndash/>542 auf S. 542. Ihr tritt Herr R. Baer in seiner unmittelbar darauffolgenden Note <articletitle><q>Bemerkungen zu der Erwiderung von Herrn P. Finsler</q></articletitle> entgegen.</fn>. Hier wäre die (nach Nr. <xref ref="baldus-1928-sec-14" text="custom">14</xref> unmögliche) Feststellung der Unabhängigkeit des Archimedischen Axioms von allen anderen Axiomen einschließlich des Vollständigkeitsaxioms besonders wertvoll.
+    </p>
+    </section>
+
+    <!-- Original: 16. -->
+    <section xml:id="baldus-1928-sec-16">
+    <title/>
+    <p>
+        Gegen das Vollständigkeitsaxiom als Axiom, dies ist unser Endergebnis, bestehen ernste Bedenken. Aber seine in genialer Allgemeinheit formulierte Aussage liefert in der absoluten und damit in der Euklidischen wie der hyperbolischen Geometrie den Vollständigkeitssatz von Nr. <xref ref="baldus-1928-sec-6" text="custom">6</xref>, sowie dessen Verschärfung von Nr. <xref ref="baldus-1928-sec-8" text="custom">8</xref>. Dieser Satz stellt ein Unikum der Beweistechnik dar, denn bei seinem Beweise wird nur von den an der Spitze des Axiomensystems eingeführten Dingen ausgegangen, werden ausschließlich Axiome benützt, die lediglich von diesen gedachten Dingen handeln, <em>und doch gelangt man dabei zu einer Aussage über alle überhaupt denkbaren Dinge.</em> So verdankt man Hilbert im umfassendsten Satze der Geometrie ein einzigartiges Beispiel mathematischer Beweiskraft.
+    </p>
+    <!-- Place and date as printed, "Karlsruhe" letter-spaced -->
+    <p>
+        Karlsruhe i. B., im September 1927.
+    </p>
+    <p>
+        (Eingegangen am 27. 9. 1927.)
+    </p>
+    </section>
 </chapter>
