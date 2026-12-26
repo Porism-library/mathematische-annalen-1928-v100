@@ -143,8 +143,8 @@
         <p>
             Wir nehmen als Elemente des <m>n</m>-zahligen Bereichs <m>a, a + 1, a + 2, \ldots, a + (n - 1)</m>. Die erfüllende Relation <m>\Phi_2(x, y)</m> definieren wir wie folgt. Für die Paare
             <md>
-                <!-- The first "a" of the second pair is worn on the page (at 1200 dpi it could be taken for "u"); read as a. -->
-                <mrow>(a + i, a + i),\ (a + i, a + i + 1) \quad\text{und}\quad (a + i + 1, a + i),</mrow>
+                <!-- As printed: "u + i" (an italic u, open at the top) for "a + i" as the first member of the second pair (PDF 648). -->
+                <mrow>(a + i, a + i),\ (u + i, a + i + 1) \quad\text{und}\quad (a + i + 1, a + i),</mrow>
             </md>
             wo <m>0 \leqq i \leqq n - 2</m>, <!-- The page shows a faint mark after "n - 2", taken as a comma (a speck above it could make it a semicolon). --> stimmt <m>\Phi_2</m> mit <m>\Phi_1</m> überein. Ferner ist
             <md>
@@ -392,8 +392,8 @@
 
     <!-- Original: § 4. -->
     <section xml:id="ackermann-1928-sec-4">
-    <!-- The mark after "y" in the heading is faint and low, like a full point; taken as a comma (PDF 653). -->
-    <title>Die Behandlung der Zählausdrücke von der Form <m>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</m></title>
+    <!-- As printed: a full point, not a comma, after "y" in the heading (PDF 653). -->
+    <title>Die Behandlung der Zählausdrücke von der Form <m>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y. z_1, \ldots, z_l)</m></title>
     <p>
         Wir erweitern jetzt unsere Betrachtungen auf diejenigen Zählausdrücke, bei denen einer Kombination von der Form <m>(y)(Ez_1)\ldots(Ez_l)</m> noch eine beliebige endliche Anzahl <m>k</m> von Existenzialzeichen vorangeht. Die erfüllenden Relationen seien <m>\Phi_1, \Phi_2, \ldots, \Phi_n</m>.
     </p>
@@ -424,7 +424,7 @@
         eine richtige Aussage. Wir dürfen ferner annehmen, daß die verschiedenen Stammbäume kein Element gemeinsam haben.
     </p>
     <p>
-        Jedem Element des neuen Bereichs ist nämlich ein bestimmtes des alten Bereichs zugeordnet, z. B.<!-- The first letter is printed like an italic "r" ("r. B."), a wrong or damaged letter; read as "z. B." (PDF 654). --> ist das für <m>(123)^i</m> das Element <m>\alpha_3\alpha_2\alpha_1(x_i^0)</m>, und man definiert in dem neuen Bereich <m>n</m> Relationen so, daß ihr Zutreffen für ein Paar von geordneten Elementen davon abhängt, ob die ursprünglichen Relationen für das entsprechende Paar von Elementen zutrafen oder nicht.
+        Jedem Element des neuen Bereichs ist nämlich ein bestimmtes des alten Bereichs zugeordnet, r. B.<!-- As printed: "r. B." (an italic r) for "z. B." (PDF 654). --> ist das für <m>(123)^i</m> das Element <m>\alpha_3\alpha_2\alpha_1(x_i^0)</m>, und man definiert in dem neuen Bereich <m>n</m> Relationen so, daß ihr Zutreffen für ein Paar von geordneten Elementen davon abhängt, ob die ursprünglichen Relationen für das entsprechende Paar von Elementen zutrafen oder nicht.
     </p>
     <p>
         Betrachten wir ein geordnetes Paar <m>(0^i, 0^j)</m>. Für irgendein <m>\Phi_p</m> stellt <m>\Phi_p(0^i, 0^j)</m> eine bestimmte Aussage dar, die wahr oder falsch sein kann. Wir wollen diese Aussage mit <m>\Gamma_{ij}^p</m> bezeichnen. Die Zuordnungen der Elemente denken wir uns durch <m>\beta_1(x), \ldots, \beta_l(x)</m> gegeben.
