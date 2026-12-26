@@ -7,7 +7,7 @@
     <introduction>
     <!-- page 1 (PDF 7) -->
     <p>
-        Die Theorie der Kurven und Flächen in allgemeinen metrischen Räumen ist in den Grundzügen ausführlich von Herrn Finsler<fn xml:id="gruss-1928-fn-1">Paul Finsler, <pubtitle>Über Kurven und Flächen in allgemeinen Räumen</pubtitle>, Inaugural-Dissertation, Göttingen 1918.</fn> und auf anderem Wege von Herrn Berwald<fn xml:id="gruss-1928-fn-2">L. Berwald, Über Parallelübertragung in Räumen mit allgemeiner Maßbestimmung, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 34, Heft 9<ndash/>12, S. 213 ff. Untersuchung der Krümmung allgemeiner metrischer Räume auf Grund des in ihnen herrschenden Parallelismus, <pubtitle>Math. Zeitschrift</pubtitle> 25 (1926), S. 40 ff. Über zweidimensionale allgemeine metrische Räume, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3, II. Teil ebenda Heft 4.</fn> entwickelt worden, während die ersten Ansätze dazu sich schon bei Bliss, Landsberg und Synge<fn xml:id="gruss-1928-fn-3">G. A. Bliss, A generalization of the notion of angle, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 7 (1906). G. Landsberg, Über die Totalkrümmung, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 16 (1907), S. 36 und: Krümmungstheorie und Variationsrechnung, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 313 ff. J. L. Synge, A generalization of the Riemannian line-element, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 27 (1925), S. 61 ff. <!-- New paragraph in the original: --> Vgl. auch L. Berwald, Über die erste Krümmung der Kurven bei allgemeiner Maßbestimmung, <pubtitle>Lotos</pubtitle>, Prag, 67/68, S. 52 ff. P. Funk und L. Berwald: Flächeninhalt und Winkel in der Variationsrechnung, ebenda S. 45 ff.</fn> finden. Die Untersuchungen von Herrn Berwald und Finsler sind indessen so allgemeiner Natur, daß die Anwendung der dort entwickelten Methoden auf ein spezielles differentialgeometrisches Problem als Ergänzung der allgemeinen Theorie Interesse zu verdienen scheint. Einen solchen Beitrag liefert die vorliegende Arbeit, und zwar beschäftigt sie sich mit den <q>Geweben</q> oder <q>Kurvennetzen ohne Umwege</q> auf Flächen im dreidimensionalen allgemeinen metrischen Raum. Ihre Untersuchung eignet sich deshalb besonders als ein erstes Beispiel zur allgemeinen Theorie, weil man zunächst nur die elementarsten Begriffe, Bogenlänge und Winkel, benutzt
+        Die Theorie der Kurven und Flächen in allgemeinen metrischen Räumen ist in den Grundzügen ausführlich von Herrn Finsler<fn xml:id="gruss-1928-fn-1">Paul Finsler, <pubtitle>Über Kurven und Flächen in allgemeinen Räumen</pubtitle>, Inaugural-Dissertation, Göttingen 1918.</fn> und auf anderem Wege von Herrn Berwald<fn xml:id="gruss-1928-fn-2">L. Berwald, <articletitle>Über Parallelübertragung in Räumen mit allgemeiner Maßbestimmung</articletitle>, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 34, Heft 9<ndash/>12, S. 213 ff. <articletitle>Untersuchung der Krümmung allgemeiner metrischer Räume auf Grund des in ihnen herrschenden Parallelismus</articletitle>, <pubtitle>Math. Zeitschrift</pubtitle> 25 (1926), S. 40 ff. <articletitle>Über zweidimensionale allgemeine metrische Räume</articletitle>, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3, II. Teil ebenda Heft 4.</fn> entwickelt worden, während die ersten Ansätze dazu sich schon bei Bliss, Landsberg und Synge<fn xml:id="gruss-1928-fn-3">G. A. Bliss, <articletitle>A generalization of the notion of angle</articletitle>, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 7 (1906). G. Landsberg, <articletitle>Über die Totalkrümmung</articletitle>, <pubtitle>Jahresber. d. Deutsch. Math. Ver.</pubtitle> 16 (1907), S. 36 und: <articletitle>Krümmungstheorie und Variationsrechnung</articletitle>, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 313 ff. J. L. Synge, <articletitle>A generalization of the Riemannian line-element</articletitle>, <pubtitle>Trans. of the Amer. Math. Soc.</pubtitle> 27 (1925), S. 61 ff. <!-- New paragraph in the original: --> Vgl. auch L. Berwald, <articletitle>Über die erste Krümmung der Kurven bei allgemeiner Maßbestimmung</articletitle>, <pubtitle>Lotos</pubtitle>, Prag, 67/68, S. 52 ff. P. Funk und L. Berwald: <articletitle>Flächeninhalt und Winkel in der Variationsrechnung</articletitle>, ebenda S. 45 ff.</fn> finden. Die Untersuchungen von Herrn Berwald und Finsler sind indessen so allgemeiner Natur, daß die Anwendung der dort entwickelten Methoden auf ein spezielles differentialgeometrisches Problem als Ergänzung der allgemeinen Theorie Interesse zu verdienen scheint. Einen solchen Beitrag liefert die vorliegende Arbeit, und zwar beschäftigt sie sich mit den <q>Geweben</q> oder <q>Kurvennetzen ohne Umwege</q> auf Flächen im dreidimensionalen allgemeinen metrischen Raum. Ihre Untersuchung eignet sich deshalb besonders als ein erstes Beispiel zur allgemeinen Theorie, weil man zunächst nur die elementarsten Begriffe, Bogenlänge und Winkel, benutzt
         <!-- page 2 (PDF 8) -->
         und so die Wirksamkeit der Theorie an einer Grundaufgabe prüft, andererseits aber auch kompliziertere Fragen anknüpfen kann. Die Arbeit bedient sich der Finslerschen Theorie, die sich für das vorliegende Problem als wirksam erweist: es zeigt sich, daß in ihrem Rahmen die Sätze über Gewebe auf Flächen im Euklidischen Raum beim Übergang zu einer allgemeinen Maßbestimmung im großen und ganzen erhalten bleiben, soweit sie nichts über die Krümmung der Gewebekurven aussagen.
     </p>
@@ -151,7 +151,7 @@
     <section xml:id="gruss-1928-sec-II">
     <title/>
     <p>
-        Entsprechend der Definition der Kurvennetze ohne Umwege auf Flächen im Euklidischen Raum<fn xml:id="gruss-1928-fn-8">Ausführliche Literatur vgl. G. Scheffers, <pubtitle>Einführung in die Theorie der Kurven in der Ebene und im Raum</pubtitle>, 2. Aufl., 1 (1921), S. 181. Der Name <q>Kurvennetz ohne Umwege</q> zuerst bei G. Scheffers, Ebene Kurvennetze ohne Umwege, <pubtitle>Berichte über die Verh. d. Kgl. Sächs. Ges. d. Wissensch. zu Leipzig, math.-phys. Kl.</pubtitle>, 57 (1905), S. 353. Die charakteristische Eigenschaft dieser Netze kommt schon vor bei R. Rothe, Bemerkungen über ein spezielles krummliniges Koordinatensystem, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 1 (1902), S. 47.</fn> wird der Begriff der Gewebe beim Übergang zur allgemeinen Maßbestimmung <xref ref="gruss-1928-eq-3"/> folgendermaßen gefaßt: Ein Kurvennetz heißt <q>ohne Umwege im Sinne der Maßbestimmung <m>f</m></q> oder kurz ein <m>f</m>-Gewebe, wenn die im <m>f</m>-Sinne gemessene Bogenlänge eines beliebigen geschlossenen nur aus Netzkurven bestehenden Weges null ist, oder, was offenbar dasselbe ist, wenn die auf Kurven des Netzes gemessene Entfernung irgend zweier Punkte unabhängig ist von der speziellen Wahl des
+        Entsprechend der Definition der Kurvennetze ohne Umwege auf Flächen im Euklidischen Raum<fn xml:id="gruss-1928-fn-8">Ausführliche Literatur vgl. G. Scheffers, <pubtitle>Einführung in die Theorie der Kurven in der Ebene und im Raum</pubtitle>, 2. Aufl., 1 (1921), S. 181. Der Name <q>Kurvennetz ohne Umwege</q> zuerst bei G. Scheffers, <articletitle>Ebene Kurvennetze ohne Umwege</articletitle>, <pubtitle>Berichte über die Verh. d. Kgl. Sächs. Ges. d. Wissensch. zu Leipzig, math.-phys. Kl.</pubtitle>, 57 (1905), S. 353. Die charakteristische Eigenschaft dieser Netze kommt schon vor bei R. Rothe, <articletitle>Bemerkungen über ein spezielles krummliniges Koordinatensystem</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 1 (1902), S. 47.</fn> wird der Begriff der Gewebe beim Übergang zur allgemeinen Maßbestimmung <xref ref="gruss-1928-eq-3"/> folgendermaßen gefaßt: Ein Kurvennetz heißt <q>ohne Umwege im Sinne der Maßbestimmung <m>f</m></q> oder kurz ein <m>f</m>-Gewebe, wenn die im <m>f</m>-Sinne gemessene Bogenlänge eines beliebigen geschlossenen nur aus Netzkurven bestehenden Weges null ist, oder, was offenbar dasselbe ist, wenn die auf Kurven des Netzes gemessene Entfernung irgend zweier Punkte unabhängig ist von der speziellen Wahl des
         <!-- page 7 (PDF 13) -->
         verbindenden Weges. Voraussetzung ist dabei, daß die Netzkurven in bestimmter Weise orientiert sind: beim Durchlaufen der Kurven im einen oder anderen Sinne ist die Bogenlänge positiv bzw. negativ zu zählen, was stets möglich ist, da <m>f(u, v, u', v')</m> definit ist. Das Netz
         <md>
@@ -165,7 +165,7 @@
         <md>
             <mrow xml:id="gruss-1928-eq-12" number="yes">J \equiv \frac{\partial}{\partial \alpha} f\Bigl(u, v, \frac{\partial u}{\partial \beta}, \frac{\partial v}{\partial \beta}\Bigr) - \frac{\partial}{\partial \beta} f\Bigl(u, v, \frac{\partial u}{\partial \alpha}, \frac{\partial v}{\partial \alpha}\Bigr) = 0</mrow>
         </md>
-        gilt. Eine leichte Rechnung zeigt, daß diese Bedingung mit der von Herrn Rothe<fn xml:id="gruss-1928-fn-9">R. Rothe, Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetz ohne Umwege</q>), <pubtitle>Sitzungsber. d. B. M. G.</pubtitle>, VII. Jahrg. (1907), 1. Stück, S. 15.</fn> angegebenen übereinstimmt, wenn
+        gilt. Eine leichte Rechnung zeigt, daß diese Bedingung mit der von Herrn Rothe<fn xml:id="gruss-1928-fn-9">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetz ohne Umwege</q>)</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle>, VII. Jahrg. (1907), 1. Stück, S. 15.</fn> angegebenen übereinstimmt, wenn
         <md>
             <mrow>f(u, v, u', v') = \sqrt{Eu'^2 + 2Fu'v' + Gv'^2}</mrow>
         </md>
@@ -186,7 +186,7 @@
             <mrow>\frac{du_0}{dv_0} = \lambda(u, v),</mrow>
         </md>
         <!-- page 8 (PDF 14) -->
-        wo <m>\lambda(u, v)</m> eine i. a. mehrdeutige Funktion des Ortes <m>(u, v)</m> bedeutet; der Grad der Mehrdeutigkeit ist, wenn die Maßbestimmung in den Variablen <m>u'</m> und <m>v'</m> algebraisch ist, die von Landsberg<fn xml:id="gruss-1928-fn-10">G. Landsberg, Über die Krümmung in der Variationsrechnung, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 321.</fn> eingeführte charakteristische Zahl des Feldes. In dem vorliegenden Falle genügt es, einen eindeutigen Zweig <m>\lambda_0(u, v)</m> von <m>\lambda(u, v)</m> herauszugreifen und durch Integration der Gleichung
+        wo <m>\lambda(u, v)</m> eine i. a. mehrdeutige Funktion des Ortes <m>(u, v)</m> bedeutet; der Grad der Mehrdeutigkeit ist, wenn die Maßbestimmung in den Variablen <m>u'</m> und <m>v'</m> algebraisch ist, die von Landsberg<fn xml:id="gruss-1928-fn-10">G. Landsberg, <articletitle>Über die Krümmung in der Variationsrechnung</articletitle>, <pubtitle>Math. Annalen</pubtitle> 65 (1908), S. 321.</fn> eingeführte charakteristische Zahl des Feldes. In dem vorliegenden Falle genügt es, einen eindeutigen Zweig <m>\lambda_0(u, v)</m> von <m>\lambda(u, v)</m> herauszugreifen und durch Integration der Gleichung
         <md>
             <mrow xml:id="gruss-1928-eq-lambda0">\frac{du_0}{dv_0} = \lambda_0(u, v)</mrow>
         </md>
@@ -245,7 +245,7 @@
         <md>
             <mrow>u = u_1(\tau, B), \quad v = v_1(\tau, B)</mrow>
         </md>
-        <em>gestreift</em><fn xml:id="gruss-1928-fn-12">Vgl. R. Rothe, Über die Bekleidung einer Oberfläche mit einem biegsamen unausdehnbaren Netz, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 5 (1906), 1. Stück, S. 9.</fn> heißen, wenn der Winkel <m>\omega</m> längs der Kurven <m>B = \text{konst.}</m> konstant ist.
+        <em>gestreift</em><fn xml:id="gruss-1928-fn-12">Vgl. R. Rothe, <articletitle>Über die Bekleidung einer Oberfläche mit einem biegsamen unausdehnbaren Netz</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 5 (1906), 1. Stück, S. 9.</fn> heißen, wenn der Winkel <m>\omega</m> längs der Kurven <m>B = \text{konst.}</m> konstant ist.
     </p>
     <p>
         3. Endlich denke man sich zu einer vorgegebenen Schar von <m>\infty^1</m> Kurven eine zweite Schar so konstruiert, daß ihre Elemente auf denen der ersten Schar gleiche Stücke im Sinne der Maßbestimmung <m>f</m> abschneiden; etwa dadurch, daß man die erste Schar durch eine beliebige Kurve schneidet, so daß der Cosinus des Winkels stets <m>\neq 0</m>, <m>\neq 1</m> ist, und von der Schnittkurve aus auf den Kurven der ersten Schar gleiche Längen abträgt und dann entsprechende Punkte verbindet. Dann sollen die Kurven der zweiten Schar schiefwinklige Äquidistante oder kürzer <em>schiefe Äquidistante</em> der ersten Schar heißen, wenn sie nicht zugleich Transversalen sind, andernfalls schlechthin Äquidistante. Das Adjektiv <q>schiefwinklig</q> soll darauf
@@ -426,7 +426,7 @@
             <md>
                 <mrow>\frac{f(u_0(t_1, A_1), v_0(t_1, A_1), u_0', v_0')}{\cos\omega_1}\, \frac{dt_1}{dB} = \frac{f(u_0(t_2, A_2), v_0(t_2, A_2), u_0', v_0')}{\cos\omega_2}\, \frac{dt_2}{dB}.</mrow>
             </md>
-            Da das Gewebe gestreift ist <m>(\omega_1 = \omega_2 = \ldots)</m>, sind die Transversalen im Sinne der Maßbestimmung <m>f</m> selbst äquidistant und also sind ihre Gefällkurven, nämlich die Winkelhalbierenden des Gewebes, Extremalen<fn xml:id="gruss-1928-fn-13">C. Carathéodory, Die Methode der geodätischen Äquidistanten und das Problem von Lagrange, <pubtitle>Acta Mathem.</pubtitle> 47 (1925), Heft 3.</fn>.
+            Da das Gewebe gestreift ist <m>(\omega_1 = \omega_2 = \ldots)</m>, sind die Transversalen im Sinne der Maßbestimmung <m>f</m> selbst äquidistant und also sind ihre Gefällkurven, nämlich die Winkelhalbierenden des Gewebes, Extremalen<fn xml:id="gruss-1928-fn-13">C. Carathéodory, <articletitle>Die Methode der geodätischen Äquidistanten und das Problem von Lagrange</articletitle>, <pubtitle>Acta Mathem.</pubtitle> 47 (1925), Heft 3.</fn>.
         </p>
     </proof>
     </section>
@@ -625,9 +625,9 @@
         </md>
         und wegen
         <md>
-            <mrow>0 = G(u_0, v_0) \equiv \frac{d}{du} f_{v'}(u_0 \ldots)\Bigr|_{v = \text{konst.}} - \frac{d}{dv} f_{u'}(u_0 \ldots)\Bigr|_{u = \text{konst.}}</mrow>
+            <mrow>0 = G(u_0. v_0) \equiv \frac{d}{du} f_{v'}(u_0 \ldots)\Bigr|_{v = \text{konst.}} - \frac{d}{dv} f_{u'}(u_0 \ldots)\Bigr|_{u = \text{konst.}}</mrow>
         </md>
-        <!-- The page prints "G(u₀. v₀)", a point where a comma belongs (PDF 23). -->
+        <!-- As printed: "G(u₀. v₀)", a point where a comma belongs (PDF 23). -->
         ist weiter
         <md>
             <mrow>\lambda = \mu(p),</mrow>
@@ -734,9 +734,9 @@
             </md>
             gesetzt ist, oder, wenn die Äquidistanten die Kurven <m>\beta = \beta_1</m> und <m>\beta = \beta_2</m> treffen:
             <md>
-                <mrow>\int_{(1)}^{(2)} \cos\omega_{\alpha_1}\, ds_{\alpha_1} + \int_{(3)}^{(4)} \cos\omega_{\alpha_2}\, ds_{\alpha_2} = 0</mrow>
+                <mrow>\int_{(1)}^{(2} \cos\omega_{\alpha_1}\, ds_{\alpha_1} + \int_{(3)}^{(4)} \cos\omega_{\alpha_2}\, ds_{\alpha_2} = 0</mrow>
             </md>
-            <!-- The upper limit of the first integral is printed "(2" with its closing parenthesis faint or missing (PDF 26). -->
+            <!-- As printed: the upper limit of the first integral is "(2", with no closing parenthesis (PDF 26). -->
             bei
             <md>
                 <mrow>ds_{\alpha_1} = f(u, v, u_\alpha, v_\alpha)\, d\alpha\,|_{\beta = \beta_1}, \qquad ds_{\alpha_2} = f(u, v, u_\alpha, v_\alpha)\, d\alpha\,|_{\beta = \beta_2}.</mrow>
@@ -799,7 +799,7 @@
     <section xml:id="gruss-1928-sec-VI">
     <title/>
     <p>
-        Die im vorhergehenden bewiesenen Sätze sind dank der Finslerschen Terminologie eine fast wörtliche Verallgemeinerung derjenigen, die Herr Rothe<fn xml:id="gruss-1928-fn-15">R. Rothe, Über die Bekleidung einer Fläche mit einem Gewebe, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 17.</fn> für den speziellen Fall der Riemannschen Maßbestimmung bewiesen hat. Nur an einer Stelle müssen die Sätze wesentlich anders formuliert werden, und das läßt hinsichtlich der Gewebe auf Flächen im Euklidischen Raum auf eine Eigenschaft schließen, die, wie sich zeigen wird, zwar nicht auf den Fall der allgemeinen Maßbestimmung übertragbar, aber auch nicht für die Riemannsche Maßbestimmung charakteristisch ist.
+        Die im vorhergehenden bewiesenen Sätze sind dank der Finslerschen Terminologie eine fast wörtliche Verallgemeinerung derjenigen, die Herr Rothe<fn xml:id="gruss-1928-fn-15">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe</articletitle>, <pubtitle>Sitzungsber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 17.</fn> für den speziellen Fall der Riemannschen Maßbestimmung bewiesen hat. Nur an einer Stelle müssen die Sätze wesentlich anders formuliert werden, und das läßt hinsichtlich der Gewebe auf Flächen im Euklidischen Raum auf eine Eigenschaft schließen, die, wie sich zeigen wird, zwar nicht auf den Fall der allgemeinen Maßbestimmung übertragbar, aber auch nicht für die Riemannsche Maßbestimmung charakteristisch ist.
     </p>
     <p>
         Im vorhergehenden spielt mehrmals folgende Konstruktion eine Rolle: Ein Netz ist spiegelbildlich zu der Kurvenschar, deren Transversalen schiefe Äquidistante der Netzkurven sind. An den entsprechenden Stellen der Untersuchungen von Herrn Rothe wird verlangt, das Netz soll zu den schiefen Äquidistanten selbst spiegelbildlich sein, nicht zu der Schar, deren Transversalen die Äquidistanten sind. Für die Riemannsche Maßbestimmung ist dieser Unterschied tatsächlich belanglos, denn auf Flächen im Euklidischen Raum ist ein zu einer Kurvenschar spiegelbildliches Netz auch zur Transversalenschar spiegelbildlich, wenn man nur die eine Schar der Netzkurven entgegengesetzt orientiert.
@@ -869,7 +869,7 @@
         zugleich befriedigt sind.
     </p>
     <p>
-        Die Indikatrix des entsprechenden Variationsproblems ist eine Eilinie, deren Halbmesser sich zu Paaren konjugierter zusammenfassen lassen. Herr Radon<fn xml:id="gruss-1928-fn-16">J. Radon, Über eine besondere Art ebener konvexer Kurven. <pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle> 68 (1916), S. 123 ff. Vgl. auch: P. Funk, Über den Begriff <q>extremale Krümmung</q> und eine kennzeichnende Eigenschaft der Ellipse, <pubtitle>Math. Zeitschr.</pubtitle> 3 (1919), S. 87 ff.</fn> hat, von diesem kurvengeometrischen Problem ausgehend, sämtliche Funktionen <m>f</m> bestimmt, die den Gleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> genügen. Da ich von der oben charakterisierten Fragestellung <mdash/> Übertragbarkeit der Diagonaleigenschaften von Netzen auf den Fall allgemeiner Maßbestimmungen <mdash/> ausging, gelangte ich zu den Funktionalgleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> und habe aus ihnen unmittelbar die Funktionen <m>f</m> bestimmt. Man geht etwa so vor: Wenn zunächst <m>v_0' > 0</m>, <m>v_1' > 0</m> ist, wird
+        Die Indikatrix des entsprechenden Variationsproblems ist eine Eilinie, deren Halbmesser sich zu Paaren konjugierter zusammenfassen lassen. Herr Radon<fn xml:id="gruss-1928-fn-16">J. Radon, <articletitle>Über eine besondere Art ebener konvexer Kurven</articletitle>.<pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle> 68 (1916), S. 123 ff. Vgl. auch: P. Funk, <articletitle>Über den Begriff <q>extremale Krümmung</q> und eine kennzeichnende Eigenschaft der Ellipse</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 3 (1919), S. 87 ff.</fn> hat, von diesem kurvengeometrischen Problem ausgehend, sämtliche Funktionen <m>f</m> bestimmt, die den Gleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> genügen. Da ich von der oben charakterisierten Fragestellung <mdash/> Übertragbarkeit der Diagonaleigenschaften von Netzen auf den Fall allgemeiner Maßbestimmungen <mdash/> ausging, gelangte ich zu den Funktionalgleichungen <xref ref="gruss-1928-eq-34" text="custom">(34)</xref> und habe aus ihnen unmittelbar die Funktionen <m>f</m> bestimmt. Man geht etwa so vor: Wenn zunächst <m>v_0' > 0</m>, <m>v_1' > 0</m> ist, wird
         <md>
             <mrow>\frac{u_0'}{v_0'} = z, \quad \frac{u_1'}{v_1'} = w</mrow>
         </md>
@@ -947,7 +947,7 @@
         <md>
             <mrow>\varphi(z) = -\frac{F\cdot z + G}{E\cdot z + F}</mrow>
         </md>
-        charakterisiert. Die Mannigfaltigkeit der eindeutigen Funktionen <m>\varphi(z)</m>, die den Bedingungen <xref ref="gruss-1928-eq-36a" text="custom">(36a)</xref> und <xref ref="gruss-1928-eq-36b" text="custom">(36b)</xref> genügen, ist indessen sehr viel größer, es gibt also außer der Riemannschen noch sehr viel Maßbestimmungen mit symmetrischer Transversalitätsbedingung im Gegensatz zu dem Ergebnis bei dem räumlichen Problem<fn xml:id="gruss-1928-fn-17">Vgl. W. Blaschke, Räumliche Variationsprobleme mit symmetrischer Transversalitätsbedingung, <pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle>, S. 50 ff.</fn>.
+        charakterisiert. Die Mannigfaltigkeit der eindeutigen Funktionen <m>\varphi(z)</m>, die den Bedingungen <xref ref="gruss-1928-eq-36a" text="custom">(36a)</xref> und <xref ref="gruss-1928-eq-36b" text="custom">(36b)</xref> genügen, ist indessen sehr viel größer, es gibt also außer der Riemannschen noch sehr viel Maßbestimmungen mit symmetrischer Transversalitätsbedingung im Gegensatz zu dem Ergebnis bei dem räumlichen Problem<fn xml:id="gruss-1928-fn-17">Vgl. W. Blaschke, <articletitle>Räumliche Variationsprobleme mit symmetrischer Transversalitätsbedingung</articletitle>, <pubtitle>Berichte d. Kgl. Sächs. Ges. d. Wiss., Math.-Phys. Kl.</pubtitle>, S. 50 ff.</fn>.
     </p>
     <p>
         Um von einer <em>Maßbestimmung</em> mit vertauschbarer Transversalitätsbedingung zu reden, muß noch bewiesen werden, daß die genannte Eigenschaft der Funktion <m>f(u, v, u', v')</m> gegenüber der regulären Punkttransformation
@@ -1089,7 +1089,7 @@
     <p>
         Die Gewebe auf Flächen im Euklidischen Raum weisen, obwohl sie durch Merkmale definiert sind, die nur den Begriff der Bogenlänge benutzen, einige charakteristische Krümmungseigenschaften auf, die in der folgenden
         <!-- page 28 (PDF 34) -->
-        von Herrn Rothe<fn xml:id="gruss-1928-fn-19">R. Rothe, Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetze ohne Umwege</q>), <pubtitle>Sitz.-Ber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 12 ff.</fn> bewiesenen Relation ihren Ausdruck finden:
+        von Herrn Rothe<fn xml:id="gruss-1928-fn-19">R. Rothe, <articletitle>Über die Bekleidung einer Fläche mit einem Gewebe (<q>Kurvennetze ohne Umwege</q>)</articletitle>, <pubtitle>Sitz.-Ber. d. B. M. G.</pubtitle> 7 (1907), 1. Stück, S. 12 ff.</fn> bewiesenen Relation ihren Ausdruck finden:
         <md>
             <mrow xml:id="gruss-1928-eq-45">\tag{45}(g_\alpha - g_\beta)\frac{\partial \Phi}{\partial \alpha}\frac{\partial \Phi}{\partial \beta} = \frac{\partial(2\omega, \Phi)}{\partial(\alpha, \beta)};</mrow>
         </md>
@@ -1136,7 +1136,7 @@
         <md>
             <mrow xml:id="gruss-1928-eq-52">\tag{52}\begin{cases} g(\alpha, \beta, 1, 0) = g_{\alpha'}(\alpha, \beta, 1, 0), \\ g(\alpha, \beta, 0, 1) = g_{\beta'}(\alpha, \beta, 0, 1). \end{cases}</mrow>
         </md>
-        Für das Folgende empfiehlt es sich, einen von Herrn Berwald<fn xml:id="gruss-1928-fn-22">L. Berwald, Über zweidimensionale allgemeine metrische Räume, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3.</fn> in die Differentialgeometrie allgemeiner Räume eingeführten Begriff zu benutzen. Er definiert den Flächeninhalt <m>\psi</m> des von den Vektoren <m>(\xi_1, \eta_1)</m> und <m>(\xi_2, \eta_2)</m> aufgespannten Parallelogrammes in bezug auf das Linienelement <m>(\alpha, \beta, \alpha', \beta')</m> durch die Gleichung
+        Für das Folgende empfiehlt es sich, einen von Herrn Berwald<fn xml:id="gruss-1928-fn-22">L. Berwald, <articletitle>Über zweidimensionale allgemeine metrische Räume</articletitle>, I. Teil, <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 156, Heft 3.</fn> in die Differentialgeometrie allgemeiner Räume eingeführten Begriff zu benutzen. Er definiert den Flächeninhalt <m>\psi</m> des von den Vektoren <m>(\xi_1, \eta_1)</m> und <m>(\xi_2, \eta_2)</m> aufgespannten Parallelogrammes in bezug auf das Linienelement <m>(\alpha, \beta, \alpha', \beta')</m> durch die Gleichung
         <md>
             <mrow>\psi(\xi_1, \eta_1; \xi_2, \eta_2; \alpha, \beta, \alpha', \beta') = \sqrt{g_1(\alpha, \beta, \alpha', \beta')\cdot g^3(\alpha, \beta, \alpha', \beta')}\, (\xi_1\eta_2 - \xi_2\eta_1).</mrow>
         </md>
@@ -1157,7 +1157,7 @@
         <md>
             <mrow>\frac{\partial}{\partial \alpha'}\sqrt{g_1\cdot g^3} = 0 = \frac{\partial}{\partial \beta'}\sqrt{g_1\cdot g^3},</mrow>
         </md>
-        wie man leicht zeigt<fn xml:id="gruss-1928-fn-23">P. Funk und L. Berwald, Flächeninhalt und Winkel in der Variationsrechnung, <pubtitle>Lotos</pubtitle>, Prag, 67/68 (1919/20), S. 47.</fn>.
+        wie man leicht zeigt<fn xml:id="gruss-1928-fn-23">P. Funk und L. Berwald, <articletitle>Flächeninhalt und Winkel in der Variationsrechnung</articletitle>, <pubtitle>Lotos</pubtitle>, Prag, 67/68 (1919/20), S. 47.</fn>.
     </p>
     <!-- page 30 (PDF 36) -->
     <p>
