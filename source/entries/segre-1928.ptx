@@ -1,8 +1,493 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="segre-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sui moduli delle curve poligonali, e sopra un complemento al teorema di esistenza di Riemann</title>
+    <!-- Byline as printed: "Von Beniamino Segre in Rom." -->
     <author>Beniamino Segre</author>
+
+    <!-- page 537 (PDF 543) -->
+    <!-- Original: 1. -->
+    <section xml:id="segre-1928-sec-1">
+    <title/>
     <p>
-        Not yet transcribed (printed pages 537-551).
+        Si dice che una curva algebrica è <m>\nu</m>-gonale, quando contiene (almeno) una <m>g^{1}_{\nu}</m>, ma non contiene alcuna serie lineare infinita d'ordine inferiore a <m>\nu</m>. Così, ad esempio, le curve 1-gonali sono le curve razionali, e le 2-gonali sono le curve iperellittiche.
     </p>
+    <p>
+        Detto <m>p</m> il genere della curva, se l'intero <m>\nu</m> uguaglia o supera <m>\frac{p}{2}+1</m>, esiste sempre sulla curva qualche <m>g^{1}_{\nu}</m><!-- Original: footnote 1 --><fn xml:id="segre-1928-fn-1">Ciò è corollario immediato di un noto teorema, per cui cfr. F. Severi, <pubtitle>Vorlesungen über algebraische Geometrie</pubtitle> (Leipzig, Teubner, 1921), p. 159.</fn>: dunque, una curva <m>\nu</m>-gonale sarà a moduli particolari solo se è <m>\nu \lt \frac{p}{2}+1</m>. Ci si può chiedere di determinare il numero <m>N</m> dei moduli da cui dipendono le curve <m>\nu</m>-gonali di genere <m>p \gt 1</m>, per cui è <m>\nu \lt \frac{p}{2}+1</m>: tale numero è stato determinato dal prof. F. Severi<!-- Original: footnote 2 --><fn xml:id="segre-1928-fn-2">F. Severi, <articletitle>Sul teorema di esistenza di Riemann</articletitle>, <pubtitle>Rendic. Circ. Mat. di Palermo</pubtitle> 46 (1922), p. 105, n.º 5.</fn>, e vale
+        <md>
+            N = 3p - 3 - i,
+        </md>
+        indicando con <m>i</m> l'indice di specialità della serie doppia della <m>g^{1}_{\nu}</m>.
+    </p>
+    <p>
+        Da questa proposizione, Severi ha dedotto, per <m>\nu = 2</m>, il numero <m>2p - 1</m> (già noto per altre vie) dei moduli da cui dipendono le curve iperellittiche di genere <m>p</m>, e, per <m>\nu = 3</m>, il numero <m>2p + 1</m> dei moduli da cui dipendono le curve trigonali di genere <m>p</m>.<!-- Original: footnote 3 --><fn xml:id="segre-1928-fn-3">F. Severi, Nota cit. in <xref ref="segre-1928-fn-2" text="custom">²)</xref>, n.º 6.</fn> Però, per <m>\nu</m> qualunque, la suddetta proposizione non porge senz'altro il numero <m>N</m> richiesto, espresso solo mediante i valori di <m>p</m> e di <m>\nu</m>; ebbene, basandoci su di essa, noi dimostriamo nella prima parte di questo lavoro che <em>le curve <m>\nu</m>-gonali di genere</em> <m>p \gt 1</m> <m>\left(\text{con } \nu \lt \frac{p}{2}+1\right)</m> <em>dipendono da</em>
+        <md>
+            N = 2p + 2\nu - 5
+        </md>
+        <em>moduli</em>.
+    </p>
+
+    <!-- page 538 (PDF 544) -->
+    <p>
+        La determinazione di questo numero <m>N</m> vien completata da alcune considerazioni sulle curve canoniche di genere <m>p</m>.
+    </p>
+    <p>
+        Può forse sembrare che si possa giungere in modo pressocchè immediato a determinare il numero <m>N</m>, col seguente ragionamento. In base al teorema di esistenza di Riemann, si vien a <em>determinare</em> un numero finito di enti algebrici di genere <m>p</m> contenenti una <m>g^{1}_{\nu}</m>, quando di questa vengano dati gli <m>\omega = 2\nu + 2p - 2</m> elementi di diramazione: i moduli da cui dipendono le curve <m>\nu</m>-gonali di genere <m>p</m> son quindi in numero di <m>\omega - 3</m>, poichè appunto i gruppi proiettivamente distinti di <m>\omega</m> punti di una retta sono <m>\infty^{\omega-3}</m>. Però questo ragionamento presuppone in modo essenziale, che <em>una curva di genere <m>p</m>, pel solo fatto di contenere una <m>g^{1}_{\nu}</m>, non ne contenga di conseguenza infinite;</em> questa proposizione non è a priori evidente<!-- Original: footnote 4 --><fn xml:id="segre-1928-fn-4">Anzi, essa non è vera per <m>\nu \gt \frac{p}{2}+1</m>, mentre che per <m>\nu \lt \frac{p}{2}+1</m> è in contraddizione col noto criterio di Plücker-Clebsch. <mdash/> Così, se non si conoscesse il teorema di Riemann-Roch, alla stessa stregua si potrebbe argomentare che una curva di genere <m>p</m>, pel fatto di contenere un gruppo di <m>\nu \lt \frac{p}{2}+1</m> punti presentanti solo <m>\nu - 1</m> condizioni ai gruppi canonici, non ne contenesse infiniti, mentre ciò non è vero.</fn>: essa resta <em>dimostrata</em><!-- letter-spaced in the original --> per <m>\nu \lt \frac{p}{2}+1</m>, in virtù della concordanza del suddetto <m>N</m> col numero <m>\omega - 3</m>.
+    </p>
+    <p>
+        La seconda parte di questo lavoro è volta alla determinazione delle curve piane <m>\nu</m>-gonali normali <em>d'ordine minimo</em>, su cui la <m>g^{1}_{\nu}</m> è segata dalle rette di un fascio. Prendendo la questione più in generale (e senza neppure escludere che la curva contenga delle serie lineari di dimensione inferiore a <m>\nu</m>), noi stabiliamo che
+    </p>
+    <!-- Original: unheaded italic statement, PDF 544 -->
+    <theorem xml:id="segre-1928-thm-1">
+        <statement>
+            <p>
+                Date <em>genericamente</em><!-- letter-spaced in the original --> <m>\omega = 2\nu + 2p - 2</m> rette di un fascio <m>(\nu \gt 2)</m>, affinchè esista (almeno) una curva piana irriducibile di genere <m>p</m> ed ordine <m>\nu + n</m> (<m>n</m> intero <m>\geqq 0</m>), passante <m>n</m> volte pel centro del fascio, e di cui le <m>\omega</m> rette date siano le tangenti (in punti semplici) che appartengono a questo fascio, è necessario e sufficiente che sia
+                <md>
+                    n \geqq \frac{p - \nu + 2}{2}.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        È questo un complemento <em>proiettivo</em>, che sembra notevole, del teorema di esistenza (complemento enunciato sotto veste analitica al n. <xref ref="segre-1928-sec-9" text="custom">9</xref>). Da esso segue, come caso particolarissimo, il noto teorema di C. Segre che dice una curva algebrica di genere <m>p</m> contenente una <m>g^{1}_{\nu}</m>, esser sempre riducibile con una trasformazione birazionale ad una curva piana d'ordine <m>p + 2</m> con punto <m>(p - \nu + 2)</m>-plo <m>(\nu \leqq p + 2)</m>.<!-- Original: footnote 5. The footnote has two paragraphs in the original; PreTeXt's fn holds one. --><fn xml:id="segre-1928-fn-5">C. Segre, <articletitle>Recherches générales sur les courbes et les surfaces réglées algébriques</articletitle>, <pubtitle>Math. Annalen</pubtitle> 30 (1887), p. 203, n.º 19. V. anche E. Bertini, <articletitle>La geometria delle serie lineari sopra una curva piana secondo il metodo algebrico</articletitle>. <pubtitle>Ann. di Mat.</pubtitle> (2) 22 (1894), p. 1, n.º 43.</fn> Si può anzi risolvere
+        <!-- page 539 (PDF 545) -->
+        il problema di minimo cui si è accennato dianzi, e si ha precisamente che:
+    </p>
+    <!-- Original: unheaded italic statement, PDF 545 -->
+    <theorem xml:id="segre-1928-thm-2">
+        <statement>
+            <p>
+                Una curva algebrica di genere <m>p</m> contenente una <m>g^{1}_{\nu}</m>, con <m>\nu \leqq p + 2</m>, è riducibile ad una curva piana d'ordine <m>\frac{p + \nu}{2} + \varepsilon + 1</m>, con punto <m>\left(\frac{p - \nu}{2} + \varepsilon + 1\right)</m>-plo, ove <m>\varepsilon</m> vale <m>0</m> od <m>\frac{1}{2}</m>, a seconda che <m>p + \nu</m> è pari o dispari. Se gli elementi di diramazione della <m>g^{1}_{\nu}</m> formano birapporti generici, tale curva piana soddisfa al problema di minimo proposto, ed è normale.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        I modelli piani di curve <em>trigonali</em> dati da questo teorema per <m>\nu = 3</m>, erano già stati trovati da F. Amodeo<!-- Original: footnote 6 --><fn xml:id="segre-1928-fn-6">F. Amodeo, <articletitle>Courbes normales trigonales du plan</articletitle>, <pubtitle>Comptes Rendus</pubtitle> 130 (1900), p. 1744; e <articletitle>Curve di gonalità <m>k</m> con punti fissi nella <m>(k-1)^{\text{esima}}</m> serie canonica, e curve normali trigonali del piano</articletitle>. <pubtitle>Rendic. Acc. Sc. di Napoli</pubtitle> (3) 6 (1900), p. 174, n.º 19 e seg.</fn>, senza tuttavia che questi abbia notato la proprietà di <em>minimo</em> che li caratterizza.
+    </p>
+    <p>
+        Si noti poi il caso (già osservato da Severi<!-- Original: footnote 7 --><fn xml:id="segre-1928-fn-7">F. Severi, Nota cit. in <xref ref="segre-1928-fn-2" text="custom">²)</xref>, n.º 3.</fn>) della quartica piana di genere 3, di cui le 12 tangenti che passano per un punto generico del piano non son 12 rette <em>qualunque</em> di un fascio (come direbbe il conto delle costanti): infatti il modello minimo di curva di genere 3, su cui le rette di un fascio segano una <m>g^{1}_{4}</m> a elementi di diramazione <em>generici</em>, è del 5.º ordine. Più in generale risulta che una curva iperspaziale di genere <m>p</m> ed ordine <m>\nu \lt p + 2</m>, è tale che i <m>2\nu + 2p - 2</m> iperpiani di un fascio che la toccano, <em>non</em> sono <m>2\nu + 2p - 2</m> iperpiani <em>generici</em> di un fascio.
+    </p>
+    <p>
+        Nell'ultimo enunciato in corsivo, abbiamo trascurato (perchè banale) il caso in cui sia <m>\nu \gt p + 2</m>. In tale ipotesi la <m>g^{1}_{\nu}</m> è sempre totalmente contenuta in una serie lineare più volte infinita, ond'essa può venir segata dalle rette di un fascio, su di una curva piana <em>d'ordine <m>\nu</m></em>.
+    </p>
+    </section>
+
+    <!-- Original: part heading "I." (centred), followed by 2. The part heading cannot be a division here (n.º 1 lies outside it, and a level between the chapter and the numbered articles would renumber them), so it is kept as the title of the first article of the part. -->
+    <section xml:id="segre-1928-sec-2">
+    <title>I</title>
+    <p>
+        Seguendo la via indicata da Severi per <m>\nu = 3</m>, consideriamo, per <m>\nu</m> qualunque purchè maggior di 2, la curva <m>C</m> canonica di genere <m>p</m>. Se <m>C</m> è <m>\nu</m>-gonale, esiste su essa una <m>g^{1}_{\nu}</m> <em>completa, priva di punti fissi</em>; ognuno degli <m>\infty^{1}</m> <m>G_{\nu}</m> della <m>g^{1}_{\nu}</m> <em>appartiene</em> ad uno spazio <m>S_{\nu-2}</m>, e, per determinare l'indice <m>i</m> di specialità del doppio della <m>g^{1}_{\nu}</m>, occorre esaminare le possibili incidenze di questi <m>S_{\nu-2}</m> a due a due. Precisamente: se due generici di questi <m>S_{\nu-2}</m> hanno uno <m>S_{\sigma}</m> a comune (<m>\sigma = -1</m> nel caso che non abbiano alcun punto comune), essi appartengono ad uno <m>S_{2\nu-\sigma-4}</m>, onde l'indice <m>i</m> di specialità vale
+        <md>
+            i = p - 2\nu + \sigma + 3.
+        </md>
+        <!-- page 540 (PDF 546) -->
+        In base al citato teorema di Severi, il numero <m>N</m> dei moduli è dato da
+        <md>
+            N = 2p + 2\nu - \sigma - 6,
+        </md>
+        e quindi la prima proposizione che ci siam proposti di dimostrare <em>equivale</em> a far vedere che è <m>\sigma = -1</m>, ossia che quegli <m>S_{\nu-2}</m> sono a due a due sghembi, e che l'indice <m>i</m> di specialità vale
+        <md>
+            i = p - 2\nu + 2.
+        </md>
+    </p>
+    <p>
+        Noi dimostreremo ai n.<m>^{\text{i}}</m> <xref ref="segre-1928-sec-3" text="custom">3</xref> e <xref ref="segre-1928-sec-4" text="custom">4</xref> quella proposizione, costruendo, dati ad arbitrio gli interi <m>p</m> e <m>\nu</m> <m>\left(\text{purchè sia } 2 \lt \nu \lt \frac{p}{2}+1\right)</m>, una curva di genere <m>p</m>, contenente una <m>g^{1}_{\nu}</m> completa e priva di punti fissi, tale che la serie doppia abbia proprio l'indice di specialità <m>i = p - 2\nu + 2</m>. E notiamo che non è necessario che la curva costruita sia effettivamente una curva <m>\nu</m>-gonale, ossia non contenga alcuna serie lineare infinita d'ordine inferiore a <m>\nu</m>. Basta infatti che questa curva <em>non sia iperellittica</em>, talchè si possa considerare in <m>S_{p-1}</m> la relativa curva canonica <m>C</m> di genere <m>p</m>: per ciò che si è detto poc'anzi, gli <m>\infty^{1}</m> <m>S_{\nu-2}</m> di <m>S_{p-1}</m> che si appoggiano a <m>C</m> nei vari <m>G_{\nu}</m> della <m>g^{1}_{\nu}</m>, sono a due a due sghembi, onde lo stesso fatto dovrà presentarsi per ogni curva canonica <em>generica</em> di genere <m>p</m>, che contenga una <m>g^{1}_{\nu}</m>, ossia per ogni curva <m>\nu</m>-gonale di genere <m>p</m>, che, come tale, sia generica.
+    </p>
+    <p>
+        Ciò non esclude che, per curve <m>\nu</m>-gonali particolari, detti <m>S_{\nu-2}</m> possano presentare particolari incidenze: noi, anzi, determineremo ai n.<m>^{\text{i}}</m> <xref ref="segre-1928-sec-5" text="custom">5</xref> e <xref ref="segre-1928-sec-6" text="custom">6</xref> tutte le possibili incidenze, stabilendo in conseguenza il numero dei parametri da cui dipendono le curve <m>\nu</m>-gonali che offrono tale particolarità, ed inoltre <em>caratterizzando</em> dal punto di vista invariantivo le loro serie lineari <m>g^{1}_{\nu}</m>.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="segre-1928-sec-3">
+    <title/>
+    <p>
+        Fissiamo nel piano 4 punti indipendenti <m>O, A, B, C</m>, e consideriamo il sistema lineare <m>\Sigma</m>, costituito dalle curve d'ordine
+        <md>
+            2\nu + k \qquad \left(2 \lt \nu \lt \frac{p}{2}+1; \quad k \geqq 4\right)
+        </md>
+        aventi un punto <m>(\nu + k)</m>-plo in <m>O</m>, e tre punti <m>\nu</m>-pli in <m>A, B, C</m>. Dico che questo sistema <m>\Sigma</m> è certo <em>irriduttibile</em>. Infatti, in caso contrario, la generica curva di <m>\Sigma</m> dovrebbe, per un noto teorema di Bertini, contenere una parte fissa, oppure comporsi con un certo numero di parti, variabili in uno stesso fascio. Ora l'uno e l'altro caso<!-- A small stray mark stands before "caso" (PDF 546); not transcribed. --> sono da escludere, poichè fra le curve di <m>\Sigma</m> vi sono quelle spezzate in <m>k</m> rette arbitrarie del fascio di centro <m>O</m>, ed in <m>\nu</m> coniche arbitrarie del fascio di punti base <m>O, A, B, C</m>.
+    </p>
+    <p>
+        La dimensione ed il genere virtuali di <m>\Sigma</m> valgono rispettivamente:
+        <md>
+            <mrow>\delta_{k} = \frac{1}{2}(2\nu + k)(2\nu + k + 3) - \frac{1}{2}(\nu + k)(\nu + k + 1) - \frac{3}{2}\nu(\nu + 1)</mrow>
+            <mrow>= k\nu + k + \nu,</mrow>
+        </md>
+        <!-- page 541 (PDF 547) -->
+        <md>
+            <mrow>\Theta_{k} = \frac{1}{2}(2\nu + k - 1)(2\nu + k - 2) - \frac{1}{2}(\nu + k)(\nu + k - 1) - \frac{3}{2}\nu(\nu - 1)</mrow>
+            <mrow>= (k - 1)(\nu - 1).</mrow>
+        </md>
+        Risulta quindi che è <m>\delta_{k} \gt \Theta_{k}</m>, laonde, per un noto teorema di C. Segre, il sistema <m>\Sigma</m> dev'essere <em>regolare</em>.
+    </p>
+    <p>
+        Dalle precedenti relazioni si ha anzi che:
+        <md>
+            \delta_{k} - \Theta_{k} = 2k + 2\nu - 1 \gt 2d,
+        </md>
+        ove <m>d</m> è un qualunque intero che soddisfa alla doppia limitazione
+        <md>
+            0 \leqq d \leqq k + \nu - 1.
+        </md>
+        Poniamo:
+        <md>
+            p = \Theta_{k} - d;
+        </md>
+        in virtù delle ipotesi fatte risulterà:
+        <md>
+            p \geqq (k - 2)(\nu - 2) - 2 \geqq 0.
+        </md>
+        Un teorema di Castelnuovo<!-- Original: footnote 8 --><fn xml:id="segre-1928-fn-8">G. Castelnuovo, <articletitle>Massima dimensione dei sistemi lineari di curve piane di dato genere</articletitle>, <pubtitle>Annali di Mat.</pubtitle> (2) 18 (1890), p. 119, n.º 5.</fn> ci assicura allora che le curve di <m>\Sigma</m> che passano doppiamente per <m>d</m> punti <m>D</m> fissati <em>ad arbitrio</em> nel piano, formano un nuovo <em>sistema lineare irriduttibile <m>\Sigma'</m>, di genere <m>p</m> e di dimensione</em> <m>\delta = \delta_{k} - 3d</m>; anche <m>\Sigma'</m> è <em>regolare</em>, poichè, in base alle precedenti relazioni risulta <m>\delta \gt p</m>.
+    </p>
+    <p>
+        Il genere <m>p</m> di <m>\Sigma'</m> soddisfa alle diseguaglianze
+        <md>
+            \vartheta_{k} \leqq p \leqq \Theta_{k},
+        </md>
+        ove si è posto:
+        <md>
+            \vartheta_{k} = \Theta_{k} - (k + \nu - 1) = (k - 2)(\nu - 2) - 2;
+        </md>
+        anzi, <m>p</m> può assumere un qualunque valore intero dell'intervallo <m>(\vartheta_{k}, \Theta_{k})</m>, bastando scegliere in modo conveniente il numero <m>d</m> dei punti <m>D</m>.
+    </p>
+    <p>
+        Notiamo ora che (essendo per ipotesi <m>\nu \gt 2</m>) al crescere di <m>k</m>, <m>\vartheta_{k}</m> e <m>\Theta_{k}</m> crescono indefinitamente, soddisfacendo per ogni <m>k</m> <m>(k \geqq 4)</m> alle diseguaglianze:
+        <md>
+            \vartheta_{k} \lt \Theta_{k}; \quad \vartheta_{k} \lt \vartheta_{k+1}; \quad \Theta_{k} \lt \Theta_{k+1}; \quad \vartheta_{k+1} \lt \Theta_{k}.
+        </md>
+        Ciò mostra che ciascuno degli intervalli <m>(\vartheta_{k}, \Theta_{k})</m> ricopre parzialmente il consecutivo <m>(\vartheta_{k+1}, \Theta_{k+1})</m>, onde questi intervalli comprendono complessivamente tutti i numeri da <m>\vartheta_{4} = 2\nu - 6</m> a<!-- A speck follows "a" (PDF 547); not transcribed. --> <m>+\infty</m>. Dunque, dato <em>comunque</em> l'intero <m>\nu \gt 2</m> e l'intero <m>p \gt 2\nu - 2</m>, esiste almeno un <m>k \geqq 4</m>, tale che <m>p</m> cada nel corrispondente intervallo <m>(\vartheta_{k}, \Theta_{k})</m>. Per ciò che precede si potranno scegliere ad arbitrio nel piano i 4 punti <m>O, A, B, C</m>, ed i <m>d = \Theta_{k} - p</m> punti <m>D</m>, e saremo sicuri che esiste (almeno) una <em>curva <m>K</m>,
+        <!-- page 542 (PDF 548) -->
+        irriducibile di genere</em> <m>p</m> e d'ordine <m>2\nu + k</m>, che passa <m>\nu + k</m> volte per <m>O</m>, <m>\nu</m> volte per ciascuno dei punti <m>A, B, C</m>, e due volte per ciascuno dei punti <m>D</m>: su tale curva le rette per <m>O</m> segano una <m>g^{1}_{\nu}</m> priva di punti fissi.
+    </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="segre-1928-sec-4">
+    <title/>
+    <p>
+        Dico che la curva <m>K</m> che abbiamo costruito alla fine del n.º precedente, ha tutti i requisiti richiesti al n.º <xref ref="segre-1928-sec-2" text="custom">2</xref>: per dimostrare ciò, dovremo far vedere che essa non è iperellitica, che la <m>g^{1}_{\nu}</m> su essa considerata è completa, e che il doppio di questa serie lineare ha l'indice di specialità <m>i = p - 2\nu + 2</m>.
+    </p>
+    <p>
+        Consideriamo a tal uopo le curve d'ordine <m>2\nu + k - 3</m>, aggiunte a <m>\Sigma' \equiv |K|</m>: da esse si staccano le tre rette <m>OA, OB, OC</m>, che sono curve fondamentali di <m>\Sigma'</m>. Le curve del sistema aggiunto puro che contengono un gruppo <m>G_{\nu}</m> della <m>g^{1}_{\nu}</m>, si spezzano nella retta per <m>O</m> che contiene tale <m>G_{\nu}</m>, ed in una curva <m>\Gamma</m> variabile, d'ordine <m>2\nu + k - 7</m>, che deve passare <m>\nu + k - 5</m> volte per <m>O</m>, <m>\nu - 2</m> volte per ciascuno dei punti <m>A, B, C</m>, e contenere semplicemente i <m>d</m> punti <m>D</m>. Dico che queste, per le curve d'ordine <m>2\nu + k - 7</m>, son condizioni indipendenti.
+    </p>
+    <p>
+        Potremo intanto limitarci alle condizioni imposte dai punti multipli, poichè i punti <em>semplici</em> <m>D</m>, essendo <m>d</m> punti che (n.º <xref ref="segre-1928-sec-3" text="custom">3</xref>) posson darsi ad arbitrio nel piano, imporranno certamente <m>d</m> condizioni indipendenti. Per ciò che concerne le condizioni imposte dai punti multipli, basterà far vedere che è possibile di soddisfare a tutte queste condizioni, tranne una arbitraria<!-- Original: footnote 9 --><fn xml:id="segre-1928-fn-9">Si potrebbe dimostrare che il sistema delle curve d'ordine <m>2\nu + k - 7</m> che soddisfa a quelle condizioni è <em>irriduttibile e regolare</em>, imitando il processo seguito al n.º <xref ref="segre-1928-sec-3" text="custom">3</xref> pel sistema <m>\Sigma</m>: da qui seguirebbe subito che <m>K</m> non è iperellitica.</fn>. Ciò è evidente, quando si osservi che fra le curve d'ordine <m>2\nu + k - 7</m> che soddisfano a tutte quelle condizioni, vi sono quelle spezzate in <m>k - 3</m> rette arbitrarie per <m>O</m> ed in <m>\nu - 2</m> coniche arbitrarie per <m>O, A, B, C</m>.
+    </p>
+    <p>
+        Dunque, le curve <m>\Gamma</m> linearmente indipendenti sono in numero di
+        <md>
+            <mrow>\frac{1}{2}(2\nu + k - 5)(2\nu + k - 6) - \frac{1}{2}(\nu + k - 5)(\nu + k - 4)</mrow>
+            <mrow>- \frac{3}{2}(\nu - 2)(\nu - 1) - d =</mrow>
+            <mrow>= k\nu - k - 2\nu - d + 2 = \Theta_{k} - d - \nu + 1 = p - \nu + 1.</mrow>
+        </md>
+        Questo è pertanto l'indice di specialità della <m>g^{1}_{\nu}</m> segata su <m>K</m> dalle rette per <m>O</m>. In base al teorema di Riemann-Roch, da qui si trae che tale <m>g^{1}_{\nu}</m> è <em>completa</em>. Si ha inoltre che <em><m>K</m> non può essere iperellittica</em>, poichè nell'ipotesi contraria, la serie <m>g^{1}_{\nu}</m> (che è speciale e priva di punti fissi) dovrebbe comporsi colla <m>g^{1}_{2}</m> esistente su <m>K</m>, ed il suo indice di specialità varrebbe <m>p - \frac{\nu}{2}</m> invece di <m>p - \nu + 1</m>.
+    </p>
+    <!-- page 543 (PDF 549) -->
+    <p>
+        E veniamo da ultimo alla determinazione dell'<em>indice <m>i</m> di specialità della serie lineare doppia di <m>g^{1}_{\nu}</m></em>. Dovremo vedere quante sono le curve <m>\Gamma</m> linearmente indipendenti che contengono un gruppo <m>G_{\nu}</m> di <m>g^{1}_{\nu}</m>. Tali curve si spezzano nella retta fissa per <m>O</m> che contiene tale <m>G_{\nu}</m>, ed in una parte variabile, i cui caratteri si hanno da quelli delle curve <m>\Gamma</m> mutandovi <m>k</m> in <m>k - 1</m>. Per ciò che precede sarà quindi
+        <md>
+            i = \Theta_{k-1} - d - \nu + 1 = \Theta_{k} - d - 2\nu + 2 = p - 2\nu + 2,
+        </md>
+        che è quanto dovevasi dimostrare.
+    </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="segre-1928-sec-5">
+    <title/>
+    <p>
+        Ritorniamo alla curva <m>C</m> canonica di genere <m>p</m>, e premettiamo alcune considerazioni generali. Avendo su <m>C</m> due serie lineari complete, <m>g^{\rho}_{\nu}</m> e <m>g^{\rho'}_{\nu'}</m>, l'un l'altra residua rispetto alla serie canonica (talchè sarà <m>\nu + \nu' = 2p - 2</m>, <m>\rho' = \nu' - p + \rho + 1</m>), i loro gruppi <m>G_{\nu}</m> e <m>G_{\nu'}</m> sono rispettivamente segati su <m>C</m> da spazi <m>S</m> ed <m>S'</m>, di dimensioni <m>\nu - \rho - 1</m> e <m>\nu' - \rho' - 1</m><!-- Original: footnote 10 --><fn xml:id="segre-1928-fn-10">Cf. F. Severi, op. cit. in <xref ref="segre-1928-fn-1" text="custom">¹)</xref>, p. 133.</fn>. Uno spazio <m>S</m> ed uno spazio <m>S'</m> son congiunti da uno ed un solo iperpiano; e, inversamente, ogni iperpiano per <m>S</m> (per <m>S'</m>) contiene uno ed un sol spazio <m>S'</m> (<m>S</m>).
+    </p>
+    <p>
+        Ciò premesso, supponiamo che <em>tutti</em> gli spazi <m>S'</m> abbiano un punto fisso <m>P</m> a comune: preso un qualunque spazio <m>S</m>, <em>ogni</em> iperpiano per esso, contenendo uno <m>S'</m>, passerà per <m>P</m>, ond'è necessario che anche <m>S</m> contenga il punto <m>P</m>.
+    </p>
+    <p>
+        Risulta adunque che, se i vari spazi <m>S'</m> si segano in uno <m>S_{\sigma}</m> fisso <m>(\sigma \geqq 0)</m>, questo è altresì spazio comune a tutti gli spazi <m>S</m>; i quali spazi, poi, non possono segarsi in uno spazio di dimensione superiore a <m>\sigma</m>, poichè questo dovrebbe pur esser spazio comune agli <m>S'</m>.
+    </p>
+    <p>
+        Gli iperpiani passanti per <m>S_{\sigma}</m>, segano su <m>C</m> una serie lineare di dimensione <m>p - \sigma - 2</m>, la quale è <em>totalmente</em> contenuta nella serie canonica: infatti <m>S_{\sigma}</m> non può appoggiarsi a <m>C</m>, se no <m>g^{\rho}_{\nu}</m> e <m>g^{\rho'}_{\nu'}</m> verrebbero ad avere dei punti fissi. Ed è chiaro che queste serie lineari sono anche l'un l'altra residua rispetto a quella <m>g^{p-\sigma-2}_{2p-2}</m>.
+    </p>
+    <p>
+        Dico che quest'ultima serie lineare è la loro <em>somma minima</em>, ossia che non esiste alcuna serie lineare d'ordine <m>2p - 2</m> e dimensione inferiore a <m>p - \sigma - 2</m>, che contenga <em>tutti</em> i gruppi di <m>2p - 2</m> punti ottenuti aggregando ad un gruppo qualunque di <m>g^{\rho}_{\nu}</m> un gruppo qualunque di <m>g^{\rho'}_{\nu'}</m>. Infatti, supposto che esista una serie lineare siffatta, indichiamone con <m>p - \sigma' - 2</m> la dimensione: sarà <m>\sigma' \gt \sigma</m>, e la serie lineare che si considera, deve potersi segare su <m>C</m> cogli iperpiani che contengono un certo <m>S_{\sigma'}</m>. Ora, poichè gli iperpiani che congiungono uno spazio <m>S</m> ad un qualunque <m>S'</m>, devono contenere <m>S_{\sigma'}</m>, e d'altronde tali iperpiani sono iperpiani <em>arbitrari</em>
+        <!-- page 544 (PDF 550) -->
+        condotti per <m>S</m>, occorre che sempre <m>S</m> passi per <m>S_{\sigma'}</m>; mentre i vari spazi <m>S</m> hanno <em>solo</em> a comune uno <m>S_{\sigma}</m>.
+    </p>
+    <p>
+        In base a quest'ultimo ragionamento, ed a ciò che precede, potremo dire che:
+    </p>
+    <!-- Original: unheaded italic statement, PDF 550 -->
+    <theorem xml:id="segre-1928-thm-3">
+        <statement>
+            <p>
+                Se sulla curva canonica di genere <m>p</m> si hanno due serie lineari complete <m>g^{\rho}_{\nu}</m> e <m>g^{\rho'}_{\nu'}</m>, l'un l'altra residua rispetto alla serie cononica<!-- As printed: "cononica" (PDF 550). -->, i loro gruppi possono venir segati sulla curva da due serie di spazi <m>S</m> ed <m>S'</m>, di dimensione <m>\nu - \rho - 1</m> e <m>\nu' - \rho' - 1</m> rispettivamente. Se gli spazi <m>S'</m> passano per uno <m>S_{\sigma}</m> fisso, anche gli spazi <m>S</m> passano per esso, e la <em>somma minima</em><!-- letter-spaced in the original --> delle due serie lineari, ha la dimensione <m>p - \sigma - 2</m>. Inversamente, da quest'ultimo fatto si deduce l'esistenza di uno <m>S_{\sigma}</m> fisso, per cui passano <em>tutti</em><!-- letter-spaced in the original --> gli spazi <m>S</m> ed <m>S'</m>.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="segre-1928-sec-6">
+    <title/>
+    <p>
+        Supponiamo ora che <m>C</m> sia <m>\nu</m>-gonale, e contenga adunque una <m>g^{1}_{\nu}</m> completa, con <m>2 \lt \nu \lt \frac{p}{2}+1</m>. Consideriamo la serie <m>g^{\rho'}_{\nu'}</m> residua di <m>g^{1}_{\nu}</m> rispetto alla serie canonica, ed i due sistemi relativi di spazi <m>S</m> ed <m>S'</m>, di cui al numero precedente. Nelle ipotesi attuali è <m>\rho = 1</m>, <m>\nu' = 2p - \nu - 2</m>, <m>\rho' = p - \nu</m>, onde gli spazi <m>S</m> (come già s'è detto al n.º <xref ref="segre-1928-sec-2" text="custom">2</xref>) hanno la dimensione <m>\nu - 2</m>, mentre gli spazi <m>S'</m> hanno la dimensione <m>p - 3</m>.
+    </p>
+    <p>
+        Dico che se due diversi spazi <m>S</m> hanno un punto <m>P</m> a comune, per esso devono passare <em>tutti</em> gli spazi <m>S'</m>. Infatti, se esistesse un <m>S'</m> non passante per <m>P</m>, consideriamo i due iperpiani che lo congiungono ai due spazi <m>S</m> che passano per questo punto; essi dovrebbero <em>coincidere</em> con l'iperpiano (determinato ed unico) che congiunge <m>S'</m> a <m>P</m>: e ciò è assurdo, poichè questo iperpiano verrebbe a segare <m>C</m> in più di <m>2p - 2</m> punti.
+    </p>
+    <p>
+        In base al numero precedente, ciò dimostra che se due spazi <m>S</m> hanno un punto a comune, per esso devono passare <em>tutti</em> gli <m>\infty^{1}</m> spazi <m>S</m>.
+    </p>
+    <p>
+        Gli spazi <m>S</m>, di dimensione <m>\nu - 2</m>, possono, al più, avere uno <m>S_{\nu-3}</m> a comune. Dico che <em>questo caso va escluso</em>. Gli <m>\infty^{1}</m> spazi <m>S</m> sono <m>\nu</m>-secanti la curva <m>C</m> che è d'ordine <m>2p - 2</m>; se avessero uno <m>S_{\nu-3}</m> in comune, essi formerebbero un cono d'ordine <m>\frac{2p - 2}{\nu}</m> e dimensione <m>\nu - 1</m>; poichè questo cono apparterrebbe allo <m>S_{p-1}</m>, dovrebbe aversi:
+        <md>
+            \frac{2p - 2}{\nu} \geqq p - \nu + 1,
+        </md>
+        ossia:
+        <md>
+            p(\nu - 2) \leqq \nu^{2} - \nu - 2 \lt \nu^{2} - 4,
+        </md>
+        da cui:
+        <md>
+            p \leqq \nu + 1;
+        </md>
+        e ciò contraddice le diseguaglianze <m>2 \lt \nu \lt \frac{p}{2}+1</m>.
+    </p>
+    <!-- page 545 (PDF 551) -->
+    <p>
+        Da quanto precede, tenendo anche presenti i n.<m>^{\text{i}}</m> <xref ref="segre-1928-sec-2" text="custom">2</xref> e <xref ref="segre-1928-sec-3" text="custom">3</xref>, risulta che:
+    </p>
+    <!-- Original: unheaded italic statement of three paragraphs, PDF 551 -->
+    <theorem xml:id="segre-1928-thm-4">
+        <statement>
+            <p>
+                Gli spazi <m>S_{\nu-2}</m>, che determinano su di una curva canonica di genere <m>p</m>, i <m>G_{\nu}</m> di una sua <m>g^{1}_{\nu}</m> completa <m>\left(2 \lt \nu \lt \frac{p}{2}+1\right)</m>, non possono a due a due che segarsi in uno <m>S_{\sigma}</m> <em>fisso</em><!-- letter-spaced in the original -->, con <m>-1 \leqq \sigma \leqq \nu - 4</m>. In generale <m>\sigma</m> vale <m>-1</m>, ossia quegli <m>S_{\nu-2}</m> sono a due a due <em>sghembi</em><!-- letter-spaced in the original -->.
+            </p>
+            <p>
+                Può però accadere che sia <m>\sigma \geqq 0</m>; affinchè questa particolarità si presenti, è necessario e sufficiente che la <em>somma minima</em><!-- letter-spaced in the original --> della <m>g^{1}_{\nu}</m> considerata e della sua serie residua rispetto alla serie canonica, non sia la serie canonica completa, ma una serie lineare in essa totalmente contenuta, di <em>dimensione</em><!-- letter-spaced in the original --> <m>p - \sigma - 2</m>.
+            </p>
+            <p>
+                Le curve <m>\nu</m>-gonali di genere <m>p</m>, la cui <m>g^{1}_{\nu}</m> presenta questa particolarità, dipendono da <m>2p + 2\nu - \sigma - 6</m> moduli.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: part heading "II." (centred), followed by 7. Kept as the title of the first article of the part, as with "I." above. -->
+    <section xml:id="segre-1928-sec-7">
+    <title>II</title>
+    <p>
+        Consideriamo nel piano il sistema lineare <m>\Phi</m>, costituito dalle curve d'ordine <m>n + \nu</m> aventi un punto <m>n</m>-plo <m>O</m>. È noto che la dimensione di questo sistema è data da
+        <md>
+            f = \frac{1}{2}\nu(\nu - 1) + n\nu + 2\nu + n,
+        </md>
+        e che la generica curva di <m>\Phi</m> è irriducibile.
+    </p>
+    <p>
+        Suppongasi che fra le curve di <m>\Phi</m> ve ne siano di irriducibili il cui genere valga <m>p\,(\geqq 0)</m>: una curva siffatta avrà, fuori di <m>O</m>, altre singolarità equivalenti ad un certo numero <m>d</m> di punti doppi, dato da
+        <md>
+            d = \frac{1}{2}\nu(\nu - 1) + n\nu - \nu - n - p + 1.
+        </md>
+        È chiaro che questo numero dovrà risultare maggiore o uguale a zero. Dimostreremo reciprocamente al n.º <xref ref="segre-1928-sec-8" text="custom">8</xref>, che basta che sia <m>d \geqq 0</m>, affinchè si possa asserire che <m>\Phi</m> contiene qualche curva irriducibile di genere <m>p</m>: risulterà anzi che la generica curva irriducibile <m>C</m> di <m>\Phi</m> il cui genere è <m>p</m>, ha precisamente, fuori del punto <m>O</m>, che è <m>n</m>-plo <em>ordinario</em>, <m>d</m> punti <em>doppi</em>, che verranno indicati colla lettera <m>D</m>.
+    </p>
+    <p>
+        Dico che i punti <m>D</m> impongono alle curve di <m>\Phi</m>, <m>d</m> condizioni distinte. Sia infatti <m>h</m> la dimensione del sistema lineare costituito dalle curve di <m>\Phi</m> che passano semplicemente per i punti <m>D</m>. Se a queste curve imponiamo di passare per <m>\nu + 1</m> punti generici di una retta per <m>O</m>, otteniamo un sistema lineare la cui dimensione non può essere inferiore a <m>h - (\nu + 1)</m>. D'altronde le curve di quest'ultimo sistema si spezzano in tale retta per <m>O</m>,
+        <!-- page 546 (PDF 552) -->
+        e nelle curve d'ordine <m>n + \nu - 1</m><!-- The n is damaged in the print (PDF 552). --> <em>aggiunte</em> a <m>C</m>; per una nota proposizione si avrà dunque
+        <md>
+            p + 2n + 2\nu - 2 \geqq h - (\nu + 1),
+        </md>
+        ossia
+        <md>
+            h \leqq f - d.
+        </md>
+        E poichè ovviamente <m>h</m> non può risultare inferiore ad <m>f - d</m>, sarà <m>h = f - d</m>, il che dimostra l'asserto.
+    </p>
+    <p>
+        Usufruendo della rappresentazione delle curve di <m>\Phi</m> coi punti di uno spazio lineare <m>S_{f}</m>, si conclude<!-- Original: footnote 11 --><fn xml:id="segre-1928-fn-11">Basta ragionare come nell'Op. cit.<!-- A speck below the line between "Op." and "cit." looks like a second full stop (PDF 552); not transcribed. --> in <xref ref="segre-1928-fn-1" text="custom">¹)</xref>, a p. 314<ndash/>315.</fn> che la curva <m>C</m> individua una <q>falda lineare</q> di dimensione
+        <md>
+            h = f - d = 3\nu + 2n + p - 1
+        </md>
+        di curve di <m>\Phi</m>, con <m>d</m> punti doppi prossimi a quelli di <m>C</m>. Eppertanto <m>C</m> sta in un sistema algebrico irriducibile <m>H</m>, <m>\infty^{h}</m>, di curve siffatte; la <m>C</m> è una curva <em>generica</em> di <m>H</m>.
+    </p>
+    <p>
+        Tracciamo le <m>\omega = 2\nu + 2p - 2</m> rette per <m>O</m> che toccano <m>C</m> altrove, e consideriamo la totalità delle curve di <m>H</m> che toccano queste rette. Sia <m>K</m> una parte irriducibile di questa totalità, che contenga <m>C</m>, e la cui dimensione verrà indicata colla lettera <m>k</m>. Un teorema di F. Severi, relativo appunto a sistemi continui di curve soggette alla condizione di avere un dato numero di punti doppi e di toccare un dato gruppo di rette di un fascio, ci assicura che <em>la serie caratteristica di <m>K</m> su <m>C</m> è completa</em><!-- Original: footnote 12 --><fn xml:id="segre-1928-fn-12">V. Nota cit. in <xref ref="segre-1928-fn-2" text="custom">²)</xref>, n.º 5. <mdash/> Esso è caso particolare di un noto teorema dovuto a F. Enriques, <articletitle>Sulla proprietà caratteristica delle superficie algebriche irregolari</articletitle>, <pubtitle>R. Acc. delle Scienze di Bologna</pubtitle> 9 (1904), p. 5; però la dimostrazione del teorema generale non è valida, se non quando la serie caratteristica è <em>non speciale</em>: ciò è stato osservato da F. Severi, nella Nota V <articletitle>Sulla teoria degl'integrali semplici di 1<m>^{\text{a}}</m> specie appartenenti ad una superficie algebrica</articletitle>, <pubtitle>Rendic. R. Acc. Naz. dei Lincei</pubtitle> (5) 30 (1921), p. 296.</fn>.
+    </p>
+    <p>
+        Detta serie caratteristica, fuori dei punti fissi, che cadono nei punti multipli di <m>C</m> e nei punti di contatto delle <m>\omega</m> tangenti considerate, ha l'<em>ordine</em>
+        <md>
+            (n + \nu)^{2} - n^{2} - 2d - \omega = 2n + \nu.
+        </md>
+        Detto <m>j</m> il suo <em>indice di specialità</em>, la sua dimensione è data, per quanto s'è detto, da
+        <md>
+            2n + \nu - p + j.
+        </md>
+        D'altro canto essa dev'esser inferiore di un'unità, alla dimensione <m>k</m> di <m>K</m>; sarà dunque
+        <md>
+            k = 2n + \nu - p + j + 1.
+        </md>
+    </p>
+    <!-- page 547 (PDF 553) -->
+    <p>
+        Ogni gruppo di <m>\omega</m> rette del fascio <m>O</m>, che tocchi una <m>C</m> generica di <m>H</m>, ne tocca<!-- The "cc" of "tocca" is damaged in the print (PDF 553). --> quindi, in conseguenza, <m>\infty^{k}</m> altre; eppertanto i gruppi di <m>\omega</m> rette del fascio <m>O</m> tangenti alle curve <m>C</m>, dipendono da
+        <md>
+            h - k = \omega - j
+        </md>
+        parametri. Dunque, <em>se si vuole che detti gruppi di <m>\omega</m> rette siano arbitrari nel loro fascio, è necessario e sufficiente che risulti</em> <m>j = 0</m>, <em>ossia che la serie caratteristica di <m>K</m> sia non speciale</em><!-- "arbitrari" and "non speciale" are letter-spaced within the italic in the original. -->.
+    </p>
+    <p>
+        Per dimostrare la penultima proposizione enunciata al n.º <xref ref="segre-1928-sec-1" text="custom">1</xref>, si deve ora solo più, dati <m>\nu</m> e <m>p</m>, determinare <m>n</m> in guisa che detta serie caratteristica risulti non speciale.
+    </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="segre-1928-sec-8">
+    <title/>
+    <p>
+        Prima però, dobbiamo stabilire la proposizione ammessa al n.º precedente, che
+    </p>
+    <!-- Original: unheaded italic statement, PDF 553 -->
+    <theorem xml:id="segre-1928-thm-5">
+        <statement>
+            <p>
+                dati comunque gl'interi <m>p</m>, <m>n</m> e <m>\nu</m>, purchè sia
+                <md>
+                    d = \frac{1}{2}\nu(\nu - 1) + n\nu - \nu - n - p + 1 \geqq 0,
+                </md>
+                esistono sempre delle curve irriducibili d'ordine <m>n + \nu</m> e genere <m>p</m>, aventi un punto <m>n</m>-plo ordinario <m>O</m> e <m>d</m> punti doppi<!-- Original: footnote 13 --><fn xml:id="segre-1928-fn-13">La dimostrazione che segue, si avvicina assai<!-- The "ai" of "assai" is damaged in the print (PDF 553). --> a quella data da Severi (ai n.<m>^{\text{i}}</m> 1 e 2 della Nota cit. in <xref ref="segre-1928-fn-2" text="custom">²)</xref>) pel teorema di esistenza; ci permettiamo quindi di sorvolare un po' sui dettagli.</fn>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Al sistema lineare <m>\Phi</m> considerato al principio del n.º <xref ref="segre-1928-sec-7" text="custom">7</xref>, appartengono le curve spezzate in <m>n + \nu</m> rette, di cui <m>n</m> passanti per <m>O</m>. Consideriamo una generica, <m>\Gamma</m>, di queste curve, spezzata in <m>n</m> rette <m>a_{1}, a_{2}, \dots, a_{n}</m> per <m>O</m>, ed in <m>\nu</m> rette ulteriori <m>b_{1}, b_{2}, \dots, b_{\nu}</m>: essa, fuori del punto <m>n</m>-plo <m>O</m>, ha
+        <md>
+            \delta = \frac{1}{2}\nu(\nu - 1) + n\nu
+        </md>
+        punti doppi. Dico che questi impongono alle curve di <m>\Phi</m>, <m>\delta</m> condizioni distinte. All'uopo s'indichi con <m>f'</m> la dimensione del sistema <m>\Phi'</m> costituito dalle curve di <m>\Phi</m> che passano pei suddetti punti doppi: sarà
+        <md>
+            f' \geqq f - \delta,
+        </md>
+        ed occorre far vedere che in questa relazione occorre prendere il segno <m>=</m>. Scegliamo genericamente <m>n</m> punti su <m>a_{1}, a_{2}, \dots, a_{n}</m> rispettivamente; le curve di <m>\Phi'</m> che passano per questi punti, si spezzano nelle <m>n</m> rette <m>a_{1}, a_{2}, \dots, a_{n}</m>, ed in una curva d'ordine <m>\nu</m> <em>aggiunta</em> alla curva spezzata nelle rette <m>b_{1}, b_{2}, \dots, b_{\nu}</m>. Il sistema lineare che così si ottiene ha la dimensione
+        <!-- page 548 (PDF 554) -->
+        <md>
+            \frac{1}{2}\nu(\nu + 3) - \frac{1}{2}\nu(\nu - 1) = 2\nu,
+        </md>
+        <!-- Original: footnote 14. Its mark stands at the end of the display above, after "2ν,"; PreTeXt allows no footnote inside a display. -->
+        <fn xml:id="segre-1928-fn-14">Ciò si può dire in base ad un teorema dato da Severi (a p. 316 dell'Op. cit. in <xref ref="segre-1928-fn-1" text="custom">¹)</xref>), il quale dice che <em>i punti doppi di una qualunque curva, irriducibile o spezzata, d'ordine <m>\nu</m> senza singolarità superiori, presentano sempre condizioni indipendenti alle aggiunte d'ordine <m>\nu</m></em>.</fn>
+        onde dovrà aversi
+        <md>
+            2\nu \geqq f' - n,
+        </md>
+        il che, per le precedenti relazioni, implica che sia effettivamente
+        <md>
+            f' = f - \delta = n + 2\nu.
+        </md>
+    </p>
+    <p>
+        Ciò premesso, sulla curva <m>\Gamma</m> si fissino <m>n + \nu + p - 1</m> dei <m>\delta</m> punti doppi, da considerarsi come virtualmente inesistenti, in modo che <m>\Gamma</m> diventi una curva connessa col punto <m>n</m>-plo <m>O</m>, ed altri
+        <md>
+            \delta - (n + \nu + p - 1) = d
+        </md>
+        punti doppi assegnati<!-- Original: footnote 15 --><fn xml:id="segre-1928-fn-15">Affinchè <m>\Gamma</m> risulti connessa, si possono p. es. riguardare come inesistenti gli <m>n + \nu - 1</m> punti ove <m>b_{1}</m> sega le altre rette di <m>\Gamma</m> (con<!-- A speck stands between "Γ" and "(con" (PDF 554); not transcribed. --> che <m>\Gamma</m> risulta già connessa e di genere virtuale zero) eppoi <m>p</m> punti arbitrari dei rimanenti punti doppi di <m>\Gamma</m>.</fn>; e si noti che la cosa ha senso, poichè, per ipotesi, risulta <m>d \geqq 0</m>. Il genere virtuale di <m>\Gamma</m> varrà
+        <md>
+            \binom{n + \nu - 1}{2} - \binom{n}{2} - d = p.
+        </md>
+    </p>
+    <p>
+        Poichè i <m>\delta</m> punti doppi assegnati di <m>\Gamma</m> presentano condizioni indipendenti alle curve di <m>\Phi</m>, usufruendo della rappresentazione delle curve di <m>\Phi</m> coi punti di uno spazio lineare <m>S_{f}</m>, si conclude<!-- Original: footnote 16 --><fn xml:id="segre-1928-fn-16">Basta ragionare come nell'Op. cit. in <xref ref="segre-1928-fn-1" text="custom">¹)</xref>, a p. 324.</fn> che la curva connessa <m>\Gamma</m> individua una <q>falda lineare</q> di dimensione
+        <md>
+            f - d = 3\nu + 2n + p - 1 \gt 0
+        </md>
+        di curve di <m>\Phi</m>,<!-- The mark after Φ is faint; read as a comma, as in the same phrase on PDF 552 (PDF 554). --> con <m>d</m> punti doppi prossimi a quelli assegnati di <m>\Gamma</m>. Eppertanto <m>\Gamma</m> sta in un sistema algebrico <m>\Omega</m> irriducibile ed infinito di curve, la cui curva generica è irriducibile, d'ordine <m>n + \nu</m> e genere <m>p</m>, ed ha un punto <m>n</m>-plo ordinario in <m>O</m> e <m>d</m> punti doppi ulteriori.
+    </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="segre-1928-sec-9">
+    <title/>
+    <p>
+        Ritorniamo ora alla serie caratteristica di <m>K</m> su <m>C</m>. Per ciò che s'è detto al n.º <xref ref="segre-1928-sec-7" text="custom">7</xref>, questa serie è <em>completa</em>, e vien segata su <m>C</m> dalle curve di <m>\Phi</m> che passano pei <m>d</m> punti <m>D</m> doppi di <m>C</m>, e per gli <m>\omega</m> punti di contatto delle tangenti per <m>O</m>. Fra queste curve si hanno palesemente quelle spezzate nella <em>prima polare di <m>O</m> rispetto a <m>C</m></em>, ed in <em>una retta</em> ulteriore: questo mostra che si ha un gruppo di quella serie lineare, aggiungendo
+        <!-- page 549 (PDF 555) -->
+        agli <m>n + \nu</m> punti di una sezione rettilinea di <m>C</m>, gli <m>n</m> punti di <m>C</m> che coincidono con <m>O</m> (punti che sono origini di <m>n</m> rami lineari)<!-- Original: footnote 17. Its three paragraphs are joined (PreTeXt's fn holds one), and its closing display "n ≧ (p − ν + 2)/2." is set inline, since a footnote can hold no display. --><fn xml:id="segre-1928-fn-17">Ciò permette di <em>caratterizzare invariantivamente</em> quella serie caratteristica, in funzione della <m>g^{1}_{\nu}</m> segata su <m>C</m> dalle rette per <m>O</m>: essa si ottiene sommando ad un gruppo <m>G_{\nu}</m> di questa <m>g^{1}_{\nu}</m>, il <em>doppio</em> di un gruppo <m>G_{n}</m> di <m>n \geqq 0</m> punti, tale che la serie <m>|G_{\nu} + G_{n}|</m> sia almeno doppiamente infinita. In base a questa osservazione, tenuto presente la fine del n.º <xref ref="segre-1928-sec-7" text="custom">7</xref>, la proposizione che abbiamo in vista si può anche enunciare sotto forma invariantiva così: <em>Data su d'un ente algebrico <m>\infty^{1}</m> di genere <m>p</m>, una <m>g^{1}_{\nu}</m> completa <m>(\nu \gt 2)</m>, i cui <m>G_{\nu}</m> di diramazione entro alla <m>\infty^{1}</m> razionale dei <m>G_{\nu}</m> di <m>g^{1}_{\nu}</m> non presentino particolarità, affinchè esista (almeno) un <m>G_{n}</m> tale che <m>|G_{\nu} + G_{n}|</m> sia più che semplicemente infinita, senza che <m>|G_{\nu} + 2G_{n}|</m> risulti speciale, è necessario e sufficiente che si abbia</em> <m>n \geqq \dfrac{p - \nu + 2}{2}</m>.</fn>.
+    </p>
+    <p>
+        Da qui segue facilmente che la serie caratteristica di <m>K</m> è speciale o non speciale, a seconda che esistono o non esistono delle aggiunte d'ordine <m>n + \nu - 4</m> di <m>C</m>, che passano <m>n</m> volte per <m>O</m>.
+    </p>
+    <p>
+        Il conto delle costanti dimostra subito che queste aggiunte esistono certamente se
+        <md>
+            n \leqq \frac{p - \nu + 1}{2}.
+        </md>
+        In base a ciò che precede, per provare la verità<!-- The accent of "verità" is damaged in the print (PDF 555). --> della proposizione che abbiamo in vista, basterà far vedere che, preso comunque
+        <md>
+            n \geqq \frac{p - \nu + 2}{2}:
+        </md>
+    </p>
+    <p>
+        1º il numero <m>d</m> definito al n.º <xref ref="segre-1928-sec-7" text="custom">7</xref> non è negativo, talchè, giusta il n.º <xref ref="segre-1928-sec-8" text="custom">8</xref>, esistono delle curve irriducibili d'ordine <m>n + \nu</m> e genere <m>p</m>, aventi un punto <m>n</m>-plo ordinario <m>O</m>, e <m>d</m> punti doppi;
+    </p>
+    <p>
+        2º la generica <m>C</m> di queste curve, <em>non</em> ammette nessuna curva aggiunta d'ordine <m>n + \nu - 4</m> che passi <m>n</m> volte per <m>O</m>.
+    </p>
+    <p>
+        Il primo punto si stabilisce facilmente. Infatti, in virtù delle fatte ipotesi (si ricordi che è <m>\nu \geqq 3</m>), si ha
+        <md>
+            n(\nu - 1) \geqq 2n \geqq p - \nu + 2,
+        </md>
+        e pertanto
+        <md>
+            d = \frac{1}{2}\nu(\nu - 3) + n(\nu - 1) - p + 1 \geqq \frac{1}{2}(\nu - 2)(\nu - 3) \geqq 0.
+        </md>
+    </p>
+    <p>
+        Per dimostrare il secondo punto, ammettiamo (ragionando per assurdo) che la generica di quelle curve <m>C</m> abbia (almeno) un'aggiunta <m>C_{1}</m> d'ordine <m>n + \nu - 4</m> che passi <m>n</m> volte per <m>O</m>. Si potrà supporre, come s'è detto, che la curva <m>C</m> stia nel sistema <m>\Omega</m> costruito al n.º <xref ref="segre-1928-sec-8" text="custom">8</xref> a partire dalla curva spezzata <m>\Gamma</m>. Quando <m>C</m>, muovendosi in <m>\Omega</m>, tende a <m>\Gamma</m>, i suoi <m>d</m> punti doppi tendono ai <m>d</m> punti doppi assegnati di <m>\Gamma</m>. Dunque, al limite <m>C_{1}</m> diverrà una
+        <!-- page 550 (PDF 556) -->
+        curva <m>\Gamma_{1}</m> d'ordine <m>n + \nu - 4</m>, passante semplicemente per questi <m>d</m> punti doppi, ed avente in <m>O</m> un punto <m>n</m>-plo. Dico che una curva <m>\Gamma_{1}</m> siffatta non può esistere.
+    </p>
+    <p>
+        All'uopo, esaminiamo un pò da vicino come si possono scegliere i <m>d</m> punti doppi assegnati di <m>\Gamma</m>, o (ciò che fa lo stesso) gli <m>n + \nu + p - 1</m> suoi punti doppi da considerarsi come virtualmente inesistenti. Si ha, per ipotesi,
+        <md>
+            p \leqq 2n + \nu - 2,
+        </md>
+        e quindi
+        <md>
+            n + \nu + p - 1 \leqq 3n + 2\nu - 3.
+        </md>
+        Ciò premesso, fissiamo tre diverse delle rette <m>b_{1}, b_{2}, \dots, b_{\nu}</m> (ciò è possibile essendo <m>\nu \geqq 3</m>), e siano le <m>b_{1}, b_{2}, b_{3}</m>. Le rette <m>b_{1}</m> e <m>b_{2}</m> sono segate dalle ulteriori <m>n + \nu - 2</m> rette di <m>\Gamma</m>, in <m>2n + 2\nu - 4</m> punti; se aggiungiamo a questi il punto d'intersezione di <m>b_{1}, b_{2}</m> e gli <m>n</m> punti in cui <m>b_{3}</m> vien segata dalle rette <m>a_{1}, a_{2}, \dots, a_{n}</m>, otteniamo un totale di <m>3n + 2\nu - 3</m> punti. In base alla precedente relazione, ed a ciò che è stato detto in <xref ref="segre-1928-fn-15" text="custom">¹⁵)</xref>, i punti doppi di <m>\Gamma</m> da considerarsi come virtualmente inesistenti, possono venir scelti fra i suddetti <m>3n + 2\nu - 3</m> punti<!-- Original: footnote 18 --><fn xml:id="segre-1928-fn-18">È ovvio che si dovranno considerare <em>tutti</em> questi <m>3n + 2\nu - 3</m> punti doppi come virtualmente inesistenti, allora e solo allora che nell'ultima relazione valga il segno <m>=</m>.</fn>.
+    </p>
+    <p>
+        Da qui segue che, se la curva <m>\Gamma_{1}</m> d'ordine <m>n + \nu - 4</m> considerata poc'anzi esistesse realmente, essa dovrebbe avere con ciascuna delle rette <m>a_{1}, a_{2}, \dots, a_{n};\ b_{4}, b_{5}, \dots, b_{\nu}</m>, <m>n + \nu - 3</m> intersezioni, e quindi contenerla per intero; e ciò è assurdo, poichè queste rette sono in numero di <m>n + \nu - 3</m>, numero che è superiore all'ordine di <m>\Gamma_{1}</m>.
+    </p>
+    <p>
+        Le considerazioni fin qui svolte dimostrano pienamente la penultima proposizione del n.º <xref ref="segre-1928-sec-1" text="custom">1</xref>. Ad essa si può dare veste analitica, enunciando il teorema di esistenza così:
+    </p>
+    <!-- Original: unheaded italic statement of two paragraphs, PDF 556 -->
+    <theorem xml:id="segre-1928-thm-6">
+        <statement>
+            <p>
+                Di una funzione <m>y(x)</m> algebrica irriducibile a <m>\nu\,(\geqq 3)</m> rami, di genere <m>p\,(\geqq 0)</m>, si possono scegliere ad arbitrio gli <m>\omega = 2\nu + 2p - 2</m> punti di diramazione (semplici) e le trasposizioni ad essi relative, purchè il gruppo di questi trasposizioni<!-- As printed: "questi" (PDF 556). --> sia transitivo ed il loro prodotto sia l'identità. Una tale funzione è <em>definita</em><!-- letter-spaced in the original --> a meno di <em>trasformazioni birazionali</em><!-- letter-spaced in the original -->.
+            </p>
+            <p>
+                Se gli <m>\omega</m> punti di diramazione sono generici, e se è <m>\nu \leqq p + 2</m>, il legame algebrico fra <m>y</m> ed <m>x</m>, ha, nelle due variabili, un grado che non può discendere al di sotto di
+                <md>
+                    \frac{p + \nu + 2}{2};
+                </md>
+                mentre esso può, a piacere, raggiungere un <em>qualsiasi</em><!-- letter-spaced in the original --> valore intero non inferiore a questo limite.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 551 (PDF 557) -->
+    <p>
+        L'ultima proposizione del n. <xref ref="segre-1928-sec-1" text="custom">1</xref>, è un corollario immediato della precedente. L'unico punto che occorra ancor dimostrare, è l'affermazione fatta, che le curve <q>minime</q><!-- Printed with two closing marks, ”minime” (PDF 557). --> che ivi si considerano, sono <em>normali</em>. Ora, presa una <m>C</m> di queste curve, se essa potesse ottenersi come proiezione sul piano di una curva sghemba <m>\Gamma</m> dello stesso ordine, da un punto <m>P</m> esterno a <m>\Gamma</m>, la retta che congiunge <m>P</m> al centro <m>O</m> del fascio che sega su <m>C</m> la <m>g^{1}_{\nu}</m>, non potrebbe appoggiarsi a <m>\Gamma</m>, poichè se no la proiezione di <m>\Gamma</m> sul piano da uno dei punti d'appoggio, darebbe una curva di genere <m>p</m> ed ordine <em>inferiore</em> a quello di <m>C</m>, su cui le rette per <m>O</m> segherebbero una <m>g^{1}_{\nu}</m> cogli <em>stessi</em> elementi di diramazione della <m>g^{1}_{\nu}</m> segata su <m>C</m>.
+    </p>
+    <p>
+        La molteplicità <m>\frac{p - \nu}{2} + \varepsilon + 1</m> del punto <m>O</m> per <m>C</m> deve quindi valere zero, il che implica che <m>C</m> sia d'ordine <m>\nu</m>, e che risulti <m>\nu = p + 2</m>. Poichè <m>C</m> non passa per <m>O</m> (ossia, colle precedenti notazioni, è <m>n = 0</m>), per ciò che s'è detto poc'anzi la curva <m>C</m> non può ammettere nessuna aggiunta d'ordine <m>\nu - 4</m>. Ciò significa che la serie lineare segnata su <m>C</m> dalle rette del piano non è speciale, eppertanto (in virtù della <m>\nu = p + 2</m>) essa è <em>completa</em>.
+    </p>
+    <p>
+        Dunque, effettivamente, i modelli minimi considerati sono <em>normali</em>.
+    </p>
+    <!-- Date of receipt, printed centred at the end of the article (PDF 557). -->
+    <p>
+        (Eingegangen am 19. 1. 1928.)
+    </p>
+    </section>
 </chapter>
