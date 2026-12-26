@@ -1,8 +1,580 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="alexits-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Annäherung einer stetigen Funktion durch die Cesàroschen Mittel ihrer Fourierreihe</title>
+    <!-- Byline as printed: "Von Georg v. Alexits in Budapest." -->
     <author>Georg v. Alexits</author>
+
+    <!-- page 264 (PDF 270) -->
+    <introduction xml:id="alexits-1928-einleitung">
+    <!-- Original heading: "Einleitung." (centred, bold, above the first paragraph).  The schema allows neither a title on an introduction nor a titled paragraphs block inside one, so the heading is carried by the introduction element itself. -->
     <p>
-        Not yet transcribed (printed pages 264-277).
+        Bezeichne <m>[0, 2\pi]</m> das abgeschlossene Intervall <m>0 \leqq x \leqq 2\pi</m> und sei die nach <m>2\pi</m> periodische Funktion
+        <md>
+            <mrow>f(x) \sim \frac{a_0}{2} + \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)</mrow>
+        </md>
+        im Intervalle <m>[0, 2\pi]</m> im Lebesgueschen Sinne integrierbar. Sei außerdem <m>S_n^{(\delta)}(x)</m> die <m>n</m>-te Partialsumme der Cesàroschen Mittel <m>\delta</m>-ter Ordnung ihrer Fourierreihe, also im allgemeinen
+        <md>
+            <mrow>S_n^{(\delta)}(x) = \frac{a_0}{2} + \frac{1}{\binom{n+\delta}{n}} \sum_{k=1}^{n} \binom{n-k+\delta}{n-k} (a_k \cos kx + b_k \sin kx).</mrow>
+        </md>
+        Speziell ist dann <m>S_n^{(0)}(x)</m> der <m>n</m>-te Abschnitt der Fourierreihe selbst:
+        <md>
+            <mrow>S_n^{(0)}(x) = \frac{a_0}{2} + \sum_{k=1}^{n} (a_k \cos kx + b_k \sin kx)</mrow>
+        </md>
+        und <m>S_n^{(1)}(x)</m> das gewöhnliche <m>n</m>-te arithmetische Mittel:
+        <md>
+            <mrow>S_n^{(1)}(x) = \frac{S_0^{(0)}(x) + S_1^{(0)}(x) + \dots + S_n^{(0)}(x)}{n+1}.</mrow>
+        </md>
     </p>
+    <p>
+        Über die arithmetischen Mittel <m>S_n^{(1)}(x)</m> hat Herr S. Bernstein<fn xml:id="alexits-1928-fn-1">S. Bernstein, <pubtitle>Mém. Acad. Roy. Belg.</pubtitle> 4 (1912), S. 1<ndash/>104.</fn> die folgenden beiden Sätze aufgestellt:
+    </p>
+    <!-- page 265 (PDF 271) -->
+    <!-- Original: no heading; Bernstein's two theorems, set in italics as one statement -->
+    <theorem xml:id="alexits-1928-bernstein">
+        <statement>
+            <p>
+                Genügt die Funktion <m>f(x)</m> im Intervalle <m>[0, 2\pi]</m> überall einer Lipschitzbedingung <m>\alpha</m>-ter Ordnung
+                <md>
+                    <mrow>\left| \frac{f(x') - f(x)}{(x' - x)^{\alpha}} \right| \lt M \qquad (M = \text{Konst.}),</mrow>
+                </md>
+                so erhält man in <m>[0, 2\pi]</m> gleichmäßig den Annäherungsgrad
+                <md>
+                    <mrow>S_n^{(1)}(x) - f(x) = O\left(\frac{1}{n^{\alpha}}\right),</mrow>
+                </md>
+                wenn nur <m>0 \lt \alpha \lt 1</m> ist. Im Falle <m>\alpha = 1</m> aber ist
+                <md>
+                    <mrow>S_n^{(1)}(x) - f(x) = O\left(\frac{\log n}{n}\right).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Diese Sätze ergeben sich recht einfach, doch lassen sie manche wichtige Frage offen. Wir werden hier eine Verschärfung und Verallgemeinerung der Bernsteinschen Sätze geben, welche zugleich ein neues Licht auf die gleichmäßige Konvergenz der Fourierreihe selbst wirft.
+    </p>
+    <p>
+        In neuester Zeit hat Verfasser den zweiten Bernsteinschen Satz für die Cesàroschen Mittel irgendeiner positiven Ordnung <m>\delta</m> verallgemeinert und zugleich die Lipschitzbedingung durch eine wesentlich weitergehende ersetzt<fn xml:id="alexits-1928-fn-2">G. Alexits, <pubtitle>Acta Univ. Szeged</pubtitle> 3 (1927), S. 32<ndash/>37.</fn>:
+    </p>
+    <!-- Original: no heading; the author's earlier theorem, set in italics -->
+    <theorem xml:id="alexits-1928-earlier">
+        <statement>
+            <p>
+                Wenn an einer Stelle <m>x</m> die Bedingung
+                <md>
+                    <mrow>\frac{1}{h} \int_0^h \frac{|f(x+2t) + f(x-2t) - 2f(x)|}{t^{\alpha}}\, dt \lt K \qquad (K = \text{Konst.})</mrow>
+                </md>
+                erfüllt ist, so besteht in diesem Punkte für <m>\delta \geqq \alpha</m>
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) = O\left(\frac{\log n}{n^{\alpha}}\right).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Im <xref ref="alexits-1928-sec-1" text="custom">§ 1</xref> der vorliegenden Arbeit werden wir die Bedingung durch eine sehr allgemeine ersetzen, welche beide Bernsteinsche Sätze auf die Mittel positiver Ordnung auszudehnen erlaubt und außerdem hervortreten läßt, daß diese nur einen sehr enggefaßten Spezialfall eines allgemeineren Approximationssatzes bilden. Darüber hinaus zeigen wir im <xref ref="alexits-1928-sec-3" text="custom">§ 3</xref>, daß die Fourierreihe einer stetigen Funktion in diesem sehr allgemeinen Falle gleichmäßig konvergiert und einen ebenso guten Annäherungsgrad besitzt, wie es bisher nur im Falle einer differenzierbaren Funktion bekannt<fn xml:id="alexits-1928-fn-3">H. Lebesgue, <pubtitle>Bull. Soc. math. France</pubtitle> 38 (1910), S. 184<ndash/>210.</fn> war.
+    </p>
+    <p>
+        Im <xref ref="alexits-1928-sec-2" text="custom">§ 2</xref> wird ein Satz über gleichmäßige Annäherungen hergeleitet, welcher an sich nicht ohne Interesse zu sein scheint, da er den Zusammenhang zwischen den Approximationen in diskreten Punkten und zwischen den gleichmäßigen Annäherungen in Intervallen herstellt.
+    </p>
+    <!-- page 266 (PDF 272) -->
+    <p>
+        Aus diesem Satze entnehmen wir dann im <xref ref="alexits-1928-sec-4" text="custom">§ 4</xref> einen Beweis, der, sich auf einen mit unseren Betrachtungen aufs engste zusammenhängenden Satz des Herrn Szász<fn xml:id="alexits-1928-fn-4">O. Szász, <pubtitle>Acta math.</pubtitle> 48 (1926), S. 353<ndash/>362.</fn> stützend, zur folgenden Verallgemeinerung des zweiten Bernsteinschen Satzes führt:
+    </p>
+    <!-- Original: no heading; the generalization proved as Satz VII, set in italics -->
+    <theorem xml:id="alexits-1928-preview">
+        <statement>
+            <p>
+                Ist <m>f(x)</m> in <m>[0, 2\pi]</m> stetig und von beschränkter Variation, außerdem die Derivierte <m>f'(x)</m> in den Punkten einer in ihrer Stetigkeitsmenge dichten Menge gleichmäßig stetig auf <m>[0, 2\pi]</m>, so besteht
+                <md>
+                    <mrow>S_n^{(1)}(x) - f(x) = o\left(\frac{\log n}{n}\right).</mrow>
+                </md>
+                <!-- The "i" of "in" is faint on the page (PDF 272); the period before it is printed. -->
+                in <m>[0, 2\pi]</m> gleichmäßig.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Hierbei ist bemerkenswert, daß nicht nur der von Herrn Bernstein angegebene Annäherungsgrad <m>O\left(\frac{\log n}{n}\right)</m> durch den besseren <m>o\left(\frac{\log n}{n}\right)</m> ersetzt wird, sondern dieser bessere Annäherungsgrad auch im Falle einer weitergehenden Bedingung, welche die von Herrn Bernstein angegebene enthält, richtig bleibt.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="alexits-1928-sec-1">
+    <title>Der Annäherungsgrad der Cesàroschen Mittel im allgemeinen Falle</title>
+    <!-- Original: Nr. 1 (the article number is kept in the text) -->
+    <p xml:id="alexits-1928-art-1">
+        1. Zunächst wollen wir <m>S_n^{(\delta)}(x)</m> auf eine wohlbekannte, allgemein übliche Form bringen:
+        <md>
+            <mrow>S_n^{(\delta)}(x) = \frac{a_0}{2} + \frac{1}{\binom{n+\delta}{n}} \sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} S_k^{(0)}(x).</mrow>
+        </md>
+        Diese Darstellung ergibt infolge der bekannten Beziehung
+        <md>
+            <mrow>S_k^{(0)}(x) = \frac{1}{\pi} \int_0^{\pi} f(x+2t) \frac{\sin(2k+1)t}{\sin t}\, dt</mrow>
+        </md>
+        die folgende oft benützte Gleichung:
+        <md>
+            <mrow xml:id="alexits-1928-eq-1" number="yes">S_n^{(\delta)}(x) - f(x) = \frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\pi} \varphi(t) K_n(t)\, dt,</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>\varphi(t) = f(x+2t) + f(x-2t) - 2f(x)</mrow>
+        </md>
+        und
+        <md>
+            <mrow>K_n(t) = \sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} \frac{\sin(2k+1)t}{\sin t}</mrow>
+        </md>
+        gesetzt wurde.
+    </p>
+    <!-- page 267 (PDF 273) -->
+    <!-- Original: Nr. 2 -->
+    <p xml:id="alexits-1928-art-2">
+        2. Wir wollen nun annehmen, daß in der Umgebung des Punktes <m>x</m> die folgende Bedingung erfüllt ist:
+        <md>
+            <mrow xml:id="alexits-1928-eq-2" number="yes">\frac{1}{h^{1+\alpha}} \int_0^h |\varphi(t)|\, dt = \frac{\Phi(h)}{h^{1+\alpha}} \lt G(x),</mrow>
+        </md>
+        wobei <m>G(x)</m> eine Konstante bezeichnet, deren Wert vom Punkte <m>x</m>, nicht aber von <m>n</m> abhängt, und beweisen dann den
+    </p>
+    <!-- Original: Satz I. (its footnote 5 is on the heading "Satz I"; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement) -->
+    <theorem xml:id="alexits-1928-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                <fn xml:id="alexits-1928-fn-5">In neuester Zeit hat Herr O. Szász, <pubtitle>Acta Univ. Szeged</pubtitle> 3 (1927), S. 38<ndash/>49, einige Sätze bewiesen, welche fast dasselbe besagen, was unser Satz <xref ref="alexits-1928-satz-I" text="custom">I</xref>. Die Sätze des Herrn Szász sind jedoch der Form und dem Inhalt nach mehr zur Darstellung des Sprunges der Funktion <m>f(x)</m>, als der Abschätzung des Annäherungsgrades zugeschnitten.</fn>Ist die Bedingung <xref ref="alexits-1928-eq-2"/> im Punkte <m>x</m> erfüllt, so besteht
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) = O\left(\frac{1}{n^{\alpha}}\right)</mrow>
+                </md>
+                für alle <m>\delta \gt \alpha</m>, im Falle <m>\delta = \alpha</m> erhalten wir aber
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) = O\left(\frac{\log n}{n^{\alpha}}\right).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweise führen wir die Integration in drei Schritten aus:
+        <md>
+            <mrow>\int_0^{\pi} = \int_0^{\frac{1}{2n+1}} + \int_{\frac{1}{2n+1}}^{h} + \int_h^{\pi}.</mrow>
+        </md>
+    </p>
+    <p>
+        Das erste dieser Integrale läßt sich leicht abschätzen, wenn wir die Ungleichung
+        <md>
+            <mrow>\left| \frac{\sin(2k+1)t}{\sin t} \right| \leqq 2k+1</mrow>
+        </md>
+        beachten, denn es ist dann
+        <md>
+            <mrow>\amp \frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)|\, |K_n(t)|\, dt</mrow>
+            <mrow>\amp \quad = \frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)| \left| \sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} \frac{\sin(2k+1)t}{\sin t} \right| dt</mrow>
+            <mrow>\amp \quad \leqq \frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)| \sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} \frac{|\sin(2k+1)t|}{\sin t}\, dt</mrow>
+            <!-- page 268 (PDF 274) -->
+            <mrow>\amp \quad \leqq \frac{\sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} (2k+1)}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)|\, dt</mrow>
+            <mrow>\amp \quad \lt (2n+1) \frac{\sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k}}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)|\, dt.</mrow>
+        </md>
+    </p>
+    <p>
+        Vermöge dieser Ungleichungen folgt aus <xref ref="alexits-1928-eq-2"/> unmittelbar
+        <md>
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)|\, |K_n(t)|\, dt \amp \lt \frac{\sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k}}{\binom{n+\delta}{n} (2n+1)^{\alpha} \pi} (2n+1)^{1+\alpha}\, \Phi\left(\frac{1}{2n+1}\right)</mrow>
+            <mrow>\amp \lt \frac{\sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k}}{\binom{n+\delta}{n} (2n+1)^{\alpha} \pi}\, G(x).</mrow>
+        </md>
+    </p>
+    <p>
+        Es ist aber bekannt, daß
+        <md>
+            <mrow>\binom{n-k+\delta}{n-k} = \binom{n-k-1+\delta}{n-k} + \binom{n-k-1+\delta}{n-k-1}</mrow>
+        </md>
+        ist, wenn also diese Gleichung auf <m>k = 0, 1, 2, \dots, n</m> wiederholt angewendet wird, so folgt:
+        <md>
+            <mrow>\sum_{k=1}^{n} \binom{n-k-1+\delta}{n-k} = \binom{n-1+\delta}{n-1}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die vorangehende Ungleichung ergibt daher die folgende Abschätzung:
+        <md>
+            <mrow xml:id="alexits-1928-eq-3" number="yes">\frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\frac{1}{2n+1}} |\varphi(t)|\, |K_n(t)|\, dt \leqq \frac{G_1(x)}{(2n+1)^{\alpha}},</mrow>
+        </md>
+        wobei <m>G_1(x)</m> und im folgenden <m>G_2(x), G_3(x), \dots</m> solche Konstanten bedeuten, welche nur von der Stelle <m>x</m>, nicht aber von <m>n</m> abhängen.
+    </p>
+    <p>
+        Um das dritte Integral abzuschätzen, beachten wir die folgende Beziehung<fn xml:id="alexits-1928-fn-6">S. Chapman, <pubtitle>London Proc.</pubtitle> (2) 9 (1911), S. 369<ndash/>409 und M. Riesz, <pubtitle>Acta Univ. Szeged</pubtitle> 1 (1923), S. 104<ndash/>113.</fn>:
+        <!-- page 269 (PDF 275) -->
+        <md>
+            <mrow xml:id="alexits-1928-eq-4" number="yes">\frac{|K_n(t)|}{\binom{n+\delta}{n}} \lt \frac{H}{n^{\delta} t^{1+\delta}} \qquad (H = \text{Konst.})</mrow>
+        </md>
+        und erhalten dann
+        <md>
+            <!-- The lower entry of the binomial coefficient in the first line is a damaged n on the page (PDF 275). -->
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_h^{\pi} |\varphi(t)|\, |K_n(t)|\, dt \amp \lt \frac{H}{n^{\delta}\pi} \int_h^{\pi} |\varphi(t)| \frac{dt}{t^{1+\delta}}</mrow>
+            <!-- As printed: h^{1+δ} in the numerator (PDF 275). -->
+            <mrow>\amp \leqq \frac{H h^{1+\delta}}{n^{\delta}\pi} \int_h^{\pi} |\varphi(t)|\, dt \lt \frac{\text{Konst.}}{n^{\delta}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Es ergibt sich also, je nachdem <m>\alpha \lt \delta</m> oder <m>= \delta</m> ist:
+        <md>
+            <mrow xml:id="alexits-1928-eq-5" number="yes">\frac{1}{\binom{n+\delta}{n}\pi} \int_h^{\pi} |\varphi(t)|\, |K_n(t)|\, dt \begin{array}{ll} = o\left(\frac{1}{n^{\alpha}}\right) \amp \qquad (\alpha \lt \delta); \\ = O\left(\frac{1}{n^{\alpha}}\right) \amp \qquad (\alpha = \delta). \end{array}</mrow>
+        </md>
+        Wir bemerken noch, daß <xref ref="alexits-1928-eq-5"/> von <m>x</m> unabhängig in <m>[0, 2\pi]</m> gleichmäßig erfüllt ist.
+    </p>
+    <!-- Original: Nr. 3 -->
+    <p xml:id="alexits-1928-art-3">
+        3. Zur Berechnung des zweiten Integrals nehmen wir zunächst <m>\alpha \lt \delta</m> an. Durch partielle Integration und durch die Anwendung der Ungleichung <xref ref="alexits-1928-eq-4"/> folgt dann:
+        <md>
+            <!-- The lower limit of the first integral is printed with a broken final 1 ("2n+'") (PDF 275). -->
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_{\frac{1}{2n+1}}^{h} |\varphi(t)|\, |K_n(t)|\, dt \amp \lt \frac{H}{n^{\delta}\pi} \int_{\frac{1}{2n+1}}^{h} \frac{|\varphi(t)|}{t^{1+\delta}}\, dt</mrow>
+            <mrow>\amp = \frac{H}{n^{\delta}\pi} \left[ \frac{\Phi(t)}{t^{1+\delta}} \right]_{\frac{1}{2n+1}}^{h} + \frac{H(1+\delta)}{n^{\delta}\pi} \int_{\frac{1}{2n+1}}^{h} \Phi(t) \frac{dt}{t^{2+\delta}}</mrow>
+            <mrow>\amp = \frac{H}{n^{\delta}\pi} \left[ \frac{\Phi(t)}{t^{1+\alpha}} \cdot \frac{t^{\alpha}}{t^{\delta}} \right]_{\frac{1}{2n+1}}^{h} + \frac{H(1+\delta)}{n^{\delta}\pi} \cdot \frac{\Phi(\tau)}{\tau^{1+\alpha}} \int_{\frac{1}{2n+1}}^{h} \frac{dt}{t^{1+\delta-\alpha}}.</mrow>
+        </md>
+        Nach <xref ref="alexits-1928-eq-2"/> ist aber
+        <md>
+            <mrow>\frac{H}{n^{\delta}\pi} \left[ \frac{\Phi(t)}{t^{1+\alpha}} \cdot \frac{t^{\alpha}}{t^{\delta}} \right]_{\frac{1}{2n+1}}^{h} \lt \frac{H G(x)}{n^{\delta}\pi} \left( \frac{h^{\alpha}}{h^{\delta}} + \frac{(2n+1)^{\delta}}{(2n+1)^{\alpha}} \right),</mrow>
+        </md>
+        wie auch
+        <md>
+            <mrow>\frac{\Phi(\tau)}{\tau^{1+\alpha}} \lt G(x),</mrow>
+        </md>
+        <!-- page 270 (PDF 276) -->
+        da <m>\tau</m> ein Punkt aus dem Intervalle <m>\left[\frac{1}{2n+1}, h\right]</m> ist, daher folgt:
+        <md>
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_{\frac{1}{2n+1}}^{h} |\varphi(t)|\, |K_n(t)|\, dt \lt G(x) \left[ \left( \frac{k_1}{n^{\delta}} + \frac{k_2}{(2n+1)^{\alpha}} \right) + \left( \frac{k_3}{n^{\delta}} + \frac{k_4}{(2n+1)^{\alpha}} \right) \right].</mrow>
+        </md>
+        Wenn wir also unser Übereinkommen, daß <m>\alpha \lt \delta</m> ist, beachten, so ergibt sich endlich:
+        <md>
+            <mrow xml:id="alexits-1928-eq-6" number="yes">\frac{1}{\binom{n+\delta}{n}\pi} \int_{\frac{1}{2n+1}}^{h} |\varphi(t)|\, |K_n(t)|\, dt \lt \frac{G_2(x)}{n^{\alpha}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Abschätzungen <xref ref="alexits-1928-eq-1"/>, <xref ref="alexits-1928-eq-3"/>, <xref ref="alexits-1928-eq-5"/> und <xref ref="alexits-1928-eq-6"/> haben nun
+        <md>
+            <mrow xml:id="alexits-1928-eq-7" number="yes">|S_n^{(\delta)}(x) - f(x)| \lt \frac{G_3(x)}{n^{\alpha}}</mrow>
+        </md>
+        zur Folge, womit die Richtigkeit des Annäherungsgrades <m>O\left(\frac{1}{n^{\alpha}}\right)</m> für die Cesàroschen Mittel der Ordnung <m>\delta \gt \alpha</m> bewiesen ist.
+    </p>
+    <!-- Original: Nr. 4 -->
+    <p xml:id="alexits-1928-art-4">
+        4. Es bleibt noch zu zeigen, daß im Falle <m>\alpha = \delta</m> der Annäherungsgrad <m>O\left(\frac{\log n}{n^{\alpha}}\right)</m> ebenfalls erhalten wird. Dabei bleiben die Abschätzungen <xref ref="alexits-1928-eq-3"/> und <xref ref="alexits-1928-eq-5"/> unverändert, da <xref ref="alexits-1928-eq-5"/> auch für den Fall <m>\alpha = \delta</m> berechnet wurde, bei der Abschätzung <xref ref="alexits-1928-eq-3"/> haben wir aber von der Beziehung der Zahlen <m>\alpha</m> und <m>\delta</m> überhaupt keinen Gebrauch gemacht. Wir haben also nur noch einmal das von <m>\frac{1}{2n+1}</m> bis <m>h</m> erstreckte Integral unter der Annahme <m>\alpha = \delta</m> zu betrachten. Aus dieser Annahme folgt aber infolge <xref ref="alexits-1928-eq-2"/> und <xref ref="alexits-1928-eq-4"/> genau wie vorher:
+        <md>
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_{\frac{1}{2n+1}}^{h} |\varphi(t)|\, |K_n(t)|\, dt \amp \lt \frac{H}{n^{\alpha}\pi} \int_{\frac{1}{2n+1}}^{h} |\varphi(t)| \frac{dt}{t^{1+\alpha}}</mrow>
+            <mrow>\amp = \frac{H}{n^{\alpha}\pi} \left[ \frac{\Phi(t)}{t^{1+\alpha}} \right]_{\frac{1}{2n+1}}^{h} + \frac{H(1+\alpha)}{n^{\alpha}\pi} \cdot \frac{\Phi(\tau)}{\tau^{1+\alpha}} \int_{\frac{1}{2n+1}}^{h} \frac{dt}{t}</mrow>
+            <mrow>\amp \lt \frac{G_4(x)}{n^{\alpha}} + \frac{G_5(x)}{n^{\alpha}} (\log h + \log(2n+1)).</mrow>
+        </md>
+        Diese Ungleichungen vereint mit <xref ref="alexits-1928-eq-1"/>, <xref ref="alexits-1928-eq-3"/> und <xref ref="alexits-1928-eq-5"/> behaupten nun das Bestehen von
+        <md>
+            <!-- The subscript of G is blurred on the page; read as 6, the next in the run G_1, ..., G_5 and as p. 271 has it (PDF 276, 277). -->
+            <mrow xml:id="alexits-1928-eq-8" number="yes">|S_n^{(\delta)}(x) - f(x)| \lt G_6(x) \frac{\log n}{n^{\alpha}},</mrow>
+        </md>
+        womit unser Satz <xref ref="alexits-1928-satz-I" text="custom">I</xref> in allen Teilen bewiesen ist.
+    </p>
+    <!-- page 271 (PDF 277) -->
+    <!-- Original: Nr. 5 -->
+    <p xml:id="alexits-1928-art-5">
+        5. Die folgende Bemerkung dürfte für das Spätere nicht überflüssig sein: Ist
+        <md>
+            <mrow>\frac{1}{h^{1+\alpha}} \int_0^h |\varphi(t)|\, dt \lt G</mrow>
+        </md>
+        von <m>x</m> unabhängig erfüllt, so hängt der Wert der Konstanten <m>G_1(x), \dots, G_6(x)</m> in den Beziehungen <xref ref="alexits-1928-eq-3"/>, <xref ref="alexits-1928-eq-5"/>, <xref ref="alexits-1928-eq-6"/>, <xref ref="alexits-1928-eq-7"/> und <xref ref="alexits-1928-eq-8"/> weder von der Stelle <m>x</m> noch von <m>n</m> ab, daher bestehen <xref ref="alexits-1928-eq-7"/> und <xref ref="alexits-1928-eq-8"/> auf jeder Menge <m>\mathfrak{A}</m> gleichmäßig, auf welcher <xref ref="alexits-1928-eq-2"/> gleichmäßig besteht. Diese Tatsache drückt aus
+    </p>
+    <!-- Original: Satz II. -->
+    <theorem xml:id="alexits-1928-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Ist die Bedingung <xref ref="alexits-1928-eq-2"/> auf der Menge <m>\mathfrak{A}</m> aus <m>[0, 2\pi]</m> gleichmäßig erfüllt, so bestehen die Beziehungen
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) = O\left(\frac{1}{n^{\alpha}}\right) \qquad (\delta \gt \alpha)</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) = O\left(\frac{\log n}{n^{\alpha}}\right) \qquad (\delta = \alpha)</mrow>
+                </md>
+                gleichmäßig auf <m>\mathfrak{A}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Schon in diesem Satze sind die Bernsteinschen Theoreme natürlich enthalten. Denn wir haben nur <m>\alpha \leqq 1</m> und <m>\delta = 1</m> zu setzen und dann folgt aus der Lipschitzbedingung für alle Punkte <m>x</m> des Intervalles <m>[0, 2\pi]</m>
+        <md>
+            <mrow>\frac{1}{h^{1+\alpha}} \int_0^h |\varphi(t)|\, dt \leqq \frac{1}{h} \int_0^h \frac{|\varphi(t)|}{t^{\alpha}}\, dt \lt \text{Konst.},</mrow>
+        </md>
+        was aber nach Satz <xref ref="alexits-1928-satz-II" text="custom">II</xref> die Bernsteinschen Abschätzungen ergibt. Doch enthalten unsere Sätze bedeutend allgemeinere Fälle, als die einer Lipschitzbedingung.
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="alexits-1928-sec-2">
+    <title>Ein Satz über gleichmäßige Konvergenz</title>
+    <!-- Original: Nr. 6 -->
+    <p xml:id="alexits-1928-art-6">
+        6. Die Partialsummen <m>S_n^{(\delta)}(x)</m> sind durch absolut konvergente singuläre Integrale dargestellt, deren spezielle Natur einen Zusammenhang zwischen dem Annäherungsgrad in den Punkten einer dichten Menge und zwischen der gleichmäßigen Annäherung in Intervallen in sich birgt. Wir wollen diesen Zusammenhang etwas näher betrachten.
+    </p>
+    <!-- Original: Satz III. -->
+    <theorem xml:id="alexits-1928-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Ist <m>\delta \gt 0</m> und konvergieren die Mittel <m>S_n^{(\delta)}(x)</m> auf einer in <m>[0, 2\pi]</m> dichten Menge <m>\mathfrak{A}</m> gleichmäßig gegen die in <m>[0, 2\pi]</m> stetige Funktion <m>f(x)</m> mit dem Annäherungsgrade <m>O(\lambda_n)</m>, so konvergiert <m>S_n^{(\delta)}(x)</m> im ganzen abgeschlossenen Intervalle <m>[0, 2\pi]</m> gleichmäßig gegen <m>f(x)</m> und zwar besteht dann in <m>[0, 2\pi]</m> gleichmäßig
+                <md>
+                    <!-- The S is printed upright here (PDF 277); written as the italic S used everywhere else. -->
+                    <mrow xml:id="alexits-1928-eq-9" number="yes">S_n^{(\delta)}(x) - f(x) = O(\lambda_n).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 272 (PDF 278) -->
+    <p>
+        Sei in der Tat <m>x'</m> ein Punkt aus dem Komplement <m>[0, 2\pi] - \mathfrak{A}</m> der Menge <m>\mathfrak{A}</m>. Da <m>\mathfrak{A}</m> in <m>[0, 2\pi]</m> dicht ist, gibt es zu <m>x'</m> eine Folge <m>\{x_{\nu}\}</m> von Punkten aus <m>\mathfrak{A}</m> mit
+        <md>
+            <mrow>\lim_{\nu \to \infty} x_{\nu} = x'.</mrow>
+        </md>
+        Nun ist
+        <md>
+            <mrow xml:id="alexits-1928-eq-10" number="yes">|S_n^{(\delta)}(x') - f(x')|</mrow>
+            <mrow>\qquad \leqq |S_n^{(\delta)}(x') - S_n^{(\delta)}(x_{\nu_n})| + |S_n^{(\delta)}(x_{\nu_n}) - f(x_{\nu_n})| + |f(x_{\nu_n}) - f(x')|.</mrow>
+        </md>
+    </p>
+    <p>
+        Da aber die Funktion <m>f(x)</m> in dem abgeschlossenen Intervalle <m>[0, 2\pi]</m> stetig ist, ist sie auch gleichmäßig stetig; man kann also zu dem beliebigen <m>x'</m> und zu der beliebigen Folge <m>\{x_{\nu}\}</m> ein einziges <m>n_0</m> finden, so daß
+        <md>
+            <mrow xml:id="alexits-1928-eq-11" number="yes">|f(x') - f(x_{\nu_n})| \lt \lambda_n \qquad (n \geqq n_0),</mrow>
+        </md>
+        wobei wir über die Zahlen <m>\lambda_n</m> stillschweigend die evidente Voraussetzung gemacht haben, daß <m>\lambda_n \to 0</m>, wenn <m>n \to \infty</m>. Die Beziehung <xref ref="alexits-1928-eq-11"/> ist also zufolge der soeben angeführten Gründe für alle <m>x'</m> aus <m>[0, 2\pi] - \mathfrak{A}</m> gleichmäßig erfüllt.
+    </p>
+    <p>
+        Es wurde weiter angenommen, daß <m>S_n^{(\delta)}(x)</m> den Annäherungsgrad <m>O(\lambda_n)</m> auf <m>\mathfrak{A}</m> gleichmäßig erreicht, also ist, da alle <m>x_{\nu_n}</m> zu <m>\mathfrak{A}</m> gehören:
+        <md>
+            <mrow xml:id="alexits-1928-eq-12" number="yes">S_n^{(\delta)}(x_{\nu_n}) - f(x_{\nu_n}) = O(\lambda_n)</mrow>
+        </md>
+        gleichmäßig erfüllt.
+    </p>
+    <p>
+        Bezeichne nun für ein Moment
+        <md>
+            <mrow>\varphi_{\nu_n}(t) = f(x_{\nu_n} + 2t) + f(x_{\nu_n} - 2t) - 2f(x_{\nu_n}),</mrow>
+        </md>
+        so ist
+        <md>
+            <mrow xml:id="alexits-1928-eq-13" number="yes">|S_n^{(\delta)}(x') - S_n^{(\delta)}(x_{\nu_n})| \leqq \frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\pi} |\varphi(t) - \varphi_{\nu_n}(t)|\, |K_n(t)|\, dt,</mrow>
+        </md>
+        wobei <m>\varphi(t)</m> für den Punkt <m>x'</m> zu bilden ist. Man findet aber
+        <md>
+            <mrow>|\varphi(t) - \varphi_{\nu_n}(t)| \leqq |f(x' + 2t) - f(x_{\nu_n} + 2t)| + |f(x' - 2t) - f(x_{\nu_n} - 2t)|</mrow>
+            <mrow>+ 2|f(x') - f(x_{\nu_n})|.</mrow>
+        </md>
+        Der gleichmäßigen Stetigkeit zufolge ist es belanglos, ob auf <m>x'</m> die lineare Transformation <m>x' \pm 2t</m> ausgeübt wird oder nicht, aus <xref ref="alexits-1928-eq-11"/> folgt demnach
+        <md>
+            <mrow>|\varphi(t) - \varphi_{\nu_n}(t)| \lt 4\lambda_n.</mrow>
+        </md>
+        Nehmen wir noch zu dieser Ungleichung die bekannte Tatsache hinzu, daß
+        <md>
+            <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_0^{\pi} |K_n(t)|\, dt \lt C \qquad (C = \text{Konst.}),</mrow>
+        </md>
+        <!-- page 273 (PDF 279) -->
+        so folgt aus <xref ref="alexits-1928-eq-13"/>:
+        <md>
+            <mrow xml:id="alexits-1928-eq-14" number="yes">|S_n^{(\delta)}(x') - S_n^{(\delta)}(x_{\nu_n})| \lt 4C\lambda_n.</mrow>
+        </md>
+    </p>
+    <p>
+        Aus <xref ref="alexits-1928-eq-10"/>, <xref ref="alexits-1928-eq-11"/>, <xref ref="alexits-1928-eq-12"/> und <xref ref="alexits-1928-eq-14"/> ergibt sich daher, daß
+        <md>
+            <mrow>S_n^{(\delta)}(x') - f(x') = O(\lambda_n)</mrow>
+        </md>
+        für alle <m>x'</m> aus <m>[0, 2\pi] - \mathfrak{A}</m> gleichmäßig erfüllt ist. Da diese Relation für die Punkte der Menge <m>\mathfrak{A}</m> postuliert wurde, ist damit gezeigt, daß <xref ref="alexits-1928-eq-9"/> tatsächlich für jedes <m>x</m> aus <m>[0, 2\pi]</m> gleichmäßig erfüllt ist. Das war aber unsere Behauptung<!-- The B of "Behauptung" is damaged and looks like a raised R on the page (PDF 279). -->.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="alexits-1928-sec-3">
+    <title>Anwendung auf einige Spezialfälle</title>
+    <!-- Original: Nr. 7 -->
+    <p xml:id="alexits-1928-art-7">
+        7. Wir möchten zuerst einen klassischen, über eine Lipschitzbedingung hinausgehenden Spezialfall hervorheben, wenn nämlich <m>f(x)</m> in <m>[0, 2\pi]</m> von beschränkter Variation ist. Dann besitzt <m>f(x)</m> bekanntlich fast überall eine integrierbare Derivierte <m>f'(x)</m>. Daraus folgt, daß die Funktion
+        <md>
+            <mrow>\psi(t) = \frac{f(t) - f(x)}{t - x}</mrow>
+        </md>
+        und damit offenbar auch die Funktion <m>\frac{\varphi(t)}{t}</m> in einer genug kleinen Umgebung des Punktes <m>x</m> integrierbar ist; wir erhalten also:
+        <md>
+            <mrow>\frac{1}{h^2} \int_0^h |\varphi(t)|\, dt \leqq \frac{1}{h} \int_0^h \frac{|\varphi(t)|}{t}\, dt \lt G(x),</mrow>
+        </md>
+        woraus sich nach Satz <xref ref="alexits-1928-satz-I" text="custom">I</xref>
+        <md>
+            <mrow>S_n^{(1)}(x) - f(x) = O\left(\frac{\log n}{n}\right)</mrow>
+        </md>
+        ergibt. Die Sätze <xref ref="alexits-1928-satz-I" text="custom">I</xref> und <xref ref="alexits-1928-satz-II" text="custom">II</xref> sind aber wohl bedeutend tiefergehend als dieser Spezialfall. Dies ist aus der folgenden Fassung des Satzes <xref ref="alexits-1928-satz-II" text="custom">II</xref> ersichtlich:
+    </p>
+    <!-- Original: Satz IV. -->
+    <theorem xml:id="alexits-1928-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Erfüllt die Funktion
+                <md>
+                    <mrow>\Psi(t) = \frac{1}{t - x} \int_x^t |f(u) - f(x)|\, du</mrow>
+                </md>
+                in den Punkten <m>x</m> der Menge <m>\mathfrak{A}</m> eine Lipschitzbedingung <m>\alpha</m>-ter Ordnung, so besteht auf der Menge <m>\overline{\mathfrak{A}}</m> aus <m>\mathfrak{A}</m> gleichmäßig
+                <md>
+                    <mrow>S_n^{(\delta)}(x) - f(x) \begin{array}{ll} = O\left(\frac{1}{n^{\alpha}}\right) \amp \qquad (\alpha \lt \delta); \\ = O\left(\frac{\log n}{n^{\alpha}}\right) \amp \qquad (\alpha = \delta), \end{array}</mrow>
+                </md>
+                <!-- page 274 (PDF 280) -->
+                wenn nur auf <m>\overline{\mathfrak{A}}</m> die Bedingung
+                <md>
+                    <mrow xml:id="alexits-1928-eq-15" number="yes">\Psi(x) = \lim_{t \to x} \frac{1}{t - x} \int_x^t |f(u) - f(x)|\, du = 0</mrow>
+                </md>
+                überall erfüllt ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In der Tat ist wegen der angenommenen Lipschitzbedingung nach <xref ref="alexits-1928-eq-15"/>:
+        <md>
+            <mrow>\frac{\Psi(t)}{(t - x)^{\alpha}} = \frac{\Psi(t) - \Psi(x)}{(t - x)^{\alpha}} \lt M.</mrow>
+        </md>
+        Daraus folgt für alle <m>x</m> aus <m>\overline{\mathfrak{A}}</m>
+        <md>
+            <mrow>\frac{1}{h^{1+\alpha}} \int_0^h |\varphi(t)|\, dt \amp \leqq \frac{1}{h^{1+\alpha}} \int_0^h |f(x + 2t) - f(x)|\, dt + \frac{1}{h^{1+\alpha}} \int_0^h |f(x - 2t) - f(x)|\, dt</mrow>
+            <mrow>\amp = \frac{1}{(t - x)^{1+\alpha}} \int_x^t |f(u) - f(x)|\, du = \frac{\Psi(t)}{(t - x)^{\alpha}} \lt M,</mrow>
+        </md>
+        woraus sich infolge des Satzes <xref ref="alexits-1928-satz-II" text="custom">II</xref> unmittelbar die Behauptung ergibt.
+    </p>
+    <!-- Original: Nr. 8 -->
+    <p xml:id="alexits-1928-art-8">
+        8. Eine besondere Beachtung verdient das folgende Korollar des Satzes <xref ref="alexits-1928-satz-IV" text="custom">IV</xref>, welches sich<!-- The s of "sich" is damaged on the page (PDF 280). --> auf die Konvergenz der Fourierreihe bezieht:
+    </p>
+    <!-- Original: Satz V. -->
+    <theorem xml:id="alexits-1928-satz-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Ist die Funktion <m>\Psi(t)</m> in <m>[0, 2\pi]</m> von beschränkter Variation, so besteht für ein stetiges <m>f(x)</m>:
+                <md>
+                    <mrow xml:id="alexits-1928-eq-16" number="yes">S_n^{(0)}(x) - f(x) = o\left(\frac{1}{n^{1-\varepsilon}}\right)</mrow>
+                </md>
+                gleichmäßig auf <m>[0, 2\pi]</m>, wie klein auch <m>\varepsilon \gt 0</m> sein mag.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In der Tat besitzt <m>\Psi(t)</m> als Funktion von beschränkter Variation in <m>[0, 2\pi]</m> fast überall eine endliche Ableitung, also erfüllt sie fast überall eine Lipschitzbedingung <m>\alpha</m>-ter Ordnung mit <m>\alpha \lt 1</m>, wobei aber <m>\alpha</m> beliebig nahe an <m>1</m> rücken kann. Nach Satz <xref ref="alexits-1928-satz-IV" text="custom">IV</xref> ist dann auf einem maßgleichen Kerne <m>\overline{\mathfrak{A}}</m> des Intervalles <m>[0, 2\pi]</m>
+        <md>
+            <mrow xml:id="alexits-1928-eq-17" number="yes">S_n^{(1)}(x) - f(x) = O\left(\frac{1}{n^{\alpha}}\right)</mrow>
+        </md>
+        gleichmäßig erfüllt.
+    </p>
+    <p>
+        Wir wollen nun zeigen, daß diese Menge <m>\overline{\mathfrak{A}}</m> in <m>[0, 2\pi]</m> dicht ist. Wäre dies nicht der Fall, so gäbe es ein Teilintervall <m>J</m> aus <m>[0, 2\pi]</m> der Länge <m>l</m>, in welchem<!-- The second e of "welchem" is damaged on the page (PDF 280). --> <m>\overline{\mathfrak{A}}</m> nirgends dicht wäre. Dann ist auch die abgeschlossene Hülle <m>(\overline{\mathfrak{A}} \cdot J)^0</m> des Durchschnittes <m>\overline{\mathfrak{A}} \cdot J</m> in <m>J</m> nirgends dicht. Das Komplement der Menge <m>(\overline{\mathfrak{A}} \cdot J)^0</m> ist aber Vereinigung von abzählbar vielen Intervallen, also eine Menge von positivem Maße. Das Maß der Menge <m>\overline{\mathfrak{A}} \cdot J</m> ist daher kleiner als <m>l</m>:
+        <md>
+            <mrow>m(\overline{\mathfrak{A}} \cdot J) \lt m(J) = l.</mrow>
+        </md>
+        <!-- page 275 (PDF 281) -->
+        Hieraus folgt:
+        <md>
+            <mrow>m(\overline{\mathfrak{A}}) \leqq m(\overline{\mathfrak{A}} \cdot J) + m([0, 2\pi] \cdot \overline{\mathfrak{A}} - J) \leqq m(\overline{\mathfrak{A}} \cdot J) + 2\pi - l \lt 2\pi.</mrow>
+        </md>
+        Das aber steht zu der Annahme, daß <m>\overline{\mathfrak{A}}</m> und <m>[0, 2\pi]</m> maßgleich sind, in Widerspruch. Die Menge <m>\overline{\mathfrak{A}}</m> ist daher in <m>[0, 2\pi]</m> dicht.
+    </p>
+    <p>
+        Die Beziehung <xref ref="alexits-1928-eq-17"/> besteht demnach auf einer in <m>[0, 2\pi]</m> dichten Menge gleichmäßig. Nach Satz <xref ref="alexits-1928-satz-III" text="custom">III</xref> folgt daraus, daß <xref ref="alexits-1928-eq-17"/> in <m>[0, 2\pi]</m> gleichmäßig erfüllt ist. Aus einem Lebesgueschen Satze<fn xml:id="alexits-1928-fn-7">H. Lebesgue, <pubtitle>Leçons sur les séries trigonométriques</pubtitle>, S. 114<ndash/>117.</fn> ergibt sich also das gleichmäßige Erfülltsein der Relation
+        <md>
+            <mrow>S_n^{(0)}(x) - f(x) = O\left(\frac{\log n}{n^{\alpha}}\right).</mrow>
+        </md>
+        Nun ist aber <m>\alpha</m> beliebig wenig von <m>1</m> verschieden, es gibt daher ein <m>\beta \lt \alpha</m>, für welches
+        <md>
+            <mrow>S_n^{(0)}(x) - f(x) = o\left(\frac{1}{n^{\beta}}\right)</mrow>
+        </md>
+        besteht und <m>\beta</m> von <m>1</m> sich beliebig wenig unterscheidet. Setzen wir noch <m>\beta = 1 - \varepsilon</m>, so ist <xref ref="alexits-1928-eq-16"/> und damit Satz <xref ref="alexits-1928-satz-V" text="custom">V</xref> bewiesen.
+    </p>
+    <!-- Original: Nr. 9 -->
+    <p xml:id="alexits-1928-art-9">
+        9. Das Überraschende in diesem Satze ist, daß wir nicht mehr angenommen haben als die beschränkte Variation der Funktion <m>\Psi(t)</m> und die Stetigkeit von <m>f(x)</m>. Denn diese Bedingungen stehen in engster Beziehung zu der de la Vallée-Poussinschen Konvergenzbedingung<fn xml:id="alexits-1928-fn-8">Ch. J. de la Vallée-Poussin, <pubtitle>Palermo Rend.</pubtitle> 31 (1911), S. 296<ndash/>299.</fn>, welche in nichts anderem besteht, als daß die Funktion
+        <md>
+            <!-- As printed: "dx" at the end of the integral, whose variable is u (PDF 281). -->
+            <mrow>X(t) = \frac{1}{t - x} \int_x^t [f(u) - f(x)]\, dx</mrow>
+        </md>
+        in <m>[0, 2\pi]</m> von beschränkter Variation sei. Es läßt sich leicht einsehen, daß unsere Bedingung das gleiche leistet wie die de la Vallée-Poussinsche. Wir haben also im Satze <xref ref="alexits-1928-satz-V" text="custom">V</xref> in einem besonders weitgehenden Falle nachgewiesen, daß die Fourierreihe auch bei diesen allgemeinen Bedingungen mit einem sehr guten Annäherungsgrad gegen <m>f(x)</m> konvergiert.
+    </p>
+    <p>
+        Im allgemeinen läßt sich über die Konvergenz der Fourierreihe ziemlich viel aussagen, wenn wir die folgende Spezialisierung des Satzes <xref ref="alexits-1928-satz-IV" text="custom">IV</xref> beachten:
+    </p>
+    <!-- Original: Satz VI. -->
+    <theorem xml:id="alexits-1928-satz-VI">
+        <title>VI</title>
+        <statement>
+            <p>
+                Ist die Funktion <m>f(x)</m> stetig und erfüllt <m>\Psi(t)</m> in einer im Intervalle <m>[0, 2\pi]</m> dichten Menge eine Lipschitzbedingung <m>\alpha</m>-ter Ordnung, so bestehen in <m>[0, 2\pi]</m> gleichmäßig die Beziehungen
+                <md>
+                    <mrow>S_n^{(0)}(x) - f(x) = O\left(\frac{\log n}{n^{\alpha}}\right),</mrow>
+                </md>
+                <!-- page 276 (PDF 282) -->
+                wenn <m>\alpha \lt 1</m> und
+                <md>
+                    <!-- The exponent of log n is a small blurred digit; read as 2 by its flat foot (PDF 282). -->
+                    <mrow>S_n^{(0)}(x) - f(x) = O\left(\frac{(\log n)^2}{n}\right),</mrow>
+                </md>
+                wenn <m>\alpha = 1</m> ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In der Tat ist, da <m>f(x)</m> in <m>[0, 2\pi]</m> stetig:
+        <md>
+            <mrow>\lim_{t \to x} \frac{1}{t - x} \int_x^t |f(u) - f(x)|\, du = 0</mrow>
+        </md>
+        für alle <m>x</m> aus <m>[0, 2\pi]</m>, was das Erfülltsein von <xref ref="alexits-1928-eq-15"/> bedeutet. Es gibt außerdem nach Annahme eine in <m>[0, 2\pi]</m> dichte Menge <m>\mathfrak{A}</m>, auf welcher <m>\Psi(t)</m> eine Lipschitzbedingung <m>\alpha</m>-ter Ordnung erfüllt. Nach Satz <xref ref="alexits-1928-satz-IV" text="custom">IV</xref> besteht daher
+        <md>
+            <mrow xml:id="alexits-1928-eq-18" number="yes">S_n^{(1)}(x) - f(x) \begin{array}{ll} = O\left(\frac{1}{n^{\alpha}}\right) \amp \qquad (\alpha \lt 1) \\ = O\left(\frac{\log n}{n}\right) \amp \qquad (\alpha = 1) \end{array}</mrow>
+        </md>
+        auf <m>\mathfrak{A}</m> gleichmäßig. Beachten wir nun, daß die Menge <m>\mathfrak{A}</m> in <m>[0, 2\pi]</m> dicht ist, so besteht <xref ref="alexits-1928-eq-18"/> nach Satz <xref ref="alexits-1928-satz-III" text="custom">III</xref> in <m>[0, 2\pi]</m> gleichmäßig. Auf Grund des Lebesgueschen Satzes erhalten wir dann die im Satze <xref ref="alexits-1928-satz-VI" text="custom">VI</xref> behauptete Beziehung.
+    </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="alexits-1928-sec-4">
+    <title>Der Annäherungsgrad der arithmetischen Mittel, wenn <m>f(x)</m> stetig und von beschränkter Variation ist</title>
+    <!-- Original: Nr. 10 -->
+    <p xml:id="alexits-1928-art-10">
+        10. Die Betrachtung des Annäherungsgrades im Falle, daß <m>f(x)</m> eine Lipschitzbedingung der Form
+        <md>
+            <mrow>\left| \frac{f(t) - f(x)}{t - x} \right| \lt M</mrow>
+        </md>
+        erfüllt, verdient vielleicht eine besondere Beachtung, denn nach den vorangehenden allgemeinen Sätzen dürfte man erwarten, daß in diesem Spezialfalle eine bessere Annäherung stattfinden könnte, als in den bedeutend weitergehenden allgemeinen Fällen. Nach dem zweiten Bernsteinschen Satz ist aber der bisher bekannte Annäherungsgrad der arithmetischen Mittel <m>O\left(\frac{\log n}{n}\right)</m>, also derselbe, wie wir es in bedeutend allgemeineren Fällen gefunden haben. Wir wollen nun zeigen, daß dieser Bernsteinsche Annäherungsgrad auch in einem etwas allgemeineren Falle, als dem einer Lipschitzbedingung, verbessert werden kann. Beachten wir zu diesem Zwecke, daß eine Funktion, welche in <m>[0, 2\pi]</m> überall eine Lipschitzbedingung erfüllt, ersichtlicherweise stetig und von beschränkter Variation ist, während das Umgekehrte durchaus nicht immer der Fall ist. Wir beweisen nun den folgenden
+    </p>
+    <!-- page 277 (PDF 283) -->
+    <!-- Original: Satz VII. -->
+    <theorem xml:id="alexits-1928-satz-VII">
+        <title>VII</title>
+        <statement>
+            <p>
+                Ist <m>f(x)</m> in <m>[0, 2\pi]</m> stetig und von beschränkter Variation und ist die Derivierte <m>f'(x)</m> in den Punkten einer in ihrer Stetigkeitsmenge dichten Menge <m>\mathfrak{B}</m> gleichmäßig stetig auf <m>[0, 2\pi]</m>, so besteht gleichmäßig der Annäherungsgrad
+                <md>
+                    <mrow>S_n^{(1)}(x) - f(x) = o\left(\frac{\log n}{n}\right)</mrow>
+                </md>
+                im ganzen abgeschlossenen Intervalle <m>[0, 2\pi]</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In der Tat hat Herr Szász<fn xml:id="alexits-1928-fn-9">O. Szász, a. a. O. <xref ref="alexits-1928-fn-4" text="custom">4)</xref>.</fn> bewiesen, daß
+        <md>
+            <mrow xml:id="alexits-1928-eq-19" number="yes">\lim_{n \to \infty} \frac{n}{\log n} (S_n^{(1)}(x) - f(x)) = f'(x+0) - f'(x-0)</mrow>
+        </md>
+        in allen Punkten gleichmäßig erfüllt ist, in welchen die Funktion <m>f(x)</m> eine Ableitung <m>f'(x)</m> besitzt und in welchen die Gleichung
+        <md>
+            <mrow xml:id="alexits-1928-eq-20" number="yes">\lim_{h \to 0} \frac{1}{h} \int_0^h |f'(x+t) - f'(x-t)|\, dt = 0</mrow>
+        </md>
+        gleichmäßig besteht.
+    </p>
+    <p>
+        Da aber die Funktion <m>f(x)</m> von beschränkter Variation ist, besitzt<!-- The b of "besitzt" is damaged on the page (PDF 283). --> sie in den Punkten der Menge <m>\mathfrak{A}</m> vom Maße <m>2\pi</m> eine Ableitung und da jede Ableitung in <m>[0, 2\pi]</m> höchstens punktweise unstetig ist, ist <m>f'(x)</m> auf einer in <m>\mathfrak{A}</m> dichten Menge <m>\overline{\mathfrak{A}}</m> stetig, außerdem gibt es nach Annahme ein in der Menge <m>\overline{\mathfrak{A}}</m> wieder dichter Teil <m>\mathfrak{B}</m>, in deren Punkten <m>f'(x)</m> auf dem Intervalle <m>[0, 2\pi]</m> gleichmäßig stetig ist. Auf <m>\mathfrak{B}</m> ist daher <xref ref="alexits-1928-eq-20"/> und damit auch <xref ref="alexits-1928-eq-19"/> gleichmäßig erfüllt. Da aber in diesen Punkten wegen der Stetigkeit der Ableitung
+        <md>
+            <mrow>f'(x+0) - f'(x-0) = 0</mrow>
+        </md>
+        ist, folgt aus <xref ref="alexits-1928-eq-19"/> das gleichmäßige Erfülltsein von
+        <md>
+            <mrow xml:id="alexits-1928-eq-21" number="yes">S_n^{(1)}(x) - f(x) = o\left(\frac{\log n}{n}\right)</mrow>
+        </md>
+        auf der Menge <m>\mathfrak{B}</m>. Die Menge <m>\mathfrak{B}</m> ist dicht in <m>\overline{\mathfrak{A}}</m>, <m>\overline{\mathfrak{A}}</m> in <m>\mathfrak{A}</m> und <m>\mathfrak{A}</m> dicht in <m>[0, 2\pi]</m>, denn es hat das Maß <m>2\pi</m>. Die Menge <m>\mathfrak{B}</m> ist also in <m>[0, 2\pi]</m> dicht. Nach dem Satze <xref ref="alexits-1928-satz-III" text="custom">III</xref> folgt daher zufolge <xref ref="alexits-1928-eq-21"/>, daß der Annäherungsgrad <m>o\left(\frac{\log n}{n}\right)</m> in <m>[0, 2\pi]</m> gleichmäßig erreicht wird.
+    </p>
+    <p>
+        (Eingegangen am 23. 5. 1927.)
+    </p>
+    </section>
 </chapter>
