@@ -1,0 +1,17 @@
+entry: neumann-1928
+decisions:
+  - pdf_page: 312
+    where: "II, last paragraph before the footnotes: \"bricht es sich von selbst die Bahn\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints 'Bahn'. It is the idiom 'sich Bahn brechen', not OCR damage of 'hahn'."
+  - pdf_page: 314
+    where: "III, 2., first line: \"hebt M^{ξ_r} bzw. M^{η_s} die Abhängigkeit\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The subscript of η in the superscript is a speck of 2-3 pixels even at the largest zoom (300 dpi). Its stroke could be an r or a broken s, and the shapes do not decide. Either way the sense is unaffected: the same line ends with η_s, and the displays and α) use M^{η_s}. The transcription keeps the sensible reading, η_s, and its existing comment already records that the page might show r. Nothing changed."
+summary: "Two findings, both rejected. 'Bahn' on PDF 312 is correct as printed. The tiny η subscript on PDF 314 cannot be told apart in the scan, so it stays η_s (as the same line and the displays read), with the existing comment noting the doubt. The transcription was not changed."
