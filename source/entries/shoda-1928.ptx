@@ -1,8 +1,441 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="shoda-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Automorphismen einer endlichen Abelschen Gruppe</title>
+    <!-- Byline as printed: "Von Kenjiro Shoda in Göttingen." -->
     <author>Kenjiro Shoda</author>
+
+    <!-- Notation, as printed throughout: Fraktur letters for groups, rings, ideals and
+         normal subgroups; the index kappa is printed in its looped form (ϰ) and written
+         \kappa; Krull's composition sign, a small raised arc between the members of a
+         series, is written {}^\frown; in the Strahl notation {𝔬, 𝔠|𝔯} the page underlines
+         the part after the comma (or after the brace), with the bars standing on the
+         underline: written \underline{...}.
+         The displays are labelled by hand (\tag), since § 2 restarts their numbering.
+         The Sätze carry their printed number (1, 2, 2a, 3, ...) as title, the Hilfssätze theirs.
+         No argument is headed "Beweis": the proofs are plain paragraphs. -->
+
+    <introduction>
+    <!-- page 674 (PDF 680) -->
     <p>
-        Not yet transcribed (printed pages 674-686).
+        In der folgenden Arbeit soll die Automorphismengruppe einer endlichen Abelschen Gruppe untersucht werden<!-- Original: footnote 1 --><fn xml:id="shoda-1928-fn-1">Dieses Thema verdanke ich Frl. E. Noether. Ich danke ihr für eine Reihe von Bemerkungen, die sie mir mitgeteilt hat.</fn>. Die Gesamtheit der einstufigen und mehrstufigen isomorphen Abbildungen einer endlichen Abelschen Gruppe <m>\mathfrak{A}</m> in sich (d. h. die der Automorphismen von <m>\mathfrak{A}</m> im üblichen Sinne und der Abbildungen von <m>\mathfrak{A}</m> in ihre homomorphen Untergruppen, die ich auch Automorphismen nenne) bildet bei passender Definition der Verknüpfungen einen Ring (Automorphismenring)<!-- Original: footnote 2 --><fn xml:id="shoda-1928-fn-2">Nachträglich bemerke ich, daß der Begriff des Automorphismenrings sich schon in Arbeiten von Herrn A. Chatelet findet: <pubtitle>Comptes Rendus</pubtitle> 175, S. 85; 177, S. 729. Vgl. seine zusammenfassende Darstellung, <pubtitle>Les groupes abéliens finis et les modules de points entiers</pubtitle>, Lille 1925, besonders Kap. IV und VII. Dort wird der Automorphismenring eingeführt als eine Menge von ganzzahligen Matrizen <m>X</m>, die modulo einer durch die Abelsche Gruppe eindeutig bestimmten Matrix <m>F</m> betrachtet werden. Dabei durchläuft <m>X</m> alle mit <m>F</m> semi-vertauschbare Matrizen, d. h. <m>FX = X'F</m>, wobei die ganzzahlige Matrix <m>X'</m> nicht notwendig zur Menge der <m>X</m> zu gehören braucht. Bei der in unserer Arbeit zugrundegelegten Elementarteiler-Normalform wird <m>F = \begin{pmatrix} p^{e_1} \amp \amp \amp \\ \amp p^{e_2} \amp \amp \\ \amp \amp \ddots \amp \\ \amp \amp \amp p^{e_m} \end{pmatrix}</m> und die an <xref ref="shoda-1928-s2-eq-1a" text="custom">(1a)</xref> und <xref ref="shoda-1928-s2-eq-1b" text="custom">(1b)</xref> <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> anschließende Formel <m>F_d X = X' F_d</m> geht für <m>d = 0</m> in die Definition von Herrn A. Chatelet über. Vgl. die entsprechende Definition des Rings, der aus der Gesamtheit der mit einer Matrix vertauschbaren Matrizen besteht. (Frobenius, <articletitle>Über die mit einer Matrix vertauschbaren Matrizen</articletitle>, <pubtitle>Sitzungsberichte der Akad. der Wiss. zu Berlin</pubtitle>, 1910, § 1.) Dort hat Frobenius die mit der Elementarteiler-Normalform der charakteristischen Matrix semi-vertauschbaren ganzen Matrizen betrachtet. Zum Zusammenhang dieser Definition mit dem Automorphismenring vgl. den Schluß der Einleitung der vorliegenden Arbeit.</fn>. Ein Automorphismus heißt eigentlich oder uneigentlich, je nachdem die Abbildung einstufig oder mehrstufig ist.
+        <!-- page 675 (PDF 681) -->
+        Die Gesamtheit der eigentlichen Automorphismen von <m>\mathfrak{A}</m> bildet eine Gruppe (Automorphismengruppe). Wenn man eine Abelsche Gruppe <m>\mathfrak{A}</m> als das direkte Produkt der Abelschen Gruppen <m>\mathfrak{A}_i</m> darstellt, deren Ordnungen Potenzen verschiedener Primzahlen sind, so ist der Automorphismenring <m>\mathfrak{o}</m> bzw. die Automorphismengruppe <m>\mathfrak{G}</m> von <m>\mathfrak{A}</m> die direkte Summe bzw. das direkte Produkt derjenigen der einzelnen Abelschen Gruppen <m>\mathfrak{A}_i</m>. Daher betrachte ich eine Abelsche Gruppe <m>\mathfrak{A}</m>, deren Ordnung eine Primzahlpotenz ist (<xref ref="shoda-1928-sec-1" text="custom">§ 1</xref>). Man kann den Automorphismenring <m>\mathfrak{o}</m> durch zwei den Reihen aus charakteristischen Untergruppen von <m>\mathfrak{A}</m> entsprechende Reihen von zweiseitigen Idealen in <m>\mathfrak{o}</m> genau untersuchen (<xref ref="shoda-1928-sec-2" text="custom">§ 2</xref>). Vermöge dieser Reihen von Idealen kann man durch Strahlbildung (d. h. durch Durchschnittbildung der Automorphismengruppe mit der jeweiligen Restklasse des Einheitselementes) alle Tatsachen über den Ring in der Theorie der (eigentlichen) Automorphismengruppe <m>\mathfrak{G}</m> übertragen. Dabei entspricht einem Ideale <m>\mathfrak{r}</m> in <m>\mathfrak{o}</m> ein Normalteiler <m>\mathfrak{R}</m> von <m>\mathfrak{G}</m> und dem Restklassenring <m>\mathfrak{o}/\mathfrak{r}</m> die Faktorgruppe <m>\mathfrak{G}/\mathfrak{R}</m>. Ist ferner das Produkt zweier Elemente (Klassen) in einem Ideale (Restklassenringe) stets gleich Null (Nullklasse), so ist der entsprechende Normalteiler (die Faktorgruppe) kommutativ und mit einem Unterideale (Unterideal des Restklassenrings) <mdash/> diese aufgefaßt als Abelsche Gruppe in bezug auf Addition <mdash/> isomorph. Dadurch erhalte ich zwei Reihen von Normalteilern von <m>\mathfrak{G}</m>, die den Reihen von charakteristischen Untergruppen von <m>\mathfrak{A}</m> entsprechen. Die Struktur von <m>\mathfrak{G}</m> wird durch diejenige der Normalteiler genau erklärt (Satz <xref ref="shoda-1928-satz-7" text="custom">7</xref>). Dabei erhalte ich den Satz, daß die Auflösbarkeit der Gruppe <m>\mathfrak{G}</m> nur von der von Kongruenzgruppen modulo einer Primzahl abhängt. Herr Speiser<!-- Original: footnote 3 --><fn xml:id="shoda-1928-fn-3">Speiser, <pubtitle>Theorie der Gruppen von endlicher Ordnung</pubtitle>, 2. Aufl. § 43. Vgl. Anmerkung <xref ref="shoda-1928-fn-16" text="custom">16</xref>).</fn> hat nur eine Reihe von charakteristischen Untergruppen und nur die Automorphismengruppe betrachtet, um einen Satz zu beweisen, der in den weitergehenden Resultaten (Satz <xref ref="shoda-1928-satz-7" text="custom">7</xref>) enthalten ist, die ich durch Benützung des Automorphismenrings erhalte.
     </p>
+    <p>
+        Die Untersuchungen dieser Arbeit sind auf die Krullsche Elementarteilergruppe und daher in die Theorie der mit einer Matrix vertauschbaren Matrizen übertragbar<!-- Original: footnote 4 --><fn xml:id="shoda-1928-fn-4">Krull, <articletitle>Theorie und Anwendung der verallgemeinerten Abelschen Gruppen</articletitle>, <pubtitle>Sitzungsberichte der Heidelberger Akad. der Wiss.</pubtitle> 1926. Vgl. meine Arbeit, <articletitle>Über die mit einer Matrix vertauschbaren Matrizen</articletitle>, die in der <pubtitle>Math. Zeitschrift</pubtitle> erscheinen wird.</fn>. Dazu braucht man nur die Primzahl durch ein in einem beliebigen Körper irreduzibles Polynom und jeweils die Anzahl der Elemente durch den Rang ersetzen. Diese Übertragbarkeit beruht auf der Tatsache, daß der Polynombereich einer Veränderlichen in einem Körper nur Hauptideale enthält.
+    </p>
+    </introduction>
+
+    <!-- page 676 (PDF 682) -->
+    <!-- Original: § 1. -->
+    <section xml:id="shoda-1928-sec-1">
+    <title>Automorphismen</title>
+    <p>
+        <!-- The heading carries footnote 5 ("Automorphismen. 5)"); PreTeXt allows no footnote in a title, so it hangs on the end of the first sentence. -->
+        Es sei <m>\mathfrak{A}</m> eine endliche Abelsche Gruppe, deren Elemente durch Addition verknüpft werden.<!-- Original: footnote 5 --><fn xml:id="shoda-1928-fn-5">Vgl. die entsprechende Untersuchung für die Elementarteilergruppe in meiner Arbeit a. a. O. § 1 und § 3.</fn> <m>\mathfrak{A}</m> sei die direkte Summe <m>\mathfrak{A}_1 + \mathfrak{A}_2 + \dots \mathfrak{A}_n</m> von <m>n</m> zyklischen Gruppen <m>\mathfrak{A}_\kappa</m> von den Ordnungen <m>a_\kappa</m>, <m>\kappa = 1, 2, \dots, n</m>. Ist <m>\mathfrak{B}</m> eine (homomorphe) Untergruppe von <m>\mathfrak{A}</m>, so muß <m>\mathfrak{B}</m> die Summe <m>(\mathfrak{B}_1, \mathfrak{B}_2, \dots, \mathfrak{B}_n)</m> sein, wo <m>\mathfrak{B}_\kappa</m> mit <m>\mathfrak{A}_\kappa</m> homomorph ist, also die Ordnung von <m>\mathfrak{B}_\kappa</m> ein Teiler der von <m>\mathfrak{A}_\kappa</m> ist. Man kann jedes Element von <m>\mathfrak{A}</m> bzw. <m>\mathfrak{B}</m> in der Gestalt
+        <md>
+            <mrow>x_1 r_1 + x_2 r_2 + \dots + x_n r_n \quad \text{bzw.} \quad y_1 r_1^* + y_2 r_2^* + \dots + y_n r_n^*</mrow>
+        </md>
+        ausdrücken, wo <m>r_1, r_2, \dots, r_n</m> linear unabhängig sind und <m>x_\kappa</m> modulo <m>a_\kappa</m> betrachtet werden soll. Da <m>r_\kappa^*</m> ein Element von <m>\mathfrak{A}</m> ist, so kann man <m>r_\kappa^*</m> durch <m>r_1, r_2, \dots, r_n</m> ausdrücken.
+        <md>
+            <!-- Original: (1) (§ 1) -->
+            <mrow xml:id="shoda-1928-s1-eq-1">r_\kappa^* = g_{\kappa 1} r_1 + g_{\kappa 2} r_2 + \dots + g_{\kappa n} r_n, \tag{1}</mrow>
+        </md>
+        Wegen der Homomorphie von <m>\mathfrak{A}_\kappa</m> und <m>\mathfrak{B}_\kappa</m> <mdash/> <m>a_\kappa r_\kappa^* = 0</m> <mdash/> muß
+        <md>
+            <mrow>a_\kappa g_{\kappa 1} r_1 + a_\kappa g_{\kappa 2} r_2 + \dots + a_\kappa g_{\kappa n} r_n = 0</mrow>
+        </md>
+        sein. Aus der Unabhängigkeit von <m>r_\kappa</m> folgt <m>a_\kappa g_{\kappa\lambda} \equiv 0 \ (\text{mod.}\ a_\lambda)</m>. Ist <m>d_{\kappa\lambda}</m> der größte gemeinsame Teiler von <m>a_\kappa</m> und <m>a_\lambda</m>, so ist
+        <md>
+            <!-- Original: (2) (§ 1) -->
+            <mrow xml:id="shoda-1928-s1-eq-2">g_{\kappa\lambda} = \frac{a_\lambda}{d_{\kappa\lambda}} h_{\kappa\lambda} \tag{2}</mrow>
+        </md>
+        Die Abbildung <xref ref="shoda-1928-s1-eq-1" text="custom">(1)</xref> nennt man einen Automorphismus von <m>\mathfrak{A}</m>, wenn sie der Bedingung <xref ref="shoda-1928-s1-eq-2" text="custom">(2)</xref> genügt, und zwar einen eigentlichen Automorphismus, wenn <m>\mathfrak{B}</m> mit <m>\mathfrak{A}</m> übereinstimmt. Die Gesamtheit der Automorphismen bildet einen Ring (<em>Automorphismenring</em>) <m>\mathfrak{o}</m>, dessen Addition und Multiplikation durch die der Matrix <m>(g_{\kappa\lambda})</m> <xref ref="shoda-1928-s1-eq-1" text="custom">(1)</xref> mit der Bedingung <xref ref="shoda-1928-s1-eq-2" text="custom">(2)</xref> definiert werden.
+    </p>
+    <p>
+        Ist speziell <m>a_\kappa</m> mit <m>a_\lambda</m> teilerfremd, so ist <m>g_{\kappa\lambda} r_\lambda</m> gleich Null. Wenn man also <m>\mathfrak{A}</m> als die direkte Summe von zyklischen Gruppen darstellt, deren Ordnungen Potenzen von Primzahlen sind, so wird auch der Automorphismenring direkte Summe. Zusammenfassend hat man
+    </p>
+    <!-- Original: Satz 1. -->
+    <theorem xml:id="shoda-1928-satz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Ist eine Abelsche Gruppe <m>\mathfrak{A}</m> die direkte Summe von Abelschen Gruppen, deren Ordnungen Potenzen von einander verschiedener Primzahlen sind, so ist der Automorphismenring von <m>\mathfrak{A}</m> die direkte Summe der einzelnen Automorphismenringe. Hat <m>\mathfrak{A}</m> den Typus <m>(p^{e_1}, p^{e_2}, \dots, p^{e_m})</m>,
+                <!-- page 677 (PDF 683) -->
+                <m>e_1 \geqq e_2 \geqq \dots \geqq e_m</m>, so wird jedes Element des Automorphismenring durch die Matrix
+                <md>
+                    <!-- Original: (3) (§ 1) -->
+                    <!-- The exponents of the lower entries are very small on the page; read as e_1 - e_2, e_1 - e_3, e_2 - e_3. -->
+                    <mrow xml:id="shoda-1928-s1-eq-3">P = \begin{pmatrix} h_{11} \amp h_{12} \amp h_{13} \dots \\ p^{e_1 - e_2} h_{21} \amp h_{22} \amp h_{23} \\ p^{e_1 - e_3} h_{31} \amp p^{e_2 - e_3} h_{32} \amp h_{33} \\ \vdots \amp \amp \end{pmatrix} \tag{3}</mrow>
+                </md>
+                dargestellt, wo <m>h_{\kappa\lambda}</m> modulo <m>p^{e_\mu}</m>, <m>\mu = \max(\kappa, \lambda)</m>, betrachtet werden soll, also <m>P = 0</m> bedeutet, daß jedes <m>h_{\kappa\lambda} \equiv 0 \ (\text{mod.}\ p^{e_\mu})</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Gesamtheit der eigentlichen Automorphismen von <m>\mathfrak{A}</m> bildet eine Gruppe (<em>Automorphismengruppe</em>) <m>\mathfrak{G}</m>. Aus Satz <xref ref="shoda-1928-satz-1" text="custom">1</xref> folgt unmittelbar (vgl. Satz <xref ref="shoda-1928-satz-6" text="custom">6</xref>, <xref ref="shoda-1928-sec-3" text="custom">§ 3</xref>), was auch aus der Basisdarstellung klar ist: ist <m>\mathfrak{A}</m> die direkte Summe von Abelschen Gruppen, deren Ordnungen Potenzen von einander verschiedener Primzahlen sind, so ist <m>\mathfrak{G}</m> das direkte Produkt der einzelnen Automorphismengruppen. Daher wollen wir von jetzt an annehmen, daß die vorgegebene Abelsche Gruppe <m>\mathfrak{A}</m> den Typus <m>(p^{e_1}, p^{e_2}, \dots, p^{e_m})</m>, <m>e = e_1 \geqq e_2 \geqq \dots \geqq e_m</m>, hat.
+    </p>
+    <!-- Original: Satz 2. -->
+    <theorem xml:id="shoda-1928-satz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Ein Automorphismus <m>P</m> einer Abelschen Gruppe <m>\mathfrak{A}</m> ist dann und nur dann eigentlich, wenn seine Determinante durch <m>p</m> nicht teilbar ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- The first P of this sentence ("Automorphismus P^{-1}") is printed upright; the same matrix everywhere else is italic. Written as the italic P. -->
+        Dann und nur dann existiert der reziproke Automorphismus <m>P^{-1}</m> von <m>P</m>, wenn <m>P</m> eigentlich ist, dann ist <m>PP^{-1} \equiv E \ (\text{mod.}\ p)</m>. Daher ist die Determinante von <m>P</m> durch <m>p</m> nicht teilbar. Ist umgekehrt die Determinante von <m>P</m> durch <m>p</m> nicht teilbar, so ist die reziproke Matrix von <m>P</m> eine ganze Matrix modulo <m>p^e</m>.
+    </p>
+    <p>
+        Einfachheit halber wollen wir annehmen, daß unter <m>e_1, e_2, \dots, e_m</m> genau <m>n_\kappa</m>-mal <m>\kappa</m> vorkommt, was keine Beschränkung der Allgemeinheit ist, wenn <m>n_\kappa</m> Null sein darf. Man schreibe <m>P</m> durch Zusammenfassung der Koeffizienten von <xref ref="shoda-1928-s1-eq-3" text="custom">(3)</xref> in Teilmatrizen in der Gestalt
+        <md>
+            <!-- Original: (4) (§ 1) -->
+            <mrow xml:id="shoda-1928-s1-eq-4">P = \begin{pmatrix} P_{11} \amp P_{12} \dots \amp P_{1e} \\ P_{21} \amp P_{22} \dots \amp P_{2e} \\ \vdots \amp \amp \\ P_{e1} \amp \dots\dots \amp P_{ee} \end{pmatrix}, \tag{4}</mrow>
+        </md>
+        wo der Grad von <m>P_{\kappa\kappa}</m> gleich <m>n_{e-\kappa+1}</m> ist. Die Koeffizienten von <m>P_{\kappa\lambda}</m>, <m>\kappa \gt \lambda</m>, sind durch <m>p</m> teilbar. Daher kann man den Satz <xref ref="shoda-1928-satz-2" text="custom">2</xref> auch so aussprechen:
+    </p>
+    <!-- Original: Satz 2a. -->
+    <theorem xml:id="shoda-1928-satz-2a">
+        <title>2a</title>
+        <statement>
+            <p>
+                <m>P</m> ist dann und nur dann eigentlich, wenn die Determinante von <m>P_{\kappa\kappa}</m> für jedes <m>\kappa</m> durch <m>p</m> nicht teilbar ist.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 678 (PDF 684) -->
+    <p>
+        Die Anzahl der Elemente des Automorphismenrings <m>\mathfrak{o}</m> von <m>\mathfrak{A}</m> ist <mdash/> wie aus <xref ref="shoda-1928-s1-eq-3" text="custom">(3)</xref> folgt <mdash/> gleich<!-- Original: footnote 6 --><fn xml:id="shoda-1928-fn-6">Wenn man <m>p</m> durch ein irreduzibles Polynom des Grades <m>t</m> ersetzt (vgl. Einleitung), so ist der Rang des Automorphismenrings der betreffenden Elementarteilergruppe gleich <m>t(e_1 + 3e_2 + \dots + (2m-1)e_m)</m>.</fn>
+        <md>
+            <mrow>\chi(\mathfrak{o}) = p^{\eta(\mathfrak{o})} = p^{e_1 + 3e_2 + \dots + (2m-1)e_m},</mrow>
+        </md>
+        die man auch die <em>Ordnung</em> von <m>\mathfrak{o}</m> nennt. Ist speziell <m>e_1 = e_2 = \dots = e_m</m>, so nennt man <m>\mathfrak{o}</m> einen <em>Kongruenzring</em>, der mit <m>\mathfrak{o}(m, p^e)</m> bezeichnet wird. Man kann die Koeffizientfaktoren <m>h_{\mu\nu}</m> von <m>P_{\kappa\lambda}</m>, <m>\kappa \neq \lambda</m>,<!-- The sign is printed as a heavy cross, the old form of the not-equal sign (a vertical stroke through a double bar); likewise "n_κ ≠ 0" on PDF 688 and 692 and "𝔙 ≠ 𝔈" on PDF 690. --> beliebig nehmen, auch wenn <m>P</m> als eigentlich vorausgesetzt wird. Wenn man die Koeffizienten in allen <m>P_{\kappa\kappa}</m> festhält, so erhält man genau <m>p^{\eta(\mathfrak{o}) - \sum \kappa n_\kappa^2}</m> verschiedene Matrizen in <m>\mathfrak{o}</m>. Die Determinante von <m>P_{\kappa\kappa}</m> muß dann aber durch <m>p</m> nicht teilbar sein, d. h. <m>P_{e-\kappa+1\, e-\kappa+1}</m> muß ein Element der <em>Kongruenzgruppe</em> des Grades <m>n_\kappa</m> modulo <m>p^\kappa</m> sein, die wir mit <m>\mathfrak{G}(n_\kappa, p^\kappa)</m> bezeichnen. Die Ordnung von <m>\mathfrak{G}(m, p^e)</m> ist aber <m>p^{(e-1)m^2} \psi(m)</m>, wo <m>\psi(m)</m> die Ordnung von <m>\mathfrak{G}(m, p^e)</m>,<!-- As printed: the exponent e is small but present in this second 𝔊(m, p^e) (PDF 684). --> <m>\psi(m) = (p^m - 1)(p^m - p) \dots (p^m - p^{m-1})</m>, bedeutet<!-- Original: footnote 7 --><fn xml:id="shoda-1928-fn-7">Speiser, a. a. O. S. 131. Diese Gruppe wird als spezieller Fall von <m>\mathfrak{G}</m> abgeleitet. Siehe Anmerkung <xref ref="shoda-1928-fn-16" text="custom">16</xref>).<!-- The page shows a raised dot between "wird" and "als". --></fn>. Daher ist die Ordnung von <m>\mathfrak{G}</m> gleich
+        <md>
+            <mrow>\chi(\mathfrak{G}) = p^{\eta(\mathfrak{o}) - \sum \kappa n_\kappa^2 + \sum (\kappa - 1) n_\kappa^2} \prod \psi(n_\kappa) = p^{\eta(\mathfrak{o}) - \sum_{\kappa=1}^{e} n_\kappa^2} \prod_{\kappa=1}^{e} \psi(n_\kappa).</mrow>
+        </md>
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="shoda-1928-sec-2">
+    <title>Automorphismenring</title>
+    <p>
+        Es sei <m>P</m> ein Element von <m>\mathfrak{o}</m> derart, daß
+        <md>
+            <!-- Original: (1a) and (1b) (§ 2), printed on one line: "(1a) p^d P = 0 bzw. (1b) F_d P = 0," -->
+            <mrow xml:id="shoda-1928-s2-eq-1a">p^d P = 0 \quad \text{bzw.} \tag{1a}</mrow>
+            <mrow xml:id="shoda-1928-s2-eq-1b">F_d P = 0, \tag{1b}</mrow>
+        </md>
+        wo <m>F_d</m> eine diagonale Matrix mit Koeffizienten <m>p^{e_\kappa - d}</m>, <m>p^{e_\kappa - d} = 1</m> für <m>e_\kappa \leqq d</m>, <m>\kappa = 1, 2, \dots, m</m>, ist. Ist <m>X</m> ein beliebiges Element von <m>\mathfrak{o}</m>, so ist <mdash/> wie aus <xref ref="shoda-1928-s1-eq-3" text="custom">(3) § 1</xref> folgt <mdash/> jeder Koeffizient der <m>\kappa</m>-ten Spalte der Matrix <m>F_d X</m> durch <m>p^{e_\kappa - d}</m> teilbar. Daher existiert eine ganze Matrix <m>X'</m> (die im allgemeinen in <m>\mathfrak{o}</m> nicht enthalten ist) derart, daß <m>F_d X = X' F_d</m> ist. Nach dieser Bemerkung beweisen wir: <em>Die Gesamtheit der Elemente von <m>\mathfrak{o}</m>, die der Bedingung</em> <xref ref="shoda-1928-s2-eq-1a" text="custom">(1a)</xref> <em>bzw.</em> <xref ref="shoda-1928-s2-eq-1b" text="custom">(1b)</xref> <em>genügen, bildet ein Ideal</em><!-- Original: footnote 8 --><fn xml:id="shoda-1928-fn-8">Unter einem Ideal soll stets ein zweiseitiges Ideal verstanden werden.</fn> <em>in</em> <m>\mathfrak{o}</m>. Aus <m>p^d P = 0</m>, <m>p^d Q = 0</m> folgt nämlich <m>p^d (P - Q) = 0</m>. Sind <m>X</m>, <m>Y</m> beliebige Elemente von <m>\mathfrak{o}</m>, so ist auch <m>p^d XPY = 0</m>. Aus <m>F_d P = F_d Q = 0</m> folgt <m>F_d (P - Q) = 0</m> und nach der Bemerkung auch <m>F_d XPY = X' F_d PY = 0</m>.
+        <!-- page 679 (PDF 685) -->
+        Das durch <xref ref="shoda-1928-s2-eq-1a" text="custom">(1a)</xref> bzw. <xref ref="shoda-1928-s2-eq-1b" text="custom">(1b)</xref> definierte Ideal bezeichnen wir mit <m>\mathfrak{r}_d^* = \mathfrak{r}_1{}^\frown \mathfrak{r}_2{}^\frown \dots\ \mathfrak{r}_d</m><!-- As printed: no arc before the last member 𝔯_d (PDF 685). --> bzw. <m>\bar{\mathfrak{r}}_d^* = \bar{\mathfrak{r}}_e{}^\frown \bar{\mathfrak{r}}_{e-1}{}^\frown \dots {}^\frown \bar{\mathfrak{r}}_{d+1}</m>.<!-- Original: footnote 9 --><fn xml:id="shoda-1928-fn-9">Unter <m>\mathfrak{r}_d</m> bzw. <m>\bar{\mathfrak{r}}_{d+1}</m> soll der Restklassenring<!-- The page shows "Restk  ssenring": the letters "la" did not print. --> (die Faktorgruppe) <m>\mathfrak{r}_d^*/\mathfrak{r}_{d-1}^*</m> bzw. <m>\bar{\mathfrak{r}}_d^*/\bar{\mathfrak{r}}_{d+1}^*</m> verstanden werden, wo <m>\mathfrak{r}_\kappa^*</m> bzw. <m>\bar{\mathfrak{r}}_\kappa^*</m><!-- The subscript of these two letters is too small to tell an italic x from the looped kappa; read as kappa, the article's running index (PDF 685). --> ein Ideal (ein Normalteiler) ist. Die Schreibweise<!-- No sign is printed after "Schreibweise" (presumably the arc of the composition sign was meant). --> soll das System der Restklassenringe (der Faktorgruppen) hervorheben. Dieses System wird nach Herrn Krull a. a. O. als <q><em>Kompositionsreihe</em></q> bezeichnet, wenn es sich um den ganzen Ring (die ganze Gruppe) handelt. Diese sonst in der Literatur nicht übliche Bezeichnung erweist sich als sehr bequem, da die invarianten Bestandteile dadurch hervorgehoben werden; sie wird im folgenden stets angewandt.</fn>
+    </p>
+    <p>
+        Diejenigen Elemente <m>a</m> von <m>\mathfrak{A}</m>, die der Bedingung
+        <md>
+            <!-- Original: (2a) and (2b) (§ 2), printed on one line: "(2a) p^d a = 0 bzw. (2b) a = p^d b" -->
+            <mrow xml:id="shoda-1928-s2-eq-2a">p^d a = 0 \quad \text{bzw.} \tag{2a}</mrow>
+            <mrow xml:id="shoda-1928-s2-eq-2b">a = p^d b \tag{2b}</mrow>
+        </md>
+        genügen, bilden einen Normalteiler
+        <md>
+            <mrow>\mathfrak{A}_d^* = \mathfrak{A}_1{}^\frown \mathfrak{A}_2{}^\frown \dots {}^\frown \mathfrak{A}_d \quad \text{bzw.} \quad \bar{\mathfrak{A}}_d^* = \bar{\mathfrak{A}}_e{}^\frown \bar{\mathfrak{A}}_{e-1}{}^\frown \dots {}^\frown \bar{\mathfrak{A}}_{d+1},</mrow>
+        </md>
+        die wir nach Herrn Krull die <m>d</m>-te <em>Loewysche Untergruppe</em> bzw. <em>Hauptuntergruppe</em> von <m>\mathfrak{A}</m> nennen. Die Reihe <m>\mathfrak{A}_1, \mathfrak{A}_2, \dots, \mathfrak{A}_e</m> bzw. <m>\bar{\mathfrak{A}}_e, \bar{\mathfrak{A}}_{e-1}, \dots, \bar{\mathfrak{A}}_1</m> heißt die <em>vordere</em> bzw. <em>hintere Loewysche Kompositionsreihe</em> von <m>\mathfrak{A}</m>. Wenn man ein Element <m>b = b_1 r_1 + b_2 r_2 + \dots + b_m r_m</m> von <m>\mathfrak{A}</m> durch die Matrix
+        <md>
+            <mrow>B R_r = (b_1\, b_2 \dots b_m) \begin{pmatrix} r_1 \\ r_2 \\ \vdots \\ r_m \end{pmatrix}</mrow>
+        </md>
+        darstellt, so ist die Bedingung <xref ref="shoda-1928-s2-eq-2b" text="custom">(2b)</xref> mit <m>A F_d R_r = 0</m><!-- As printed: an italic A, where B would be expected (PDF 685). --> identisch, da <m>p^d F_d = 0</m> ist. Ferner ist <xref ref="shoda-1928-s2-eq-2a" text="custom">(2a)</xref> mit <m>a = B F_d R_r</m> äquivalent<!-- Original: footnote 10 --><fn xml:id="shoda-1928-fn-10">Diese Äquivalenz gilt für ein Element von <m>\mathfrak{o}</m> nicht, z. B. <m>p^{e-1} P = \begin{pmatrix} p^{e-1} P_{11} \amp 0 \dots 0 \\ 0 \amp 0 \dots 0 \\ \vdots \amp \\ 0 \amp 0 \dots 0 \end{pmatrix}</m>, aber <m>F_{e-1} P = 0</m>, wenn <m>P = \begin{pmatrix} p^{e-1} P_{11} \amp p^{e-1} P_{12} \amp \dots P_{1e} \\ 0 \amp 0 \amp \dots 0 \\ \vdots \amp \vdots \amp \vdots \\ 0 \amp 0 \amp \dots 0 \end{pmatrix}</m> ist.<!-- The two matrices are set on a line of their own in the footnote; a footnote holds no display, so they are inline. --></fn>.
+    </p>
+    <p>
+        Transformiert man ein Element <m>a</m> von <m>\mathfrak{A}</m> durch ein Element <m>P</m> von <m>\mathfrak{o}</m>, so bezeichne man das mit <m>P \times a</m>. Ist <m>\mathfrak{o}'</m> bzw. <m>\mathfrak{A}'</m> ein System von Elementen von <m>\mathfrak{o}</m> bzw. <m>\mathfrak{A}</m>, so versteht man unter <m>\mathfrak{o}' \times \mathfrak{A}'</m> die Gesamtheit der Elemente von der Gestalt <m>P \times a</m>, wo <m>P</m> bzw. <m>a</m> ein Element von <m>\mathfrak{o}'</m> bzw. <m>\mathfrak{A}'</m> ist.
+    </p>
+    <!-- Original: Satz 3. -->
+    <theorem xml:id="shoda-1928-satz-3">
+        <title>3</title>
+        <statement>
+            <p>
+                <m>\mathfrak{r}_d^*</m> und <m>\bar{\mathfrak{r}}_d^*</m> werden folgendermaßen charakterisiert:
+                <md>
+                    <!-- Original: (I) (Satz 3) -->
+                    <mrow xml:id="shoda-1928-s2-eq-I">\mathfrak{r}_d^* \times \mathfrak{A} = \mathfrak{A}_d^*, \quad \bar{\mathfrak{r}}_d^* \times \mathfrak{A} = \bar{\mathfrak{A}}_d^*; \tag{I}</mrow>
+                    <!-- Original: (II) (Satz 3) -->
+                    <mrow xml:id="shoda-1928-s2-eq-II">\mathfrak{r}_d^* \times \bar{\mathfrak{A}}_d^* = 0, \quad \bar{\mathfrak{r}}_d^* \times \mathfrak{A}_d^* = 0. \tag{II}</mrow>
+                </md>
+                <!-- page 680 (PDF 686) -->
+                <m>\mathfrak{A}_d^*</m> und <m>\bar{\mathfrak{A}}_d^*</m> haben die Eigenschaften<!-- Original: footnote 11 --><fn xml:id="shoda-1928-fn-11">Diese Eigenschaft besagt, daß <m>\mathfrak{A}_d^*</m> und <m>\bar{\mathfrak{A}}_d^*</m> charakteristische Untergruppen von <m>\mathfrak{A}</m> sind, und zwar handelt es sich um die beiden bekannten <em>Reihen von charakteristischen Untergruppen</em>: (Vgl. etwa Burnside, <pubtitle>The theory of groups</pubtitle>, 2. Aufl., S. 108; Chatelet, a. a. O. Kap. VII.)</fn>:
+                <md>
+                    <!-- Original: (III) (Satz 3) -->
+                    <mrow xml:id="shoda-1928-s2-eq-III">\mathfrak{o} \times \mathfrak{A}_d^* = \mathfrak{A}_d^*, \quad \mathfrak{o} \times \bar{\mathfrak{A}}_d^* = \bar{\mathfrak{A}}_d^*. \tag{III}</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweis betrachten wir die einspaltige Matrix <m>R_r</m> mit Koeffizienten <m>r_1, r_2, \dots, r_m</m> wie oben. Dann stellt jeder Automorphismus <xref ref="shoda-1928-s1-eq-1" text="custom">(1) § 1</xref> sich in der Gestalt <m>R_{r^*} = P R_r</m> dar, wo <m>P</m> ein Element von <m>\mathfrak{o}</m> ist. Daraus folgt <xref ref="shoda-1928-s2-eq-I" text="custom">(I)</xref>, denn <m>P R_r</m> ist dann und nur dann Null, wenn <m>P</m> Null ist, da <m>r_1, r_2, \dots, r_m</m> linear unabhängig sind. Da die Basis von <m>\bar{\mathfrak{A}}_d^*</m> bzw. <m>\mathfrak{A}_d^*</m> die Gestalt <m>p^d R_r</m> bzw. <m>F_d R_r</m> hat, so wird sie durch <m>P</m> in <m>p^d P R_r</m> bzw. <m>F_d P R_r</m> transformiert (hieraus folgt <xref ref="shoda-1928-s2-eq-III" text="custom">(III)</xref>), welches aber dann und nur dann Null ist, wenn <m>p^d P</m> bzw. <m>F_d P</m> Null ist, also <m>p^d P = 0</m> bzw. <m>F_d P = 0</m> ist. Damit ist <xref ref="shoda-1928-s2-eq-II" text="custom">(II)</xref> bewiesen.
+    </p>
+    <p>
+        Wir wollen nun die beiden Kompositionsreihen <m>\mathfrak{r}_1, \mathfrak{r}_2, \dots, \mathfrak{r}_e</m> und <m>\bar{\mathfrak{r}}_e, \bar{\mathfrak{r}}_{e-1}, \dots, \bar{\mathfrak{r}}_1</m><!-- UNREADABLE: PDF page 686, the first member of the second series: only the bar and the subscript e printed, the letter itself did not; supplied as 𝔯̄_e, which the series forces. --> genau untersuchen.
+    </p>
+    <p>
+        A. Es sei
+        <md>
+            <!-- Original: (3a) (§ 2) -->
+            <mrow xml:id="shoda-1928-s2-eq-3a">R = \begin{pmatrix} R_{11} \amp R_{12} \\ R_{21} \amp R_{22} \end{pmatrix} \tag{3a}</mrow>
+        </md>
+        ein Element von <m>\mathfrak{r}_1</m>, wo der Grad von <m>R_{22}</m> gleich <m>n_1</m> ist (also <m>R_{22} = P_{ee}</m> in <xref ref="shoda-1928-s1-eq-4" text="custom">(4) § 1</xref>). Da <m>pR = 0</m> ist, so sind die Koeffizienten von <m>R_{11}</m> und <m>R_{21}</m> durch <m>p</m> teilbar. Sind <m>R</m>, <m>R^*</m> zwei Elemente von <m>\mathfrak{r}_1</m>, so ist<!-- Original: footnote 12 --><fn xml:id="shoda-1928-fn-12">Denn <m>\begin{pmatrix} R_{11} R_{11}^* \amp R_{11} R_{12}^* \\ R_{21} R_{11}^* \amp R_{21} R_{12}^* \end{pmatrix} = 0</m>, was aus der Definition von <m>\mathfrak{r}_1</m> folgt.</fn>
+        <md>
+            <mrow>R R^* = \begin{pmatrix} R_{12} R_{21}^* \amp R_{12} R_{22}^* \\ R_{22} R_{21}^* \amp R_{22} R_{22}^* \end{pmatrix} = \begin{pmatrix} S_{11} \amp S_{12} \\ S_{21} \amp S_{22} \end{pmatrix}.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- The labels (𝔞_1) to (𝔞_4) run in one paragraph; PreTeXt gives no identifier to a run of text, so the references to them below are plain text. -->
+        (<m>\mathfrak{a}_1</m>) Wenn <m>R_{22} = 0</m> oder <m>R_{22}^* = 0</m>, so ist <m>S_{22} = 0</m>. (<m>\mathfrak{a}_2</m>) Wenn <m>R_{22} = 0</m> bzw. <m>R_{22}^* = 0</m>, so ist <m>S_{21} = 0</m> bzw. <m>S_{12} = 0</m>. (<m>\mathfrak{a}_3</m>) Wenn <m>R_{22} = 0</m> und <m>R_{12} = 0</m>, so ist <m>R R^* = 0</m>. (<m>\mathfrak{a}_4</m>) Wenn <m>R_{22}^* = 0</m> und <m>R_{21}^* = 0</m>, so ist <m>R R^* = 0</m>. Aus (<m>\mathfrak{a}_1</m>) bis (<m>\mathfrak{a}_4</m>) folgt:
+    </p>
+    <!-- Original: I. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-I">
+        I. Die Gesamtheit der Elemente von <m>\mathfrak{r}_1</m> derart, daß <m>R_{22} = 0</m>, bildet ein Ideal <m>\mathfrak{s}_1</m> in <m>\mathfrak{r}_1</m>, dessen Restklassenring <m>\mathfrak{r}_1/\mathfrak{s}_1</m> mit dem Kongruenzring <m>\mathfrak{o}(n_1, p)</m> isomorph ist (vgl. (<m>\mathfrak{a}_1</m>)).
+    </p>
+    <!-- Original: II. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-II">
+        II. Die Gesamtheit der Elemente von <m>\mathfrak{r}_1</m> derart, daß <m>R_{22} = R_{12} = 0</m> bzw. <m>R_{22} = R_{21} = 0</m>, bildet ein Ideal <m>\mathfrak{s}_{12}^{(1)}</m> bzw. <m>\mathfrak{s}_{21}^{(1)}</m> in <m>\mathfrak{r}_1</m>. <m>\mathfrak{s}_{12}^{(1)}</m> und <m>\mathfrak{s}_{21}^{(1)}</m> erzeugen das Ideal <m>\mathfrak{s}_1</m>. Jedes Produkt zweier Elemente von <m>\mathfrak{s}_{12}^{(1)}</m> bzw. <m>\mathfrak{s}_{21}^{(1)}</m> ist gleich Null (vgl. (<m>\mathfrak{a}_2</m>), (<m>\mathfrak{a}_3</m>), (<m>\mathfrak{a}_4</m>)).
+    </p>
+    <!-- page 681 (PDF 687) -->
+    <!-- Original: III. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-III">
+        III. Jedes Produkt zweier Elemente von <m>\mathfrak{s}_1</m> ist im Durchschnitt <m>\mathfrak{t}_1</m> der beiden Ideale <m>\mathfrak{s}_{12}^{(1)}</m> und <m>\mathfrak{s}_{21}^{(1)}</m> enthalten (vgl. (<m>\mathfrak{a}_2</m>)).
+    </p>
+    <!-- Original: IV. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-IV">
+        IV. Jedes Produkt eines Elementes von <m>\mathfrak{t}_1</m> und eines von <m>\mathfrak{r}_1</m> ist gleich Null (vgl. (<m>\mathfrak{a}_3</m>), (<m>\mathfrak{a}_4</m>)).
+    </p>
+    <!-- Original: V. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-V">
+        V. Das Ideal <m>\mathfrak{r}_1</m> bildet eine Abelsche Gruppe in bezug auf Addition, deren Typus <m>(p, p, \dots, p)</m> ist.
+    </p>
+    <!-- Original: VI. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-VI">
+        VI. Die Ordnungen von <m>\mathfrak{r}_1</m>, <m>\mathfrak{s}_1</m>, <m>\mathfrak{s}_{12}^{(1)} \simeq \mathfrak{s}_{21}^{(1)}</m>, <m>\mathfrak{t}_1</m> werden durch
+        <md>
+            <!-- The subscripts in these exponents are at the limit of the scan's resolution (PDF 687); read as printed where legible, the second factor of the second exponent as n_2. -->
+            <mrow>\chi(\mathfrak{r}_1) = p^{(n_1 + n_2 + \dots + n_e)^2}, \qquad \chi(\mathfrak{s}_1) = p^{(2n_1 + n_2 + \dots + n_e)(n_2 + \dots + n_e)},</mrow>
+            <mrow>\chi(\mathfrak{s}_{12}^{(1)}) = p^{(n_1 + \dots + n_e)(n_2 + \dots + n_e)}, \qquad \chi(\mathfrak{t}_1) = p^{(n_2 + \dots + n_e)^2}</mrow>
+        </md>
+        gegeben.
+    </p>
+    <p>
+        Nach <xref ref="shoda-1928-s2-prop-V" text="custom">V.</xref> kann nämlich jeder Koeffizient eines Elementes von <m>\mathfrak{r}_1</m> genau <m>p</m> verschiedene Werte nehmen. Man kann also die Ordnungen von <m>\mathfrak{r}_1</m>, <m>\mathfrak{s}_1</m>, <m>\mathfrak{s}_{12}^{(1)}</m>, <m>\mathfrak{t}_1</m> leicht ausrechnen. Für die Restklassenringe <m>\mathfrak{r}_2, \mathfrak{r}_3, \dots, \mathfrak{r}_e</m> kann man genau wie oben vorgehen.
+    </p>
+    <p>
+        B. Man schreibe ein Element von <m>\bar{\mathfrak{r}}_\kappa^*</m> durch Zusammenfassung der Koeffizienten in Teilmatrizen, wie früher (<xref ref="shoda-1928-s1-eq-4" text="custom">(4) § 1</xref>), in der Gestalt
+        <md>
+            <!-- Original: (3b) (§ 2) -->
+            <mrow xml:id="shoda-1928-s2-eq-3b">\begin{pmatrix} p^\kappa P_{11} \amp p^{\kappa-1} P_{12} \amp \dots\ p P_{1\kappa} \amp P_{1\kappa+1} \dots P_{1e} \\ p^\kappa P_{21} \amp p^\kappa P_{22} \amp \dots\ p^2 P_{2\kappa} \amp p P_{2\kappa+1} \dots P_{2e} \\ \vdots \amp \amp \amp \vdots \\ p^\kappa P_{e-\kappa 1} \amp p^\kappa P_{e-\kappa 2} \dots \amp \amp P_{e-\kappa e} \\ 0 \amp 0 \amp \amp 0 \\ \vdots \amp \vdots \amp \amp \vdots \\ 0 \amp 0 \amp \amp 0 \end{pmatrix} \tag{3b}</mrow>
+        </md>
+        Man erkennt diese Gestalt des Elementes, wenn man die Koeffizienten der in der Definition <xref ref="shoda-1928-s2-eq-1b" text="custom">(1b)</xref> vorkommenden Matrix <m>F_\kappa</m> entsprechend in Teilmatrizen zusammenfaßt. Da die Koeffizienten der Teilmatrizen <m>p^d P_{\mu\nu}</m> in <xref ref="shoda-1928-s2-eq-3b" text="custom">(3b)</xref> für <m>\mu \geqq \nu</m> durch <m>p</m> teilbar sind, so ist jedes Produkt zweier Elemente von <m>\bar{\mathfrak{r}}_\kappa^*</m> in <m>\bar{\mathfrak{r}}_{\kappa+1}^*</m> enthalten.
+    </p>
+    <!-- Original: VII. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-VII">
+        VII. Jedes Produkt zweier Elemente von <m>\bar{\mathfrak{r}}_\kappa</m>, <m>\kappa \gt 1</m>, ist gleich Null.
+    </p>
+    <!-- Original: VIII. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-VIII">
+        VIII. <m>\bar{\mathfrak{r}}_\kappa</m>, <m>\kappa \geqq 1</m>, bildet eine Abelsche Gruppe in bezug auf Addition, deren Typus <m>(p, p, \dots, p)</m> ist.
+    </p>
+    <p>
+        Denn ist <m>P</m> ein Element von <m>\bar{\mathfrak{r}}_{\kappa-1}^*</m> (d. h. <m>F_{\kappa-1} P = 0</m>), so ist <m>pP</m> in <m>\bar{\mathfrak{r}}_\kappa^*</m> enthalten, da aus <m>F_{\kappa-1} P = 0</m> auch <m>F_\kappa pP = 0</m> folgt.
+    </p>
+    <!-- Original: IX. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-IX">
+        IX. Die Ordnung von <m>\bar{\mathfrak{r}}_\kappa</m>, <m>\kappa \gt 1</m>, ist gleich
+        <md>
+            <mrow>\chi(\bar{\mathfrak{r}}_\kappa) \amp = p^{(n_e + n_{e-1} + \dots + n_{e-\kappa}) n_e + (n_e + \dots + n_{e-\kappa-1}) n_{e-1} + \dots}</mrow>
+            <mrow>\amp = p^{\sum_{\alpha=0}^{e-\kappa-1} n_{e-\alpha} (n_e + n_{e-1} + \dots + n_{e-\kappa-\alpha})}</mrow>
+        </md>
+    </p>
+    <!-- page 682 (PDF 688) -->
+    <p>
+        Nach <xref ref="shoda-1928-s2-prop-VIII" text="custom">VIII.</xref> kann nämlich jeder Koeffizient der Teilmatrix <m>P_{\alpha\beta}</m>, <m>\beta - \alpha \leqq \kappa</m>, genau <m>p</m> verschiedene Werte annehmen, wenn man modulo <m>\bar{\mathfrak{r}}_\kappa^*</m> betrachtet. Da der Grad von <m>P_{\kappa\kappa}</m> gleich <m>n_{e-\kappa+1}</m> ist, so kann man die Ordnung von <m>\bar{\mathfrak{r}}_\kappa</m> ausrechnen. Ist <m>P</m> ein Element von <m>\mathfrak{o}</m>, so ist, da <m>h_{\kappa\lambda}</m> mod. <m>p^\mu</m> zu nehmen ist,
+        <md>
+            <!-- Original: (4b) (§ 2) -->
+            <!-- The relation sign is a heavy solid block, taller than the = signs of the page: read as ≡ (PDF 688). -->
+            <mrow xml:id="shoda-1928-s2-eq-4b">P \equiv \begin{pmatrix} Q_{11} \amp 0 \amp 0 \\ Q_{21} \amp Q_{22} \amp \\ \vdots \amp \amp \\ Q_{e1} \amp Q_{e2} \amp \dots\ Q_{ee} \end{pmatrix} \quad (\text{mod.}\ \bar{\mathfrak{r}}_1^*). \tag{4b}</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn man ferner alle <m>Q_{\kappa\, \kappa-\alpha}</m>, <m>\alpha \leqq d - 1</m>, <m>\kappa \gt \alpha</m>, Null setzt, so erhält man ein Ideal <m>\bar{\mathfrak{s}}_d^*</m> in <m>\bar{\mathfrak{r}}_1</m>, was aus der Kompositionsregel der Matrizen folgt. Dadurch erhält man eine Kompositionsreihe <m>\bar{\mathfrak{s}}_e, \bar{\mathfrak{s}}_{e-1}, \dots, \bar{\mathfrak{s}}_2, \bar{\mathfrak{t}}</m>, wo <m>\bar{\mathfrak{s}}_d^* = \bar{\mathfrak{s}}_e{}^\frown \bar{\mathfrak{s}}_{e-1}{}^\frown \dots {}^\frown \bar{\mathfrak{s}}_{d+1}</m> ist. Nun weiß man folgendes:
+    </p>
+    <!-- Original: X. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-X">
+        X. Jedes Produkt zweier Elemente von <m>\bar{\mathfrak{s}}_\kappa</m>, <m>\kappa \gt 1</m>, ist gleich Null.
+    </p>
+    <!-- Original: XI. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-XI">
+        XI. <m>\bar{\mathfrak{t}}</m> ist mit der direkten Summe der Kongruenzringe <m>\mathfrak{o}(n_\kappa, p)</m> <m>n_\kappa \neq 0</m>, <m>\kappa = 1, 2, \dots, e</m>, isomorph.
+    </p>
+    <!-- Original: XII. (§ 2) -->
+    <p xml:id="shoda-1928-s2-prop-XII">
+        XII. Die Ordnung von <m>\bar{\mathfrak{s}}_\kappa</m>, <m>\kappa \gt 1</m>, ist gleich <m>\chi(\bar{\mathfrak{s}}_\kappa) = p^{\sum_{\alpha=1}^{e-\kappa} n_{e-\alpha+1} n_{e-\kappa-\alpha+1}}</m>. Denn der Grad von <m>Q_{\kappa\kappa}</m> ist gleich <m>n_{e-\kappa+1}</m>.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="shoda-1928-sec-3">
+    <title>Strahlbildung</title>
+    <p>
+        Das Hilfsmittel für den Übergang vom<!-- The word is damaged on the page ("vc."); read as "vom". --> Ring zu Gruppe bildet der Begriff des <em>Strahls</em>. Es sei <m>\mathfrak{o}</m> ein Ring mit Einheitselement <m>E</m>, <m>\mathfrak{c}</m> ein Unterring von <m>\mathfrak{o}</m>. Die Gesamtheit der Elemente von <m>\mathfrak{o}</m>, die mit dem Einheitselement <m>E</m> modulo <m>\mathfrak{c}</m> kongruent sind, nennt man den Strahl von <m>\mathfrak{o}</m> in bezug auf <m>\mathfrak{c}</m>, was mit <m>\{\mathfrak{o}, \mathfrak{c}\}</m> bezeichnet wird. Ist <m>\mathfrak{r}</m> ein Ideal in <m>\mathfrak{c}</m>, so versteht man unter <m>\{\mathfrak{o}, \underline{\mathfrak{c}|\mathfrak{r}}\}</m> den Strahl <m>\{\mathfrak{o}, \mathfrak{r}\}</m>, also <m>\{\mathfrak{o}, \mathfrak{c}\} = \{\mathfrak{o}, \underline{\mathfrak{c}|\mathfrak{c}}\}</m>. <m>\{\underline{\mathfrak{o}|\mathfrak{o}|\mathfrak{r}}\}</m> wird einfach mit <m>\{\underline{\mathfrak{o}|\mathfrak{r}}\}</m><!-- The page also prints a rule above this whole {𝔬|𝔯}, braces included (PDF 688); no other Strahl is overlined, so it is taken as a stray rule and not written. --> bezeichnet.
+    </p>
+    <!-- Original: Hilfssatz 1. -->
+    <lemma xml:id="shoda-1928-hilfssatz-1">
+        <title>1</title>
+        <statement>
+            <p>
+                Der Strahl <m>\{\mathfrak{o}, \mathfrak{c}\}</m> ist ein Multiplikatorenbereich für das Ideal <m>\mathfrak{r}</m> in <m>\mathfrak{c}</m>.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Denn jedes Element von <m>\{\mathfrak{o}, \mathfrak{c}\}</m> hat die Gestalt <m>E + P</m>, wo <m>P</m> ein Element von <m>\mathfrak{c}</m> ist. Aus <m>P\mathfrak{r} \equiv \mathfrak{r}P \equiv 0 \ (\text{mod}\ \mathfrak{r})</m> folgt auch
+        <md>
+            <mrow>(E + P)\mathfrak{r} \equiv \mathfrak{r}(E + P) \equiv 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Gesamtheit der Einheiten <mdash/> die Gesamtheit der Elemente mit reziproken Elementen <mdash/> in <m>\mathfrak{o}</m> bildet eine Gruppe <m>\mathfrak{G}</m>. die wir die <em>zugehörige Gruppe</em> von <m>\mathfrak{o}</m> nennen.<!-- As printed: a full stop after 𝔊 before "die wir" (PDF 688). -->
+    </p>
+    <!-- page 683 (PDF 689) -->
+    <!-- Original: Hilfssatz 2. -->
+    <lemma xml:id="shoda-1928-hilfssatz-2">
+        <title>2</title>
+        <statement>
+            <p>
+                Der Durchschnitt von <m>\mathfrak{G}</m> und <m>\{\underline{\mathfrak{o}|\mathfrak{c}}\}</m> bildet eine Untergruppe<!-- Original: footnote 13 --><fn xml:id="shoda-1928-fn-13">Es kann <m>\mathfrak{C}</m> mit <m>\mathfrak{G}</m> übereinstimmen, auch wenn <m>\mathfrak{c}</m> mit <m>\mathfrak{o}</m> nicht übereinstimmt. Denn z. B. <m>\begin{pmatrix} x \amp 0 \\ 0 \amp 0 \end{pmatrix} + \begin{pmatrix} 0 \amp 0 \\ 0 \amp y \end{pmatrix}</m> bildet einen Ring <m>\mathfrak{o}</m>, wo <m>x</m>, <m>y</m> mod. 2 betrachtet werden, <m>\begin{pmatrix} x \amp 0 \\ 0 \amp 0 \end{pmatrix}</m> bildet ein Ideal <m>\mathfrak{r}_x</m> in <m>\mathfrak{o}</m>. <m>\{\underline{\mathfrak{o}|\mathfrak{r}_x}\}</m> enthält aber die einzige Einheit <m>E</m> in <m>\mathfrak{o}</m>.</fn> <m>\mathfrak{C}</m> von <m>\mathfrak{G}</m>.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Aus <m>P \equiv Q \equiv E \ (\text{mod.}\ \mathfrak{c})</m> folgt nämlich <m>PQ \equiv Q \ (\text{mod.}\ \mathfrak{c}Q)</m>. Nach Hilfssatz <xref ref="shoda-1928-hilfssatz-1" text="custom">1</xref>, wobei jetzt <m>\mathfrak{r}</m> mit <m>\mathfrak{c}</m> zusammenfällt, ist daher <m>PQ \equiv Q \equiv E \ (\text{mod.}\ \mathfrak{c})</m>. Ferner <m>P^{-1} \equiv E</m>, da <m>PP^{-1} \equiv E</m> ist. Aus <m>P \equiv E</m> folgt nämlich <m>E \equiv P^{-1} \ (\text{mod.}\ \mathfrak{c}P^{-1})</m> und daher <m>E \equiv P^{-1} \ (\text{mod.}\ \mathfrak{c})</m>.
+    </p>
+    <!-- Original: Hilfssatz 3. -->
+    <lemma xml:id="shoda-1928-hilfssatz-3">
+        <title>3</title>
+        <statement>
+            <p>
+                Der Durchschnitt von <m>\mathfrak{G}</m> und <m>\{\underline{\mathfrak{o}|\mathfrak{c}|\mathfrak{r}}\}</m> bildet einen Normalteiler <m>\mathfrak{R}</m> von <m>\mathfrak{C}</m>.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Ist nämlich <m>R</m> ein Element von <m>\mathfrak{C}</m> (d. h. <m>R \equiv E \ (\text{mod.}\ \mathfrak{c})</m>), so folgt nach Hilfssatz <xref ref="shoda-1928-hilfssatz-1" text="custom">1</xref> aus <m>P \equiv E \ (\text{mod.}\ \mathfrak{r})</m> auch <m>RPR^{-1} \equiv E</m>.
+    </p>
+    <!-- Original: Hilfssatz 4. -->
+    <lemma xml:id="shoda-1928-hilfssatz-4">
+        <title>4</title>
+        <statement>
+            <p>
+                Sind zwei Elemente <m>P</m>, <m>Q</m> von <m>\mathfrak{C}</m> modulo <m>\mathfrak{r}</m> kongruent, so ist <m>PQ^{-1}</m> in <m>\mathfrak{R}</m> enthalten.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Ist nämlich <m>P \equiv Q \ (\text{mod.}\ \mathfrak{r})</m>, so ist <m>PQ^{-1} \equiv E</m>, was aus dem Hilfssatz <xref ref="shoda-1928-hilfssatz-1" text="custom">1</xref> und der Existenz von <m>Q^{-1}</m> in <m>\mathfrak{C}</m> (Hilfssatz <xref ref="shoda-1928-hilfssatz-2" text="custom">2</xref>) folgt.
+    </p>
+    <p>
+        Für den Restklassenring von <m>\mathfrak{o}</m> kann man genau wie oben vorgehen. Zusammenfassend hat man
+    </p>
+    <!-- Original: Satz 4. -->
+    <theorem xml:id="shoda-1928-satz-4">
+        <title>4</title>
+        <statement>
+            <p>
+                Ist <m>\mathfrak{o}</m> ein Ring mit Einheitselement, <m>\mathfrak{G}</m> die zugehörige Gruppe von <m>\mathfrak{o}</m>, so entspricht bei der Zuordnung durch Strahlbildung einem durch endlich-oftmalige Ideal- und Restklassenringbildung aus <m>\mathfrak{o}</m> erhaltenen Ring stets eine Gruppe, die man erhält, wenn man jeweils die Worte Ideal durch Normalteiler, Restklassenring durch Faktorgruppe und <m>\mathfrak{o}</m> durch <m>\mathfrak{G}</m> ersetzt.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Wir beweisen nun
+    </p>
+    <!-- Original: Satz 5. -->
+    <theorem xml:id="shoda-1928-satz-5">
+        <title>5</title>
+        <statement>
+            <p>
+                Es sei <m>\mathfrak{c}</m> ein Ideal von <m>\mathfrak{o}</m>, <m>\mathfrak{r}</m> ein Ideal in <m>\mathfrak{c}</m>. Sind <m>\mathfrak{r} + S_1</m>, <m>\mathfrak{r} + S_2</m> zwei Klassen von <m>\mathfrak{c}/\mathfrak{r}</m> derart, daß <m>S_1 S_2 \equiv 0 \ (\text{mod.}\ \mathfrak{r})</m>, so sind die Nebengruppen von <m>\mathfrak{R}</m> in <m>\mathfrak{C}</m> miteinander vertauschbar. Die Faktorgruppe <m>\mathfrak{C}/\mathfrak{R}</m> ist mit einem Ideal <m>\mathfrak{u}</m> des Restklassenringes <m>\mathfrak{c}/\mathfrak{r}</m> <mdash/> dieser aufgefaßt als Abelsche Gruppe in bezug auf Addition <mdash/> isomorph, wenn die Voraussetzung für jede Klasse von <m>\mathfrak{c}/\mathfrak{r}</m> besteht; und es wird <m>\mathfrak{u} = \mathfrak{c}/\mathfrak{r}</m>, wenn außerdem der Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{c}}\}</m> nur Einheiten enthält.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Denn sind <m>\mathfrak{R} P_1 \equiv E + S_1</m>, <m>\mathfrak{R} P_2 \equiv E + S_2 \ (\text{mod.}\ \mathfrak{r})</m>, so ist <m>\mathfrak{R} P_1 P_2 \equiv E + S_1 + S_2</m>, woraus der erste Teil des Satzes folgt. Wenn der Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{c}}\}</m> nur Einheiten enthält, so ist <m>\mathfrak{C} = \{\underline{\mathfrak{o}|\mathfrak{c}}\}</m> und <m>\mathfrak{R} = \{\underline{\mathfrak{o}|\mathfrak{c}|\mathfrak{r}}\}</m>. Daraus folgt der zweite Teil, da aus <m>\mathfrak{R} P_1 \equiv \mathfrak{R}</m> auch <m>S_1 \equiv 0</m> folgt und umgekehrt.
+        <!-- page 684 (PDF 690) -->
+        Zusammenfassend mit Satz <xref ref="shoda-1928-satz-4" text="custom">4</xref> weiß man, daß man für den Restklassenring von <m>\mathfrak{o}</m> genau wie oben vorgehen kann.
+    </p>
+    <!-- Original: Satz 6. -->
+    <theorem xml:id="shoda-1928-satz-6">
+        <title>6</title>
+        <statement>
+            <p>
+                Entspricht einem Ideal <m>\mathfrak{c}</m> von <m>\mathfrak{o}</m> ein Normalteiler <m>\mathfrak{C}</m> von <m>\mathfrak{G}</m> und ist <m>\mathfrak{c}</m> die direkte Summe von zwei Idealen <m>\mathfrak{v}</m> und <m>\mathfrak{w}</m> in <m>\mathfrak{c}</m>, so entspricht <m>\mathfrak{v}</m> bzw. <m>\mathfrak{w}</m> ein Normalteiler <m>\mathfrak{V}</m> bzw. <m>\mathfrak{W}</m> von <m>\mathfrak{C}</m> und <m>\mathfrak{c}</m> das direkte Produkt <m>\mathfrak{C} = \mathfrak{V} \times \mathfrak{W}</m>, falls <m>\mathfrak{V} \neq \mathfrak{E}</m>, <m>\mathfrak{W} \neq \mathfrak{E}</m> ist<!-- Original: footnote 14 --><fn xml:id="shoda-1928-fn-14"><m>\mathfrak{V}</m> und <m>\mathfrak{W}</m> können <m>\mathfrak{E}</m> sein. Der Ring <m>\mathfrak{o}</m> in Anmerkung <xref ref="shoda-1928-fn-13" text="custom">15</xref>)<!-- As printed: "15)" (PDF 690), for footnote 13, where the ring 𝔬 with 𝔯_x is defined; the link goes to footnote 13. --> ist die direkte Summe von <m>\mathfrak{r}_x</m> und <m>\mathfrak{r}_y</m>. Die zugehörige Gruppe von <m>\mathfrak{o}</m> ist aber <m>\mathfrak{E}</m>.</fn>, also speziell wenn <m>\mathfrak{C} = \{\underline{\mathfrak{o}|\mathfrak{c}}\}</m> ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- Fraktur E (𝔈, the unit group: here and in footnotes 14, 15, PDF 690, and on PDF 692) has a cross-stroke that Fraktur C (ℭ) lacks; each was read on a zoom. -->
+        Denn aus <m>\mathfrak{c} = \mathfrak{v} + \mathfrak{w}</m>, <m>[\mathfrak{v}, \mathfrak{w}] = 0</m> (d. h. der Durchschnitt von <m>\mathfrak{v}</m> und <m>\mathfrak{w}</m> ist Null) folgt <m>\mathfrak{C} = \mathfrak{V}\mathfrak{W}</m>, da <m>E + V + W = (E + V)(E + W)</m> dann und nur dann eine Einheit ist, wenn <m>E + V</m> und <m>E + W</m> Einheiten sind, wo <m>V</m> bzw. <m>W</m> ein Element von <m>\mathfrak{v}</m> bzw. <m>\mathfrak{w}</m> ist, und jedes Element von <m>\mathfrak{V}</m> ist nach Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref> mit jedem Element von <m>\mathfrak{W}</m> vertauschbar, da <m>\mathfrak{v}\mathfrak{w} = 0</m> ist. Ist <m>[\mathfrak{V}, \mathfrak{W}] = \mathfrak{Y}</m>, so ist <m>\mathfrak{Y} - \mathfrak{E}</m><!-- Original: footnote 15 --><fn xml:id="shoda-1928-fn-15">Unter <m>\mathfrak{Y} - \mathfrak{E}</m> soll die Gesamtheit der Elemente <m>Y - E</m> verstanden werden, wo <m>Y</m> ein Element von <m>\mathfrak{Y}</m> ist.</fn> in <m>[\mathfrak{v}, \mathfrak{w}]</m> enthalten, also <m>\mathfrak{Y} - \mathfrak{E} = 0</m> und daher <m>\mathfrak{Y} = \mathfrak{E}</m>. Ist <m>\mathfrak{C} = \{\underline{\mathfrak{o}|\mathfrak{c}}\}</m>, so ist <m>\mathfrak{V} = \{\underline{\mathfrak{o}|\mathfrak{c}|\mathfrak{v}}\}</m> (<m>\mathfrak{W} = \{\underline{\mathfrak{o}|\mathfrak{c}|\mathfrak{w}}\}</m>) und dann und nur dann gleich <m>\mathfrak{E}</m>, wenn <m>\mathfrak{v} = 0</m> (<m>\mathfrak{w} = 0</m>) ist. Damit ist der Satz bewiesen. Man kann nach Satz <xref ref="shoda-1928-satz-4" text="custom">4</xref> diesen Satz auf einen allgemeinen Ring im Sinne des Satzes <xref ref="shoda-1928-satz-4" text="custom">4</xref> verallgemeinern.
+    </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="shoda-1928-sec-4">
+    <title>Automorphismengruppe</title>
+    <p>
+        Mit Hilfe der Resultate von <xref ref="shoda-1928-sec-3" text="custom">§ 3</xref> übertragen wir die Ergebnisse von <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> in die Theorie der Automorphismengruppe.
+    </p>
+    <!-- Original: Satz 7. (its heading carries footnote 16: "Satz 7 16)."; PreTeXt allows no footnote in a title, so it hangs on the first words of the statement) -->
+    <theorem xml:id="shoda-1928-satz-7">
+        <title>7</title>
+        <statement>
+            <p>
+                Die Automorphismengruppe<!-- Original: footnote 16 --><fn xml:id="shoda-1928-fn-16">Wir gebrauchen hier die Ausdrucksweise der multiplikativen Verknüpfung der Gruppe <m>\mathfrak{A}</m>, wie es in der Literatur üblich ist. Herr Speiser a. a. O. hat die Reihe<!-- The h of "Reihe" has lost its ascender on the page and reads like "Reine". --> <m>\bar{\mathfrak{A}}_e^*, \bar{\mathfrak{A}}_{e-1}^*, \dots, \bar{\mathfrak{A}}_1^*</m> betrachtet und die Reihe <m>\mathfrak{R}_1^*, \mathfrak{R}_2^*, \dots, \mathfrak{R}_e^*</m> (dort <m>\mathfrak{A}_1, \mathfrak{A}_2, \dots, \mathfrak{A}_r</m>) erhalten. Weiter hat er die Existenz des Abelschen Normalteilers <m>\mathfrak{S}_{21}^{(\kappa)}</m> von <m>\mathfrak{R}_\kappa</m> (dort <m>\mathfrak{A}_\kappa/\mathfrak{A}_{\kappa-1}</m>) bewiesen und dessen Typus, Ordnung und Index gegeben. Ist <m>e_1 = e_2 = \dots = e_m = e</m>, so stimmen die beiden Reihen <m>\mathfrak{R}_1, \mathfrak{R}_2, \dots, \mathfrak{R}_e</m> und <m>\bar{\mathfrak{R}}_e, \bar{\mathfrak{R}}_{e-1}, \dots, \bar{\mathfrak{R}}_1</m> überein, d. h. <m>\mathfrak{R}_\kappa</m> ist mit <m>\bar{\mathfrak{R}}_{e-\kappa+1}</m> isomorph. Speziell wird <m>\mathfrak{R}_e \simeq \mathfrak{R}_1 \simeq \mathfrak{G}(m, p)</m> und <m>\mathfrak{R}_\kappa \simeq \bar{\mathfrak{R}}_\lambda</m>, <m>\kappa \neq e</m>, <m>\lambda \neq 1</m>; letztere sind Abelsche Gruppen von der Ordnung <m>p^{m^2}</m> und vom Typus <m>(p, p, \dots, p)</m> (vgl. Speiser, a. a. O., Satz 113).</fn> <m>\mathfrak{G}</m> einer endlichen Abelschen Gruppe <m>\mathfrak{A}</m> mit <m>n_\kappa</m> Basiselementen von der Ordnung <m>p^\kappa</m>, <m>\kappa = 1, 2, \dots, e</m>, hat zwei Reihen von Normalteilern <m>\mathfrak{R}_1{}^\frown \mathfrak{R}_2{}^\frown \dots {}^\frown \mathfrak{R}_d = \mathfrak{R}_d^*</m> und <m>\bar{\mathfrak{R}}_e{}^\frown \bar{\mathfrak{R}}_{e-1}{}^\frown \dots {}^\frown \bar{\mathfrak{R}}_{d+1} = \mathfrak{R}_d^*</m><!-- As printed: the right-hand side has no bar here (PDF 690); the same series is written with ℜ̄_d^* on PDF 691. -->, <m>d = 1, 2, \dots, e</m>, die die folgenden Eigenschaften haben:
+            </p>
+            <!-- Original: (A) (Satz 7) -->
+            <p xml:id="shoda-1928-satz-7-A">
+                (A) Der Normalteiler <m>\mathfrak{R}_d^*</m> von <m>\mathfrak{G}</m> besteht aus der Gesamtheit der Automorphismen, welche die <m>d</m>-te Hauptuntergruppe <m>\bar{\mathfrak{A}}_d^*</m> elementweise fest<!-- page 685 (PDF 691) -->lassen, dabei besteht also <m>\bar{\mathfrak{A}}_d^*</m> nach <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> aus den <m>p^d</m>-ten Potenzen aller Elemente von <m>\mathfrak{A}</m>. Die Faktorgruppe <m>\mathfrak{R}_\kappa</m> enthält einen Normalteiler <m>\mathfrak{S}_\kappa</m> von der Ordnung <m>p^{(2n_\kappa + n_{\kappa+1} + \dots + n_e)(n_{\kappa+1} + \dots + n_e)}</m>, dessen Faktorgruppe <m>\mathfrak{R}_\kappa/\mathfrak{S}_\kappa</m> mit der Kongruenzgruppe <m>\mathfrak{G}(n_\kappa, p)</m> isomorph ist. <m>\mathfrak{S}_\kappa</m> wird durch zwei miteinander isomorphe Abelsche Normalteiler <m>\mathfrak{S}_{12}^{(\kappa)}</m> und <m>\mathfrak{S}_{21}^{(\kappa)}</m> von <m>\mathfrak{R}_\kappa</m> erzeugt, deren Ordnung und Typus durch <m>p^{(n_\kappa + \dots + n_e)(n_{\kappa+1} + \dots + n_e)}</m> und <m>(p, p, \dots, p)</m> gegeben sind. Der Durchschnitt <m>\mathfrak{T}_\kappa</m> von <m>\mathfrak{S}_{12}^{(\kappa)}</m> und <m>\mathfrak{S}_{21}^{(\kappa)}</m> ist eine Untergruppe des Zentrums von <m>\mathfrak{R}_\kappa</m> von der Ordnung <m>p^{(n_{\kappa+1} + \dots + n_e)^2}</m>.
+            </p>
+            <!-- Original: (B) (Satz 7) -->
+            <p xml:id="shoda-1928-satz-7-B">
+                (B) Der Normalteiler <m>\bar{\mathfrak{R}}_d^*</m> von <m>\mathfrak{G}</m> besteht aus der Gesamtheit der Automorphismen, welche die <m>d</m>-te Loewysche Untergruppe <m>\mathfrak{A}_d^*</m> elementweise festlassen, dabei besteht <m>\mathfrak{A}_d^*</m> aus allen Elementen von <m>\mathfrak{A}</m> von der Ordnung <m>\leqq p^d</m>. Die Faktorgruppe <m>\bar{\mathfrak{R}}_\kappa</m>, <m>\kappa \gt 1</m>, ist eine Abelsche Gruppe von der Ordnung <m>p^{\sum n_{e-\alpha}(n_e + \dots + n_{e-\kappa-\alpha})}</m> und von dem Typus <m>(p, p, \dots, p)</m>. <m>\bar{\mathfrak{R}}_1</m> hat eine Kompositionsreihe <m>\bar{\mathfrak{S}}_e, \bar{\mathfrak{S}}_{e-1}, \dots, \bar{\mathfrak{S}}_2, \bar{\mathfrak{T}}</m>, wo <m>\bar{\mathfrak{S}}_\kappa</m> eine Abelsche Gruppe von der Ordnung <m>p^{\sum_{\alpha=1}^{e-\kappa} n_{e-\alpha+1} n_{e-\kappa-\alpha+1}}</m> und von dem Typus <m>(p, p, \dots, p)</m> ist. <m>\bar{\mathfrak{T}}</m> ist mit dem direkten Produkt der Kongruenzgruppe <m>\mathfrak{G}(n_\kappa\ p)</m>,<!-- As printed: no comma between n_κ and p (PDF 691). --> <m>\kappa = 1, 2, \dots, e</m> isomorph.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Gesamtheit der eigentlichen Automorphismen <mdash/> Einheiten <mdash/>, die im Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_d^*}\}</m> bzw. <m>\{\underline{\mathfrak{o}|\bar{\mathfrak{r}}_d^*}\}</m> des Automorphismenringes <m>\mathfrak{o}</m> liegen, bildet einen Normalteiler <m>\mathfrak{R}_1{}^\frown \mathfrak{R}_2{}^\frown \dots {}^\frown \mathfrak{R}_d = \mathfrak{R}_d^*</m> bzw. <m>\bar{\mathfrak{R}}_e{}^\frown \bar{\mathfrak{R}}_{e-1}{}^\frown \dots {}^\frown \bar{\mathfrak{R}}_{d+1} = \bar{\mathfrak{R}}_d^*</m> der Automorphismengruppe <m>\mathfrak{G}</m> (Satz <xref ref="shoda-1928-satz-4" text="custom">4</xref>), der nach Satz <xref ref="shoda-1928-satz-3" text="custom">3</xref> aus der Gesamtheit der Elemente von <m>\mathfrak{G}</m> besteht, die <m>\bar{\mathfrak{A}}_d^*</m> bzw. <m>\mathfrak{A}_d^*</m> elementweise festlassen. Damit ist der erste Teil von <xref ref="shoda-1928-satz-7-A" text="custom">(A)</xref> bzw. <xref ref="shoda-1928-satz-7-B" text="custom">(B)</xref> bewiesen.
+    </p>
+    <p>
+        <xref ref="shoda-1928-satz-7-A" text="custom">(A)</xref> Wir betrachten den Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1}\}</m>. Jedes Element des Strahls <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1|\mathfrak{s}_1}\}</m> ist <em>eigentlich</em>, da in <xref ref="shoda-1928-s2-eq-3a" text="custom">(3a) § 2</xref> die Koeffizienten von <m>R_{11}</m> durch <m>p</m> teilbar und daher die Determinante von <m>E + R</m> durch <m>p</m> nicht teilbar ist. (Vgl. Satz <xref ref="shoda-1928-satz-2" text="custom">2</xref>, <xref ref="shoda-1928-sec-1" text="custom">§ 1</xref>). Bei der Anwendung von Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref> handelt es sich also um die schärfere Aussage der Isomorphie des ganzen Ringes. Da jedes Element eigentlich ist, bildet der Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1|\mathfrak{s}_1}\}</m> einen Normalteiler von <m>\mathfrak{R}_1</m>, den wir mit <m>\mathfrak{S}_1</m> bezeichnen. Die Ordnung von <m>\mathfrak{S}_1</m> ist gleich <m>\chi(\mathfrak{s}_1)</m>. (Vgl. <xref ref="shoda-1928-s2-prop-VI" text="custom">VI</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref>.) Die Faktorgruppe <m>\mathfrak{R}_1/\mathfrak{S}_1</m> ist mit der Kongruenzgruppe <m>\mathfrak{G}(n_1, p)</m> isomorph. (Vgl. <xref ref="shoda-1928-s2-prop-I" text="custom">I</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-2" text="custom">2</xref>.) Der Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1|\mathfrak{s}_{12}^{(1)}}\}</m> und der Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1|\mathfrak{s}_{21}^{(1)}}\}</m> sind Abelsche Gruppen <m>\mathfrak{S}_{12}^{(1)}</m> und <m>\mathfrak{S}_{21}^{(1)}</m> von der Ordnung <m>\chi(\mathfrak{s}_{12}^{(1)})</m> und von dem Typus <m>(p, p, \dots, p)</m> (vgl. <xref ref="shoda-1928-s2-prop-II" text="custom">II</xref>, <xref ref="shoda-1928-s2-prop-V" text="custom">V</xref>, <xref ref="shoda-1928-s2-prop-VI" text="custom">VI</xref> <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref>), und sie erzeugen <m>\mathfrak{S}_1</m> (vgl. <xref ref="shoda-1928-s2-prop-III" text="custom">III</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref>). Der Durchschnitt <m>\mathfrak{T}_1</m> von <m>\mathfrak{S}_{12}^{(1)}</m> und <m>\mathfrak{S}_{21}^{(1)}</m> ist gleich dem Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{r}_1|\mathfrak{t}_1}\}</m>. <m>\mathfrak{T}_1</m> ist daher eine Untergruppe des Zentrums von <m>\mathfrak{R}_1</m> (vgl. <xref ref="shoda-1928-s2-prop-IV" text="custom">IV</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref>) von der Ordnung <m>\chi(\mathfrak{t}_1)</m> (vgl. <xref ref="shoda-1928-s2-prop-III" text="custom">III</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref>). Für die Restklassenringe <m>\mathfrak{r}_2, \mathfrak{r}_3, \dots, \mathfrak{r}_e</m> kann man auch genau wie oben vorgehen und die Faktorgruppen <m>\mathfrak{R}_2, \mathfrak{R}_3, \dots, \mathfrak{R}_e</m><!-- The page shows only two dots, ". . ,", for this ellipsis. --> untersuchen. Damit ist <xref ref="shoda-1928-satz-7-A" text="custom">(A)</xref> bewiesen.
+    </p>
+    <!-- page 686 (PDF 692) -->
+    <p>
+        <xref ref="shoda-1928-satz-7-B" text="custom">(B)</xref> Die Koeffizienten der diagonalen Teilmatrizen jedes Elementes von <m>\bar{\mathfrak{r}}_1^*</m> sind durch <m>p</m> teilbar (vgl. <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref>). Jedes Element des Strahls <m>\{\underline{\mathfrak{o}|\bar{\mathfrak{r}}_1^*}\}</m> ist daher eigentlich (vgl. Satz <xref ref="shoda-1928-satz-2" text="custom">2</xref>). <m>\bar{\mathfrak{R}}_\kappa</m>, <m>\kappa \gt 1</m>, ist eine Abelsche Gruppe von der Ordnung <m>\chi(\bar{\mathfrak{r}}_\kappa)</m> und von dem Typus <m>(p, p, \dots, p)</m> (vgl. <xref ref="shoda-1928-s2-prop-VII" text="custom">VII</xref>, <xref ref="shoda-1928-s2-prop-VIII" text="custom">VIII</xref>, <xref ref="shoda-1928-s2-prop-IX" text="custom">IX</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref>). <m>\bar{\mathfrak{R}}_1</m> hat eine Kompositionsreihe <m>\bar{\mathfrak{S}}_e, \bar{\mathfrak{S}}_{e-1}, \dots, \bar{\mathfrak{S}}_2, \bar{\mathfrak{T}}</m>. <m>\bar{\mathfrak{S}}_\kappa</m> ist eine Abelsche Gruppe von der Ordnung <m>\chi(\bar{\mathfrak{s}})</m><!-- As printed: no subscript on 𝔰̄ (PDF 692). --> und von dem Typus <m>(p, p, \dots, p)</m> (vgl. <xref ref="shoda-1928-s2-prop-VIII" text="custom">VIII</xref>, <xref ref="shoda-1928-s2-prop-X" text="custom">X</xref>, <xref ref="shoda-1928-s2-prop-XII" text="custom">XII</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref>). <m>\bar{\mathfrak{T}}</m> ist mit dem direkten Produkt der Kongruenzgruppen <m>\mathfrak{G}(n_\kappa, p)</m>, <m>n_\kappa \neq 0</m>, <m>\kappa = 1, 2, \dots, e</m>, isomorph (vgl. <xref ref="shoda-1928-s2-prop-XI" text="custom">XI</xref>, <xref ref="shoda-1928-sec-2" text="custom">§ 2</xref> und Satz <xref ref="shoda-1928-satz-6" text="custom">6</xref>), da hier kein Faktor von <m>\bar{\mathfrak{T}}</m> gleich <m>\mathfrak{E}</m> ist. Damit ist <xref ref="shoda-1928-satz-7-B" text="custom">(B)</xref> bewiesen.
+    </p>
+    <p>
+        Aus diesem Satz folgt
+    </p>
+    <!-- Original: Satz 8. -->
+    <theorem xml:id="shoda-1928-satz-8">
+        <title>8</title>
+        <statement>
+            <p>
+                Die Automorphismengruppe einer endlichen Abelschen Gruppe mit <m>n_\kappa</m> Basiselementen von der Ordnung <m>p^\kappa</m>, <m>\kappa = 1, 2, \dots, e</m>, ist dann und nur aunn<!-- As printed: "aunn" for "dann" (PDF 692). --> auflösbar, wenn die Kongruenzgruppe des Grades <m>n_\kappa</m> modulo <m>p</m>, <m>\kappa = 1, 2, \dots, e</m>, auflösbar ist.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Man kann diesen Satz auch direkt so beweisen<!-- Original: footnote 17 --><fn xml:id="shoda-1928-fn-17">Dieser Beweis wurde bei der Korrektur (im Juni 1928) hinzugefügt.</fn>: Die Gesamtheit der Elemente <m>P</m> <xref ref="shoda-1928-s1-eq-4" text="custom">(4) § 1</xref> von <m>\mathfrak{o}</m>, derart, daß jeder Koeffizient der diagonalen Teilmatrizen <m>P_{\kappa\kappa}</m> durch <m>p</m> teilbar ist, bildet ein nilpotentes Ideal <m>\mathfrak{m}</m> in <m>\mathfrak{o}</m>, da jeder Koeffizient von <m>P_{\kappa\lambda}</m>, <m>\kappa \geqq \lambda</m>, dann durch <m>p</m> teilbar ist. (<m>\mathfrak{m}</m> ist ferner das maximale nilpotente Ideal von <m>\mathfrak{o}</m>, da der Restklassenring <m>\mathfrak{o}/\mathfrak{m}</m> die direkte Summe von <m>\mathfrak{o}(n_\kappa, p)</m> ist, die nach dem Maclagan-Wedderburnschen Satz kein echtes (zweiseitiges) Ideal enthalten.) Der <m>\mathfrak{m}</m> entsprechende Normalteiler <m>\mathfrak{M}</m> von <m>\mathfrak{G}</m> ist gleich dem Strahl <m>\{\underline{\mathfrak{o}|\mathfrak{m}}\}</m>. Denn jeder Koeffizient von <m>P_{\kappa\kappa}</m> ist durch <m>p</m> teilbar, jedes Element des Strahls ist also eigentlich<!-- Original: footnote 18 --><fn xml:id="shoda-1928-fn-18">Ist allgemein <m>P</m> ein nilpotentes Element eines Rings mit Einheitselement <m>E</m>, so ist <m>E + P</m> eine Einheit des Rings. Es sei nämlich <m>P^\rho = 0</m>, <m>\rho \leqq 2^\sigma</m>. Dann ist <m>(E + P) \cdot (E - P)(E + P^2) \dots (E + P^{2^{\sigma-1}}) = E - P^{2^\sigma} = E</m>.</fn>. Man bilde die Reihe von Idealen <m>\mathfrak{m}, \mathfrak{m}^2, \dots, \mathfrak{m}^\rho = 0</m> und die entsprechende Reihe von Normalteilern <m>\mathfrak{M}, \mathfrak{M}_2, \dots, \mathfrak{M}_\rho = \mathfrak{E}</m> von <m>\mathfrak{G}</m>. Dann erkennt man nach Satz <xref ref="shoda-1928-satz-4" text="custom">4</xref>, daß dem Restklassenring <m>\mathfrak{m}^\kappa/\mathfrak{m}^{\kappa+1}</m> die Faktorgruppe <m>\mathfrak{M}_\kappa/\mathfrak{M}_{\kappa+1}</m> entspricht. Jedes Produkt zweier Elemente von <m>\mathfrak{m}^\kappa/\mathfrak{m}^{\kappa+1}</m> ist aber Null. Nach Satz <xref ref="shoda-1928-satz-5" text="custom">5</xref> ist also <m>\mathfrak{M}_\kappa/\mathfrak{M}_{\kappa+1}</m> mit <m>\mathfrak{m}^\kappa/\mathfrak{m}^{\kappa+1}</m> <mdash/> dieser aufgefaßt als Abelsche Gruppe gegenüber der Addition <mdash/> isomorph. Daher ist <m>\mathfrak{M}</m> eine auflösbare Gruppe. Die Faktorgruppe <m>\mathfrak{G}/\mathfrak{M}</m> ist aber mit dem direkten Produkt von <m>\mathfrak{G}(n_\kappa, p)</m> isomorph, woraus Satz <xref ref="shoda-1928-satz-8" text="custom">8</xref> folgt.
+    </p>
+    <p>
+        (Eingegangen am 7. 2. 1928.)
+    </p>
+    </section>
 </chapter>

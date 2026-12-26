@@ -1,0 +1,45 @@
+entry: trefftz-1928
+decisions:
+  - pdf_page: 517
+    where: "§ 4, after display (25): 'Der. kleine Kreis'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the mark after 'Der' is a clear full stop, the same size as the full stops nearby, not a speck. Kept as printed, 'Der.', with an As printed comment."
+  - pdf_page: 522
+    where: "§ 7, first paragraph: 'Damit ist, abgesehen …'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The mark shows a faint tail below the baseline, and the clause 'abgesehen von …,' needs the opening comma. The comma reading and its comment stay as they are."
+  - pdf_page: 523
+    where: "§ 7, line before display (52): 'der üblichen partiellen Integration'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the last letter has its arch at the top and a broken right stem, so it is a damaged n, not a turned u. 'üblichen' is right."
+  - pdf_page: 524
+    where: "§ 7, sentence after display (59): 'darauf hinaus'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints 'daranf' (turned u). Kept as printed with an As printed comment."
+  - pdf_page: 526
+    where: "§ 7, Gemischte Randbedingungen: 'an dem zugleich deutlich wird'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'dentlich' (turned u). Kept as printed with an As printed comment."
+  - pdf_page: 526
+    where: "§ 7, display (66), subscript of the last p"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The last subscript is a small o with no descender, unlike the ϱ of c_ϱ beside it and smaller than the 0 of p_0. The conventions (misprints in formulas) say to keep it as printed, so it is now p_o with an As printed comment. The old comment's stale 'See the notes' was removed."
+summary: "All six findings were checked on the scan. Four misprints that had been quietly corrected are now kept as printed with comments: p_o in (66), 'daranf', 'dentlich' and the stray full stop in 'Der.'. The 'ist,' comma and 'üblichen' were already right."
