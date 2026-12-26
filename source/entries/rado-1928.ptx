@@ -1,8 +1,1428 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="rado-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über das Flächenmaß rektifizierbarer Flächen</title>
+    <!-- Byline as printed: "Von Tibor Radó in Szeged (Ungarn)." -->
     <author>Tibor Radó</author>
+
+    <!-- page 445 (PDF 451) -->
+    <introduction xml:id="rado-1928-einleitung">
+    <!-- Original heading: "Einleitung." (centred, bold, above the first paragraph).  The schema allows no title on an introduction, so the heading is carried by the introduction element itself (as in alexits-1928 and csillag-1928). A section titled "Einleitung" would shift the numbers of Teil I and Teil II, which the article cites. -->
     <p>
-        Not yet transcribed (printed pages 445-479).
+        <!-- Original: footnote 1 (on the title). PreTeXt allows no footnote in a title, so it hangs on the first word of the Einleitung. --><fn xml:id="rado-1928-fn-1">Ein Auszug dieser Arbeit wurde am 7. 11. 1927 der ungarischen Akademie der Wissenschaften vorgelegt.</fn>Die vorliegende Arbeit stellt einen Ausschnitt aus Ergebnissen dar, zu welchen ich im Laufe eines systematischen, auf Anregung von Herrn F. Riesz unternommenen Studiums Geöczescher Arbeiten gelangt bin. Um den Leser nicht durch eine ganz allgemein gehaltene und doch unvollständige Theorie zu ermüden, betrachte ich hauptsächlich die im Titel genannte Flächenklasse, die ja für die Anwendungen wohl in erster Linie in Betracht kommt. Auf die Beziehungen der folgenden Entwicklungen zu Geöcze komme ich weiter unten noch zu sprechen und möchte zunächst den Inhalt der vorliegenden Arbeit schildern.
     </p>
+    <p>
+        Nach Lebesgue wird unter einer rektifizierbaren Fläche eine solche Fläche verstanden, die einer Parameterdarstellung
+        <md>
+            <mrow xml:id="rado-1928-eq-1" number="yes">x = x(u, v), \qquad y = y(u, v), \qquad z = z(u, v)</mrow>
+        </md>
+        fähig ist, wobei <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> einer Lipschitzbedingung genügen. Um die Vorstellungen zu fixieren, nehmen wir an, daß die Gleichungen <xref ref="rado-1928-eq-1"/> in einem einfachen Jordanbereiche <m>B</m> betrachtet werden<fn xml:id="rado-1928-fn-2">Unter einem einfachen Jordanbereiche verstehen wir in üblicher Weise die Menge der innerhalb und auf einer Jordankurve liegenden Punkte.</fn>; die Voraussetzung bedeutet dann, daß für irgend zwei Punkte <m>(u_1, v_1)</m>, <m>(u_2, v_2)</m> von <m>B</m> die Ungleichungen
+        <md>
+            <mrow xml:id="rado-1928-eq-2" number="yes">\left.\begin{array}{l} |x(u_2, v_2) - x(u_1, v_1)| \\ |y(u_2, v_2) - y(u_1, v_1)| \\ |z(u_2, v_2) - z(u_1, v_1)| \end{array}\right\} \leqq K[(u_2 - u_1)^2 + (v_2 - v_1)^2]^{\frac{1}{2}}</mrow>
+        </md>
+        <!-- page 446 (PDF 452) -->
+        erfüllt sind, wobei <m>K</m> eine endliche Konstante bedeutet. Es sei <m>B_*</m> das aus den inneren Punkten von <m>B</m> bestehende Gebiet. Alsdann existiert das Doppelintegral
+        <md>
+            <mrow xml:id="rado-1928-eq-3" number="yes">\iint\limits_{B_*} \left[\left(\frac{\partial(x, y)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(y, z)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(z, x)}{\partial(u, v)}\right)^2\right]^{\frac{1}{2}} du\, dv;</mrow>
+        </md>
+        aus <xref ref="rado-1928-eq-2"/> folgt ja bekanntlich, daß der Integrand eine in <m>B_*</m> fast überall erklärte, meßbare, beschränkte Funktion ist. Wir werden <xref ref="rado-1928-eq-3"/> als das klassische Doppelintegral bezeichnen.
+    </p>
+    <p>
+        Aus dem Umstande allein, daß für eine Parameterdarstellung <xref ref="rado-1928-eq-1"/> das klassische Doppelintegral existiert, folgt bekanntlich noch keineswegs, daß es das Flächenmaß der betrachteten Fläche liefert. Obwohl die Ansichten darüber, was unter dem Flächenmaß einer allgemeinen stetigen Fläche zu verstehen sei, stark divergieren, sind alle Forscher darin einig, daß eine jede allgemeine Definition des Flächenmaßes, auf rektifizierbare Flächen angewendet, auf das klassische Doppelintegral führen muß. In der vorliegenden Arbeit wird nun unter anderem der Nachweis erbracht, daß gewisse Definitionen des Flächenmaßes dieser Forderung genügen; den auf andern Gebieten tätigen Mathematiker dürfte aber vor allem die Frage interessieren, inwiefern durch derartige Ergebnisse unsere Kenntnisse über das klassische Doppelintegral gefördert werden, und ich möchte daher einiges hervorheben, was in dieser Hinsicht von Interesse sein dürfte.
+    </p>
+    <p>
+        Die von uns zu betrachtenden Definitionen werden zunächst zwei wichtige Eigenschaften des Integrals <xref ref="rado-1928-eq-3"/> in Evidenz setzen, nämlich die <em>Invarianz</em> und die <em>Halbstetigkeit</em> desselben. <mdash/> Neben der durch <xref ref="rado-1928-eq-1"/> gegebenen rektifizierbaren Fläche, sie heiße <m>F</m>, betrachte man eine zweite, <m>\bar{F}</m>:
+        <md>
+            <mrow>x = \bar{x}(\bar{u}, \bar{v}), \qquad y = \bar{y}(\bar{u}, \bar{v}), \qquad z = \bar{z}(\bar{u}, \bar{v}),</mrow>
+        </md>
+        wobei der Punkt <m>(\bar{u}, \bar{v})</m> in einem gewissen einfachen Jordanbereiche <m>\bar{B}</m> variiert, in welchem zu <xref ref="rado-1928-eq-2"/> analoge Ungleichungen mit einer gewissen Konstanten <m>\bar{K}</m> erfüllt sind. Die auf <m>F</m> bzw. <m>\bar{F}</m> bezüglichen klassischen Doppelintegrale mögen mit <m>I, \bar{I}</m> bezeichnet werden. Ist eine umkehrbar eindeutige stetige Abbildung von <m>B</m> auf <m>\bar{B}</m> vorhanden, so daß für jedes Paar entsprechender Punkte <m>A = (u, v)</m>, <m>\bar{A} = (\bar{u}, \bar{v})</m> die Gleichungen
+        <md>
+            <mrow>x(A) = \bar{x}(\bar{A}), \qquad y(A) = \bar{y}(\bar{A}), \qquad z(A) = \bar{z}(\bar{A})</mrow>
+        </md>
+        erfüllt sind, so wird man die Flächen <m>F</m> und <m>\bar{F}</m> nicht als verschieden betrachten; aus unseren Ergebnissen folgt nun unter anderem, daß unter den angeführten Bedingungen tatsächlich <m>I = \bar{I}</m> gilt. Da über die Abbildung von <m>B</m> auf <m>\bar{B}</m> nur Eineindeutigkeit und Stetigkeit vorausgesetzt wurde, so scheint dies aus der allgemeinen Theorie der Transformation
+        <!-- page 447 (PDF 453) -->
+        mehrfacher Integrale nicht ohne weiteres zu folgen<fn xml:id="rado-1928-fn-3">Für den wichtigen Sonderfall, wo die Gleichungen <xref ref="rado-1928-eq-1"/> eine umkehrbar eindeutige Zuordnung zwischen den Punkten <m>(u, v)</m> und den Flächenpunkten <m>(x, y, z)</m> bestimmen, folgt der fragliche Invarianzsatz aus den schönen Untersuchungen von Herrn Schauder über das Janzensche Flächenmaß (<articletitle>Theory of surface measure</articletitle>, <pubtitle>Fundamenta Mathematicae</pubtitle> 8 (1926), p. 1<ndash/>48).</fn>. <mdash/> Es sei, außer <m>F</m>, eine Folge <m>\{F_n\}</m> rektifizierbarer Flächen gegeben; es seien
+        <md>
+            <mrow>x = x_n(u, v), \qquad y = y_n(u, v), \qquad z = z_n(u, v)</mrow>
+        </md>
+        die Gleichungen von <m>F_n</m>, wobei <m>(u, v)</m> in demselben Jordanbereiche <m>B</m> wie bei <xref ref="rado-1928-eq-1"/> variiert, und in <m>B</m> zu <xref ref="rado-1928-eq-2"/> analoge Ungleichungen mit gewissen Konstanten <m>K_n</m> erfüllt sind (diese Konstanten <m>K_n</m> brauchen in ihrer Gesamtheit nicht beschränkt zu sein). Das auf <m>F_n</m> bezügliche klassische Doppelintegral heiße <m>I_n</m>, das auf <m>F</m> bezügliche <m>I</m>. Wenn nun in <m>B</m> gleichmäßig
+        <md>
+            <mrow>x_n(u, v) \to x(u, v), \qquad y_n(u, v) \to y(u, v), \qquad z_n(u, v) \to z(u, v)</mrow>
+        </md>
+        erfüllt ist,<!-- The page shows a mark like a period here ("erfüllt ist. so"), read as a worn comma before the lower-case "so". --> so braucht zwar noch keineswegs <m>\lim I_n = I</m> zu gelten, wohl aber gilt stets <m>\varliminf I_n \geqq I</m>; diese Beziehung drückt die <em>Halbstetigkeit von unten des klassischen Doppelintegrals</em> aus. Bekanntlich spielt in der Variationsrechnung, seit den grundlegenden Untersuchungen von Herrn Tonelli<fn xml:id="rado-1928-fn-4">Siehe sein Lehrbuch <pubtitle>Fondamenti di calcolo delle variazioni</pubtitle>, insbesondere Bd. I, S. 26<ndash/>27, sowie die Berichte von R. Courant, <articletitle>Über direkte Methoden bei Variations- und Randwertproblemen</articletitle>, <pubtitle>Jahresbericht der Deutschen Mathematikervereinigung</pubtitle> 34 (1926), insbesondere S. 94, und <articletitle>Über direkte Methoden in der Variationsrechnung und über verwandte Fragen</articletitle>, <pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 711<ndash/>736.</fn>, die Halbstetigkeit gewisser Integrale eine bedeutende Rolle<fn xml:id="rado-1928-fn-5">Außer dem unter <xref ref="rado-1928-fn-4" text="custom">4</xref>) zitierten Lehrbuche von Herrn Tonelli siehe vor allem A. Haar, <articletitle>Über das Plateausche Problem</articletitle>, <pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 124<ndash/>158.</fn>; doch handelt es sich in der einschlägigen Literatur, soweit Doppelintegrale betrachtet werden, um den Fall, wo die Fläche, deren Koordinaten und Ableitungen im Integrale eingehen, in der Form <m>z = f(x, y)</m> gegeben ist<fn xml:id="rado-1928-fn-6">Vgl. loc. cit. <xref ref="rado-1928-fn-4" text="custom">4</xref>) und <xref ref="rado-1928-fn-5" text="custom">5</xref>), sowie A. Roussel, <articletitle>Sur l'extremum de certaines intégrales doubles</articletitle>, <pubtitle>Bulletin des sciences mathématiques</pubtitle> 51 (1927), p. 268<ndash/>288.</fn>. Für die Behandlung von Doppelintegralen, die sich auf in allgemeiner Parameterdarstellung gegebene Flächen beziehen, dürften die in dieser Arbeit entwickelten, das besondere Integral <xref ref="rado-1928-eq-3"/> betreffenden Methoden wenigstens eine erste Orientierung liefern<fn xml:id="rado-1928-fn-7">Für den Leser, der aus den geometrischen Entwicklungen dieser Arbeit einen direkten Beweis für die Halbstetigkeit des klassischen Doppelintegrals herauspräparieren will, dürfte eine kleine Note, in welcher ich dies für den Sonderfall <m>\iint (1 + p^2 + q^2)^{\frac{1}{2}}\, dx\, dy</m> durchgeführt habe, die nötigen Fingerzeige enthalten (<articletitle>Bemerkung über das Doppelintegral <m>\iint (1 + p^2 + q^2)^{\frac{1}{2}}\, dx\, dy</m></articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 26 (1927), S. 408<ndash/>416).</fn>.
+    </p>
+    <!-- page 448 (PDF 454) -->
+    <p>
+        Die beiden angeführten Sätze über das klassische Doppelintegral <xref ref="rado-1928-eq-3"/> fließen aus den geometrischen Deutungen, die wir für dasselbe gewinnen werden. Diesen geometrischen Deutungen liegt die Idee zugrunde, daß trotz des bekannten Schwarzschen Beispiels<fn xml:id="rado-1928-fn-8">Vgl. etwa die besonders elegante und elementare Darstellung bei M. Fréchet, <articletitle>Sur l'aire des surfaces polyédrales</articletitle>, <pubtitle>Annales de la soc. polonaise de math.</pubtitle> 3 (1925), p. 1<ndash/>3.</fn> der Prozeß der Bestimmung des Flächenmaßes letzten Endes auf den elementargeometrischen Formeln für das Flächenmaß von Polyederflächen beruhen muß. Und zwar werden wir die folgenden drei Prozesse untersuchen (die genauen Begriffsbestimmungen folgen später, hier handelt es sich nur um die anschaulichen Momente).
+    </p>
+    <p>
+        a) Die Fläche, sie heiße <m>F</m>, wird in endlich viele Flächenstücke <m>F_1, F_2, \ldots, F_\nu</m> zerlegt, und jedes solche Stück wird auf die drei Koordinatenebenen <m>xy</m>, <m>yz</m>, <m>zx</m> orthogonal projiziert. Sind <m>a_k, b_k, c_k</m> die Flächeninhalte der drei Projektionen von <m>F_k</m>, so betrachtet man die Summe
+        <md>
+            <mrow>\sum_{k=1}^{\nu} (a_k^2 + b_k^2 + c_k^2)^{\frac{1}{2}}</mrow>
+        </md>
+        in den meisten Theorien des Flächenmaßes als einen <em>unteren Näherungswert</em> für das Flächenmaß von <m>F</m>, indem nämlich in solchen Theorien das Flächenmaß gerade als die obere Grenze dieser Summe (für alle mögliche Zerlegungen von <m>F</m>) definiert wird. Diese obere Grenze heiße <m>G(F)</m>.
+    </p>
+    <p>
+        b) Die Fläche <m>F</m> wird wieder in endlich viele Stücke <m>F_1, F_2, \ldots, F_\nu</m> zerlegt. Man projiziere <m>F_1</m> orthogonal auf eine Ebene <m>\varepsilon_1</m> und bezeichne mit <m>\varphi_1</m> den Flächeninhalt dieser Projektion, ferner mit <m>\lambda_1</m> die obere Grenze von <m>\varphi_1</m> für alle Lagen der Ebene <m>\varepsilon_1</m>. Analoge Bedeutung mögen <m>\lambda_2, \ldots, \lambda_\nu</m> für <m>F_2, \ldots, F_\nu</m> haben. Nach Peano hat man dann die Summe <m>\sum\limits_{k=1}^{\nu} \lambda_k</m> als einen <em>unteren Näherungswert</em> für das Flächenmaß von <m>F</m> zu betrachten; Peano erklärt das Flächenmaß von <m>F</m> gerade als die obere Grenze dieser Summe für alle möglichen Zerlegungen von <m>F</m>. Diese obere Grenze heiße <m>P(F)</m>.
+    </p>
+    <p>
+        c) Während die beiden bisher geschilderten Prozesse, kurz gesagt, mit <em>unteren Schranken für das Flächenmaß</em> operieren, beruht der von Lebesgue eingeführte Prozeß auf <em>oberen Schranken</em>. Lebesgue geht von der in elementaren Fällen als richtig erwiesenen Annahme aus, daß das Flächenmaß ein von unten halbstetiges Funktional sei. Nimmt man insbesondere eine gegen <m>F</m> konvergierende Folge von Polyederflächen <m>\Pi_n</m>, und bezeichnet <m>E(\Pi_n)</m> das im elementargeometrischen Sinne verstandene Flächenmaß von <m>\Pi_n</m>, so bedeutet die Halbstetigkeit von unten folgendes:
+        <!-- page 449 (PDF 455) -->
+        es braucht zwar <m>\lim E(\Pi_n)</m> nicht vorhanden, und wenn vorhanden, nicht gleich dem Flächenmaße der Grenzfläche <m>F</m> zu sein <mdash/> gewiß ist aber <m>\varliminf E(\Pi_n)</m> nicht kleiner als das Flächenmaß von <m>F</m>. Jede gegen <m>F</m> konvergierende Polyederfolge <m>\{\Pi_n\}</m> liefert daher eine obere Schranke (nämlich <m>\varliminf E(\Pi_n)</m>) für das Flächenmaß von <m>F</m>. Lebesgue betrachtet gerade die untere Grenze dieser oberen Schranken als das Flächenmaß von <m>F</m><fn xml:id="rado-1928-fn-9">H. Lebesgue, <articletitle>Intégrale, longueur, aire</articletitle>, <pubtitle>Annali di Matematica</pubtitle> (3) 7 (1902), p. 231<ndash/>359.</fn>. Diese untere Grenze heiße <m>L(F)</m>.
+    </p>
+    <p>
+        Die Fläche <m>F</m> sei nun insbesondere rektifizierbar; das klassische Doppelintegral <xref ref="rado-1928-eq-3"/> werde der Kürze halber mit <m>I(F)</m> bezeichnet. Im Laufe seiner Untersuchungen gelangte Geöcze insbesondere zum Ergebnis, daß in diesem Falle <m>G(F) = P(F) = L(F) = I(F)</m> gilt<fn xml:id="rado-1928-fn-10">Z. v. Geöcze: a) <articletitle>Über die rektifizierbare Fläche</articletitle> (ungarisch), <pubtitle>Math. és term. tud. értesitő</pubtitle><!-- The last letter of "értesitő" is damaged in the print; its accent is unclear. --> 34 (1916), p. 337<ndash/>354; b) <articletitle>Über die Peanosche Definition des Flächenmaßes</articletitle> (ungarisch), ibid. 35 (1917), p. 325<ndash/>360.</fn>. Außer den beiden oben angeführten Sätzen folgt hieraus für das klassische Doppelintegral eine geometrische Deutung, auf die ich aufmerksam machen möchte. Faßt man die bei a) und b) verwendeten Größen <m>\sum (a_k^2 + b_k^2 + c_k^2)^{\frac{1}{2}}</m> und <m>\sum \lambda_k</m> zu einem System <m>\{s\}</m>, die bei c) verwendeten Größen <m>\varliminf E(\Pi_n)</m> zu einem System <m>\{S\}</m> zusammen, so besteht also <m>\{s\}</m> aus <em>anschaulichen unteren Schranken</em>, und das System <m>\{S\}</m> aus <em>anschaulichen oberen Schranken</em> für das Flächenmaß. Die Sätze <m>G(F) = P(F) = L(F) = I(F)</m> besagen demnach, daß im Falle rektifizierbarer Flächen zwischen den genannten unteren und oberen Schranken eben nur der durch das klassische Doppelintegral gelieferte Zahlenwert Platz hat; in diesem Falle ergibt sich also das Flächenmaß sozusagen aus einem, auf Grund der geometrischen Anschauung konstruierten, Dedekindschen Schnitte.
+    </p>
+    <p>
+        <xref ref="rado-1928-teil-2" text="custom">Teil II</xref> dieser Arbeit enthält eine neue Ableitung der angeführten Sätze. Damit dieselben einen klaren Sinn erhalten, müssen natürlich die in den Prozessen a), b), c) auftretenden Begriffe genau festgelegt werden; bereits in diesem Punkte weicht die vorliegende Darstellung erheblich von Geöcze ab. Die Prozesse a) und b) operieren mit orthogonalen Projektionen. Der einfachste Ansatz wäre, wenn <m>F</m> eine Fläche und <m>\mathfrak{P}</m> ihre Projektion auf einer Ebene bedeutet, das Maß <m>m\mathfrak{P}</m> der Punktmenge <m>\mathfrak{P}</m> als Baustein bei den Prozessen a) und b) zu verwenden; da wir aber in allgemeiner Parameterdarstellung gegebene allgemeine stetige Flächen untersuchen, so erweist sich dieser Ansatz als unbrauchbar. Als <em>Fundamentalgröße der Theorie</em> ist eben diejenige Größe zu betrachten, durch welche das unbrauchbare <m>m\mathfrak{P}</m> ersetzt wird, indem es in erster Linie von den Eigenschaften derselben abhängt, ob man über bloße Definitionen hinauskommen wird.
+        <!-- page 450 (PDF 456) -->
+        Die Erklärung der Geöczeschen Fundamentalgröße beruht auf bewundernswerter geometrischer Intuition, doch ist bereits ihre bloße Definition mit topologischen Schwierigkeiten verbunden<fn xml:id="rado-1928-fn-11">Vgl. insbesondere seine Arbeit: <articletitle>Recherches générales sur la quadrature des surfaces courbes</articletitle>, <pubtitle>Math. und naturwiss. Berichte aus Ungarn</pubtitle> 27 (1909), S. 1<ndash/>21 und S. 131<ndash/>163.</fn>; um diesen und weiteren Komplikationen aus dem Wege zu gehen, führe ich eine neue Fundamentalgröße ein. Ich erkläre zunächst in einfacher Weise eine Teilmenge der Projektion <m>\mathfrak{P}</m>, den <em>Projektionskern</em>, und wähle das Lebesguesche Maß des Projektionskernes zur Fundamentalgröße; dies bedeutet das Zurückgehen auf die geometrische Grundidee, welche den schwierigen Geöczeschen Begriffsbildungen implizite zugrunde liegt: daß nämlich die vollständige Projektion <m>\mathfrak{P}</m> deswegen unbrauchbar ist, weil dieselbe unwesentliche und doch störende Bestandteile enthält. <em>Der Projektionskern soll eben den wesentlichen Teil der Projektion vertreten.</em> Außer der Anschaulichkeit ihrer Erklärung gewährt die neue Fundamentalgröße den technischen Vorteil, daß ihre Eigenschaften unmittelbar aus der allgemeinen Theorie des Lebesgueschen Maßes<!-- The page shows a raised dot after "Maßes", a speck. --> ebener Punktmengen fließen <mdash/> eben weil dieselbe selbst das Maß einer solchen Punktmenge darstellt.
+    </p>
+    <p>
+        Durch die Änderung der Fundamentalgröße erhalten die Prozesse a) und b), sowie die erwähnten Geöczeschen Sätze natürlich eine andere Bedeutung; die oben angeführten Folgerungen für das klassische Doppelintegral bleiben aber bestehen. Bei der Ableitung der fraglichen Sätze dienten mir hauptsächlich die schönen Untersuchungen von Herrn Rademacher über rektifizierbare Flächen und über die Transformation von Doppelintegralen als Vorbild<fn xml:id="rado-1928-fn-12">H. Rademacher, <pubtitle>Eineindeutige Abbildungen und Meßbarkeit</pubtitle>, Dissertation, Göttingen (1917); <articletitle>Über partielle und totale Differenzierbarkeit I und II</articletitle>, <pubtitle>Math. Annalen</pubtitle> 79 (1919), S. 340<ndash/>359 und 81 (1920), S. 52<ndash/>63. <mdash/> Ich verdanke Herrn F. Riesz die Anregung, die Rademacherschen Arbeiten zwecks Vereinfachung der Geöczeschen Theorie heranzuziehen.</fn>; auch hierdurch ergeben sich gegenüber Geöcze wesentliche Vereinfachungen. Ich bediene mich ferner durchgängig der Fréchetschen Begriffsbildungen über stetige Flächen<fn xml:id="rado-1928-fn-13">M. Fréchet, <articletitle>Sur la distance de deux surfaces</articletitle>, <pubtitle>Annales de la soc. polonaise de math.</pubtitle> 3 (1924), p. 4<ndash/>19.</fn>; diese Begriffsbildungen, deren Zweckmäßigkeit man bewundern muß, scheinen überhaupt unentbehrlich für die strenge und übersichtliche Durchführung von Untersuchungen zu sein, die sich auf in allgemeiner Parameterdarstellung vorliegende Flächen beziehen, wobei also auf Multiplizität und Anordnung der Flächenpunkte Rücksicht zu nehmen ist.
+    </p>
+    <p>
+        Die vorliegende Untersuchung bewegt sich durchaus im Lebesgueschen Ideenkreise, wonach als wesentlichste Eigenschaft des Flächenmaßes die
+        <!-- page 451 (PDF 457) -->
+        Halbstetigkeit von unten zu betrachten ist<fn xml:id="rado-1928-fn-14">Vgl. M. Fréchet, <articletitle>Sur le prolongement des fonctionnelles semicontinues et sur l'aire des surfaces courbes</articletitle>, <pubtitle>Fundamenta Mathematicae</pubtitle> 7 (1925<!-- The 9 of the year is broken in the print. -->), p. 210<ndash/>224. <mdash/> Einer der leitenden Gesichtspunkte bei der Erklärung unserer Fundamentalgröße bestand eben darin, den durch die Prozesse a) und b) erklärten Größen <m>G(F)</m> und <m>P(F)</m> die Eigenschaft der Halbstetigkeit aufzuprägen.</fn>. Aus diesem Grunde kommen aus der reichen Literatur über das Flächenmaß, sofern es sich um eine Vergleichung der Methoden und Ergebnisse handelt, unmittelbar nur diejenigen Untersuchungen in Betracht, die sich auf das Lebesguesche Flächenmaß beziehen. Die hierher gehörigen Arbeiten von Geöcze und von Herrn Tonelli, sowie die anschließenden Arbeiten vom Verfasser und von Herrn Saks<fn xml:id="rado-1928-fn-15">Wegen einer zusammenfassenden Darstellung der Ergebnisse vgl. die beiden Arbeiten (wo auch die Originalarbeiten angeführt sind): T. Radó, <articletitle>Sur l'aire des surfaces courbes</articletitle>, <pubtitle>Acta litt. ac sc. regiae univ. hung. Franc.-Jos. Szeged</pubtitle> 3 (1927), p. 131<ndash/>169 und S. Saks, <articletitle>Sur l'aire des surfaces <m>z = f(x, y)</m></articletitle>, ibid., p. 170<ndash/>176.</fn> haben für den wichtigen Sonderfall von Flächen, die durch eine Gleichung <m>z = f(x, y)</m> mit eindeutigem <m>f(x, y)</m> dargestellt werden können, Resultate von überraschender Schärfe und Allgemeinheit zutage gefördert; doch scheinen gerade die zugkräftigsten Methoden wesentlich an die besondere Gleichungsform <m>z = f(x, y)</m> gebunden zu sein. Die Verallgemeinerung der Ergebnisse auf den in dieser Arbeit behandelten Fall von Flächen, die in allgemeiner Parameterdarstellung vorliegen, dürfte noch zu schwierigen Problemen führen; da die bisher erzielten Resultate wesentlich auf der Betrachtung der ebenen Projektionen von Flächenstücken beruhen, so habe ich, mit Rücksicht auf die vielen noch offenen Fragen, die diesbezüglichen Entwicklungen in <xref ref="rado-1928-teil-1" text="custom">Teil I</xref> etwas ausführlicher und allgemeiner gestaltet, als es für die Untersuchung der rektifizierbaren Flächen unbedingt nötig gewesen wäre.
+    </p>
+    </introduction>
+
+    <!-- Original: I. Teil. Projektionssätze. -->
+    <section xml:id="rado-1928-teil-1">
+    <title>Projektionssätze</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="rado-1928-teil-1-sec-1">
+    <title>Allgemeines über stetige Flächen</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-1">
+    <title/>
+    <p>
+        Sind <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> in einem einfachen Jordanbereiche <m>B</m> eindeutig und stetig, so stellen die Gleichungen
+        <md>
+            <mrow>x = x(u, v), \quad y = y(u, v), \quad z = z(u, v),</mrow>
+        </md>
+        wobei <m>x, y, z</m> rechtwinklige Koordinaten bedeuten, eine stetige Fläche <m>F</m> dar; wenn es sich darum handelt, die Bestimmungsstücke von <m>F</m> vor Augen zu haben, so schreiben wir
+        <md>
+            <mrow xml:id="rado-1928-eq-4" number="yes">F\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B.</mrow>
+        </md>
+        <!-- page 452 (PDF 458) -->
+        <em>Wir setzen nicht voraus, daß zwei verschiedenen Punkten <m>(u, v)</m> zwei verschiedene Punkte <m>(x, y, z)</m> entsprechen.</em> Es ist nun vor allem festzusetzen, unter welchen Umständen die durch zwei solche Gleichungssysteme gegebenen Flächen als identisch gelten sollen. Wir legen dabei die äußerst zweckmäßigen Begriffsbildungen von Herrn Fréchet zugrunde, an welche hier kurz erinnert werden möge<fn xml:id="rado-1928-fn-16">Siehe M. Fréchet, loc. cit. <xref ref="rado-1928-fn-13" text="custom">13</xref>).</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-2">
+    <title/>
+    <p>
+        Den Ausgangspunkt bildet der Begriff der <em>Distanz von zwei stetigen Flächen</em>. Neben der Fläche <xref ref="rado-1928-eq-4"/> betrachte man eine zweite
+        <md>
+            <mrow xml:id="rado-1928-eq-5" number="yes">\bar{F}\colon x = \bar{x}(\bar{u}, \bar{v}), \quad y = \bar{y}(\bar{u}, \bar{v}), \quad z = \bar{z}(\bar{u}, \bar{v}), \quad (\bar{u}, \bar{v}) \subset \bar{B}.</mrow>
+        </md>
+        Zwei einfache Jordanbereiche können nun auf unendlich viele Arten topologisch aufeinander abgebildet werden. Es sei <m>T</m> eine topologische Abbildung von <m>B</m> auf <m>\bar{B}</m> und es sei, wenn <m>A</m> ein variabler Punkt von <m>B</m> und <m>\bar{A}</m> der Bildpunkt von <m>A</m> ist, <m>M_T</m> das Maximum von
+        <md>
+            <mrow>[(x(A) - \bar{x}(\bar{A}))^2 + (y(A) - \bar{y}(\bar{A}))^2 + (z(A) - \bar{z}(\bar{A}))^2]^{\frac{1}{2}}.</mrow>
+        </md>
+        Die Distanz der beiden Flächen <m>F</m> und <m>\bar{F}</m> wird als die untere Grenze von <m>M_T</m>, bei allen möglichen Abbildungen <m>T</m>, erklärt und soll durch <m>[F, \bar{F}]</m> bezeichnet werden. Man hat
+        <md>
+            <mrow>[F, \bar{F}] = [\bar{F}, F] \geqq 0, \quad [F, F] = 0;</mrow>
+        </md>
+        ferner gilt, unter <m>F_1, F_2, F_3</m> irgend drei stetige Flächen verstanden, die Dreiecksungleichung
+        <md>
+            <mrow>[F_1, F_3] \leqq [F_1, F_2] + [F_2, F_3].</mrow>
+        </md>
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-3">
+    <title/>
+    <p>
+        <em>Zwei Flächen <m>F, \bar{F}</m> sollen nun als identisch gelten, wenn ihre Distanz <m>[F, \bar{F}]</m> gleich Null ist.</em> In diesem Falle gelten demnach <xref ref="rado-1928-eq-4"/> und <xref ref="rado-1928-eq-5"/> als Parameterdarstellungen derselben Fläche. Ein wichtiger Sonderfall ist der, wo eine topologische Abbildung von <m>B</m> auf <m>\bar{B}</m> von der Beschaffenheit vorhanden ist, daß für jedes Paar <m>A, \bar{A}</m> entsprechender Punkte die Gleichungen
+        <md>
+            <mrow>x(A) = \bar{x}(\bar{A}), \quad y(A) = \bar{y}(\bar{A}), \quad z(A) = \bar{z}(\bar{A})</mrow>
+        </md>
+        erfüllt sind; in diesem Falle sollen <xref ref="rado-1928-eq-4"/> und <xref ref="rado-1928-eq-5"/> als <em>ähnliche Parameterdarstellungen</em> derselben stetigen Fläche bezeichnet werden. Doch brauchen, wie Herr Fréchet an einem einfachen Beispiele zeigt, zwei Parameterdarstellungen, die zwei im angegebenen Sinne identische Flächen bestimmen, keineswegs ähnlich zu sein<fn xml:id="rado-1928-fn-17">Der Fréchetsche Begriff der Identität von zwei stetigen Flächen wurde von Herrn B. v. Kerékjártó einer tiefgehenden topologischen Analyse unterworfen (<articletitle>Involutions et surfaces continues</articletitle>, <pubtitle>Acta litt. ac sc. regiae univ. Franc.-Jos. Szeged</pubtitle> 3 (1927). p. 49<ndash/>67).</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- page 453 (PDF 459) -->
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-4">
+    <title/>
+    <p>
+        Wir sagen, eine Folge <m>\{F_n\}</m> stetiger Flächen <em>konvergiert</em> gegen die stetige Fläche <m>F</m>, wenn <m>[F, F_n] \to 0</m> gilt. Herr Fréchet zeigt, daß für diesen Konvergenzbegriff die von der Theorie der Punktmengen her geläufigen Sätze bestehen bleiben.
+    </p>
+    <p>
+        Man sieht sogleich: wenn <m>F_n \to F</m> gilt und <m>F</m> durch <xref ref="rado-1928-eq-4"/> gegeben ist, so gestattet <m>F_n</m> eine Darstellung
+        <md>
+            <mrow xml:id="rado-1928-eq-6" number="yes">F_n\colon x = x_n(u, v), y = y_n(u, v), z = z_n(u, v), (u, v) \subset B,</mrow>
+        </md>
+        (wo also für jedes <m>n</m> derselbe Bereich <m>B</m> auftritt), so daß in <m>B</m> gleichmäßig
+        <md>
+            <mrow>x_n(u, v) \to x(u, v), \quad y_n(u, v) \to y(u, v), \quad z_n(u, v) \to z(u, v)</mrow>
+        </md>
+        erfüllt ist. Mit Rücksicht auf spätere Anwendung fügen wir noch die evidente Bemerkung hinzu, daß man überdies für jedes <m>n</m> eine besondere Darstellung von <m>F_n</m> vorgeben und verlangen kann, daß <xref ref="rado-1928-eq-6"/> dieser besonderen Darstellung ähnlich sei.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-5">
+    <title/>
+    <p>
+        Eine stetige Fläche <m>F</m> heiße <em>rektifizierbar</em>, wenn sich unter ihren Parameterdarstellungen <xref ref="rado-1928-eq-4"/> eine solche befindet, bei welcher die Funktionen <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> in <m>B</m> einer Lipschitzbedingung genügen, also in <m>B</m> Ungleichungen der Form <xref ref="rado-1928-eq-2"/> erfüllen; jede solche Darstellung einer rektifizierbaren Fläche heiße eine <em>typische Darstellung</em> derselben.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 6. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-6">
+    <title/>
+    <p>
+        In der Folge werden wir auf Schritt und Tritt den Nachweis führen müssen, daß eine gewisse, durch einen bestimmten Prozeß der Fläche zugeordnete Größe nur von der Fläche selbst abhängt und nicht etwa von der besonderen Parameterdarstellung, aus welcher die betreffende Größe konstruiert wurde. Wir wollen daher das äußerst einfache Prinzip ausdrücklich formulieren, auf welchem die in Betracht kommenden Invarianzsätze letzten Endes beruhen werden. Dieses Prinzip ergibt sich aus den beiden folgenden evidenten Bemerkungen.
+    </p>
+    <p>
+        a) Zwei stetige Flächen <m>F_1, F_2</m>, für welche <m>[F_1, F_2] = 0</m> gilt, bestehen aus denselben Punkten <m>(x, y, z)</m>; mit anderen Worten: zwei im Sinne von Fréchet identische Flächen sind auch als Punktmengen identisch (die Umkehrung gilt natürlich nicht).
+    </p>
+    <p>
+        b) Sind zwei Paare <m>F_1', F_1''</m> und <m>F_2', F_2''</m> von stetigen Flächen gegeben, für welche <m>[F_1', F_1''] = 0</m>, <m>[F_2', F_2''] = 0</m> gilt, so gilt auch <m>[F_1', F_2'] = [F_1'', F_2'']</m>; mit anderen Worten: die Distanz zweier stetiger Flächen ist von der besonderen Parameterdarstellung derselben unabhängig.
+    </p>
+    <p>
+        Man hat demnach das folgende <em>Invarianzprinzip</em>: wird einer stetigen Fläche eine gewisse Größe durch einen Prozeß zugeordnet, welcher durch alleinige Anwendung der Begriffe Distanz zweier Flächen und Menge der Punkte einer Fläche erklärt werden kann, so hängt die fragliche Größe nur von der Fläche selbst ab.
+    </p>
+    </subsubsection>
+
+    <!-- page 454 (PDF 460) -->
+    <!-- Original: 7. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-1-nr-7">
+    <title/>
+    <p>
+        Wir haben noch die Transformationen des rechtwinkligen Koordinatensystems <m>xyz</m> zu betrachten. Stellen die Formeln
+        <md>
+            <mrow>x' \amp = a_1 x + b_1 y + c_1 z + d_1,</mrow>
+            <mrow>y' \amp = a_2 x + b_2 y + c_2 z + d_2,</mrow>
+            <mrow>z' \amp = a_3 x + b_3 y + c_3 z + d_3</mrow>
+        </md>
+        den Übergang vom System <m>xyz</m> zum neuen, ebenfalls rechtwinkligen, System <m>x'y'z'</m> dar, so setzen wir fest, daß die Gleichungen
+        <md>
+            <mrow>\left.\begin{aligned} x' \amp = a_1 x(u, v) + b_1 y(u, v) + c_1 z(u, v) + d_1 \\ y' \amp = a_2 x(u, v) + b_2 y(u, v) + c_2 z(u, v) + d_2 \\ z' \amp = a_3 x(u, v) + b_3 y(u, v) + c_3 z(u, v) + d_3 \end{aligned}\right\} (u, v) \subset B</mrow>
+        </md>
+        dieselbe Fläche wie die Gleichungen <xref ref="rado-1928-eq-4"/> darstellen. Auf Grund dieser Festsetzung läßt sich das obige Invarianzprinzip offenbar dahin erweitern, daß jeder Prozeß, bei welchem die Koordinatenebenen <m>xy</m>, <m>yz</m>, <m>zx</m> keine ausgezeichnete Rolle spielen und in dessen Erklärung nur die Begriffe Distanz zweier Flächen und Menge der Punkte einer Fläche auftreten, zu solchen Größen führt, welche von der Wahl der Parameterdarstellung und auch von der Wahl des Koordinatensystems <m>xyz</m> unabhängig sind.
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="rado-1928-teil-1-sec-2">
+    <title>Der Projektionskern</title>
+
+    <!-- Original: unnumbered opening of § 2; the next article is printed "2.", so this is its article 1, and it is set as one so that the numbers of the later articles (cited as "I, 2, 4" and the like) stay as printed. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-1">
+    <title/>
+    <p>
+        Es liege die stetige Fläche <xref ref="rado-1928-eq-4"/> vor. Die Punkte <m>(x, y, z)</m>, welche den Punkten <m>(u, v)</m> von <m>B</m> vermöge <xref ref="rado-1928-eq-4"/> entsprechen, bilden im Raume eine beschränkte abgeschlossene Punktmenge <m>E_F</m>. Ist <m>\varepsilon</m> eine Ebene, so bezeichne <m>\mathfrak{P}(F; \varepsilon)</m> die orthogonale Projektion von <m>E_F</m> auf der Ebene <m>\varepsilon</m>. Die Punktmenge <m>\mathfrak{P}(F; \varepsilon)</m> ist ebenfalls beschränkt und abgeschlossen, und folglich auch meßbar.
+    </p>
+    <p>
+        <em>Der Kern <m>\mathfrak{K}(F; \varepsilon)</m> der Projektion <m>\mathfrak{P}(F; \varepsilon)</m> wird nun durch folgende Festsetzung erklärt.</em> Ein Punkt <m>P</m> der Ebene <m>\varepsilon</m> gehört zu <m>\mathfrak{K}(F; \varepsilon)</m>, wenn es eine positive Zahl <m>\delta = \delta(P) > 0</m> gibt derart, daß für jede stetige Fläche <m>F^*</m> mit <m>[F, F^*] \lt \delta</m> der Punkt <m>P</m> in <m>\mathfrak{P}(F^*; \varepsilon)</m> enthalten ist. Der Kern <m>\mathfrak{K}(F; \varepsilon)</m> kann auch leer sein. Offenbar gilt <m>\mathfrak{K}(F; \varepsilon) \subset \mathfrak{P}(F; \varepsilon)</m>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-2">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-1-sec-2-nr-2-thm">
+        <statement>
+            <p>
+                <m>\mathfrak{K}(F; \varepsilon)</m> ist meßbar<fn xml:id="rado-1928-fn-18">Den folgenden Beweis entnehme ich einer brieflichen Mitteilung von Herrn S. Saks.</fn>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es bedeute <m>\mathfrak{K}_n</m> die Menge derjenigen Punkte <m>P</m> der Ebene <m>\varepsilon</m>, welche die folgende Eigenschaft besitzen: sobald für eine stetige Fläche <m>F^*</m>
+                <!-- page 455 (PDF 461) -->
+                die Beziehung <m>[F, F^*] \lt \frac{1}{n}</m> gilt, liegt <m>P</m> in <m>\mathfrak{P}(F^*; \varepsilon)</m>. Offenbar ist
+                <md>
+                    <mrow>\mathfrak{K}(F; \varepsilon) = \sum_{n=1}^{\infty} \mathfrak{K}_n,</mrow>
+                </md>
+                so daß es genügt, die Meßbarkeit von <m>\mathfrak{K}_n</m> darzutun. Man hat nun, wie unmittelbar ersichtlich
+                <md>
+                    <mrow>\mathfrak{K}_n = \mathop{\Pi}\limits_{[F, F^*] \lt \frac{1}{n}} \mathfrak{P}(F^*; \varepsilon);</mrow>
+                </md>
+                <!-- Original: footnote 19 is marked inside the display, after its semicolon; PreTeXt allows no footnote in a display, so it hangs here. --><fn xml:id="rado-1928-fn-19">Das Zeichen <m>\Pi</m> bedeutet üblicherweise die Menge der gemeinsamen Punkte (<em>Durchschnitt</em>).</fn>
+                da jede einzelne Menge <m>\mathfrak{P}(F^*; \varepsilon)</m> abgeschlossen ist, so ist auch ihr Durchschnitt <m>\mathfrak{K}_n</m> abgeschlossen und folglich meßbar.
+            </p>
+        </proof>
+    </theorem>
+    <p>
+        <em>Das Lebesguesche</em> (zweidimensionale) <em>Maß des Kernes <m>\mathfrak{K}(F; \varepsilon)</m> ist unsere Fundamentalgröße</em>, durch welche wir <m>m\mathfrak{P}(F; \varepsilon)</m> ersetzen. Durch Heranziehung des Invarianzprinzips in <xref ref="rado-1928-teil-1-sec-1-nr-7" text="custom">I, 1, 7</xref> (d. i. Teil I, § 1, Nr. 7) ergibt sich sogleich, daß <m>m\mathfrak{K}(F; \varepsilon)</m> (und auch <m>m\mathfrak{P}(F; \varepsilon)</m>) von der besonderen Parameterdarstellung der Fläche und von der Wahl des Koordinatensystems <m>xyz</m> unabhängig ist.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-3">
+    <title/>
+    <p>
+        Ist <m>P</m> ein Punkt von <m>\mathfrak{K}(F; \varepsilon)</m>, so gibt es nach Definition ein <m>\delta = \delta(P) > 0</m> derart, daß
+        <md>
+            <mrow>P \subset \mathfrak{P}(F^*; \varepsilon) \quad \text{für} \quad [F, F^*] \lt \delta</mrow>
+        </md>
+        gilt. Man sieht nun leicht, daß mit eben diesem <m>\delta</m> sogar
+        <md>
+            <mrow xml:id="rado-1928-eq-7" number="yes">P \subset \mathfrak{K}(F^*; \varepsilon) \quad \text{für} \quad [F, F^*] \lt \delta</mrow>
+        </md>
+        erfüllt ist. <xref ref="rado-1928-eq-7"/> bedeutet nämlich: Ist <m>F^*</m> eine feste, der Bedingung <m>[F, F^*] \lt \delta</m> genügende Fläche, so gibt es ein <m>\delta^* > 0</m> derart, daß
+        <md>
+            <mrow>P \subset \mathfrak{P}(\bar{F}; \varepsilon) \quad \text{für} \quad [F^*, \bar{F}] \lt \delta^*</mrow>
+        </md>
+        gilt. Nun kann, wie sogleich ersichtlich,
+        <md>
+            <mrow>\delta^* = \delta - [F, F^*]</mrow>
+        </md>
+        gesetzt werden. Aus <m>[F^*, \bar{F}] \lt \delta^*</m> folgt dann nämlich zunächst
+        <md>
+            <mrow>[F, \bar{F}] \leqq [F, F^*] + [F^*, \bar{F}] \lt [F, F^*] + \delta^* = \delta,</mrow>
+        </md>
+        und daraus, mit Rücksicht auf die Bedeutung von <m>\delta</m>, die Beziehung <m>P \subset \mathfrak{P}(\bar{F}; \varepsilon)</m>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-4">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading; its proof follows without "Beweis", as plain paragraphs. -->
+    <theorem xml:id="rado-1928-teil-1-sec-2-nr-4-thm">
+        <statement>
+            <p>
+                Die Fundamentalgröße <m>m\mathfrak{K}(F; \varepsilon)</m> ist, als Funktion der Fläche <m>F</m>, halbstetig von unten, d. h. es gilt <m>\varliminf m\mathfrak{K}(F_n; \varepsilon) \geqq m\mathfrak{K}(F; \varepsilon)</m> für <m>F_n \to F</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Bedeutet nämlich <m>\mathfrak{M}_n</m> den Durchschnitt von <m>\mathfrak{K}(F; \varepsilon)</m> und <m>\mathfrak{K}(F_n; \varepsilon)</m>, so ist <m>\mathfrak{M}_n</m>, als Durchschnitt zweier meßbarer Mengen, wieder meßbar. Ist <m>P</m> irgendein Punkt von <m>\mathfrak{K}(F; \varepsilon)</m>, so gilt nach <xref ref="rado-1928-teil-1-sec-2-nr-3" text="custom">Nr. 3</xref>, wegen <m>[F, F_n] \to 0</m>,
+        <!-- page 456 (PDF 462) -->
+        für hinreichend großes <m>n</m> die Beziehung <m>P \subset \mathfrak{K}(F_n; \varepsilon)</m>, also auch <m>P \subset \mathfrak{M}_n</m>. Nach den ersten Sätzen der Lebesgueschen Maßtheorie folgt hieraus
+        <md>
+            <mrow>\lim m\mathfrak{M}_n = m\mathfrak{K}(F; \varepsilon).</mrow>
+        </md>
+        Wegen <m>\mathfrak{M}_n \subset \mathfrak{K}(F_n; \varepsilon)</m> folgt nunmehr
+        <md>
+            <mrow>\varliminf m\mathfrak{K}(F_n; \varepsilon) \geqq \lim m\mathfrak{M}_n = m\mathfrak{K}(F; \varepsilon),</mrow>
+        </md>
+        w. z. b. w.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-5">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-1-sec-2-nr-5-thm">
+        <statement>
+            <p>
+                Die stetige Fläche <m>F</m> sei durch <xref ref="rado-1928-eq-4"/> gegeben, und es sei <m>B^*</m> ein in <m>B</m> enthaltener einfacher Jordanbereich. Für die durch
+                <md>
+                    <mrow>F^*\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B^*</mrow>
+                </md>
+                gegebene stetige Fläche und für irgendeine Ebene <m>\varepsilon</m> gilt dann
+                <md>
+                    <mrow>\mathfrak{K}(F^*; \varepsilon) \subset \mathfrak{K}(F; \varepsilon).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Zu zeigen ist: aus <m>P \subset \mathfrak{K}(F^*; \varepsilon)</m> folgt <m>P \subset \mathfrak{K}(F; \varepsilon)</m>. Sei also <m>P</m> ein Punkt von <m>\mathfrak{K}(F^*; \varepsilon)</m>; dann gibt es nach Definition ein <m>\delta^* = \delta^*(P) > 0</m> derart, daß
+                <md>
+                    <mrow xml:id="rado-1928-eq-7star">P \subset \mathfrak{P}(\bar{F}; \varepsilon) \quad \text{für} \quad [F^*, \bar{F}] \lt \delta^* \tag{7^*}</mrow>
+                </md>
+                gilt. Es sei nun <m>F_*</m> irgendeine der Bedingung <m>[F, F_*] \lt \delta^*</m> genügende Fläche. Aus der Erklärung der Distanz folgt dann, daß <m>F_*</m> eine Darstellung
+                <md>
+                    <mrow>F_*\colon x = x_*(u, v), \quad y = y_*(u, v), \quad z = z_*(u, v), \quad (u, v) \subset B</mrow>
+                </md>
+                gestattet, wobei für jeden Punkt <m>A = (u, v)</m> von <m>B</m> die Ungleichung
+                <md>
+                    <mrow xml:id="rado-1928-eq-8" number="yes">[(x(A) - x_*(A))^2 + (y(A) - y_*(A))^2 + (z(A) - z_*(A))^2]^{\frac{1}{2}} \lt \delta^*</mrow>
+                </md>
+                statthat. Für die durch
+                <md>
+                    <mrow>\bar{F}\colon x = x_*(u, v), \quad y = y_*(u, v), \quad z = z_*(u, v), \quad (u, v) \subset B^*</mrow>
+                </md>
+                gegebene Fläche gilt dann erstens, infolge der Voraussetzung <m>B^* \subset B</m>,
+                <md>
+                    <mrow>\mathfrak{P}(\bar{F}; \varepsilon) \subset \mathfrak{P}(F_*; \varepsilon);</mrow>
+                </md>
+                zweitens, infolge der Ungleichung <xref ref="rado-1928-eq-8"/>
+                <md>
+                    <mrow>[\bar{F}, F^*] \lt \delta^*;</mrow>
+                </md>
+                und folglich drittens, mit Rücksicht auf <xref ref="rado-1928-eq-7star" text="custom">(7*)</xref>,
+                <md>
+                    <mrow>P \subset \mathfrak{P}(\bar{F}; \varepsilon) \subset \mathfrak{P}(F_*; \varepsilon).</mrow>
+                </md>
+                Damit ist also
+                <md>
+                    <mrow>P \subset \mathfrak{P}(F_*; \varepsilon) \quad \text{für} \quad [F, F_*] \lt \delta^*</mrow>
+                </md>
+                erwiesen; mit Rücksicht auf die Erklärung des Projektionskernes stellt dies gerade die zu beweisende Behauptung <m>P \subset \mathfrak{K}(F; \varepsilon)</m> dar.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- page 457 (PDF 463) -->
+    <!-- Original: 6. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-6">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-1-sec-2-nr-6-thm">
+        <statement>
+            <p>
+                Die stetige Fläche <m>F</m> sei wieder durch <xref ref="rado-1928-eq-4"/> gegeben. Es sei <m>\{B^{(n)}\}</m> eine Folge einfacher Jordanbereiche, der folgenden Beschaffenheit.
+            </p>
+            <p>
+                a) <m>B^{(1)} \subset B^{(2)} \subset \ldots \subset B</m>.
+            </p>
+            <p>
+                b) <m>B</m> wird durch die Bereiche <m>B^{(n)}</m> in dem Sinne ausgefüllt, daß jede aus inneren Punkten von <m>B</m> bestehende abgeschlossene Punktmenge für hinreichend großes <m>n</m> in <m>B^{(n)}</m> enthalten ist.
+            </p>
+            <p>
+                Es sei <m>F^{(n)}</m> die durch
+                <md>
+                    <mrow>F^{(n)}\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B^{(n)}</mrow>
+                </md>
+                erklärte stetige Fläche. Alsdann gilt
+                <md>
+                    <mrow>m\mathfrak{K}(F^{(n)}; \varepsilon) \to m\mathfrak{K}(F; \varepsilon).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Nach <xref ref="rado-1928-teil-1-sec-2-nr-5" text="custom">Nr. 5</xref> gilt, wegen <m>B^{(n)} \subset B</m>, jedenfalls
+                <md>
+                    <mrow>m\mathfrak{K}(F^{(n)}; \varepsilon) \leqq m\mathfrak{K}(F; \varepsilon),</mrow>
+                </md>
+                so daß es genügt,
+                <md>
+                    <mrow xml:id="rado-1928-eq-9" number="yes">\varliminf m\mathfrak{K}(F^{(n)}; \varepsilon) \geqq m\mathfrak{K}(F; \varepsilon)</mrow>
+                </md>
+                zu zeigen<fn xml:id="rado-1928-fn-20">Man beachte, daß aus den Voraussetzungen noch keineswegs <m>F^{(n)} \to F</m> folgt, so daß das Ergebnis von <xref ref="rado-1928-teil-1-sec-2-nr-4" text="custom">Nr. 4</xref> nicht unmittelbar angewendet werden darf.</fn>. Um den Beweis von <xref ref="rado-1928-eq-9"/> übersichtlicher zu gestalten, bemerken wir vor allem, daß alles, was in <xref ref="rado-1928-eq-9"/> vorkommt, von der besonderen Parameterdarstellung der Flächen <m>F, F^{(n)}</m> unabhängig ist. Wir dürfen und wollen daher durch eine topologische Abbildung von <m>B</m> neue Parameter <m>u, v</m> einführen, und zwar derart, daß <m>B</m> in die Kreisscheibe <m>u^2 + v^2 \leqq 1</m> übergeht; um keine neuen Bezeichnungen einführen zu müssen, nehmen wir von vornherein
+                <md>
+                    <mrow>B \equiv u^2 + v^2 \leqq 1</mrow>
+                </md>
+                an. Es sei <m>\lambda > 1</m>, und <m>F_\lambda</m> die durch
+                <md>
+                    <mrow>F_\lambda\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad u^2 + v^2 \leqq \frac{1}{\lambda^2}</mrow>
+                </md>
+                gegebene stetige Fläche. Dann gilt offenbar <m>F_\lambda \to F</m> für <m>\lambda \to 1</m>; daraus folgt zunächst, nach <xref ref="rado-1928-teil-1-sec-2-nr-4" text="custom">Nr. 4</xref>,
+                <md>
+                    <mrow xml:id="rado-1928-eq-10" number="yes">\varliminf_{\lambda \to 1} m\mathfrak{K}(F_\lambda; \varepsilon) \geqq m\mathfrak{K}(F; \varepsilon).</mrow>
+                </md>
+                Da wegen <m>\lambda > 1</m> die Kreisfläche <m>u^2 + v^2 \leqq \frac{1}{\lambda^2}</m> aus inneren Punkten von <m>B</m> besteht, so wird diese Kreisfläche infolge der Eigenschaft b) der Folge <m>\{B^{(n)}\}</m> für hinreichend großes <m>n</m> in <m>B^{(n)}</m> enthalten sein; nach <xref ref="rado-1928-teil-1-sec-2-nr-5" text="custom">Nr. 5</xref> hat man daher für hinreichend großes (von <m>\lambda</m> abhängiges) <m>n</m> die Ungleichung
+                <md>
+                    <mrow>m\mathfrak{K}(F^{(n)}; \varepsilon) \geqq m\mathfrak{K}(F_\lambda; \varepsilon),</mrow>
+                </md>
+                <!-- page 458 (PDF 464) -->
+                woraus
+                <md>
+                    <mrow xml:id="rado-1928-eq-11" number="yes">\varliminf_{n \to \infty} m\mathfrak{K}(F^{(n)}; \varepsilon) \geqq \varliminf_{\lambda \to 1} m\mathfrak{K}(F_\lambda; \varepsilon)</mrow>
+                </md>
+                folgt. Durch <xref ref="rado-1928-eq-10"/> und <xref ref="rado-1928-eq-11"/> ist <xref ref="rado-1928-eq-9"/> bewiesen.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 7. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-7">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-1-sec-2-nr-7-thm">
+        <statement>
+            <p>
+                Die stetige Fläche <m>F</m> sei durch <xref ref="rado-1928-eq-4"/> gegeben. Der Bereich <m>B</m> werde durch einen einfachen Jordanbogen <m>\gamma</m>, der zwei verschiedene Randpunkte von <m>B</m> verbindet und sonst aus inneren Punkten von <m>B</m> besteht, in zwei einfache Jordanbereiche <m>B_1, B_2</m> zerlegt. Wenn in den Gleichungen
+                <md>
+                    <mrow>x = x(u, v), \qquad y = y(u, v), \qquad z = z(u, v)</mrow>
+                </md>
+                die Veränderlichkeit von <m>(u, v)</m> der Reihe nach auf <m>B_1, B_2, \gamma</m> beschränkt wird, so erhält man zwei stetige Flächen <m>F_1, F_2</m> und einen stetigen Bogen <m>\Gamma</m>. Es sei <m>\Gamma_\varepsilon</m> die Projektion von <m>\Gamma</m> auf eine Ebene <m>\varepsilon</m>. Alsdann gilt
+                <md>
+                    <mrow xml:id="rado-1928-eq-12" number="yes">\mathfrak{K}(F; \varepsilon) \subset \mathfrak{K}(F_1; \varepsilon) + \mathfrak{K}(F_2; \varepsilon) + \Gamma_\varepsilon,</mrow>
+                </md>
+                und folglich auch
+                <md>
+                    <mrow xml:id="rado-1928-eq-13" number="yes">m\mathfrak{K}(F; \varepsilon) \leqq m\mathfrak{K}(F_1; \varepsilon) + m\mathfrak{K}(F_2; \varepsilon) + m\Gamma_\varepsilon.</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Auch jetzt dürfen wir, zwecks Vereinfachung der Beweisführung, die aus <m>B, B_1, B_2, \gamma</m> bestehende Figur mit irgendeiner anderen, aus der gegebenen durch topologische Abbildung von <m>B</m> erhältlichen, bequemeren Figur zusammenfallen lassen. Wir dürfen und wollen daher von vornherein annehmen, daß
+                <md>
+                    <mrow>B \equiv 0 \leqq u \leqq 1, \quad 0 \leqq v \leqq 1, \qquad \gamma \equiv u = \frac{1}{2}, \quad 0 \leqq v \leqq 1,</mrow>
+                    <mrow>B_1 \equiv 0 \leqq u \leqq \frac{1}{2}, \quad 0 \leqq v \leqq 1, \qquad B_2 \equiv \frac{1}{2} \leqq u \leqq 1, \quad 0 \leqq v \leqq 1</mrow>
+                </md>
+                ist. <xref ref="rado-1928-eq-12"/> ist bewiesen, sobald gezeigt wird: ist <m>P</m> ein Punkt von <m>\mathfrak{K}(F; \varepsilon)</m>, der weder in <m>\mathfrak{K}(F_1; \varepsilon)</m> noch in <m>\mathfrak{K}(F_2; \varepsilon)</m> enthalten ist, so ist <m>P</m> ein Punkt von <m>\Gamma_\varepsilon</m>.
+            </p>
+            <p>
+                Es sei also <m>P</m> ein solcher Punkt. Da <m>P</m> nicht in <m>\mathfrak{K}(F_1; \varepsilon)</m> enthalten ist, so gibt es, auf Grund der Erklärung des Projektionskernes, eine gegen <m>F_1</m> konvergierende Folge <m>\{F_n^{(1)}\}</m> von stetigen Flächen, so daß <m>P</m> für keinen Wert von <m>n</m> in <m>\mathfrak{P}(F_n^{(1)}; \varepsilon)</m> enthalten ist. Da <m>F_1</m> durch
+                <md>
+                    <mrow>F_1\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_1</mrow>
+                </md>
+                gegeben ist, so gestattet <m>F_n^{(1)}</m> eine Darstellung
+                <md>
+                    <mrow>F_n^{(1)}\colon x = x_n^{(1)}(u, v), \quad y = y_n^{(1)}(u, v), \quad z = z_n^{(1)}(u, v), \quad (u, v) \subset B_1,</mrow>
+                </md>
+                wobei gleichmäßig in <m>B_1</m>
+                <md>
+                    <mrow>x_n^{(1)}(u, v) \to x(u, v), \quad y_n^{(1)}(u, v) \to y(u, v), \quad z_n^{(1)}(u, v) \to z(u, v)</mrow>
+                </md>
+                <!-- page 459 (PDF 465) -->
+                gilt. Da <m>P</m> auch kein Punkt von <m>\mathfrak{K}(F_2; \varepsilon)</m> ist, so gibt es weiter zu
+                <md>
+                    <mrow>F_2\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_2</mrow>
+                </md>
+                eine Flächenfolge
+                <md>
+                    <mrow>F_n^{(2)}\colon x = x_n^{(2)}(u, v), \quad y = y_n^{(2)}(u, v), \quad z = z_n^{(2)}(u, v), \quad (u, v) \subset B_2,</mrow>
+                </md>
+                wobei gleichmäßig in <m>B_2</m>
+                <md>
+                    <mrow>x_n^{(2)}(u, v) \to x(u, v), \quad y_n^{(2)}(u, v) \to y(u, v), \quad z_n^{(2)}(u, v) \to z(u, v)</mrow>
+                </md>
+                gilt, und <m>P</m> für keinen Wert von <m>n</m> in <m>\mathfrak{P}(F_n^{(2)}; \varepsilon)</m> enthalten ist. Wir führen nunmehr eine stetige Hilfsfläche
+                <md>
+                    <mrow>F_n\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B</mrow>
+                </md>
+                durch folgende Festsetzung ein. Es sei
+                <md>
+                    <mrow>x_n(u, v) = \begin{cases} x_n^{(1)}(u, v) \quad \text{für} \quad 0 \leqq u \leqq \frac{1}{2} - \frac{1}{n}, \quad 0 \leqq v \leqq 1, \\[1ex] x_n^{(2)}(u, v) \quad \text{für} \quad \frac{1}{2} + \frac{1}{n} \leqq u \leqq 1, \quad 0 \leqq v \leqq 1, \end{cases}</mrow>
+                </md>
+                <!-- The superscript of the first case is worn; its shape is that of a 1, not the 2 of the second case. -->
+                und für <m>\frac{1}{2} - \frac{1}{n} \leqq u \leqq \frac{1}{2} + \frac{1}{n}</m>, <m>v = \text{konst.}</m> sei <m>x_n(u, v)</m> eine lineare Funktion von <m>u</m>; überdies sei <m>x_n(u, v)</m> in <m>B</m> stetig. Analog werden <m>y_n(u, v)</m>, <m>z_n(u, v)</m> erklärt; <m>F_n</m> ist also gewissermaßen aus <m>F_n^{(1)}</m> und <m>F_n^{(2)}</m> zusammengestückelt. Offenbar gilt <m>F_n \to F</m>; wegen <m>P \subset \mathfrak{K}(F; \varepsilon)</m> ist daher <m>P</m>, für hinreichend großes <m>n</m>, in <m>\mathfrak{P}(F_n; \varepsilon)</m> enthalten, d. h. es gibt in <m>B</m> einen Punkt <m>A_n = (u_n, v_n)</m>, so daß sich der Punkt
+                <md>
+                    <mrow>A_n^* = (x_n(A_n), y_n(A_n), z_n(A_n))</mrow>
+                </md>
+                auf der Ebene <m>\varepsilon</m> in den Punkt <m>P</m> projiziert. Es muß nun
+                <md>
+                    <mrow>\frac{1}{2} - \frac{1}{n} \leqq u_n \leqq \frac{1}{2} + \frac{1}{n}</mrow>
+                </md>
+                sein, da sonst, mit Rücksicht auf die Erklärung der Funktionen <m>x_n(u, v)</m>, <m>y_n(u, v)</m>, <m>z_n(u, v)</m>, der Punkt <m>A_n^*</m> entweder auf <m>F_n^{(1)}</m> oder auf <m>F_n^{(2)}</m> und folglich <m>P</m> selbst entweder in <m>\mathfrak{P}(F_n^{(1)}; \varepsilon)</m> oder in <m>\mathfrak{P}(F_n^{(2)}; \varepsilon)</m> liegen würde, was den Annahmen widerspricht. Die Punktfolge <m>A_n</m> hat daher eine Häufungsstelle auf der Strecke <m>\gamma</m>; daraus folgt, da <m>x_n(u, v) \to x(u, v)</m>, <m>y_n(u, v) \to y(u, v)</m>, <m>z_n(u, v) \to z(u, v)</m> gleichmäßig in <m>B</m> gilt, daß die Punkte <m>A_n^*</m> eine Häufungsstelle am Bogen <m>\Gamma</m> haben. Ist <m>A^*</m> ein am Bogen <m>\Gamma</m> liegender Häufungspunkt der Punkte <m>A_n^*</m>, so projiziert sich <m>A^*</m>, ebenso wie die Punkte <m>A_n^*</m>, auf der Ebene <m>\varepsilon</m> in den Punkt <m>P</m>, womit erkannt ist, daß <m>P</m> in der Projektion <m>\Gamma</m><!-- As printed: "Projektion Γ", without the subscript ε of Γ_ε used for this projection elsewhere; a space is left after the Γ. --> von <m>\Gamma</m> auf <m>\varepsilon</m> enthalten ist; dies sollte eben bewiesen werden.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- page 460 (PDF 466) -->
+    <!-- Original: 8. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-8">
+    <title/>
+    <p>
+        Die Bezeichnungen der vorangehenden <xref ref="rado-1928-teil-1-sec-2-nr-7" text="custom">Nr. 7</xref> mögen beibehalten werden, und es werde noch vorausgesetzt, daß <xref ref="rado-1928-eq-4"/> eine in typischer Darstellung vorliegende rektifizierbare Fläche und daß auch der Bogen <m>\gamma</m> rektifizierbar ist. Aus den Ungleichungen <xref ref="rado-1928-eq-2"/> folgt dann, daß auch der Bogen <m>\Gamma</m> rektifizierbar ist, und daraus folgt bekanntlich weiter, daß die Projektion von <m>\Gamma</m> auf irgendeiner Ebene das (zweidimensionale) Maß Null hat. Unter den angeführten zusätzlichen Voraussetzungen läßt sich also <xref ref="rado-1928-eq-13"/> zu
+        <md>
+            <mrow>m\mathfrak{K}(F; \varepsilon) \leqq m\mathfrak{K}(F_1; \varepsilon) + m\mathfrak{K}(F_2; \varepsilon)</mrow>
+        </md>
+        verschärfen.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 9. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-2-nr-9">
+    <title/>
+    <p>
+        <em>Wir wollen schließlich für <m>m\mathfrak{K}(F; \varepsilon)</m> Schranken ableiten.</em> <mdash/> Aus Bequemlichkeitsgründen führen wir in der <m>uv</m>-Ebene die komplexe Veränderliche <m>\zeta = u + iv</m>, und in der <m>\varepsilon</m>-Ebene, nach Zugrundelegung eines rechtwinkligen Achsenkreuzes, eine komplexe Veränderliche <m>\tau</m> ein. Ordnen wir jedem Punkte des in <xref ref="rado-1928-eq-4"/> auftretenden Bereiches <m>B</m> denjenigen <m>\tau</m>-Wert zu, welcher in der <m>\varepsilon</m>-Ebene durch die Projektion des Punktes <m>x = x(u, v)</m>, <m>y = y(u, v)</m>, <m>z = z(u, v)</m> dargestellt wird, so entsteht eine in <m>B</m> eindeutige stetige Funktion <m>\tau = f(\zeta)</m>; die Menge der Bildpunkte <m>\tau</m>, die den Punkten <m>\zeta</m> von <m>B</m> vermöge der Gleichung <m>\tau = f(\zeta)</m> entsprechen, ist eben die Projektion <m>\mathfrak{P}(F; \varepsilon)</m>.
+    </p>
+    <p>
+        Sei <m>C</m> die Randkurve von <m>B</m>. Wenn <m>\zeta</m> die geschlossene Jordankurve <m>C</m> beschreibt, so beschreibt der Bildpunkt <m>\tau = f(\zeta)</m> in der <m>\varepsilon</m>-Ebene eine geschlossene (nicht notwendig einfache) stetige Kurve <m>\mathfrak{C}</m>. Wir erklären in der <m>\varepsilon</m>-Ebene eine Punktmenge <m>\mathfrak{D}(F; \varepsilon)</m> durch die Festsetzung: ein Punkt <m>\tau^*</m> gehört zu <m>\mathfrak{D}(F; \varepsilon)</m>, wenn erstens <m>\tau^*</m> nicht auf <m>\mathfrak{C}</m> liegt, und wenn zweitens die Ordnung von <m>\tau^*</m> in bezug auf <m>\mathfrak{C}</m> von Null verschieden ist<fn xml:id="rado-1928-fn-21">Über den Begriff der Ordnung, sowie über die darauf bezüglichen, im folgenden zu verwendenden Sätze verweisen wir den Leser auf das Buch von Herrn B. v. Kerékjártó, <pubtitle>Vorlesungen über Topologie I.</pubtitle> (Berlin, Julius Springer, 1923).</fn>. Um diese Erklärung auf eine geeignetere Form zu bringen, verabreden wir die folgende Bezeichnung. Ist <m>\varphi(\zeta)</m> eine in <m>B</m> eindeutige stetige, am Rande von <m>B</m> von Null verschiedene komplexe Funktion, so bedeute <m>V_B(\varphi(\zeta))</m> die Variation des Argumentes von <m>\varphi(\zeta)</m> bei einem positiven Umlaufe der Randkurve <m>C</m> von <m>B</m>. Wegen <m>\varphi(\zeta) \neq 0</m><!-- The not-equal sign is printed in the old form, an equals sign with a vertical stroke, here and throughout. --> am Rande von <m>B</m> ist diese Variation eine wohlbestimmte Zahl von der Form <m>2k\pi</m>, unter <m>k</m> eine ganze Zahl (<m>= 0, \pm 1, \pm 2, \ldots</m>) verstanden. Die Erklärung von <m>\mathfrak{D}(F; \varepsilon)</m> gestattet dann die folgende gleichwertige Fassung: ein Punkt <m>\tau^*</m> der Ebene <m>\varepsilon</m> gehört zu <m>\mathfrak{D}(F; \varepsilon)</m>, wenn
+        <md>
+            <mrow xml:id="rado-1928-eq-14" number="yes">\left\{\begin{array}{r} f(\zeta) - \tau^* \neq 0 \text{ am Rande von } B \text{ und} \\ V_B(f(\zeta) - \tau^*) \neq 0 \text{ ist.} \end{array}\right.</mrow>
+        </md>
+        <!-- page 461 (PDF 467) -->
+        Wenn ein Punkt <m>\tau^*</m> diese Bedingungen erfüllt, so gilt dasselbe offenbar auch für alle Punkte <m>\tau</m> der Ebene <m>\varepsilon</m>, die in einer hinreichend kleinen Umgebung von <m>\tau^*</m> liegen; die Punktmenge <m>\mathfrak{D}(F; \varepsilon)</m> ist also offen (oder leer) und folglich auch meßbar. Wir beweisen die Beziehung
+        <md>
+            <mrow xml:id="rado-1928-eq-15" number="yes">\mathfrak{D}(F; \varepsilon) \subset \mathfrak{K}(F; \varepsilon).</mrow>
+        </md>
+        Sei <m>\tau^*</m> ein Punkt von <m>\mathfrak{D}(F; \varepsilon)</m> und <m>\{F_n\}</m> irgendeine gegen <m>F</m> konvergierende Folge stetiger Flächen; ist <m>F</m> wieder durch <xref ref="rado-1928-eq-4"/> gegeben, so gestattet demnach <m>F_n</m> eine Darstellung
+        <md>
+            <mrow>F_n\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B,</mrow>
+        </md>
+        wobei <m>x_n(u, v) \to x(u, v)</m>, <m>y_n(u, v) \to y(u, v)</m>, <m>z_n(u, v) \to z(u, v)</m> gleichmäßig in <m>B</m> gilt. Es habe <m>f_n(\zeta)</m> dieselbe Bedeutung in bezug auf <m>F_n</m> wie <m>f(\zeta)</m> in bezug auf <m>F</m>; dann gilt offenbar <m>f_n(\zeta) \to f(\zeta)</m> gleichmäßig in <m>B</m>. Daraus folgt, da für <m>\tau^*</m> die Bedingungen <xref ref="rado-1928-eq-14"/> erfüllt sind,
+        <md>
+            <mrow xml:id="rado-1928-eq-16" number="yes">\left\{\begin{array}{l} f_n(\zeta) - \tau^* \neq 0 \text{ am Rande von } B, \\ V_B(f_n(\zeta) - \tau^*) = V_B(f(\zeta) - \tau^*) \neq 0 \end{array}\right.</mrow>
+        </md>
+        für hinreichend großes <m>n</m>, etwa für <m>n > n_0</m>. Hieraus folgt weiter, daß für <m>n > n_0</m> die Funktion <m>f_n(\zeta) - \tau^*</m> wenigstens eine Nullstelle in <m>B</m> hat; sonst müßte nämlich, auf Grund des Monodromiesatzes, <m>V_B(f_n(\zeta) - \tau^*) = 0</m> sein<fn xml:id="rado-1928-fn-22">Siehe loc. cit. <xref ref="rado-1928-fn-21" text="custom">21</xref>), S. 196, Hilfssatz.</fn>, was mit <xref ref="rado-1928-eq-16"/> im Widerspruche steht. Das Vorhandensein einer Nullstelle von <m>f_n(\zeta) - \tau^*</m> in <m>B</m> bedeutet aber, daß <m>\tau^*</m> in <m>\mathfrak{P}(F_n; \varepsilon)</m> enthalten ist. Es gilt also <m>\tau^* \subset \mathfrak{P}(F_n; \varepsilon)</m> für hinreichend großes <m>n</m>; da <m>\{F_n\}</m> eine beliebige gegen <m>F</m> konvergierende Folge war, so folgt daraus mit Rücksicht auf die Erklärung des Projektionskernes sogleich, daß <m>\tau^*</m> in <m>\mathfrak{K}(F; \varepsilon)</m> liegt, w. z. b. w. <mdash/> Aus <xref ref="rado-1928-eq-15"/>, in Verbindung mit der evidenten Beziehung <m>\mathfrak{K}(F; \varepsilon) \subset \mathfrak{P}(F; \varepsilon)</m>, ergibt sich nunmehr die Abschätzung
+        <md>
+            <mrow xml:id="rado-1928-eq-17" number="yes">m\mathfrak{D}(F; \varepsilon) \leqq m\mathfrak{K}(F; \varepsilon) \leqq m\mathfrak{P}(F; \varepsilon).</mrow>
+        </md>
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 3. -->
+    <subsection xml:id="rado-1928-teil-1-sec-3">
+    <title>Eine Ableitungsformel</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-3-nr-1">
+    <title/>
+    <p>
+        Es liege die stetige Fläche <xref ref="rado-1928-eq-4"/> vor. Im Bereiche <m>B</m> werde ein abgeschlossenes, beliebig orientiertes Rechteck <m>R</m> angenommen. Es bedeute <m>F_R</m> die stetige Fläche
+        <md>
+            <mrow>F_R\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset R.</mrow>
+        </md>
+        Die Größe <m>m\mathfrak{K}(F_R; \varepsilon)</m> hängt dann, wenn die Darstellung <xref ref="rado-1928-eq-4"/> und die Ebene <m>\varepsilon</m> fixiert sind, nur vom Rechtecke <m>R</m> ab und stellt demnach eine
+        <!-- page 462 (PDF 468) -->
+        in <m>B</m> erklärte Rechtecksfunktion dar. Es sei <m>(u_0, v_0)</m> ein innerer Punkt von <m>B</m>, und <m>Q</m> ein in <m>B</m> liegendes abgeschlossenes Quadrat, welches den Punkt <m>(u_0, v_0)</m> enthält und sonst beliebig orientiert ist. Wenn der Quotient
+        <md>
+            <mrow xml:id="rado-1928-eq-18" number="yes">\frac{m\mathfrak{K}(F_Q; \varepsilon)}{mQ}</mrow>
+        </md>
+        für <m>mQ \to 0</m> einen Grenzwert hat, so heißt bekanntlich dieser Grenzwert die Ableitung der Rechtecksfunktion <m>m\mathfrak{K}(F_R; \varepsilon)</m> im Punkte <m>(u_0, v_0)</m>. Wir beweisen den folgenden <em>Satz</em>:
+    </p>
+    <!-- The theorem is announced in the text ("den folgenden Satz:") and set as an indented paragraph in roman type, without a heading. -->
+    <theorem xml:id="rado-1928-teil-1-sec-3-satz">
+        <statement>
+            <p>
+                In jedem inneren Punkte von <m>B</m>, in welchem <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> gleichzeitig total differenzierbar sind<fn xml:id="rado-1928-fn-23">Der sehr anschauliche Ausdruck <em>total differenzierbar</em> rührt von Rademacher her und bedeutet dasselbe, wie <em>differenzierbar im Sinne von Stolz</em>; was darunter zu verstehen ist, wird im Texte alsbald erklärt.</fn>, ist die Rechtecksfunktion <m>m\mathfrak{K}(F_R; \varepsilon)</m> differenzierbar, und zwar ist ihre Ableitung gleich dem absoluten Werte der Determinante
+                <md>
+                    <mrow>\begin{vmatrix} x_u \amp y_u \amp z_u \\ x_v \amp y_v \amp z_v \\ \lambda \amp \mu \amp \nu \end{vmatrix},</mrow>
+                </md>
+                wobei <m>\lambda, \mu, \nu</m> die Richtungskosinusse der Normalen der Ebene <m>\varepsilon</m> bedeuten.
+            </p>
+        </statement>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-3-nr-2">
+    <title/>
+    <p>
+        Da alle im Satze eingehenden Begriffe und Größen von der Wahl des Koordinatensystems <m>xyz</m> unabhängig sind, so dürfen und wollen wir bequemlichkeitshalber die Ebene <m>\varepsilon</m> mit der <m>xy</m>-Ebene zusammenfallen lassen. Wir setzen
+        <md>
+            <mrow>x_u(u_0, v_0) = a, \qquad x_v(u_0, v_0) = b, \qquad x(u_0, v_0) = x_0,</mrow>
+            <mrow>y_u(u_0, v_0) = c, \qquad y_v(u_0, v_0) = d, \qquad y(u_0, v_0) = y_0,</mrow>
+            <mrow>ad - bc = \Delta;</mrow>
+        </md>
+        diese Ableitungen sind nach Voraussetzung vorhanden, und wegen <m>\lambda = \mu = 0</m>, <m>\nu = 1</m> handelt es sich um den Beweis der Limesgleichung
+        <md>
+            <mrow xml:id="rado-1928-eq-19" number="yes">\frac{m\mathfrak{K}(F_Q; \varepsilon)}{mQ} \to |\Delta| \quad \text{für} \quad mQ \to 0,</mrow>
+        </md>
+        wo also <m>Q</m> ein den Punkt <m>(u_0, v_0)</m> enthaltendes abgeschlossenes Quadrat bedeutet.
+    </p>
+    <p>
+        Die totale Differenzierbarkeit von <m>x(u, v)</m>, <m>y(u, v)</m> im Punkte <m>(u_0, v_0)</m> bedeutet bekanntlich, daß diese Funktionen in der Form
+        <md>
+            <mrow>x(u, v) = x_0 + a(u - u_0) + b(v - v_0) + [(u - u_0)^2 + (v - v_0)^2]^{\frac{1}{2}} \varphi(u, v),</mrow>
+            <mrow>y(u, v) = y_0 + c(u - u_0) + d(v - v_0) + [(u - u_0)^2 + (v - v_0)^2]^{\frac{1}{2}} \psi(u, v)</mrow>
+        </md>
+        <!-- page 463 (PDF 469) -->
+        dargestellt werden können, wobei
+        <md>
+            <mrow>\varphi(u, v) \to 0, \quad \psi(u, v) \to 0 \quad \text{für} \quad u \to u_0, \quad v \to v_0</mrow>
+        </md>
+        gilt. Wir führen wieder in den <m>uv</m>- und <m>xy</m>-Ebenen die komplexen Veränderlichen <m>\zeta = u + iv</m> bzw. <m>\tau = x + iy</m> ein und setzen
+        <md>
+            <mrow xml:id="rado-1928-eq-20" number="yes">\left\{\begin{aligned} f(\zeta) \amp = x(u, v) + iy(u, v) = x_0 + iy_0 + (a + ic)(u - u_0) \\ \amp \qquad\qquad + (b + id)(v - v_0) + |\zeta - \zeta_0|\, \chi(\zeta), \\ f^*(\zeta) \amp = x_0 + iy_0 + (a + ic)(u - u_0) + (b + id)(v - v_0), \end{aligned}\right.</mrow>
+        </md>
+        wo also
+        <md>
+            <mrow>u_0 + iv_0 = \zeta_0, \qquad \varphi(u, v) + i\psi(u, v) = \chi(u, v)</mrow>
+        </md>
+        gesetzt wurde. Wird noch
+        <md>
+            <mrow xml:id="rado-1928-eq-21" number="yes">\mu = \max_{\zeta \subset Q} |\chi(\zeta)|</mrow>
+        </md>
+        gesetzt, so gilt demnach
+        <md>
+            <mrow xml:id="rado-1928-eq-22" number="yes">\mu \to 0 \quad \text{für} \quad mQ \to 0.</mrow>
+        </md>
+        Den Beweis von <xref ref="rado-1928-eq-19"/> gründen wir auf die Vergleichung der beiden Abbildungen <m>\tau = f(\zeta)</m> und <m>\tau = f^*(\zeta)</m>. Wir haben dabei zwei Fälle zu unterscheiden<fn xml:id="rado-1928-fn-24">Bei der folgenden Schlußweise dienten mir die Entwicklungen von Herrn Rademacher über das Vergrößerungsverhältnis bei ein-eindeutigen Abbildungen zum Vorbild [<articletitle>Über partielle und totale Differenzierbarkeit I</articletitle>, <pubtitle>Math. Annalen</pubtitle> 79 (1919), S. 340<ndash/>359, insbes. S. 350<ndash/>354].</fn>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-3-nr-3">
+    <title/>
+    <p>
+        Erster Fall: <m>|\Delta| \neq 0</m>.
+    </p>
+    <p>
+        In diesem Falle werden die beiden Ebenen <m>\zeta</m> und <m>\tau</m> durch die Hilfsabbildung <m>\tau = f^*(\zeta)</m> in ihrer ganzen Ausdehnung umkehrbar eindeutig aufeinander bezogen, und zwar ist diese Hilfsabbildung eine Affinität. Durch elementare Rechnung ergibt sich für irgend zwei Punkte <m>\zeta', \zeta''</m> der <m>\zeta</m>-Ebene
+        <md>
+            <mrow xml:id="rado-1928-eq-23" number="yes">|f^*(\zeta') - f^*(\zeta'')| \geqq k|\zeta'' - \zeta'|,</mrow>
+        </md>
+        wobei <m>k</m> eine nur von <m>a, b, c, d</m> abhängige positive Konstante bedeutet<fn xml:id="rado-1928-fn-25">Man findet <m>k = a^2 + b^2 + c^2 + d^2 - [(a^2 + b^2 + c^2 + d^2)^2 - 4(ac - bd)^2]^{\frac{1}{2}}</m>, was wegen <m>\Delta = ac - bd \neq 0</m><!-- As printed: "ac - bd", here and in the formula for k, while the text defines Delta = ad - bc. --> tatsächlich positiv ist<!-- The letters of "ist" are damaged in the print. -->.</fn>. Wir schränken vorläufig die Größe des Quadrates <m>Q</m> durch die Ungleichung
+        <md>
+            <mrow xml:id="rado-1928-eq-24" number="yes">1 - \frac{3\sqrt{2}\, \mu}{k} > 0</mrow>
+        </md>
+        ein, die wegen <xref ref="rado-1928-eq-22"/> gewiß erfüllt ist, sobald die Seitenlänge von <m>Q</m> hinreichend klein ist. Wir bezeichnen mit
+        <md>
+            <mrow xml:id="rado-1928-eq-25" number="yes">l \text{ die Seitenlänge von } Q</mrow>
+        </md>
+        <!-- page 464 (PDF 470) -->
+        und führen zwei Hilfsquadrate <m>\underline{Q}</m>, <m>\bar{Q}</m> ein, die mit <m>Q</m> konzentrisch und gleichorientiert sind, und zwar soll
+        <md>
+            <!-- The second line repeats "die Seitenlänge von" with three ditto marks, written here as two apostrophes each. -->
+            <mrow xml:id="rado-1928-eq-26" number="yes">\left\{\begin{array}{ll} l\left(1 - \frac{3\sqrt{2}\, \mu}{k}\right) \amp \text{die Seitenlänge von } \underline{Q}, \\[1ex] l\left(1 + \frac{3\sqrt{2}\, \mu}{k}\right) \amp \quad\text{''} \qquad\quad \text{''} \qquad\quad \text{''} \quad\; \bar{Q} \end{array}\right.</mrow>
+        </md>
+        sein<fn xml:id="rado-1928-fn-26">Der Leser wolle sich eine schematische Figur entwerfen.</fn>. Dann gilt <m>\underline{Q} \subset Q \subset \bar{Q}</m>. Es seien <m>\underline{Q}^*, Q^*, \bar{Q}^*</m> die Bilder dieser Quadrate durch die affine Hilfsabbildung <m>\tau = f^*(\zeta)</m>; diese Bilder sind dann bekanntlich Parallelogramme, und man hat
+        <md>
+            <mrow xml:id="rado-1928-eq-27" number="yes">\left\{\begin{array}{l} \hfill \underline{Q}^* \subset Q^* \subset \bar{Q}^*, \hfill \\[1ex] m\underline{Q}^* = |\Delta|\, m\underline{Q} = |\Delta| \left(1 - \frac{3\sqrt{2}\, \mu}{k}\right)^2 mQ, \\[1ex] m\bar{Q}^* = |\Delta|\, m\bar{Q} = |\Delta| \left(1 + \frac{3\sqrt{2}\, \mu}{k}\right)^2 mQ. \end{array}\right.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir beweisen erstens die Beziehung
+        <md>
+            <mrow xml:id="rado-1928-eq-28" number="yes">\mathfrak{P}(F_Q; \varepsilon) \subset \bar{Q}^*,</mrow>
+        </md>
+        welche mit unseren Bezeichnungen auch wie folgt formuliert werden kann: Ist
+        <md>
+            <mrow xml:id="rado-1928-eq-29" number="yes">\tau^* \text{ kein Punkt von } \bar{Q}^* \text{ und gilt } \zeta \subset Q,</mrow>
+        </md>
+        so gilt
+        <md>
+            <mrow xml:id="rado-1928-eq-30" number="yes">f(\zeta) - \tau^* \neq 0.</mrow>
+        </md>
+        Wir schreiben
+        <md>
+            <mrow xml:id="rado-1928-eq-31" number="yes">f(\zeta) - \tau^* = (f^*(\zeta) - \tau^*) + (f(\zeta) - f^*(\zeta)).</mrow>
+        </md>
+        Es gibt nun in der <m>\zeta</m>-Ebene einen und nur einen Punkt <m>\zeta^*</m>, so daß <m>\tau^* = f^*(\zeta^*)</m> wird; wegen <xref ref="rado-1928-eq-29"/> ist
+        <md>
+            <mrow xml:id="rado-1928-eq-32" number="yes">\zeta^* \text{ kein Punkt von } \bar{Q}.</mrow>
+        </md>
+        Alsdann gilt, mit Rücksicht auf die Erklärung von <m>\bar{Q}</m> und wegen <xref ref="rado-1928-eq-23"/>, <xref ref="rado-1928-eq-20"/>, <xref ref="rado-1928-eq-21"/>,
+        <md>
+            <mrow>|f^*(\zeta) - \tau^*| = |f^*(\zeta) - f^*(\zeta^*)| \geqq k|\zeta - \zeta^*| \geqq \tfrac{3}{2}\sqrt{2}\, l\mu,</mrow>
+            <mrow>|f(\zeta) - f^*(\zeta)| = |\zeta - \zeta_0|\, |\chi(\zeta)| \leqq l\sqrt{2}\, \mu,</mrow>
+        </md>
+        für <m>\zeta \subset Q</m>. Aus <xref ref="rado-1928-eq-31"/> folgt daher, für <m>\zeta \subset Q</m>,
+        <md>
+            <mrow>|f(\zeta) - \tau^*| \geqq |f^*(\zeta) - \tau^*| - |f(\zeta) - f^*(\zeta)| \geqq \tfrac{1}{2}\sqrt{2}\, l\mu > 0,</mrow>
+        </md>
+        womit <xref ref="rado-1928-eq-30"/> bewiesen ist.
+    </p>
+    <!-- page 465 (PDF 471) -->
+    <p>
+        Wir beweisen zweitens die Beziehung
+        <md>
+            <mrow xml:id="rado-1928-eq-33" number="yes">\underline{Q}^* \subset \mathfrak{D}(F_Q; \varepsilon),</mrow>
+        </md>
+        welche auch wie folgt formuliert werden kann: Ist <m>\tau^*</m> ein Punkt der <m>\tau</m>-Ebene und gilt
+        <md>
+            <mrow xml:id="rado-1928-eq-34" number="yes">\tau^* \subset \underline{Q}^*,</mrow>
+        </md>
+        so gilt auch
+        <md>
+            <mrow xml:id="rado-1928-eq-35" number="yes">f(\zeta) - \tau^* \neq 0 \text{ am Rande von } Q, \text{ und}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="rado-1928-eq-36" number="yes">V_B(f(\zeta) - \tau^*) \neq 0.</mrow>
+        </md>
+        <!-- As printed: V_B in (36); the surrounding formulas (38), (39) and the last display of this page have V_Q. -->
+        Zum Beweise sei wieder <m>\zeta^*</m> derjenige Punkt der <m>\zeta</m>-Ebene, für welchen <m>\tau^* = f^*(\zeta^*)</m> gilt; wegen <xref ref="rado-1928-eq-34"/> gilt dann
+        <md>
+            <mrow xml:id="rado-1928-eq-37" number="yes">\zeta^* \subset \underline{Q}.</mrow>
+        </md>
+        Wenn <m>\zeta</m> den Rand von <m>Q</m> beschreibt, so beschreibt <m>\tau = f^*(\zeta)</m> den Rand von <m>Q^*</m>; da, wegen <xref ref="rado-1928-eq-34"/>, <m>\tau^*</m> innerer Punkt von <m>Q^*</m> und da die Abbildung <m>\tau = f^*(\zeta)</m> umkehrbar eindeutig ist, so hat man
+        <md>
+            <mrow xml:id="rado-1928-eq-38" number="yes">V_Q(f^*(\zeta) - \tau^*) = \pm 2\pi.</mrow>
+        </md>
+        Wir vergleichen nun <m>V_Q(f(\zeta) - \tau^*)</m> mit <m>V_Q(f^*(\zeta) - \tau^*)</m>. Zu dem Ende schreiben wir wieder
+        <md>
+            <mrow xml:id="rado-1928-eq-39" number="yes">f(\zeta) - \tau^* = (f(\zeta) - f^*(\zeta)) + (f^*(\zeta) - \tau^*).</mrow>
+        </md>
+        Es liege
+        <md>
+            <mrow xml:id="rado-1928-eq-40" number="yes">\zeta \text{ am Rande von } Q.</mrow>
+        </md>
+        Dann gilt, mit Rücksicht auf <xref ref="rado-1928-eq-23"/>, <xref ref="rado-1928-eq-37"/>, <xref ref="rado-1928-eq-40"/>; <xref ref="rado-1928-eq-20"/>, <xref ref="rado-1928-eq-21"/>, <xref ref="rado-1928-eq-40"/>,
+        <md>
+            <mrow>|f^*(\zeta) - \tau^*| = |f^*(\zeta) - f^*(\zeta^*)| \geqq k|\zeta - \zeta^*| \geqq \tfrac{3}{2}\sqrt{2}\, l\mu,</mrow>
+            <mrow>|f(\zeta) - f^*(\zeta)| = |\zeta - \zeta_0|\, |\chi(\zeta)| \leqq \sqrt{2}\, l\mu,</mrow>
+        </md>
+        also
+        <md>
+            <mrow xml:id="rado-1928-eq-41" number="yes">|f(\zeta) - f^*(\zeta)| \lt |f^*(\zeta) - \tau^*|,</mrow>
+        </md>
+        sofern <xref ref="rado-1928-eq-34"/> und <xref ref="rado-1928-eq-40"/> erfüllt sind. Aus <xref ref="rado-1928-eq-39"/>, <xref ref="rado-1928-eq-41"/> folgt erstens unmittelbar <xref ref="rado-1928-eq-35"/>. Aus <xref ref="rado-1928-eq-39"/>, <xref ref="rado-1928-eq-41"/> folgt ferner, auf Grund des in der komplexen Funktionentheorie oft verwendeten Rouchéschen Satzes<fn xml:id="rado-1928-fn-27">Vgl. die rein topologische Fassung bei K. Szilárd, <articletitle>Grundlagen der Funktionentheorie</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 26 (1927), S. 655, Satz 2.</fn>,
+        <md>
+            <mrow>V_Q(f(\zeta) - \tau^*) = V_Q(f^*(\zeta) - \tau^*),</mrow>
+        </md>
+        und daraus, wegen <xref ref="rado-1928-eq-38"/>, auch <xref ref="rado-1928-eq-36"/>, womit <xref ref="rado-1928-eq-33"/> bewiesen ist.
+    </p>
+    <!-- page 466 (PDF 472) -->
+    <p>
+        Aus <xref ref="rado-1928-eq-28"/>, <xref ref="rado-1928-eq-33"/> folgt nunmehr, wegen <xref ref="rado-1928-eq-17"/>,
+        <md>
+            <mrow>m\underline{Q}^* \leqq m\mathfrak{K}(F_Q; \varepsilon) \leqq m\bar{Q}^*,</mrow>
+        </md>
+        d. h. mit Rücksicht auf <xref ref="rado-1928-eq-25"/>, <xref ref="rado-1928-eq-26"/>,
+        <md>
+            <mrow>|\Delta| \left(1 - \frac{3\sqrt{2}\, \mu}{k}\right)^2 \leqq \frac{m\mathfrak{K}(F_Q; \varepsilon)}{mQ} \leqq |\Delta| \left(1 + \frac{3\sqrt{2}\, \mu}{k}\right)^2.</mrow>
+        </md>
+        Da <m>k</m> und <m>\Delta</m> von <m>Q</m> nicht abhängen, so folgt hieraus wegen <xref ref="rado-1928-eq-22"/> unmittelbar die Ableitungsformel <xref ref="rado-1928-eq-19"/>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-3-nr-4">
+    <title/>
+    <p>
+        Zweiter Fall: <m>\Delta = 0</m>.
+    </p>
+    <p>
+        In diesem Falle führt die Hilfsabbildung <m>\tau = f^*(\zeta)</m> die ganze Ebene <m>\zeta</m> entweder in den einzigen Punkt <m>\tau_0 = x_0 + iy_0</m> oder aber in eine gewisse, durch <m>\tau_0</m> gehende Gerade der <m>\tau</m>-Ebene über. Dem Quadrate <m>Q</m> entspricht also dabei entweder der einzige Punkt <m>\tau_0</m>, oder aber eine durch <m>\tau_0</m> gehende Strecke, deren Länge nach <xref ref="rado-1928-eq-20"/> höchstens gleich
+        <md>
+            <mrow>2\sqrt{2}\, l(a^2 + b^2 + c^2 + d^2)^{\frac{1}{2}}</mrow>
+        </md>
+        ist, wo wieder <m>l</m> die Seitenlänge von <m>Q</m> bedeutet. Da nach <xref ref="rado-1928-eq-20"/>, <xref ref="rado-1928-eq-21"/>
+        <md>
+            <mrow>|f(\zeta) - f^*(\zeta)| = |\zeta - \zeta_0|\, |\chi(\zeta)| \leqq \sqrt{2}\, l\mu \quad \text{für} \quad \zeta \subset Q</mrow>
+        </md>
+        gilt, so kann demnach das Bild von <m>Q</m> durch die Abbildung <m>\tau = f(\zeta)</m>, d. i. eben die Projektion <m>\mathfrak{P}(F_Q; \varepsilon)</m>, in ein Rechteck mit den Seiten
+        <md>
+            <mrow>2\sqrt{2}\, l\mu \quad \text{und} \quad 2\sqrt{2}\, l\mu + 2\sqrt{2}\, l(a^2 + b^2 + c^2 + d^2)^{\frac{1}{2}}</mrow>
+        </md>
+        eingeschlossen werden; also gilt
+        <md>
+            <mrow>m\mathfrak{P}(F_Q; \varepsilon) \leqq 8l^2 \mu(\mu + (a^2 + b^2 + c^2 + d^2)^{\frac{1}{2}}).</mrow>
+        </md>
+        Wegen <m>l^2 = mQ</m> folgt hieraus, mit Rücksicht auf <xref ref="rado-1928-eq-22"/>,
+        <md>
+            <mrow>\frac{m\mathfrak{P}(F_Q; \varepsilon)}{mQ} \to 0 \quad \text{für} \quad mQ \to 0.</mrow>
+        </md>
+        Wegen <xref ref="rado-1928-eq-17"/> gilt a fortiori
+        <md>
+            <mrow>\frac{m\mathfrak{K}(F_Q; \varepsilon)}{mQ} \to 0 \quad \text{für} \quad mQ \to 0,</mrow>
+        </md>
+        womit die Ableitungsformel <xref ref="rado-1928-eq-19"/> auch im Falle <m>\Delta = 0</m> erwiesen ist.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-1-sec-3-nr-5">
+    <title/>
+    <p>
+        Ist die Fläche <xref ref="rado-1928-eq-4"/> eine in typischer Darstellung vorliegende rektifizierbare Fläche, d. h. sind in <m>B</m> die Ungleichungen <xref ref="rado-1928-eq-2"/> erfüllt, so sind bekanntlich <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> im Innern von <m>B</m> fast überall total differenzierbar<fn xml:id="rado-1928-fn-28">Nach einem allgemeinen, von W. Stepanoff verschärften Satze von Rademacher [siehe H. Rademacher, l. c. <xref ref="rado-1928-fn-24" text="custom">24</xref>) und W. Stepanoff, <pubtitle>Math. Annalen</pubtitle> 90 (1923), S. 318 bis 320]. <mdash/> Der im Texte benötigte Sonderfall findet sich bereits bei Geöcze, loc. cit. <xref ref="rado-1928-fn-10" text="custom">10</xref>).</fn>, so daß also in diesem Falle die Ableitungsformel für die
+        <!-- page 467 (PDF 473) -->
+        Rechtecksfunktion <m>m\mathfrak{K}(F_R; \varepsilon)</m> fast überall im Innern von <m>B</m> gilt. Mit Rücksicht auf spätere Anwendung werde noch eine einfache Bemerkung hinzugefügt. Ist <m>Q</m> ein in <m>B</m> liegendes abgeschlossenes Quadrat mit der Seitenlänge <m>l</m>, und bedeutet wieder <m>F_Q</m> die Fläche
+        <md>
+            <mrow>F_Q\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset Q,</mrow>
+        </md>
+        so folgt aus den Ungleichungen <xref ref="rado-1928-eq-2"/> sogleich, daß die Projektion <m>\mathfrak{P}(F_Q; \varepsilon)</m> in eine Kreisscheibe eingeschlossen werden kann, deren Flächeninhalt kleiner als der mit einer endlichen, nur von <m>K</m> abhängigen Konstanten multiplizierte Flächeninhalt von <m>Q</m> ist. Wegen <m>\mathfrak{K}(F_Q; \varepsilon) \subset \mathfrak{P}(F_Q; \varepsilon)</m> folgt hieraus, daß der Quotient
+        <md>
+            <mrow>\frac{m\mathfrak{K}(F_Q; \varepsilon)}{mQ}</mrow>
+        </md>
+        unterhalb einer festen, vom Quadrate <m>Q</m> und von der Ebene <m>\varepsilon</m> unabhängigen Schranke bleibt (etwa unterhalb der Schranke <m>6\pi K^2</m>).
+    </p>
+    </subsubsection>
+    </subsection>
+    </section>
+
+    <!-- Original: II. Teil. Anwendungen. -->
+    <section xml:id="rado-1928-teil-2">
+    <title>Anwendungen</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="rado-1928-teil-2-sec-1">
+    <title>Das Geöczesche Flächenmaß</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-1">
+    <title/>
+    <p>
+        Bis auf weiteres soll das Koordinatensystem <m>xyz</m> als fest betrachtet werden, da die in diesem Paragraphen zu betrachtenden Größen durch Prozesse erklärt sein werden, bei welchen die Koordinatenebenen <m>xy</m>, <m>yz</m>, <m>zx</m> eine ausgezeichnete Rolle spielen.
+    </p>
+    <p>
+        In <m>m\mathfrak{K}(F; \varepsilon)</m> lassen wir die Ebene <m>\varepsilon</m> der Reihe nach mit den Koordinatenebenen <m>xy</m>, <m>yz</m>, <m>zx</m> zusammenfallen und bezeichnen die erhaltenen Größen mit <m>a(F), b(F), c(F)</m>. Wir setzen ferner
+        <md>
+            <mrow>g(F) = [a(F)^2 + b(F)^2 + c(F)^2]^{\frac{1}{2}}.</mrow>
+        </md>
+        Aus den Entwicklungen über die Fundamentalgröße <m>m\mathfrak{K}(F; \varepsilon)</m> erhält man unmittelbar eine Reihe von Sätzen über <m>g(F)</m>, die wir wohl nicht besonders aufzuzählen brauchen; wenn wir in der Folge gewisse Eigenschaften von <m>g(F)</m> benötigen, so zitieren wir einfach die entsprechenden Entwicklungen über <m>m\mathfrak{K}(F; \varepsilon)</m>. Hier werde nur so viel bemerkt, daß <m>g(F)</m>, bei festem Koordinatensystem <m>xyz</m>, nur von der Fläche <m>F</m> selbst abhängt.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-2">
+    <title/>
+    <p>
+        Es liege die stetige Fläche <xref ref="rado-1928-eq-4"/> vor. Es seien <m>B_1, B_2, \ldots, B_\nu</m> endlich viele, in <m>B</m> liegende, nicht übereinander greifende einfache Jordanbereiche, und es seien <m>F_1, F_2, \ldots, F_\nu</m> die durch
+        <md>
+            <mrow>F_k\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k,</mrow>
+            <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+        </md>
+        <!-- page 468 (PDF 474) -->
+        gegebenen stetigen Flächen. Wir bilden die Summe <m>g(F_1) + g(F_2) + \ldots + g(F_\nu)</m> und bezeichnen mit <m>G(F)</m> die obere Grenze (d. i. die kleinste obere Schranke) aller solcher Summen bei festgehaltener Parameterdarstellung, für alle mögliche Systeme <m>B_1, B_2, \ldots, B_\nu</m>, wobei auch die Anzahl <m>\nu</m> dieser Bereiche frei veränderlich ist. Wir nennen <m>G(F)</m> <em>das Geöczesche Flächenmaß</em> der Fläche <m>F</m><fn xml:id="rado-1928-fn-29">Diese Größe <m>G(F)</m> ist mit der von Geöcze untersuchten nicht identisch, da wir seine Fundamentalgröße durch eine andere ersetzt haben. Eine analoge Bemerkung gilt für die in <xref ref="rado-1928-teil-2-sec-3-nr-1" text="custom">II, 3, 1</xref> einzuführende Größe <m>P(F)</m>.</fn>; man hat stets <m>G(F) \geqq 0</m>, es kann aber <m>G(F)</m> auch <m>+\infty</m> sein. Vor allem wollen wir zeigen, daß <m>G(F)</m> nur von der Fläche <m>F</m> selbst abhängt. Diesen Nachweis gründen wir auf zwei einfache Bemerkungen.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-3">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading; its proof follows without "Beweis", as plain paragraphs. -->
+    <theorem xml:id="rado-1928-teil-2-sec-1-nr-3-thm">
+        <statement>
+            <p>
+                Es sei
+                <md>
+                    <mrow>F_n\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B</mrow>
+                </md>
+                eine Folge stetiger Flächen, und es gelte gleichmäßig in <m>B</m>
+                <md>
+                    <mrow>x_n(u, v) \to x(u, v), \quad y_n(u, v) \to y(u, v), \quad z_n(u, v) \to z(u, v).</mrow>
+                </md>
+                Es bedeute ferner <m>G_n</m> das mit Hilfe der angeschriebenen Darstellung gebildete Geöczesche Flächenmaß von <m>F_n</m>, und <m>G</m> das mit Hilfe der Darstellung <xref ref="rado-1928-eq-4"/> gebildete Geöczesche Flächenmaß von <m>F</m>. Alsdann gilt
+                <md>
+                    <mrow xml:id="rado-1928-eq-42" number="yes">\varliminf G_n \geqq G.</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Sei nämlich <m>\eta > 0</m> beliebig vorgegeben. Nach Definition kann dann in <m>B</m> ein System <m>B_1, B_2, \ldots, B_\nu</m> von nicht übereinander greifenden einfachen Jordanbereichen derart angegeben werden, daß
+        <md>
+            <mrow>g(F_1) + g(F_2) + \ldots + g(F_\nu) > G - \eta</mrow>
+        </md>
+        gilt, wobei die stetigen Flächen <m>F_1, F_2, \ldots, F_\nu</m> durch
+        <md>
+            <mrow>F_k\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k,</mrow>
+            <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+        </md>
+        gegeben sind. Wir betrachten die durch
+        <md>
+            <mrow>F_k^{(n)}\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B_k,</mrow>
+            <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+        </md>
+        gegebenen stetigen Flächen. Alsdann gilt <m>F_k^{(n)} \to F_k</m> für <m>n \to \infty</m>, und folglich (<xref ref="rado-1928-teil-1-sec-2-nr-4" text="custom">I, 2, 4</xref>)
+        <md>
+            <mrow>\varliminf g(F_1^{(n)}) \geqq g(F_1), \ldots, \varliminf g(F_\nu^{(n)}) \geqq g(F_\nu).</mrow>
+        </md>
+        Da nach Definition
+        <md>
+            <mrow>G_n \geqq g(F_1^{(n)}) + \ldots + g(F_\nu^{(n)})</mrow>
+        </md>
+        <!-- page 469 (PDF 475) -->
+        ist, so ergibt sich weiter
+        <md>
+            <mrow>\varliminf G_n \geqq \varliminf g(F_1^{(n)}) + \ldots + \varliminf g(F_\nu^{(n)}) \geqq g(F_1) + \ldots + g(F_\nu) > G - \eta.</mrow>
+        </md>
+        <!-- The first relation sign of this display is damaged in the print; its lower part shows the double bar of the other signs. -->
+        Da <m>\eta > 0</m> beliebig war, so ist damit <xref ref="rado-1928-eq-42"/> bewiesen.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-4">
+    <title/>
+    <!-- The statement is set in roman type after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-1-nr-4-thm">
+        <statement>
+            <p>
+                Es seien
+                <md>
+                    <mrow>F\colon \begin{cases} x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B, \\ x = \bar{x}(\bar{u}, \bar{v}), \quad y = \bar{y}(\bar{u}, \bar{v}), \quad z = \bar{z}(\bar{u}, \bar{v}), \quad (\bar{u}, \bar{v}) \subset \bar{B} \end{cases}</mrow>
+                </md>
+                zwei <em>ähnliche</em> Parameterdarstellungen derselben stetigen Fläche <m>F</m>, und <m>G</m> bzw. <m>\bar{G}</m> die mit Hilfe dieser Darstellungen gebildeten Geöczeschen Flächenmaße derselben. Alsdann gilt <m>G = \bar{G}</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Nach Voraussetzung gibt es eine topologische Abbildung <m>T</m> von <m>B</m> auf <m>\bar{B}</m>, so daß für entsprechende Punkte <m>A = (u, v)</m> und <m>\bar{A} = (\bar{u}, \bar{v})</m> die Gleichungen
+                <md>
+                    <mrow>x(A) = \bar{x}(\bar{A}), \quad y(A) = \bar{y}(\bar{A}), \quad z(A) = \bar{z}(\bar{A})</mrow>
+                </md>
+                bestehen. Es sei <m>B_1, B_2, \ldots, B_\nu</m> irgendein System von in <m>B</m> liegenden, nicht übereinander greifenden einfachen Jordanbereichen; durch die Abbildung <m>T</m> erhält man daraus in <m>\bar{B}</m> ein System <m>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\nu</m> von derselben Beschaffenheit. Die Gleichungen
+                <md>
+                    <mrow>x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k,</mrow>
+                    <mrow>x = \bar{x}(\bar{u}, \bar{v}), \quad y = \bar{y}(\bar{u}, \bar{v}), \quad z = \bar{z}(\bar{u}, \bar{v}), \quad (\bar{u}, \bar{v}) = \bar{B}_k,</mrow>
+                    <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+                </md>
+                <!-- As printed: "(ū, v̄) = B̄_k", with an equals sign where the line above has ⊂. The page shows "1, 2, ....ν", a fourth dot where the comma would stand. -->
+                bestimmen dann dieselbe stetige Fläche <m>F_k</m>; da <m>g(F_k)</m> von der Wahl der Parameterdarstellung unabhängig ist, so ergibt sich demnach dieselbe Summe <m>g(F_1) + g(F_2) + \ldots + g(F_\nu)</m>, ob man vom System <m>B_1, B_2, \ldots, B_\nu</m> oder vom System <m>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\nu</m> ausgeht. Da diese Summe durch passende Wahl des Systems <m>B_1, B_2, \ldots, B_\nu</m> beliebig nahe an <m>G</m> gebracht werden kann, so folgt hieraus <m>G \leqq \bar{G}</m>, und durch Vertauschung der Rollen der beiden Darstellungen ergibt sich die inverse Ungleichung <m>\bar{G} \leqq G</m>.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-5">
+    <title/>
+    <p>
+        Es seien nunmehr
+        <md>
+            <!-- The original sets one brace after "F:" spanning both lines, each line with its own number (43), (44). -->
+            <mrow xml:id="rado-1928-eq-43" number="yes">F\colon \amp x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B,</mrow>
+            <mrow xml:id="rado-1928-eq-44" number="yes">\amp x = \bar{x}(\bar{u}, \bar{v}), \quad y = \bar{y}(\bar{u}, \bar{v}), \quad z = \bar{z}(\bar{u}, \bar{v}), \quad (\bar{u}, \bar{v}) \subset \bar{B}</mrow>
+        </md>
+        irgend zwei (nicht notwendig ähnliche) Darstellungen derselben stetigen Fläche <m>F</m>, und <m>G, \bar{G}</m> die mit Hilfe derselben gebildeten Geöczeschen Flächenmaße. Aus der Fréchetschen Erklärung der Identität zweier Flächen folgt dann vor allem, daß <m>F</m> eine Folge von Darstellungen der Form
+        <md>
+            <mrow xml:id="rado-1928-eq-45" number="yes">F\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B</mrow>
+        </md>
+        <!-- page 470 (PDF 476) -->
+        gestattet, wobei
+        <md>
+            <mrow>x_n(u, v) \to x(u, v), \quad y_n(u, v) \to y(u, v), \quad z_n(u, v) \to z(u, v)</mrow>
+        </md>
+        gilt gleichmäßig in <m>B</m>, und überdies alle diese Darstellungen der Darstellung <xref ref="rado-1928-eq-44"/> <em>ähnlich</em> sind. Bedeutet daher <m>G_n</m> das mit Hilfe von <xref ref="rado-1928-eq-45"/> gebildete Geöczesche Flächenmaß, so gilt <m>\varliminf G_n \geqq G</m> nach <xref ref="rado-1928-teil-2-sec-1-nr-3" text="custom">Nr. 3</xref> und <m>G_n = \bar{G}</m> nach <xref ref="rado-1928-teil-2-sec-1-nr-4" text="custom">Nr. 4</xref>, woraus <m>\bar{G} \geqq G</m> folgt. Vertauscht man die Rollen von <xref ref="rado-1928-eq-43"/> und <xref ref="rado-1928-eq-44"/>, so ergibt sich ebenso die inverse Ungleichung <m>G \geqq \bar{G}</m>. Also ist <m>G = \bar{G}</m>, d. h. das Geöczesche Flächenmaß <m>G(F)</m> hängt von der Wahl der Parameterdarstellung von <m>F</m> nicht ab.
+    </p>
+    <p>
+        Es ist dabei, wie oben bemerkt wurde, vorausgesetzt, daß das Koordinatensystem <m>xyz</m> fest ist; ob <m>G(F)</m> von der Wahl dieses Koordinatensystems abhängt oder nicht, muß dahingestellt bleiben.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 6. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-6">
+    <title/>
+    <p>
+        Das Ergebnis von <xref ref="rado-1928-teil-2-sec-1-nr-3" text="custom">Nr. 3</xref> bedeutet nunmehr, da <m>G(F)</m> nur von der Fläche abhängt, daß
+        <md>
+            <mrow>\varliminf G(F_n) \geqq G(F) \quad \text{für} \quad F_n \to F</mrow>
+        </md>
+        gilt, d. h. daß <em>das Geöczesche Flächenmaß <m>G(F)</m>, als Funktion der Fläche <m>F</m>,<!-- The page shows a raised mark like an apostrophe after this F, read as a misplaced comma. --> von unten halbstetig ist</em>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 7. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-7">
+    <title/>
+    <p>
+        Wir wollen nun <m>G(F)</m>, im Falle rektifizierbarer Flächen, mit dem klassischen Doppelintegrale identifizieren. Es sei
+        <md>
+            <mrow>F\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B</mrow>
+        </md>
+        eine in typischer Darstellung vorliegende rektifizierbare Fläche. Es bedeute <m>Q_{ij}^{(n)}</m> das Quadrat
+        <md>
+            <mrow>Q_{ij}^{(n)}\colon \frac{i}{2^n} \leqq u \leqq \frac{i+1}{2^n}, \quad \frac{j}{2^n} \leqq v \leqq \frac{j+1}{2^n} \quad (i, j = 0, \pm 1, \pm 2, \ldots;\ n = 1, 2, \ldots)</mrow>
+        </md>
+        und, falls <m>Q_{ij}^{(n)}</m> in <m>B</m> liegt, <m>F_{ij}^{(n)}</m> die durch
+        <md>
+            <mrow>F_{ij}^{(n)}\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset Q_{ij}^{(n)}</mrow>
+        </md>
+        bestimmte stetige Fläche. Es werde schließlich
+        <md>
+            <mrow>\sigma_n(F) = \sum_{i, j} g(F_{ij}^{(n)})</mrow>
+        </md>
+        gesetzt (die Summation ist also bei festem <m>n</m> auf diejenigen Quadrate <m>Q_{ij}^{(n)}</m> zu erstrecken, die in <m>B</m> enthalten sind). Wir zerlegen den Beweisgang in drei Schritte<fn xml:id="rado-1928-fn-30">In der Terminologie der Burkillschen Theorie der Intervallfunktionen [J. C. Burkill, <articletitle>Functions of intervals</articletitle>, <pubtitle>Proc. of the London Math. Soc.</pubtitle> (2) 22 (1923), p. 275<ndash/>310] läßt sich das Wesentliche des Beweisganges dahin charakterisieren, daß zunächst <m>G(F)</m> als das Integral einer gewissen Rechtecksfunktion erkannt und dann mit Hilfe der Ableitung dieser Rechtecksfunktion berechnet wird. <mdash/> In der <!-- page 471 (PDF 477): the footnote continues --> Young-Burkillschen Theorie des Flächenmaßes [W. H. Young, <articletitle>On the area of surfaces</articletitle>, <pubtitle>Proc. Roy. Soc.</pubtitle> A 96 (1920), p. 72; J. C. Burkill, <articletitle>The expression of area as an integral</articletitle>, <pubtitle>Proc. London Math. Soc.</pubtitle> (2) 22 (1923), p. 311<ndash/>336] wird das Flächenmaß direkt als das Integral einer gewissen Rechtecksfunktion erklärt; es wäre interessant zu untersuchen, in welcher Weise aus dieser Theorie die in der Einleitung angeführten Sätze über das klassische Doppelintegral erschlossen werden können.</fn>.
+    </p>
+    <!-- page 471 (PDF 477) -->
+    <!-- The statement is set in roman type after "a)", without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-1-nr-7-a">
+        <statement>
+            <p>
+                a) Unter den angeführten Bedingungen gilt zunächst
+                <md>
+                    <mrow>\varliminf \sigma_n(F) \geqq g(F).</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Mit Hilfe eines bekannten, oft verwendeten Verfahrens bilde man eine Folge <m>\{B^{(n)}\}</m> von einfachen Jordanbereichen derart, daß <m>B^{(n)}</m> aus endlich vielen Quadraten <m>Q_{ij}^{(n)}</m> besteht, und daß die Folge <m>\{B^{(n)}\}</m> die in <xref ref="rado-1928-teil-1-sec-2-nr-6" text="custom">I, 2, 6</xref> beschriebenen Eigenschaften a) und b) besitzt<fn xml:id="rado-1928-fn-31">Vgl. Kerékjártó, loc. cit. <xref ref="rado-1928-fn-21" text="custom">21</xref>), S. 107.</fn>. Es bedeute <m>F^{(n)}</m> die stetige Fläche
+                <md>
+                    <mrow>F^{(n)}\colon x = x(u, v), \qquad y = y(u, v), \qquad z = z(u, v), \qquad (u, v) \subset B^{(n)},</mrow>
+                </md>
+                und es möge <m>\sigma_n(F^{(n)})</m> dieselbe Bedeutung in bezug auf <m>F^{(n)}</m> haben wie <m>\sigma_n(F)</m> in bezug auf <m>F</m>. Wegen <m>B^{(n)} \subset B</m> gilt dann zunächst
+                <md>
+                    <mrow>\sigma_n(F^{(n)}) \leqq \sigma_n(F).</mrow>
+                </md>
+                Durch wiederholte Anwendung des Ergebnisses von <xref ref="rado-1928-teil-1-sec-2-nr-8" text="custom">I, 2, 8</xref>, indem man nämlich den Bereich <m>B^{(n)}</m> in Quadrate <m>Q_{ij}^{(n)}</m> zerlegt, ergibt sich
+                <md>
+                    <mrow>g(F^{(n)}) \leqq \sigma_n(F^{(n)}).</mrow>
+                </md>
+                Nach <xref ref="rado-1928-teil-1-sec-2-nr-6" text="custom">I, 2, 6</xref> gilt schließlich <m>g(F^{(n)}) \to g(F)</m>. Aus diesen Beziehungen folgt nunmehr
+                <md>
+                    <mrow>\varliminf \sigma_n(F) \geqq \varliminf \sigma_n(F^{(n)}) \geqq \lim g(F^{(n)}) = g(F),</mrow>
+                </md>
+                w. z. b. w.
+            </p>
+        </proof>
+    </theorem>
+    <!-- The statement is set in roman type after "b)", without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-1-nr-7-b">
+        <statement>
+            <p>
+                b) Unter denselben Bedingungen gilt sogar <m>\lim \sigma_n(F) = G(F)</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Da <m>\sigma_n(F)</m> selbst eine derjenigen Summen ist, als deren obere Grenze <m>G(F)</m> erklärt wurde, so gilt jedenfalls <m>\sigma_n(F) \leqq G(F)</m>, so daß es genügt,
+                <md>
+                    <mrow xml:id="rado-1928-eq-46" number="yes">\varliminf \sigma_n(F) \geqq G(F)</mrow>
+                </md>
+                zu beweisen. <mdash/> Es sei nun <m>\eta > 0</m> beliebig vorgegeben. Nach der Erklärung von <m>G(F)</m> gibt es dann im Bereiche <m>B</m> ein System <m>B_1, B_2, \ldots, B_\nu</m> von nicht übereinander greifenden einfachen Jordanbereichen derart, daß
+                <md>
+                    <mrow>g(F_1) + g(F_2) + \ldots + g(F_\nu) > G(F) - \eta</mrow>
+                </md>
+                gilt, wo allgemein <m>F_k</m> die stetige Fläche
+                <md>
+                    <mrow>F_k\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k</mrow>
+                </md>
+                <!-- page 472 (PDF 478) -->
+                bedeutet. Es möge <m>\sigma_n(F_k)</m> dieselbe Bedeutung in bezug auf <m>F_k</m> haben wie <m>\sigma_n(F)</m> in bezug auf <m>F</m>. Das unter a) gewonnene Ergebnis, auf die Flächen <m>F_1, F_2, \ldots, F_\nu</m> angewendet, liefert dann
+                <md>
+                    <mrow>\varliminf_{n \to \infty} \sigma_n(F_1) \geqq g(F_1), \ldots, \varliminf_{n \to \infty} \sigma_n(F_\nu) \geqq g(F_\nu).</mrow>
+                </md>
+                Da <m>B_1, B_2, \ldots, B_\nu</m> nicht übereinander greifen und in <m>B</m> liegen, so hat man
+                <md>
+                    <mrow>\sigma_n(F) \geqq \sigma_n(F_1) + \ldots + \sigma_n(F_\nu).</mrow>
+                </md>
+                Aus diesen Beziehungen folgt nunmehr
+                <md>
+                    <mrow>\varliminf_{n \to \infty} \sigma_n(F) \geqq \varliminf_{n \to \infty} \sigma_n(F_1) + \ldots + \varliminf_{n \to \infty} \sigma_n(F_\nu) \geqq g(F_1) + \ldots + g(F_\nu) > G(F) - \eta.</mrow>
+                </md>
+                Damit ist, da <m>\eta > 0</m> beliebig war, <xref ref="rado-1928-eq-46"/> bewiesen.
+            </p>
+        </proof>
+    </theorem>
+    <p>
+        c) Wir erklären nunmehr eine Treppenfunktion <m>\varphi_n(u, v)</m> durch folgende Vorschrift. In jedem Quadrate <m>Q_{ij}^{(n)}</m>, welches in <m>B</m> enthalten ist<fn xml:id="rado-1928-fn-32">Bei der Konstruktion von <m>\varphi_n(u, v)</m> ist natürlich bei <m>Q_{ij}^{(n)}</m> der obere Zeiger <m>n</m> fest, und es variieren nur die Zeiger <m>i, j</m> gemäß der Bedingung <m>Q_{ij}^{(n)} \subset B</m>.</fn>, habe <m>\varphi_n(u, v)</m> den konstanten Wert
+        <md>
+            <mrow>\frac{g(F_{ij}^{(n)})}{mQ_{ij}^{(n)}},</mrow>
+        </md>
+        sonst sei <m>\varphi_n(u, v) = 0</m>. Bedeutet <m>B_*</m> das aus den inneren Punkten von <m>B</m> bestehende Gebiet, so ist, nach <xref ref="rado-1928-teil-1-sec-3-nr-5" text="custom">I, 3, 5</xref>, die Funktionenfolge <m>\{\varphi_n(u, v)\}</m> in <m>B_*</m> gleichmäßig beschränkt, und es gilt fast überall in <m>B_*</m>
+        <md>
+            <mrow>\varphi_n(u, v) \to \left[\left(\frac{\partial(x, y)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(y, z)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(z, x)}{\partial(u, v)}\right)^2\right]^{\frac{1}{2}}.</mrow>
+        </md>
+        Diese Beziehung darf, infolge der gleichmäßigen Beschränktheit der Folge <m>\varphi_n(u, v)</m>, gliedweise integriert werden, d. h. das über <m>B_*</m> erstreckte Integral von <m>\varphi_n(u, v)</m> konvergiert gegen das klassische Doppelintegral. Andererseits gilt nach b)
+        <md>
+            <mrow>\iint\limits_{B_*} \varphi_n(u, v)\, du\, dv = \sigma_n(F) \to G(F),</mrow>
+        </md>
+        und man hat demnach
+        <md>
+            <mrow>G(F) = \iint\limits_{B_*} \left[\left(\frac{\partial(x, y)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(y, z)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(z, x)}{\partial(u, v)}\right)^2\right]^{\frac{1}{2}} du\, dv.</mrow>
+        </md>
+    </p>
+    </subsubsection>
+
+    <!-- Original: 8. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-8">
+    <title/>
+    <p>
+        <em>Im Falle einer rektifizierbaren Fläche ist also das Geöczesche Flächenmaß <m>G(F)</m> gleich dem aus irgendeiner typischen Darstellung berechneten klassischen Doppelintegrale</em><fn xml:id="rado-1928-fn-33">Geöcze, loc. cit. <xref ref="rado-1928-fn-10" text="custom">10</xref>), b); vgl. indessen <xref ref="rado-1928-fn-29" text="custom">29</xref>).</fn>. Für <m>G(F)</m> folgt hieraus, im Falle rektifizierbarer Flächen, die Unabhängigkeit von der Wahl des
+        <!-- page 473 (PDF 479) -->
+        Koordinatensystems <m>xyz</m>, und für das klassische Doppelintegral ergeben sich die beiden in der Einleitung angekündigten Eigenschaften (Invarianz und Halbstetigkeit) unmittelbar aus den entsprechenden Eigenschaften von <m>G(F)</m>.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 9. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-1-nr-9">
+    <title/>
+    <p>
+        Es werde ausdrücklich bemerkt, daß es sehr wohl vorkommen kann, daß bei einer nicht typischen Darstellung einer rektifizierbaren Fläche <m>F</m> das klassische Doppelintegral existiert und einen von <m>G(F)</m> verschiedenen Wert hat. Hingegen liefern nach obigem die aus typischen Darstellungen berechneten klassischen Doppelintegrale stets den Wert <m>G(F)</m>; um die Schreibweise zu vereinfachen, dürfen wir daher das auf irgendeine typische Darstellung bezügliche Doppelintegral einfach mit <m>I(F)</m>, ohne Angabe der betreffenden typischen Darstellung bezeichnen. In dem hiermit genau erklärten Sinne soll die Bezeichnung <m>I(F)</m> in der Folge verwendet werden.
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="rado-1928-teil-2-sec-2">
+    <title>Das Lebesguesche Flächenmaß</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-2-nr-1">
+    <title/>
+    <p>
+        Eine stetige Fläche heiße eine <em>Polyederfläche</em> und werde mit <m>\Pi</m> bezeichnet, falls sie eine Darstellung
+        <md>
+            <mrow xml:id="rado-1928-eq-47" number="yes">\Pi\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B</mrow>
+        </md>
+        der folgenden Beschaffenheit zuläßt. Der Bereich <m>B</m> hat einen einfachen geschlossenen Polygonzug zum Rande, und kann in endlich viele Dreiecke derart zerlegt werden, daß in jedem dieser Dreiecke <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> lineare Funktionen von <m>u, v</m> sind; eine solche Darstellung heiße wieder eine <em>typische Darstellung der Polyederfläche</em>. Sind <m>\delta_1, \delta_2, \ldots, \delta_\nu</m> die erwähnten Dreiecke von <m>B</m>, in welchen also <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> linear sind, so entsprechen denselben, vermöge <xref ref="rado-1928-eq-47"/>, gewisse Dreiecke <m>\Delta_1, \Delta_2, \ldots, \Delta_\nu</m> im Raume <m>xyz</m>; die Summe der Flächeninhalte von <m>\Delta_1, \Delta_2, \ldots, \Delta_\nu</m> heiße <em>das elementare Flächenmaß der Polyederfläche <m>\Pi</m></em> und werde mit <m>E(\Pi)</m> bezeichnet. Nach bekannten elementargeometrischen Formeln ist dann <m>E(\Pi)</m> gleich dem klassischen Doppelintegrale; da überdies, bei einer typischen Darstellung von <m>\Pi</m>, die Funktionen <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> offenbar einer Lipschitzbedingung genügen, so gilt, nach <xref ref="rado-1928-teil-2-sec-1-nr-8" text="custom">II, 1, 8</xref>, <m>E(\Pi) = G(\Pi) = I(\Pi)</m>. Daraus ist erstens ersichtlich, daß <m>E(\Pi)</m> von der Wahl der typischen Darstellung unabhängig ist, und zweitens, daß <m>E(\Pi)</m> als Funktion von <m>\Pi</m> halbstetig von unten ist<fn xml:id="rado-1928-fn-34">Herr Fréchet hat für diese letztere Tatsache einen direkten Beweis geliefert (<articletitle>La semi-continuité en géométrie élémentaire</articletitle>, <pubtitle>Nouvelles Annales de Math.</pubtitle> 3 (1924).<!-- The footnote ends so on the page, with a full stop and no closing parenthesis. --></fn>. Die Unabhängigkeit von <m>E(\Pi)</m> von der Wahl des Koordinatensystems <m>xyz</m> ist aus elementargeometrischen Gründen evident.
+    </p>
+    </subsubsection>
+
+    <!-- page 474 (PDF 480) -->
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-2-nr-2">
+    <title/>
+    <p>
+        Es sei nunmehr <m>F</m> eine stetige Fläche; für jede gegen <m>F</m> konvergierende Polyederfolge <m>\{\Pi_n\}</m> betrachte man <m>\varliminf E(\Pi_n)</m>. Sei <m>L(F)</m> die untere Grenze der Größen <m>\varliminf E(\Pi_n)</m>, für alle mögliche gegen <m>F</m> konvergierende Polyederfolgen. Diese durch Lebesgue eingeführte Größe <m>L(F)</m> heiße <em>das Lebesguesche Flächenmaß</em> von <m>F</m>; wie aus der Definition unmittelbar ersichtlich, hängt <m>L(F)</m> nur von der Fläche <m>F</m> selbst ab. <mdash/> Als Funktion von <m>F</m> ist <m>L(F)</m> von unten halbstetig<fn xml:id="rado-1928-fn-35">Lebesgue, loc. cit. <xref ref="rado-1928-fn-9" text="custom">9</xref>).</fn>. In der Tat, gilt <m>F_n \to F</m>, so gibt es, wie aus der Definition unmittelbar folgt, für jedes <m>n</m> eine Polyederfläche <m>\Pi_n</m> mit den Eigenschaften
+        <md>
+            <mrow xml:id="rado-1928-eq-48" number="yes">[F_n, \Pi_n] \lt \frac{1}{n}, \qquad E(\Pi_n) \lt L(F_n) + \frac{1}{n}.</mrow>
+        </md>
+        Wegen <m>[F, \Pi_n] \leqq [F, F_n] + [F_n, \Pi_n]</m> gilt dann <m>\Pi_n \to F</m>, und folglich, nach der Erklärung von <m>L(F)</m>, auch <m>\varliminf E(\Pi_n) \geqq L(F)</m>. Andererseits ist, nach <xref ref="rado-1928-eq-48"/>, <m>\varliminf L(F_n) \geqq \varliminf E(\Pi_n)</m>. Zusammenfassend hat man also
+        <md>
+            <mrow>\varliminf L(F_n) \geqq \varliminf E(\Pi_n) \geqq L(F),</mrow>
+        </md>
+        w. z. b. w.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-2-nr-3">
+    <title/>
+    <!-- The statement is set in italic after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-2-nr-3-thm">
+        <statement>
+            <p>
+                Für jede stetige Fläche <m>F</m> gilt <m>G(F) \leqq L(F)</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Auf Grund der Erklärung von <m>L(F)</m> gibt es eine Polyederfolge <m>\{\Pi_n\}</m> mit den Eigenschaften <m>\Pi_n \to F</m>, <m>\lim E(\Pi_n) = L(F)</m>. Wegen <m>E(\Pi_n) = G(\Pi_n)</m> und <xref ref="rado-1928-teil-2-sec-1-nr-6" text="custom">II, 1, 6</xref> folgt hieraus
+                <md>
+                    <mrow>L(F) = \lim E(\Pi_n) = \lim G(\Pi_n) \geqq G(F).</mrow>
+                </md>
+            </p>
+        </proof>
+    </theorem>
+    <!-- Original: "Korrollar." (so spelled, letter-spaced run-in heading); PreTeXt supplies its own heading for the corollary. -->
+    <corollary xml:id="rado-1928-teil-2-sec-2-nr-3-korollar">
+        <statement>
+            <p>
+                Es gilt stets <m>L(F) \geqq m\mathfrak{K}(F; \varepsilon)</m>, wo <m>\varepsilon</m> irgendeine Ebene bedeutet.
+            </p>
+        </statement>
+    </corollary>
+    <p>
+        Da nämlich <m>L(F)</m> und <m>m\mathfrak{K}(F; \varepsilon)</m> von der Wahl des Koordinatensystems <m>xyz</m> unabhängig sind, so darf angenommen werden, daß <m>\varepsilon</m> mit der <m>xy</m>-Ebene zusammenfällt; alsdann gilt <m>m\mathfrak{K}(F; \varepsilon) \leqq G(F)</m> auf Grund der Erklärung von <m>G(F)</m> und <m>G(F) \leqq L(F)</m> auf Grund des soeben bewiesenen Satzes, woraus die Behauptung <m>m\mathfrak{K}(F; \varepsilon) \leqq L(F)</m> folgt.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-2-nr-4">
+    <title/>
+    <!-- The statement is set in italic after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-2-nr-4-thm">
+        <statement>
+            <p>
+                Ist <m>F</m> eine in typischer Darstellung vorliegende rektifizierbare Fläche, so gilt <m>L(F) = I(F)</m>, d. h. im Falle rektifizierbarer Flächen ist das Lebesguesche Flächenmaß gleich dem aus irgendeiner typischen Darstellung berechneten klassischen Doppelintegrale<fn xml:id="rado-1928-fn-36">Geöcze, loc. cit. <xref ref="rado-1928-fn-10" text="custom">10</xref>), a). <mdash/> In diesem Satze ist insbesondere enthalten, daß für jede Polyederfläche <m>E(\Pi) = L(\Pi)</m> gilt; denn nach <xref ref="rado-1928-teil-2-sec-2-nr-1" text="custom">II, 2, 1</xref> hat man <m>E(\Pi) = I(\Pi)</m>.</fn>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Für jede gegen <m>F</m> konvergierende Polyederfolge <m>\{\Pi_n\}</m> gilt nach Definition <m>\varliminf E(\Pi_n) \geqq L(F)</m>, und wenn insbesondere <m>\lim E(\Pi_n)</m> vorhanden ist, <m>\lim E(\Pi_n) \geqq L(F)</m>. Nun aber hat Herr Rademacher im Laufe seiner schönen Untersuchungen über partielle und totale Differenzierbarkeit
+                <!-- page 475 (PDF 481) -->
+                einen Satz bewiesen, welcher in unserer Terminologie besagt, daß zu jeder rektifizierbaren Fläche <m>F</m> Polyederfolgen <m>\{\Pi_n\}</m> mit den Eigenschaften
+                <md>
+                    <mrow>\Pi_n \to F, \qquad \lim E(\Pi_n) = I(F)</mrow>
+                </md>
+                konstruiert werden können<!-- Original: footnote 36a --><fn xml:id="rado-1928-fn-36a">Siehe H. Rademacher, <articletitle>Partielle und totale Differenzierbarkeit II</articletitle>, <pubtitle>Math. Annalen</pubtitle> 81 (1920), S. 52<ndash/>63, insbesondere S. 60, Satz IX.</fn>. Daraus folgt nach obiger Bemerkung <m>I(F) \geqq L(F)</m>, während nach <xref ref="rado-1928-teil-2-sec-1-nr-7" text="custom">II, 1, 7</xref> und <xref ref="rado-1928-teil-2-sec-2-nr-3" text="custom">II, 2, 3</xref> für jede rektifizierbare Fläche <m>I(F) = G(F) \leqq L(F)</m> gilt; also ist <m>I(F) = L(F)</m>.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-2-nr-5">
+    <title/>
+    <p>
+        Wir besprechen noch einen Satz, der im folgenden Paragraphen Anwendung finden wird, und welcher im wesentlichen besagt, daß <m>L(F)</m> <em>ein inneres Maß ist</em>.
+    </p>
+    <!-- The statement runs on in roman type in the same paragraph as the sentence announcing it; it is followed by a proof in steps a), b), c) without "Beweis". -->
+    <theorem xml:id="rado-1928-teil-2-sec-2-nr-5-thm">
+        <statement>
+            <p>
+                Es liege eine stetige Fläche
+                <md>
+                    <mrow xml:id="rado-1928-eq-49" number="yes">F\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B</mrow>
+                </md>
+                vor. Im Bereiche <m>B</m> nehme man ein System <m>B_1, B_2, \ldots, B_\nu</m> von nicht übereinander greifenden einfachen Jordanbereichen an, und man betrachte die durch
+                <md>
+                    <mrow>F_k\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k</mrow>
+                    <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+                </md>
+                gegebenen stetigen Flächen. Alsdann gilt
+                <md>
+                    <mrow xml:id="rado-1928-eq-50" number="yes">L(F_1) + L(F_2) + \ldots + L(F_\nu) \leqq L(F).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Den Beweis führen wir am bequemsten in den folgenden Schritten.
+    </p>
+    <p>
+        a) <m>F</m> sei eine in typischer Darstellung vorliegende rektifizierbare Fläche. Die in <xref ref="rado-1928-eq-50"/> vorkommenden Größen sind dann, nach <xref ref="rado-1928-teil-2-sec-2-nr-4" text="custom">II, 2, 4</xref>, Integrale mit demselben Integranden, und die Behauptung folgt unmittelbar aus der gegenseitigen Lage der Bereiche <m>B, B_1, B_2, \ldots, B_\nu</m>.
+    </p>
+    <p>
+        b) <m>F</m> sei wieder eine rektifizierbare Fläche, die Darstellung <xref ref="rado-1928-eq-49"/> sei zwar keine typische, doch einer typischen Darstellung ähnlich. Durch eine topologische Abbildung von <m>B</m> kann man dann aus <xref ref="rado-1928-eq-49"/> eine typische Darstellung erhalten, und die behauptete Ungleichung folgt aus a) nebst der Tatsache, daß das Lebesguesche Flächenmaß von der Parameterdarstellung nicht abhängt.
+    </p>
+    <p>
+        c) <m>F</m> sei schließlich eine allgemeine stetige Fläche. Nach der Definition von <m>L(F)</m> gibt es eine Polyederfolge <m>\{\Pi_n\}</m> mit den Eigenschaften
+        <md>
+            <mrow>\Pi_n \to F, \quad E(\Pi_n) \to L(F);</mrow>
+        </md>
+        man kann dabei für jedes <m>n</m> eine Darstellung von <m>\Pi_n</m> der Form
+        <md>
+            <mrow>\Pi_n\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B</mrow>
+        </md>
+        <!-- page 476 (PDF 482) -->
+        zugrunde legen derart, daß
+        <md>
+            <mrow>x_n(u, v) \to x(u, v), \quad y_n(u, v) \to y(u, v), \quad z_n(u, v) \to z(u, v)</mrow>
+        </md>
+        gilt gleichmäßig in <m>B</m> und daß überdies die angeschriebene Darstellung einer typischen Darstellung von <m>\Pi_n</m> ähnlich sei (<xref ref="rado-1928-teil-1-sec-1-nr-4" text="custom">I, 1, 4</xref>). Es bedeute dann <m>F_n^{(k)}</m> die stetige Fläche
+        <md>
+            <mrow>F_n^{(k)}\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B_k,</mrow>
+            <mrow>(k = 1, 2, \ldots, \nu).</mrow>
+        </md>
+        Da jede in typischer Darstellung vorliegende Polyederfläche gleichzeitig eine in typischer Darstellung vorliegende rektifizierbare Fläche ist, so kann b) auf die Flächen <m>\Pi_n, F_n^{(1)}, F_n^{(2)}, \ldots, F_n^{(k)}</m><!-- As printed: the last surface of this list has the superscript (k); the next display ends with (ν). --> angewendet werden; mit Rücksicht auf <m>L(\Pi_n) = E(\Pi_n)</m> erhält man auf diese Weise
+        <md>
+            <mrow>L(F_n^{(1)}) + \ldots + L(F_n^{(\nu)}) \leqq E(\Pi_n).</mrow>
+        </md>
+        Da, wegen <m>F_n^{(1)} \to F_1, \ldots, F_n^{(\nu)} \to F_\nu</m>,
+        <md>
+            <mrow>\varliminf_{n \to \infty} L(F_n^{(1)}) \geqq L(F_1), \ldots, \varliminf_{n \to \infty} L(F_n^{(\nu)}) \geqq L(F_\nu)</mrow>
+        </md>
+        gilt, so ergibt sich daraus
+        <md>
+            <mrow>L(F) = \lim E(\Pi_n) \geqq \varliminf L(F_n^{(1)}) + \ldots + \varliminf L(F_n^{(\nu)}) \geqq L(F_1) + \ldots + L(F_\nu),</mrow>
+        </md>
+        w. z. b. w.
+    </p>
+    </subsubsection>
+    </subsection>
+
+    <!-- Original: § 3. -->
+    <subsection xml:id="rado-1928-teil-2-sec-3">
+    <title>Das Peanosche Flächenmaß</title>
+
+    <!-- Original: 1. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-3-nr-1">
+    <title/>
+    <p>
+        Es liege die stetige Fläche
+        <md>
+            <!-- The display (4) is printed again here with its label. -->
+            <mrow>F\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B \tag{4}</mrow>
+        </md>
+        vor. Es sei <m>B_1, B_2, \ldots, B_\nu</m> ein System von in <m>B</m> liegenden, nicht übereinander greifenden, einfachen Jordanbereichen, und es seien <m>F_1, F_2, \ldots, F_\nu</m> die durch
+        <md>
+            <mrow>F_k\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k</mrow>
+            <mrow>(k = 1, 2, \ldots, \nu)</mrow>
+        </md>
+        erklärten stetigen Flächen. Man nehme noch <m>\nu</m> Ebenen <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_\nu</m> beliebig an und bilde die Summe
+        <md>
+            <mrow>m\mathfrak{K}(F_1; \varepsilon_1) + \ldots + m\mathfrak{K}(F_\nu; \varepsilon_\nu).</mrow>
+        </md>
+        Die obere Grenze aller solcher Summen bei festgehaltener Parameterdarstellung, für alle Werte von <m>\nu</m> und für alle Systeme <m>B_1, B_2, \ldots, B_\nu</m>; <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_\nu</m>, heiße <em>das Peanosche Flächenmaß</em> und werde mit <m>P(F)</m> bezeichnet<fn xml:id="rado-1928-fn-37">Vgl. <xref ref="rado-1928-fn-29" text="custom">29</xref>).</fn>. Der Nachweis dafür, daß <m>P(F)</m> <em>nur von der Fläche selbst
+        <!-- page 477 (PDF 483) -->
+        abhängt</em>, sowie daß <m>P(F)</m> <em>als Funktion von <m>F</m> von unten halbstetig ist</em>, gestaltet sich analog wie bei <m>G(F)</m>; die Einzelheiten können wohl dem Leser überlassen werden. Der wesentliche Beweisgrund ist wieder der Umstand, daß die Fundamentalgröße <m>m\mathfrak{K}(F; \varepsilon)</m> invariant und halbstetig ist. <mdash/> Da bei der Erklärung von <m>P(F)</m> das Koordinatensystem <m>xyz</m> keine ausgezeichnete Rolle spielt, so ist <m>P(F)</m> auch von der Wahl desselben unabhängig.
+    </p>
+    </subsubsection>
+
+    <!-- Original: 2. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-3-nr-2">
+    <title/>
+    <!-- The statement is set in italic after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-3-nr-2-thm">
+        <statement>
+            <p>
+                Es gilt stets <m>P(F) \leqq L(F)</m>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                <m>F</m> sei durch <xref ref="rado-1928-eq-4"/> gegeben, und es sei
+                <md>
+                    <mrow>\Sigma = m\mathfrak{K}(F_1; \varepsilon_1) + \ldots + m\mathfrak{K}(F_\nu; \varepsilon_\nu)</mrow>
+                </md>
+                eine derjenigen Summen, als deren obere Grenze <m>P(F)</m> erklärt wurde. Dann gilt, nach dem <xref ref="rado-1928-teil-2-sec-2-nr-3-korollar" text="custom">Korrollar zu II, 2, 3</xref>,
+                <md>
+                    <mrow>m\mathfrak{K}(F_1; \varepsilon_1) \leqq L(F_1), \ldots, m\mathfrak{K}(F_\nu; \varepsilon_\nu) \leqq L(F_\nu),</mrow>
+                </md>
+                und folglich, mit Rücksicht auf <xref ref="rado-1928-teil-2-sec-2-nr-5" text="custom">II, 2, 5</xref>,
+                <md>
+                    <mrow>\Sigma \leqq L(F_1) + \ldots + L(F_\nu) \leqq L(F).</mrow>
+                </md>
+                Jede der fraglichen Summen ist also <m>\leqq L(F)</m>, und folglich gilt dies auch für ihre obere Grenze <m>P(F)</m>.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 3. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-3-nr-3">
+    <title/>
+    <!-- The statement is set in italic after the article number, without a heading, and followed by "Beweis." -->
+    <theorem xml:id="rado-1928-teil-2-sec-3-nr-3-thm">
+        <statement>
+            <p>
+                Für jede rektifizierbare Fläche <m>F</m> gilt <m>P(F) = I(F)</m>, d. h. im Falle rektifizierbarer Flächen ist das Peanosche Flächenmaß gleich dem aus irgendeiner typischen Darstellung berechneten klassischen Doppelintegrale<fn xml:id="rado-1928-fn-38">Geöcze, loc. cit. <xref ref="rado-1928-fn-10" text="custom">10</xref>), b); vgl. indessen <xref ref="rado-1928-fn-29" text="custom">29</xref>).</fn>.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Es sei
+                <md>
+                    <mrow>F\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B</mrow>
+                </md>
+                eine in typischer Darstellung vorliegende rektifizierbare Fläche. Es bedeute <m>Q_{ij}^{(n)}</m> das Quadrat
+                <md>
+                    <mrow>Q_{ij}^{(n)}\colon \frac{i}{2^n} \leqq u \leqq \frac{i+1}{2^n}, \qquad \frac{j}{2^n} \leqq v \leqq \frac{j+1}{2^n} \qquad (i, j = 0, \pm 1, \ldots;\ n = 1, 2, \ldots),</mrow>
+                </md>
+                und, falls <m>Q_{ij}^{(n)}</m> in <m>B</m> enthalten ist, <m>F_{ij}^{(n)}</m> die stetige Fläche
+                <md>
+                    <mrow>F_{ij}^{(n)}\colon x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset Q_{ij}^{(n)}.</mrow>
+                </md>
+                Es bedeute schließlich <m>\lambda_{ij}^{(n)}</m> die obere Grenze von <m>m\mathfrak{K}(F_{ij}^{(n)}; \varepsilon)</m> für alle Lagen der Ebene <m>\varepsilon</m>. Wir setzen
+                <md>
+                    <mrow>\Sigma_n = \sum_{i, j} \lambda_{ij}^{(n)},</mrow>
+                </md>
+                wobei, bei festem <m>n</m>, die Summation auf alle in <m>B</m> liegenden Quadrate <m>Q_{ij}^{(n)}</m> zu erstrecken ist. Aus der Erklärung des Peanoschen Flächenmaßes folgt
+                <!-- page 478 (PDF 484) -->
+                unmittelbar <m>\Sigma_n \leqq P(F)</m>; nach <xref ref="rado-1928-teil-2-sec-3-nr-2" text="custom">II, 3, 2</xref> gilt <m>P(F) \leqq L(F)</m>; da <m>F</m> rektifizierbar ist, so hat man <m>L(F) = I(F)</m>. Zusammenfassend ergibt sich daraus <m>\Sigma_n \leqq P(F) \leqq I(F)</m>; zum Beweise von <m>P(F) = I(F)</m> genügt es also,
+                <md>
+                    <mrow>\varliminf_{n \to \infty} \Sigma_n \geqq I(F)</mrow>
+                </md>
+                zu erweisen. Dies kann nun etwa wie folgt geschehen. Es bedeute <m>\psi_n(u, v)</m> die durch folgende Vorschrift erklärte Treppenfunktion: in jedem in <m>B</m> liegenden Quadrate <m>Q_{ij}^{(n)}</m> hat <m>\psi_n(u, v)</m> den konstanten Wert
+                <md>
+                    <mrow>\frac{\lambda_{ij}^{(n)}}{mQ_{ij}^{(n)}},</mrow>
+                </md>
+                und sonst ist <m>\psi_n(u, v)</m> gleich Null. Man hat dann
+                <md>
+                    <mrow>\Sigma_n = \iint\limits_{B_*} \psi_n(u, v)\, du\, dv,</mrow>
+                </md>
+                unter <m>B_*</m> das aus den inneren Punkten von <m>B</m> bestehende Gebiet verstanden. Wir zeigen nun, daß fast überall in <m>B_*</m>
+                <md>
+                    <mrow xml:id="rado-1928-eq-51" number="yes">\varliminf_{n \to \infty} \psi_n(u, v) \geqq \left[\left(\frac{\partial(x, y)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(y, z)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(z, x)}{\partial(u, v)}\right)^2\right]^{\frac{1}{2}}</mrow>
+                </md>
+                gilt; auf Grund geläufiger Sätze der Integrationstheorie folgt dann daraus unmittelbar
+                <md>
+                    <mrow>\varliminf \Sigma_n \amp = \varliminf \iint\limits_{B_*} \psi_n(u, v)\, du\, dv</mrow>
+                    <mrow>\amp \geqq \iint\limits_{B_*} \left[\left(\frac{\partial(x, y)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(y, z)}{\partial(u, v)}\right)^2 + \left(\frac{\partial(z, x)}{\partial(u, v)}\right)^2\right]^{\frac{1}{2}} du\, dv = I(F).</mrow>
+                </md>
+                Die Richtigkeit von <xref ref="rado-1928-eq-51"/> ergibt sich aber wie folgt. Es sei <m>(u_0, v_0)</m> ein solcher Punkt von <m>B_*</m>, in welchem <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> gleichzeitig total differenzierbar sind; dasjenige Quadrat <m>Q_{ij}^{(n)}</m>, welches <m>(u_0, v_0)</m> enthält, werde einfach mit <m>Q_n</m>, die entsprechende Fläche <m>F_{ij}^{(n)}</m> mit <m>F_n</m>, und die entsprechende Größe <m>\lambda_{ij}^{(n)}</m> mit <m>\lambda_n</m> bezeichnet. Bedeutet noch <m>\varepsilon</m> irgendeine Ebene, so hat man
+                <md>
+                    <mrow>\psi_n(u_0, v_0) = \frac{\lambda_n}{mQ_n} \geqq \frac{m\mathfrak{K}(F_n; \varepsilon)}{mQ_n},</mrow>
+                </md>
+                da ja <m>\lambda_n</m> die obere Grenze von <m>m\mathfrak{K}(F_n; \varepsilon)</m> für alle Lagen der Ebene <m>\varepsilon</m> bedeutete. Aus dieser Beziehung folgt, mit Rücksicht auf die Ableitungsformel in II, 2, 1<!-- As printed: "II, 2, 1" (Teil II, § 2, Nr. 1 defines the polyhedral surfaces); the Ableitungsformel is the Satz of Teil I, § 3, Nr. 1. The reference is left without a link rather than pointed at either place. -->, daß <m>\varliminf\limits_{n \to \infty} \psi_n(u_0, v_0)</m> wenigstens gleich dem absoluten Betrage der Determinante
+                <md>
+                    <mrow>\begin{vmatrix} x_u \amp y_u \amp z_u \\ x_v \amp y_v \amp z_v \\ \lambda \amp \mu \amp \nu \end{vmatrix}</mrow>
+                </md>
+                <!-- page 479 (PDF 485) -->
+                ist, wobei <m>\lambda, \mu, \nu</m> die Richtungskosinusse der Ebene <m>\varepsilon</m> bedeuten [und natürlich alles im Punkte <m>(u_0, v_0)</m> betrachtet wird]. Da nun durch passende Wahl der Ebene <m>\varepsilon</m> der absolute Betrag der angeschriebenen Determinante in die rechte Seite von <xref ref="rado-1928-eq-51"/> übergeht, so ist hiermit <xref ref="rado-1928-eq-51"/> für alle solche Punkte <m>(u, v)</m> erwiesen, in welchen <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> gleichzeitig total differenzierbar sind; also gilt <xref ref="rado-1928-eq-51"/> fast überall in <m>B_*</m>, da die Fläche <m>F</m> in typischer Darstellung vorliegt und daher <m>x(u, v)</m>, <m>y(u, v)</m>, <m>z(u, v)</m> fast überall in <m>B_*</m> total differenzierbar sind.
+            </p>
+        </proof>
+    </theorem>
+    </subsubsection>
+
+    <!-- Original: 4. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-3-nr-4">
+    <title/>
+    <p>
+        Durch Zusammenfassung der Ergebnisse in <xref ref="rado-1928-teil-2-sec-1-nr-7" text="custom">II, 1, 7</xref>, <xref ref="rado-1928-teil-2-sec-2-nr-4" text="custom">II, 2, 4</xref> und <xref ref="rado-1928-teil-2-sec-3-nr-3" text="custom">II, 3, 3</xref> ergibt sich nunmehr <em>das Hauptresultat</em>
+        <md>
+            <mrow>G(F) = L(F) = P(F) = I(F),</mrow>
+        </md>
+        <em>d. h. die in der Einleitung hervorgehobene schnittartige Bestimmung des Flächenmaßes rektifizierbarer Flächen.</em>
+    </p>
+    </subsubsection>
+
+    <!-- Original: 5. -->
+    <subsubsection xml:id="rado-1928-teil-2-sec-3-nr-5">
+    <title/>
+    <p>
+        Nach <xref ref="rado-1928-teil-2-sec-2-nr-3" text="custom">II, 2, 3</xref> und <xref ref="rado-1928-teil-2-sec-3-nr-2" text="custom">II, 3, 2</xref> gilt für jede stetige Fläche <m>G(F) \leqq L(F)</m> und <m>P(F) \leqq L(F)</m>, d. h. die der Konstruktion von <m>G(F)</m> und <m>P(F)</m> zugrunde liegenden anschaulichen unteren Schranken für das Flächenmaß sind mit den zur Konstruktion von <m>L(F)</m> dienenden anschaulichen oberen Schranken stets verträglich; ob aber zwischen diesen unteren und oberen Schranken auch im allgemeinen Falle nur eine einzige Zahl Platz hat, d. h. ob die für rektifizierbare Flächen erwiesenen Gleichungen <m>G(F) = L(F)</m>, <m>P(F) = L(F)</m> auch für jede stetige Fläche erfüllt sind, muß dahingestellt bleiben. Die bejahende Antwort auf diese Frage würde bedeuten, daß auch im Falle einer beliebigen stetigen Fläche das Flächenmaß sozusagen durch einen anschaulichen Dedekindschen Schnitt festgelegt werden kann; mit Rücksicht auf die außerordentliche Mannigfaltigkeit der für das Flächenmaß vorgeschlagenen Definitionen würde dies eine Erkenntnis von prinzipieller Wichtigkeit darstellen<fn xml:id="rado-1928-fn-39">Aus den Ergebnissen meiner unter <xref ref="rado-1928-fn-15" text="custom">15</xref>) zitierten Arbeit folgt leicht, daß die Beziehung <m>G(F) = L(F)</m> für jede in der Form <m>z = f(x, y)</m> darstellbare stetige Fläche gilt. Die schnittartige Bestimmung des Flächenmaßes ist somit a) für jede rektifizierbare Fläche, b) für jede in der Form <m>z = f(x, y)</m> darstellbare stetige Fläche geleistet.</fn>.
+    </p>
+    <p>
+        Szeged, November 1927.
+    </p>
+    <p>
+        (Eingegangen am 22. 11. 1927.)
+    </p>
+    </subsubsection>
+    </subsection>
+    </section>
 </chapter>
