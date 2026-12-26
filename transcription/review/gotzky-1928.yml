@@ -1,0 +1,25 @@
+entry: gotzky-1928
+decisions:
+  - pdf_page: 418
+    pdf_pages: [417, 418]
+    where: "Introduction, sentence after Satz I, 'be-/reits' across printed pages 411-412"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The word was split by the page-break hyphen. Joined to 'bereits' before the page 412 marker."
+  - pdf_page: 418
+    where: "every \\succ in the entry (first in display (1))"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the curved succeeds sign ≻ under the sums (μ ≻ 0, Hecke's sign for 'total positive'). It is not > or ≧, so \\succ is the right reading. No conflicting rule exists."
+  - pdf_page: 438
+    where: "§ 6, last line of the display after 'Dann folgt', denominator of the second integral"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints |v'+v'|^{2k}; the next display prints |τ'+v'|^{2k}. The misprint is now kept as printed, with an As-printed comment, as conventions.md requires. Checked on the 150 dpi page image only: Bash, and so ./scan zoom, was not available in this session."
+summary: "Three findings. Two fixed: a page-break hyphen in 'bereits' (PDF 417/418), and a silently corrected misprint |v'+v'| on PDF 438, now kept as printed. One rejected: \\succ is the sign the page prints."

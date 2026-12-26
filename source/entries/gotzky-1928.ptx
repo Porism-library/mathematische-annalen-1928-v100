@@ -22,9 +22,9 @@
         </statement>
     </theorem>
     <p>
-        Im ersteren Fall einer ungeraden Zahl, in welchem genaue Analogie zum Jacobischen Satz im rationalen Zahlkörper besteht, ist der Satz be-
+        Im ersteren Fall einer ungeraden Zahl, in welchem genaue Analogie zum Jacobischen Satz im rationalen Zahlkörper besteht, ist der Satz bereits
         <!-- page 412 (PDF 418) -->
-        reits von Herrn Kirmse<!-- Original: footnote 1 --><fn xml:id="gotzky-1928-fn-1">Joh. Kirmse, <articletitle>Zur Darstellung total positiver Zahlen als Summen von vier Quadraten</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 21 (1924), S. 195<ndash/>202.</fn> auf anderem Wege bewiesen. Man kann leicht einsehen, daß in keinem weiteren quadratischen Zahlkörper jede ganze total positive Zahl als Quadratsumme von vier ganzen Körperzahlen darstellbar ist. Dem Beweis von Satz I liegt der folgende Gedankengang zugrunde.
+        von Herrn Kirmse<!-- Original: footnote 1 --><fn xml:id="gotzky-1928-fn-1">Joh. Kirmse, <articletitle>Zur Darstellung total positiver Zahlen als Summen von vier Quadraten</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 21 (1924), S. 195<ndash/>202.</fn> auf anderem Wege bewiesen. Man kann leicht einsehen, daß in keinem weiteren quadratischen Zahlkörper jede ganze total positive Zahl als Quadratsumme von vier ganzen Körperzahlen darstellbar ist. Dem Beweis von Satz I liegt der folgende Gedankengang zugrunde.
     </p>
     <p>
         Satz I, zunächst das Ergebnis empirischer Rechnung, gibt Veranlassung zur Aufstellung der vermutlichen Identität
@@ -793,7 +793,8 @@
             <mrow>\amp = \sum_{n_1, n_2 = -\infty}^{+\infty} \iint\limits_{-\infty}^{+\infty} \frac{e^{2\pi i(n_1 u_1 + n_2 u_2)}\, du_1\, du_2}{N\{(\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa) |\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa|^{k}\}^2}</mrow>
             <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{n_1, n_2} \iint\limits_{-\infty}^{+\infty} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}} e^{\frac{\pi i}{\sqrt{5}}(\mu v - \mu' v')}\, dv\, dv'}{(\nu\tau + v)^2 |\nu\tau + v|^{2k} (\nu'\tau' + v')^2 |\nu'\tau' + v'|^{2k}}</mrow>
             <mrow>\amp \qquad (\mu = n_2 - n_1\varepsilon')</mrow>
-            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{\mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |\tau' + v'|^{2k}}.</mrow>
+            <!-- As printed: |v' + v'|^{2k} in the last denominator (the next display has |\tau' + v'|^{2k}) -->
+            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{\mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |v' + v'|^{2k}}.</mrow>
         </md>
         Summiert man noch über alle Ideale <m>(\nu)</m>, so folgt
         <md>
