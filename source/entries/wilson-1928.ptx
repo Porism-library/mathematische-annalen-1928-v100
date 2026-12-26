@@ -1,8 +1,733 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="wilson-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Representation of Manifolds</title>
+    <!-- Byline as printed: "Von Wilfrid Wilson in Amsterdam¹)." Footnote 1 hangs on the byline; an author holds no footnote, so it is hung on the first words of § 1. -->
     <author>Wilfrid Wilson</author>
+
+    <!-- page 552 (PDF 558) -->
+    <!-- Original: Introduction. -->
+    <section xml:id="wilson-1928-intro">
+    <title>Introduction</title>
+
+    <!-- Original: § 1. -->
+    <subsection xml:id="wilson-1928-art-1">
+    <title/>
     <p>
-        Not yet transcribed (printed pages 552-578).
+        <!-- The mark of footnote 1 stands on the byline ("in Amsterdam¹)"); it is hung here. -->By an<fn xml:id="wilson-1928-fn-1">Fellow of the International Education Board.</fn> <m>n</m>-dimensional simplicial manifold is understood an <m>n</m>-dimensional manifold<fn xml:id="wilson-1928-fn-2">Brouwer, <articletitle>Über Abbildung von Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 97; this work is referred to in the sequel as <q>A. v. M.</q>.</fn> in Brouwer's sense, that is, a connected set of points built up of <m>n</m>-dimensional elements<fn xml:id="wilson-1928-fn-3"><q>A. v. M.</q>, p. 97. By an <m>n</m>-dimensional element is understood the topological image of an <m>n</m>-dimensional simplex and by a simplex star of <m>R_n</m> a finite number of simplexes dense in a neighbourhood of a common vertex <m>O</m>, no two of which have inner points in common and any two of which have a common <m>p</m>-dimensional face <m>(0 \leqq p \leqq n-1)</m> but no further common point.</fn>, any two of which have either no point in common, or a <m>p</m>-dimensional face together with all its <m>q</m>-dimensional faces in common <m>(p = 0, 1, \ldots, n-1;\ q = 0, 1, \ldots, p-1)</m>, while those elements of common vertex are related in the same way as the simplexes of a simplex star<!-- The mark of footnote 3 is printed again here ("simplex star³)"); the footnote is attached at "elements" above. --> of <m>R_n</m>; if in this definition the restriction that elements of common vertex are related as simplexes of a simplex star of <m>R_n</m> be replaced by the conditions that each <m>(n-1)</m>-dimensional face belongs exactly to two elements and each <m>p</m>-dimensional face <m>(0 \leqq p \leqq n-2)</m> to a finite number of faces, while the property of a vertex of being common to several elements is only recognised in so far as it can be derived from the property of <m>(n-1)</m>-dimensional faces of being common each to two elements, we have an <m>n</m>-dimensional pseudo-manifold of Brouwer<fn xml:id="wilson-1928-fn-4"><articletitle>Beweis der Invarianz des <m>n</m>-dimensionalen Gebiets</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 305 and 306; the definition there given is here completed in accordance with a verbal communication from Prof. Brouwer.</fn>. A simplicial manifold or a pseudo-manifold is said to be
+        <!-- page 553 (PDF 559) -->
+        closed when the number of its elements is finite; otherwise it is said to be open<fn xml:id="wilson-1928-fn-5"><q>A. v. M.</q>, p. 97<ndash/>98.</fn>. By the indicatrix<fn xml:id="wilson-1928-fn-6"><q>A. v. M.</q>, p. 100.</fn> of an element is understood a certain order of its vertices, orders obtained from each other by an even number of permutations being considered equivalent, so that an element has two indicatrices one of which may be arbitrarily assigned as positive. Consider in a simplicial or pseudo-manifold a finite closed chain consecutive elements of which have <m>n</m>-vertices in common and assign a positive indicatrix to one of these elements; from it we determine the negative indicatrix of the following element by writing the newly entering vertex in place of the discarded one<fn xml:id="wilson-1928-fn-7"><q>A. v. M.</q>, p. 101.</fn>; in this way we determine a positive indicatrix for each element of the chain in succession and on returning to the initial element assign a new positive indicatrix to it; if for every closed chain this new positive indicatrix is identical with the original one the manifold is called two-sided, otherwise one-sided<!-- The mark of footnote 7 is printed again here ("one-sided⁷)"); the footnote is attached at "discarded one" above. -->. By a locally simplicial <m>n</m>-dimensional manifold is understood a connected topological space<fn xml:id="wilson-1928-fn-8">Hausdorff, <pubtitle>Grundzüge der Mengenlehre</pubtitle> (1914), p. 213; this work is referred to in the sequel by <q>Hausdorff</q>.</fn> to whose defining system of neighbourhoods there exists a countable equivalent<fn xml:id="wilson-1928-fn-9">Hausdorff, p. 260.</fn> system each of which is the interior of an <m>n</m>-dimensional element; the manifold is said to be closed or open according as it is or is not a compact topological space<fn xml:id="wilson-1928-fn-10">Such manifolds have been defined by Weyl, <pubtitle>Die Idee der Riemannschen Fläche</pubtitle> (1913), p. 17<ndash/>18; Tibor Radó, <articletitle>Über den Begriff der Riemannschen Fläche</articletitle>, <pubtitle>Acta litt. scient. Reg. Univ. Franc. Jos.</pubtitle>, 2, Fasc. II (1925), who proves that a closed, locally simplicial, 2-dimensional manifold is simplicial; and v. Kerékjártó, <pubtitle>Vorlesungen über Topologie I</pubtitle> (1923), Einleitung, p. 5<ndash/>6.</fn>; the following remarks<fn xml:id="wilson-1928-fn-11">These remarks have been suggested to me by Prof. Brouwer.</fn> <m>1, \ldots, 4</m> place such manifolds and the problem treated in the following investigation, in a clearer light:
     </p>
+    <!-- Original: 1. (remark) -->
+    <p xml:id="wilson-1928-rem-1">
+        1. In a locally simplicial manifold <m>M</m> it may be assumed that each neighbourhood together with its boundary is an <m>n</m>-dimensional element contained in <m>M</m> (<em>i. e.</em>, the topological image of an <m>n</m>-dimensional simplex together with its boundary). For let the neighbourhood <m>U_i</m> be the topological image of the interior of the <m>n</m>-dimensional simplex <m>S_i</m>; consider in <m>S_i</m> a countable set of <m>n</m>-dimensional simplexes <m>S_i^{(j)}</m> (each with its boundary) such that each inner point is covered by the interior of a sequence of the simplexes <m>S_i^{(j)}</m> converging to this point and let <m>U_i^{(j)}</m> be the image of the interior of <m>S_i^{(j)}</m> in <m>U_i</m>; <m>\{U_i^{(j)}\}</m> <m>(i, j = 1, 2, 3, \ldots)</m> is the
+        <!-- page 554 (PDF 560) -->
+        required set of neighbourhoods; assume in the sequel that the boundaries of all neighbourhoods used are contained in <m>M</m>; then the neighbourhood <m>\omega_i</m> together with its boundary being written <m>\overline{\omega}_i</m>, <m>\overline{\omega}_i</m> is an <m>n</m>-dimensional element contained in <m>M</m>; we then have the remark:
+    </p>
+    <!-- Original: 2. (remark) -->
+    <p xml:id="wilson-1928-rem-2">
+        2. the manifold <m>M</m> is <q>condensed</q> with respect to any sequence of the above neighbourhoods <m>\omega_1, \omega_2, \ldots</m> covering it, <em>i. e.</em>, if the index <m>i(P)</m> of an arbitrary point <m>P</m> be defined as the least value of <m>\nu</m> for which <m>P \subset \omega_\nu</m>, then a sequence of points <m>P_1, P_2, \ldots</m> has or has not a limit point in <m>M</m> according as the sequence of indices <m>i(P_1), i(P_2), \ldots</m> is bounded or monotonely increases respectively. Proof: When <m>i(P_1), i(P_2), \ldots</m> is bounded a finite <m>m</m> exists such that <m>\sum_1^\infty P_i \subset \sum_1^m \omega_i</m>, hence the sequence <m>P_1, P_2, \ldots</m> has a limit point <m>P' \subset \sum_1^m \overline{\omega}_i \subset M</m>. When the sequence <m>i(P_1), i(P_2), \ldots</m> monotonely increases the assumption that <m>P_1, P_2, \ldots</m> has a limit point <m>P'</m> leads to a contradiction, for then the subsequence <m>P_1', P_2', \ldots</m> of <m>P_1, P_2, \ldots</m> converging to <m>P'</m> is such that <m>i(P_1'), i(P_2'), \ldots</m> is bounded.
+    </p>
+    <p>
+        We note that two arbitrary points <m>P</m> and <m>Q</m> of <m>M</m> are connected by a finite chain <m>\omega_{\nu_1}, \omega_{\nu_2}, \ldots, \omega_{\nu_r}</m> such that <m>P \subset \omega_{\nu_1}</m>, <m>\omega_{\nu_i} \omega_{\nu_{i+1}} \neq 0</m> <m>(i = 1, 2, \ldots, r-1)</m>, <m>Q \subset \omega_{\nu_r}</m>. For the set <m>G</m> of points which can be joined to <m>P</m> in the above manner completely contains each <m>\omega_i</m> of which it contains a point and is therefore an open set containing <m>P</m> and having no edge point; hence <m>M</m> being connected, <m>G</m> must contain <m>Q</m>.
+    </p>
+    <!-- Original: 3. (remark) -->
+    <p xml:id="wilson-1928-rem-3">
+        3. <m>M</m> is a metrical space by the theorem of Urysohn<fn xml:id="wilson-1928-fn-12"><articletitle>Zum Metrisationsproblem</articletitle>, <pubtitle>Math. Annalen</pubtitle> 94, p. 310, Hauptsatz; extended by Tychonoff to regular spaces, <pubtitle>Math. Annalen</pubtitle> 95.</fn> since it is a normal space satisfying the 2nd<!-- Printed with a superscript: 2^nd; PreTeXt has no superscript in text. --> enumerability axiom of Hausdorff.
+    </p>
+    <!-- Original: 4. (remark) -->
+    <p xml:id="wilson-1928-rem-4">
+        4. The system of neighbourhoods defining <m>M</m> can be replaced by an equivalent system any two of which having a common point are contained in a single neighbourhood of the original system. <em>Proof.</em> Let <m>r(P)</m> be the greatest value of <m>\varrho</m> such that points distant less than <m>\varrho</m> from <m>P</m> are contained in one of the neighbourhoods <m>\omega_1, \omega_2, \ldots</m> defining <m>M</m>. Define <m>m_1 \equiv 1</m> and <m>m_{\nu+1}</m> as the least value such that <m>\overline{\omega}_1 + \overline{\omega}_2 + \cdots + \overline{\omega}_{m_\nu} \subset \omega_1 + \omega_2 + \cdots + \omega_{m_{\nu+1}}</m>; a sequence of finite numbers <m>m_1, m_2, \ldots</m> exists by Borel's theorem; it follows that when <m>P</m> varies in <m>\overline{\omega}_1 + \cdots + \overline{\omega}_{m_\nu}</m> there exists a minimum value <m>k_\nu</m> of <m>r(P)</m> different from zero. Call a point a <m>(\sigma+1)</m>-point when it is contained in <m>\omega_1 + \omega_2 + \cdots + \omega_{m_{\sigma+1}}</m> but not in <m>\omega_1 + \omega_2 + \cdots + \omega_{m_\sigma}</m>; take, for each <m>\sigma</m>-point <m>P</m>, a spherical neighbourhood containing <m>P</m> and of radius <m>\frac{1}{4} k_\sigma</m> and in this a neighbourhood
+        <!-- page 555 (PDF 561) -->
+        <m>\omega_{\nu(P,\sigma)}</m> of <m>P</m> of the original system <m>\omega_1, \omega_2, \ldots</m>. The set of neighbourhoods such as <m>\omega_{\nu(P,\sigma)}</m> satisfies the required condition.
+    </p>
+    <p>
+        The following investigation, which is a step toward the proof that all locally simplicial manifolds are simplicial, proves that certain locally simplicial manifolds can be covered <q>once positively</q> (see <xref ref="wilson-1928-thm-1" text="custom">Theorem 1</xref>, <xref ref="wilson-1928-art-2" text="custom">§ 2</xref> beneath) by a unique continuous representation of a simplicial manifold, and extends to locally simplicial manifolds the fundamental theorem<fn xml:id="wilson-1928-fn-13"><q>A. v. M.</q>, p. 106, Satz 1; in the above terminology this theorem may be written: If a closed, two-sided, <m>n</m>-dimensional, simplicial manifold <m>\mu</m> be uniquely and continuously represented on a simplicial <m>n</m>-dimensional manifold <m>\mu'</m>, there exists a finite whole number <m>c</m>, invariant under continuous modification of the representation, with the property that the image of <m>\mu</m> covers every region of <m>\mu'</m> altogether <m>c</m> times positively; if <m>\mu'</m> be one-sided or open <m>c</m> is always zero. <!-- A new paragraph of the footnote begins here in the original; a footnote holds no paragraphs. --> This number <m>c</m> is called the degree of the representation.</fn> and results of Brouwer on the representation of simplicial manifolds.
+    </p>
+    <p>
+        In the element <m>E'</m> of a locally simplicial manifold consider a segment path<fn xml:id="wilson-1928-fn-14">As with simplicial manifolds, Brouwer, <q>A. v. M.</q>, p. 100, assign to each element of a locally simplicial manifold, a regular Euclidean simplex of fixed length of edge as its <q>representative simplex</q>, and let there be a topological correspondence between the element and its representative simplex; then by a segment, segment path, component simplex, <m>(n-1)</m>-dimensional simplex in <m>E'</m>, is understood the image of a segment, segment path, component simplex, <m>(n-1)</m>-dimensional simplex respectively, in the representative simplex of <m>E'</m>.</fn> of which a segment <m>PQ</m> crosses an <m>(n-1)</m>-dimensional simplex <m>A_1 A_2 \ldots A_n</m> in <m>E'</m> of positive indicatrix <m>A_1, A_2, \ldots, A_n</m>; let <m>Q</m> be the end point of <m>PQ</m> for a positive sense of description of the path, that is, the path is regarded as a two-sided, 1-dimensional simplicial manifold in which <m>P, Q</m> is the positive indicatrix of the element <m>PQ</m>; then the above mentioned crossing is defined to be positive or negative in <m>E'</m> according as <m>A_1, A_2, \ldots, A_n, Q</m> is the positive or negative indicatrix of the simplex <m>A_1 A_2 \ldots A_n Q</m> in <m>E'</m> respectively<fn xml:id="wilson-1928-fn-15">Brouwer, <articletitle>Beweis des <m>n</m>-dimensionalen Jordanschen Satzes</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 317, footnote.</fn>.
+    </p>
+    <p>
+        The boundary <m>B</m> of an <m>n</m>-dimensional element <m>E</m> contained in an element <m>E'</m> is a particular case of a Jordan Manifold<fn xml:id="wilson-1928-fn-16">Brouwer, <articletitle>Beweis des <m>n</m>-dimensionalen Jordanschen Satzes</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 314.</fn>. Let <m>P</m> be a point of <m>E</m>, <m>S_P</m> an <m>(n-1)</m>-dimensional sphere<fn xml:id="wilson-1928-fn-17">By an <m>(n-1)</m>-dimensional sphere of <m>E'</m> is understood the image in <m>E'</m> of an <m>(n-1)</m>-dimensional sphere in the representative simplex of <m>E'</m>.</fn> of <m>E'</m> of centre <m>P</m>, <m>B_\nu</m> <m>(\nu = 1, 2, \ldots)</m> a sequence of simplicial divisions<fn xml:id="wilson-1928-fn-18"><q>A. v. M.</q>, p. 101<!-- The last digit is broken in the print ("10:"); read 1. -->.</fn> of <m>B</m> in which <m>B_{\nu+1}</m> is a simplicial division of <m>B_\nu</m>, and the breadth of the simplexes of <m>B_\nu</m>
+        <!-- page 556 (PDF 562) -->
+        does not exceed <m>\frac{1}{2^\nu}</m>; assign a positive indicatrix to <m>B</m> and <m>E'</m>, determine the indicatrix of the interior of <m>S_P</m> from that of <m>E'</m><fn xml:id="wilson-1928-fn-19"><q>A. v. M.</q>, p. 100.</fn> and that of <m>S_P</m> from that of its interior<fn xml:id="wilson-1928-fn-20"><q>A. v. M.</q>, p. 108. The indicatrix of the <m>(n-1)</m>-dimensional simplex <m>A_1 A_2 \ldots A_n</m> considered as a face of the simplex <m>A_1 A_2 \ldots A_{n+1}</m> is defined to be <m>A_1, A_2, \ldots, A_n</m> where <m>A_1, A_2, \ldots, A_n, A_{n+1}</m> is the indicatrix of <m>A_1 A_2 \ldots A_{n+1}</m></fn>, and represent <m>B</m> uniquely and continuously on <m>S_P</m> by projection with centre <m>P</m>; the degree of this representation is called the order<fn xml:id="wilson-1928-fn-21">Brouwer, <articletitle>Über Jordansche Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 323, § 4.</fn> of <m>P</m> with respect to <m>B</m> in <m>E'</m>; for sufficiently great <m>\nu</m> it is identical with the difference between the number of positive and negative crossings of <m>B_\nu</m> by a segment path from the boundary of <m>E'</m> to <m>P</m>, no vertex or segment of which is in <m>B_\nu</m> and no segment of which cuts an <m>(n-2)</m>-dimensional face of <m>B_\nu</m>; this order has the value <m>\pm 1</m>.<fn xml:id="wilson-1928-fn-22">Brouwer, <articletitle>Über Jordansche Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 323, § 4, Satz 4; we have above used a particular case of this theorem.</fn>
+    </p>
+    <p>
+        Let the system of neighbourhoods of a locally simplicial manifold be replaced by an equivalent<!-- The mark of footnote 9 is printed again here ("equivalent⁹)"); the footnote is attached on PDF 559. --> system any two neighbourhoods of which having common points are contained in a single element (see remark <xref ref="wilson-1928-rem-4" text="custom">4</xref> above) and thus constitute a two-sided piece of the manifold. Consider two elements <m>E'</m> and <m>E''</m> such that <m>E' E'' \neq 0</m> and such that a third element <m>E \subset E' E''</m> exists<fn xml:id="wilson-1928-fn-23">Such an element exists when <m>E'</m> and <m>E''</m> have inner points in common; Hausdorff, Axiom (B).</fn>. The indicatrix of <m>E'</m> being assigned, that of <m>E</m> is determined so that the order of a point <m>P \subset E</m> with respect to the boundary of <m>E</m> in <m>E'</m> is <m>+1</m> and that of <m>E''</m> is so assigned that the order of <m>P</m> with respect to the boundary of <m>E</m> in <m>E''</m> is also <m>+1</m><fn xml:id="wilson-1928-fn-24">We are here using Brouwer's generalized indicatrix, <articletitle>Über Jordansche Mannigfaltigkeiten</articletitle> p. 324, § 5; for the extension of the indicatrix conception to locally simplicial manifolds 1<!-- As printed: the digit 1 for the pronoun "I" (PDF 562). --> am indebted to Prof. Brouwer personally.</fn>; this determination of the indicatrix of <m>E''</m> is then independent of the choice of the element <m>E \subset E' E''</m>, both <m>E'</m> and <m>E''</m> being contained in a single element of the manifold. Finally two arbitrary elements <m>E'</m> and <m>E''</m> of the manifold can be joined by a finite chain any two consecutive elements of which have a third element in common<fn xml:id="wilson-1928-fn-25">See remark <xref ref="wilson-1928-rem-2" text="custom">2</xref> above.</fn>; if then the indicatrix of the first element <m>E'</m> of this chain be assigned, that of the last element <m>E''</m> can be determined by successive applications of the above rule; when the indicatrix thus assigned to <m>E''</m> is independent of the chain of elements joining <m>E'</m> and <m>E''</m> the locally simplicial manifold is said to be two-sided; otherwise one sided<!-- The mark of footnote 24 is printed again here ("one sided²⁴)"); the footnote is attached above. -->.
+    </p>
+    <!-- page 557 (PDF 563) -->
+    <p>
+        If now <m>\alpha</m> be a unique continuous representation of the closed, two-sided, <m>n</m>-dimensional pseudo-manifold or simplicial manifold <m>\mu</m> on the closed, two-sided, <m>n</m>-dimensional locally simplicial manifold <m>\mu'</m>, we can define and use the simplicial division <m>\zeta</m> of <m>\mu</m>, the simplicial and modified simplicial representations <m>\beta</m> and <m>\gamma</m> respectively corresponding to <m>\zeta</m> and approximating to <m>\alpha</m>, the <q>inner simplex</q> of each element of <m>\mu'</m>, the ordinary points of these inner simplexes and the numbers <m>p</m> and <m>p'</m> of positive and negative image simplexes respectively covering an ordinary point <m>P</m> of <m>\mu'</m>, exactly as with simplicial manifolds, obtaining the results<fn xml:id="wilson-1928-fn-26"><q>A. v. M</q>, p. 101<ndash/>105.</fn>:
+    </p>
+    <!-- Original: (1.1) -->
+    <p xml:id="wilson-1928-st-1-1">
+        (1.1) The number <m>c = p - p'</m> is constant in the ordinary points of an inner simplex of <m>\mu'</m>;
+    </p>
+    <!-- Original: (1.2) -->
+    <p xml:id="wilson-1928-st-1-2">
+        (1.2) The number <m>c</m> has the same value for every simplicial approximation to <m>\alpha</m>.
+    </p>
+    <p>
+        Again let <m>E'</m> and <m>E''</m> be neighbourhoods of <m>\mu'</m> such that <m>E' E'' \neq 0</m> and let the corresponding inner simplexes <m>J'</m> and <m>J''</m> be so chosen that <m>J' J'' \neq 0</m>; construct a sequence <m>\zeta_1, \zeta_2, \ldots</m> of simplicial divisions of <m>\mu</m> for which <m>\zeta_{i+1}</m> is a simplicial division of <m>\zeta_i</m> and the maximum diameter of any element of <m>\zeta_i</m> is <m>\lt \frac{1}{2^i}</m>; if then <m>\beta_\lambda'</m> and <m>\beta_\lambda''</m> be the simplicial approximations to <m>\alpha</m> in <m>J'</m> and <m>J''</m> respectively correspondig<!-- As printed: "correspondig" (PDF 563). --> to <m>\zeta_\lambda</m>, <m>P</m> any ordinary point of <m>J'</m> and <m>J''</m> with respect to both <m>\beta_\lambda'</m> and <m>\beta_\lambda''</m>, and <m>c_\lambda'</m> and <m>c_\lambda''</m> the values of <m>(p - p')</m> at <m>P</m> for <m>\beta_\lambda'</m> and <m>\beta_\lambda''</m> respectively, it can be proved that for sufficiently great <m>\lambda</m>, <m>c_\lambda' = c_\lambda''</m><fn xml:id="wilson-1928-fn-27">W. Wilson, <articletitle>Representation of a simplicial manifold on a locally simplicial manifold</articletitle>, <pubtitle>Amsterdam Proceedings</pubtitle> 29 (1926), p. 1129 sqq.; for the leading idea of the proof there given the writer was indebted to a remark of Prof. Brouwer.</fn>, and hence that <mdash/>
+    </p>
+    <!-- Original: (1.3) -->
+    <p xml:id="wilson-1928-st-1-3">
+        (1.3) The number <m>c</m> has the same value in the ordinary points of every inner simplex of the locally simplicial manifold <m>\mu'</m>.<!-- The mark of footnote 27 is printed again here; the footnote is attached above. -->
+    </p>
+    <p>
+        As with <xref ref="wilson-1928-st-1-1" text="custom">(1.1)</xref> and <xref ref="wilson-1928-st-1-2" text="custom">(1.2)</xref>, the results <xref ref="wilson-1928-st-1-4" text="custom">(1.4)</xref> and <xref ref="wilson-1928-st-1-5" text="custom">(1.5)</xref> beneath, follow exactly as for simplicial manifolds<fn xml:id="wilson-1928-fn-28"><q>A. v. M.</q>, p. 106.</fn>:
+    </p>
+    <!-- Original: (1.4) -->
+    <p xml:id="wilson-1928-st-1-4">
+        (1.4) When the image of <m>\mu</m> under <m>\alpha</m> is not everywhere dense in <m>\mu'</m>, the degree <m>c</m> is zero;
+    </p>
+    <!-- Original: (1.5) -->
+    <p xml:id="wilson-1928-st-1-5">
+        (1.5) If <m>\mu'</m> be one-sided or open <m>c</m> is zero.
+    </p>
+    <p>
+        With <xref ref="wilson-1928-st-1-1" text="custom">(1.1)</xref>, <xref ref="wilson-1928-st-1-2" text="custom">(1.2)</xref>, <m>\ldots</m>, <xref ref="wilson-1928-st-1-5" text="custom">(1.5)</xref>, the fundamental theorem<fn xml:id="wilson-1928-fn-29"><q>A. v. M.</q>, p. 106, Satz 1; see footnote <xref ref="wilson-1928-fn-13" text="custom">13)</xref> above.</fn> is established for the case where <m>\mu'</m> is locally simplicial and <m>\mu</m> a pseudo or a simplicial manifold.
+    </p>
+    </subsection>
+    </section>
+
+    <!-- page 558 (PDF 564) -->
+    <!-- Original: Part I. Representation of locally simplicial manifolds on each other. -->
+    <section xml:id="wilson-1928-part-1">
+    <title>Representation of locally simplicial manifolds on each other</title>
+
+    <!-- Original: § 2. -->
+    <subsection xml:id="wilson-1928-art-2">
+    <title/>
+    <p>
+        The object of the following investigation is to establish the fundamental theorem<!-- The mark of footnote 13 is printed again here ("theorem¹³)"); the footnote is attached on PDF 561. --> and define the degree<!-- The mark of footnote 13 is printed again here ("degree¹³)"). --> of representation for the case when both manifolds way<!-- As printed: "way" for "may" (PDF 564). --> be only locally simplicial. It is required to prove the
+    </p>
+    <!-- Original: Theorem 1. -->
+    <theorem xml:id="wilson-1928-thm-1">
+        <statement>
+            <p>
+                To any closed, two-sided, <m>n</m>-dimensional, locally simplicial manifold <m>M</m>, there can be assigned a closed, two-sided, <m>n</m>-dimensional pseudo-manifold <m>\mu</m> and a unique, continuous representation of <m>\mu</m> on <m>M</m> of degree <m>+1</m>, that is, such that the image of <m>\mu</m> covers <m>M</m> once positively.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Among the countably infinite system of <m>n</m>-dimensional neighbourhoods defining the manifold <m>M</m>, a finite subset <m>E_1, E_2, \ldots, E_m</m> exists such that <m>E_1 + E_2 + \cdots + E_m \supset M</m> and <m>E_i</m> contains points of <m>E_1 + E_2 + \cdots + E_{i-1}</m>, <m>(i = 2, 3, \ldots, m)</m><fn xml:id="wilson-1928-fn-30">Tibor Radó, loc. cit., Hilfsatz 1; see also remark <xref ref="wilson-1928-rem-2" text="custom">2</xref> in the introduction.</fn>; in each element <m>E_i</m> there can then be assigned <m>m</m> simplexes <m>J_{i1}, J_{i2}, \ldots, J_{im}</m> such that <m>J_{i1}</m>, is an inner simplex of <m>E_i</m>, <m>J_{i2}</m> an inner simplex of <m>J_{i1}</m>, and so on, such that <m>J_{1m} + J_{2m} + \cdots + J_{mm} \supset M</m> and further such that <m>J_{im}</m> and <m>J_{jm}</m> have points in common when this is the case for <m>E_i</m> and <m>E_j</m>. Consider a simplicial division <m>\zeta_1</m> of <m>E_1</m> into the set of simplexes
+        <md>
+            <mrow>M^{(1)} \equiv \{U_i\} + \{V_i\}</mrow>
+        </md>
+        of which each <m>V_i</m> is contained in <m>E_2</m> and each <m>U_i</m> contains points not in <m>E_2</m>; let this division be of such fineness that when any simplex of <m>M^{(1)}</m> contains a point of <m>J_{i1}</m> it is contained in <m>E_i</m> and when it contains a point of <m>J_{i2}</m> it is contained in <m>J_{i1}</m>, and so on, <m>(i = 1, 2, \ldots, m)</m>. Assign a positive indicatrix in the manifold <m>M</m> and thereby, by the method described in the introduction, to each <m>U_i</m> and <m>V_i</m> so that <m>\{U_i\} + \{V_i\}</m> covers <m>E_1</m> once positively. The division <m>\zeta_1</m> is such that no <m>U_i</m> can contain a point of <m>J_{21}</m> for otherwise it would be contained in <m>E_2</m>; it follows that <m>\{V_i\}</m> covers <m>E_1 J_{21}</m> once positively. Let <m>V_i^{(2)}</m> be the simplicial image of <m>V_i</m> in <m>E_2</m><fn xml:id="wilson-1928-fn-31">That is, <m>V_i^{(2)}</m> is a simplex of <m>E_2</m> with the same vertices as <m>V_i</m>; we recall (footnote <xref ref="wilson-1928-fn-14" text="custom">14)</xref> above) that a simplex of <m>E_2</m> is the image in <m>E_2</m> of a simplex in the representative simplex of <m>E_2</m>.</fn> and assign as its indicatrix the positive indicatrix of <m>V_i</m> in <m>M^{(1)}</m>; when <m>P</m> is a point of <m>E_2</m> it is said to be covered once positively or negatively by <m>V_i^{2}</m><!-- As printed: V_i^2, without the brackets of V_i^{(2)}, here and in the next line (PDF 564). --> according as the indicatrix just determined for <m>V_i^{2}</m> is positive or nega<!-- page 559 (PDF 565) -->tive respectively in <m>E_2</m>. The boundary<fn xml:id="wilson-1928-fn-32">By the boundary of a set of simplexes among which the incidence relations are assigned is understood the set of those <m>(n-1)</m>-dimensional faces which are incident with only one simplex.</fn> of <m>\{V_i\}</m> consists of two sets of <m>(n-1)</m>-dimensional faces <m>\{F_u\}</m> and <m>\{F_v\}</m>, each face <m>F_u</m> being common to a simplex <m>U_i</m> and a simplex <m>V_j</m> while each <m>F_v</m> belongs only to a simplex <m>V_j</m>; let <m>F_u^{(2)}</m> and <m>F_v^{(2)}</m> be the corresponding faces of <m>\{V_i^{(2)}\}</m>. Since <m>U_i</m> contains no point of <m>J_{21}</m>, it follows for a sufficiently fine division <m>\zeta_1</m> that
+    </p>
+    <p>
+        (a) <m>\{F_u^{(2)}\}</m> contains no point of <m>J_{21}</m>. Again, since <m>\{U_i\} + \{V_i\}</m> covers <m>E_1</m> once positively and <m>F_v</m> is in the boundary of <m>\{U_i\} + \{V_i\}</m>, we have, for a sufficiently fine division <m>\zeta_1</m>
+    </p>
+    <p>
+        (b) <m>\{F_v^{(2)}\}</m> contains no point of <m>J_{11}</m>.
+    </p>
+    <p>
+        From (a) and (b) we see that the boundary <m>\{F_u^{(2)}\} + \{F_v^{(2)}\}</m> of <m>\{V_i^{(2)}\}</m> contains no point of <m>J_{11} J_{21}</m> so that the number <m>c</m> for the simplicial representation <m>\{V_i^{(2)}\}</m> has the same value in the ordinary points of <m>J_{11} J_{21}</m>; buth<!-- As printed: "buth" (PDF 565). --> for the identical simplicial representation <m>\{V_i\}</m>, <m>c</m> has the value <m>+1</m> in <m>E_1 J_{21}</m>, therefore from <xref ref="wilson-1928-st-1-3" text="custom">(1.3)</xref> for the case where <m>c = +1</m>, the value of <m>c</m> for the representation <m>\{V_i^{(2)}\}</m> is <m>+1</m> for all ordinary points of <m>J_{11} J_{21}</m>, i. e.,
+    </p>
+    <!-- Original: (2.1) -->
+    <p xml:id="wilson-1928-st-2-1">
+        (2.1) <m>\{V_i^{(2)}\}</m> covers <m>J_{11} J_{21}</m> once positively.
+    </p>
+    <p>
+        Consider a simplicial division <m>\zeta_2</m> of <m>E_2</m> into the set of simplexes
+        <md>
+            <mrow>\{X_i\} + \{Y_i\} \text{ and other simpexes,}</mrow>
+        </md>
+        <!-- As printed: "simpexes" in the display (PDF 565). -->
+        satisfying the following conditions <mdash/>
+    </p>
+    <!-- Original: (2.2) -->
+    <p xml:id="wilson-1928-st-2-2">
+        (2.2) Each <m>V_i^{(2)}</m> is composed of one or more of the <m>X_i</m> and each <m>X_i</m> is contained in one or more of the <m>V_i^{(2)}</m>;
+    </p>
+    <!-- Original: (2.3) -->
+    <p xml:id="wilson-1928-st-2-3">
+        (2.3) <m>\{X_i\} + \{Y_i\} \supset J_{21}</m>, i. e., the boundary of <m>\{X_i\} + \{Y_i\}</m> is contained in <m>E_2 - J_{21}</m>;
+    </p>
+    <!-- Original: (2.4) -->
+    <p xml:id="wilson-1928-st-2-4">
+        (2.4) When any simplex <m>X_i</m> or <m>Y_i</m> contains a point of <m>J_{h1}</m> or of <m>J_{h,k+1}</m> it is contained in <m>E_h</m> or <m>J_{h,k}</m> respectively, <m>(h = 1, 2, \ldots, m;\ k = 1, 2, \ldots, m-1)</m>
+    </p>
+    <!-- Original: (2.5) -->
+    <p xml:id="wilson-1928-st-2-5">
+        (2.5) Each <m>Y_i</m> contains points of <m>J_{21}</m>.
+    </p>
+    <p>
+        This simplicial division is constructed as follows <mdash/>
+    </p>
+    <p>
+        Let <m>\pi_1, \pi_2, \ldots, \pi_\lambda</m> be the intersections with <m>E_2</m> of those flat <m>(n-1)</m>-dimensional spaces containing the <m>(n-1)</m>-dimensional faces of the simplexes <m>V_i^{(2)}</m>. In each two dimensional face of <m>E_2</m> containing points of <m>\pi_1</m> take a point of <m>\pi_1</m> and in those of the remaining two dimensional faces of <m>E_2</m> which have one or more divided edges take an arbitrary point; from the points thus introduced, by projection on the already constructed
+        <!-- page 560 (PDF 566) -->
+        simplicial division of the edges, we obtain a simplicial division of certain of the 2-dimensional faces<fn xml:id="wilson-1928-fn-33">Use is being here made of the <q>gemischte Zerlegung</q> of Brouwer, <articletitle>Erweiterung des Definitionsbereichs einer stetigen Funktion</articletitle>, <pubtitle>Math. Annalen</pubtitle> 79, p. 210.</fn>; the remaining 2-dimensional faces are undivided. Supose<!-- As printed: "Supose" (PDF 566). --> this process to have been carried out for the <m>p</m>-dimensional faces, <m>p = 2, 3, \ldots, h-1</m> in succession, and proceed thus: in each <m>h</m>-dimensional face of <m>E_2</m> containing points of <m>\pi_1</m> take a point of <m>\pi_1</m> and in those of the remaining <m>h</m>-dimensional faces which have one or more divided <m>(h-1)</m>-dimensional faces take an arbitrary point; from the points thus introduced, by projection on the already constructed simplicial division of the <m>(h-1)</m>-dimensional faces, we obtain simplicial divisions of certain of the <m>h</m>-dimensional faces; the remaining <m>h</m>-dimensional faces are undivided. Proceeding in this way for <m>p = h+1, h+2, \ldots, n</m>, a simplicial division of <m>E_2</m> is obtained<!-- The mark of footnote 33 is printed again here ("obtained³³)"); the footnote is attached above. -->. Proceed with <m>\pi_2</m> and each of the component simplexes of <m>E_2</m> in the same way as with <m>\pi_1</m> and <m>E_2</m> thus obtaining a second subdivision of <m>E_2</m>; and so on with <m>\pi_3, \pi_4, \ldots</m>, and <m>\pi_\lambda</m>; the simplexes of the <m>\lambda^{\text{th.}}</m> division are now further divided and if this further division be sufficiently fine, those of its simplexes each of which is contained in one or more of the <m>V_i^{(2)}</m> are the <m>X_i</m> required, and those of the remaining simplexes which contain points of <m>J_{21}</m> are the <m>Y_i</m> required. Let each <m>X_j</m> be counted once for each <m>V_i^{(2)}</m> containing it and written <m>V_{ij}^{(2)}</m>, the indicatrix of <m>V_{ij}^{(2)}</m><!-- The opening bracket of the superscript is broken in the print ("V_ij^2)"). --> being determined from that of <m>V_i^{(2)}</m> by the rule for simplicial manifolds; <m>V_{ij}^{(2)}</m> coincides with <m>X_j</m> in <m>E_2</m> and is said to cover <m>X_j</m> positively or negatively according as its indicatrix is positive or negative respectively in <m>E_2</m>. Thus the simplex <m>V_i^{(2)}</m>, when composed of the simplexes <m>X_j, X_k, \ldots, X_l</m><!-- UNREADABLE: PDF page 566, the subscript of the second X is lost in the print (only a speck remains); k is supplied from the list V_ij, V_ik, ..., V_il that follows. --> of <m>E_2</m>, is divided into the simplexes <m>V_{ij}^{(2)}, V_{ik}^{(2)}, \ldots, V_{il}^{(2)}</m>; and the simplex <m>X_i</m>, when contained in <m>V_j^{(2)}, V_k^{(2)}, \ldots, V_l^{(2)}</m><!-- The closing bracket of the last superscript is broken in the print ("V_l^(2,"). -->, is covered by <m>V_{ji}^{(2)}, V_{ki}^{(2)}, \ldots, V_{li}^{(2)}</m>. An <m>h</m>-dimensional face of <m>V_{ij}^{(2)}</m> is said to cover that <m>h</m>-dimensional face of <m>X_j</m> with which it coincides in <m>E_2</m>. Referring to the definition of the <m>V_i^{(2)}</m> we see that <m>V_i</m> is also the simplicial image of <m>V_i^{(2)}</m> in <m>E_1</m>; let <m>V_{ij}</m> be the image of <m>V_{ij}^{(2)}</m> in <m>V_i</m>, divide each <m>U_i</m> into simplexes <m>U_{ij}</m> so that the set of simplexes <m>\{U_{ij}\} + \{V_{ij}\}</m> is a simplicial division of <m>\{U_i\} + \{V_i\}</m><fn xml:id="wilson-1928-fn-34">Again by means of Brouwer's <q>gemischte Zerlegung</q>; in this case, for <m>h = 1, 2, \ldots, (n-1)</m> in succession, in each <m>(h+1)</m>-dimensional simplex of <m>\{U_i\}</m> not yet divided but having one or more divided <m>h</m>-dimensional faces, take an arbitrary point and proceed as in the construction of <m>\zeta_2</m> above.</fn> and determine the positive indicatrix of <m>U_{ij}</m> and <m>V_{ij}</m> from that of <m>U_i</m> and <m>V_i</m> respectively; then
+        <md>
+            <mrow xml:id="wilson-1928-eq-2-6">\{U_{ij}\} + \{V_{ij}\} \text{ covers } E_1 \text{ once positively.} \tag{2.6}</mrow>
+        </md>
+        The incidence relations among the <m>V_{ij}^{(2)}</m> are defined to be the same as
+        <!-- page 561 (PDF 567) -->
+        those among the corresponding <m>V_{ij}</m>, that is, any two simplexes <m>V_{ij}^{(2)}</m> and <m>V_{kl}^{(2)}</m> have an <m>h</m>-dimensional face in common when, and only when, this is the case for <m>V_{ij}</m> and <m>V_{kl}</m>; for example <m>V_{ji}^{(2)}</m> and <m>V_{ki}^{(2)}</m> may have no common face although both covering the same simplex <m>X_i</m>. Let it be ensured by an arbitrarily small diplacement<!-- As printed: "diplacement" (PDF 567). --> of the vertices of <m>M^{(1)}</m> that no <m>(n-1)</m>-dimensional face of <m>\{X_i\} + \{Y_i\}</m> is covered by more than one boundary face of the set <m>\{V_{ij}^{(2)}\}</m>; if then, of the simplexes <m>V_{ij}^{(2)}</m> covering a variable point <m>x</m> of <m>E_2</m>, <m>p</m> are positive and <m>q</m> negative in <m>E_2</m>, the number <m>(p - q)</m> remains constant or changes by unity when <m>x</m> crosses a face of <m>\{X_i\} + \{Y_i\}</m> according as this face is not or is covered by a boundary face of <m>\{V_{ij}^{(2)}\}</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 3. -->
+    <subsection xml:id="wilson-1928-art-3">
+    <title/>
+    <p>
+        When the simplex <m>X_i</m> contains points of <m>J_{11} J_{21}</m> the numbers <m>p</m> and <m>q</m> of positive and negative covering simplexes <m>V_{ji}^{(2)}</m> are, by <xref ref="wilson-1928-st-2-1" text="custom">(2.1)</xref>, such that <m>(p - q) = +1</m>. When <m>X_i</m> contains no point of <m>J_{11} J_{21}</m>, <m>(p - q)</m> may differ from <m>+1</m>; in this case let <m>r</m> be such that
+        <md>
+            <mrow xml:id="wilson-1928-eq-3-1">p - q + r = +1 \tag{3.1}</mrow>
+        </md>
+        and, <m>c</m> being the absolute value of <m>r</m>, count each simplex <m>X_i</m> which contains points of <m>J_{21}</m> a further <m>c</m> times<fn xml:id="wilson-1928-fn-35">This multiplication of elements was suggested by the duplication of elements used by Brouwer. <articletitle>Transformations of Projective Spaces</articletitle>, <pubtitle>Amsterdam Proceedings</pubtitle> 29 (1926), No. 6.</fn> positively or negatively with respect to <m>E_2</m> according as <m>r</m> is positive or negative respectively, writing the new simplexes <m>X_{i1}, X_{i2}, \ldots, X_{ic}</m>.<!-- The page shows four dots and no comma before X_ic. -->
+    </p>
+    <p>
+        A simplex <m>X_{ij}</m> coincides with <m>X_i</m> in <m>E_2</m> and in conformity with the previous terminology, is said to cover <m>X_i</m> positively or negatively according as the indicatrix assigned to it is positive or negative respectively in <m>E_2</m>; similarly an <m>h</m>-dimensional face of <m>X_{ij}</m> is said to cover that face of <m>X_i</m> with which it coincides in <m>E_2</m>. Any simplex <m>X_i</m> which contains points of <m>J_{21}</m> is thus covered once positively by the set simplexes, <m>p + q + c</m> in number, <m>V_{ji}^{(2)}, V_{ki}^{(2)}, \ldots, V_{li}^{(2)}, X_{i1}, X_{i2}, \ldots, X_{ic}</m>.
+    </p>
+    <p>
+        Finally cover each <m>Y_i</m> by a simplex <m>Y_{i1}</m> which is positive in <m>E_2</m>. The set of simplexes
+        <md>
+            <mrow>M^{(2)} \equiv \{V_{ij}^{(2)}\} + \{X_{ij}\} + \{Y_{i1}\}</mrow>
+        </md>
+        then covers <m>J_{21}</m> once positively.
+    </p>
+    </subsection>
+
+    <!-- Original: § 4. -->
+    <subsection xml:id="wilson-1928-art-4">
+    <title/>
+    <p>
+        The incidence relations among the simplexes of <m>M^{(2)}</m> must now be so assigned that the boundary of <m>M^{(2)}</m> is contained in <m>E_2 - J_{21}</m>. For each
+        <!-- page 562 (PDF 568) -->
+        <m>(n-1)</m>-dimensional face <m>F</m> of <m>\{X_i\} + \{Y_i\}</m> we assign the incidence relations among those simplexes of <m>M^{(2)}</m> having <m>(n-1)</m>-dimensional faces covering <m>F</m>.
+    </p>
+    <p>
+        The incidence relations among the <m>Y_{i1}</m> are defined to be the same as those among the corresponding <m>Y_i</m>, <em>i. e.</em>, when two simplexes <m>Y_i</m> and <m>Y_j</m> have an <m>h</m>-dimensional face in common the simplexes <m>Y_{i1}</m> and <m>Y_{j1}</m> have a common <m>h</m>-dimensional face covering the first mentioned face; thus it is only necessary to consider the case when <m>F</m> is a face of <m>\{X_i\}</m>.
+    </p>
+    <p>
+        (a) Let <m>F</m> be a boundary face of <m>\{X_i\} + \{Y_i\}</m> belonging to a simplex <m>X_j</m>; the numbers <m>p, q</m>, and <m>c</m> of covering simplexes for <m>X_j</m> are written <m>p_j, q_j</m>, and <m>c_j</m>.
+    </p>
+    <p>
+        1. Let <m>F</m> be covered by a boundary face <m>\Gamma</m> of <m>\{V_{ij}^{(2)}\}</m> belonging to the simplex <m>V_{ij}^{(2)}</m> only; then <m>p_j - q_j = +1</m> or <m>-1</m><fn xml:id="wilson-1928-fn-36">Since the values of <m>p_j - q_j</m> on different sides of <m>F</m> differ by unity, and on that side of <m>F</m> not in <m>X_j</m> both numbers <m>p</m> and <m>q</m> are zero.</fn> according as <m>V_{ij}^{(2)}</m> is positive or negative in <m>E_2</m> respectively. When <m>p_j - q_j</m> is <m>+1</m>, <m>\Gamma</m> is defined to belong to <m>V_{ij}^{(2)}</m> only and is thus a boundary face of <m>M^{(2)}</m>. When <m>p_j - q_j = -1</m> and <m>X_j</m> contains no point of <m>J_{21}</m> there are no simplexes <m>X_{jk}</m> covering <m>X_j</m> and <m>\Gamma</m> is again defined to belong only to <m>V_{ij}^{(2)}</m> and is again a boundary face of <m>M^{(2)}</m>. When <m>p_j - q_j = -1</m> and <m>X_j</m> contains points of <m>J_{21}</m>, then <m>X_j</m> is covered by two positive (in <m>E_2</m>) simplexes <m>X_{j1}</m> and <m>X_{j2}</m>; in this case <m>\Gamma</m> is assigned to be a common face of <m>V_{ij}^{(2)}</m> and <m>X_{j1}</m> covering <m>F</m>, while that face of <m>X_{j2}</m> which covers <m>F</m> is assigned to belong to <m>X_{j2}</m> only and thus to be a boundary face of <m>M^{(2)}</m>.
+    </p>
+    <p>
+        2. When <m>F</m> is not covered by a boundary face of <m>\{V_{ij}^{(2)}\}</m>, those <m>(n-1)</m>-dimensional faces of the covering simplexes <m>X_{jk}</m> (when the latter exist) which cover <m>F</m> are defined to be boundary faces of <m>M^{(2)}</m>.
+    </p>
+    <p>
+        The boundary faces of <m>M^{(2)}</m> above defined cover a boundary face <m>F</m> of <m>\{X_i\} + \{Y_i\}</m> and are therefore, by <xref ref="wilson-1928-st-2-3" text="custom">(2.3)</xref>, contained in <m>E_2 - J_{21}</m>.
+    </p>
+    <p>
+        (b) Let <m>F</m> be a boundary face of <m>\{X_i\}</m>, but not of <m>\{X_i\} + \{Y_i\}</m>, common to the two simplexes <m>X_j</m> and <m>Y_i</m>.
+    </p>
+    <p>
+        1. Let <m>F</m> be covered by a boundary face <m>\Gamma</m> of <m>\{V_{ij}^{(2)}\}</m> belonging to <m>V_{ij}^{2}</m><!-- As printed: V_ij^2, without brackets (PDF 568). --> only. When <m>V_{ij}^{(2)}</m> is positive in <m>E_2</m>, <m>p_j - q_j = +1</m> and thus there are no simplexes <m>X_{jk}</m> covering <m>X_j</m>. <m>\Gamma</m> is then defined as the common face of <m>V_{ij}^{(2)}</m> and <m>Y_{i1}</m> covering <m>F</m>. When <m>V_{ij}^{(2)}</m> is negative in <m>E_2</m>, <m>p_j - q_j = -1</m> and when <m>X_j</m> contains points of <m>J_{21}</m> there are two simplexes <m>X_{j1}</m> and <m>X_{j2}</m> covering <m>X_j</m> and positive in <m>E_2</m>; <m>\Gamma</m> is then assigned as a common face of <m>V_{ij}^{(2)}</m> and <m>X_{j1}</m>, while <m>X_{j2}</m> and <m>Y_{i1}</m> are defined to have a common face which covers <m>F</m>; when <m>X_j</m> contains no point of <m>J_{21}</m> so that there are no covering simplexes <m>X_{j1}, X_{j2}, \ldots</m>, then <m>\Gamma</m> and that face of <m>Y_{i1}</m> which covers
+        <!-- page 563 (PDF 569) -->
+        <m>F</m> are assigned as boundary faces of <m>M^{(2)}</m>, <em>i. e.</em>, belonging only to <m>V_{ij}^{(2)}</m> and <m>Y_{i1}</m> respectively.
+    </p>
+    <p>
+        2. When <m>F</m> is not covered by a boundary face of <m>\{V_{ij}^{(2)}\}</m>, <m>p_j - q_j = 0</m>. When <m>X_j</m> contains no point of <m>J_{21}</m> there are no covering simplexes <m>X_{jk}</m> and that face of <m>Y_i</m> which covers <m>F</m> is defined to belong to <m>Y_{i1}</m> only, and thus to be a boundary face of <m>M^{(2)}</m>; when <m>X_j</m> contains points of <m>J_{21}</m> there is one covering simplex <m>X_{j1}</m> which is positive in <m>E_2</m>, and <m>X_{j1}</m> and <m>Y_{i1}</m> are defined to have a common face covering <m>F</m>. In both 1. and 2. the boundary faces of <m>M^{(2)}</m> cover a face of a simplex <m>X_j</m> containing no point of <m>J_{21}</m> and are therefore contained in <m>E_2 - J_{21}</m>.
+    </p>
+    <p>
+        (c) Let <m>F</m> be the common face of <m>X_i</m> and <m>X_j</m>.
+    </p>
+    <p>
+        1. When <m>F</m> is covered by a boundary face <m>F</m><!-- As printed: F, where the letter Γ is used for this face elsewhere (PDF 569). --> of <m>\{V_{ij}^{(2)}\}</m> it is sufficient to consides<!-- As printed: "consides" (PDF 569). --> the case when <m>\Gamma</m> belongs to a simplex <m>V_{ki}^{(2)}</m> covering <m>X_i</m>. Since <m>p_i - q_i</m> and <m>p_j - q_j</m> differ by unity the covering simplexes <m>X_{i1}, X_{i2}, \ldots, X_{j1}, X_{jc_j}</m><!-- As printed: the list reads X_i1, X_i2, ..., X_j1, X_jc_j (PDF 569). --> when they exist, have all the same sign in <m>E_2</m>; when this sign is that of <m>V_{ki}^{(2)}</m> the incidence relations are assigned so that
+        <md>
+            <mrow>\amp V_{ki}^{(2)} \text{ and } X_{j1} \text{ have a common face } \Gamma \text{ covering } F,</mrow>
+            <mrow>\amp X_{i1} \text{ and } X_{j2} \text{ have a common face covering } F,</mrow>
+        </md>
+        and so on, until either the simplexes <m>V_{ki}^{(2)}, X_{i1}, \ldots, X_{ic_i}</m> or <m>X_{j1}, X_{j2}, \ldots, X_{jc_j}</m> are exhausted; those faces of the simplexes left over which cover <m>F</m> are then defined to be boundary faces of <m>M^{(2)}</m>; when the above mentioned sign differs from that of <m>V_{ki}^{(2)}</m>, the incidence relations are assigned that
+        <md>
+            <mrow>\amp V_{ki}^{(2)} \text{ and } X_{i1} \text{ have the common face } \Gamma \text{ covering } F,</mrow>
+            <mrow>\amp X_{j1} \text{ and } X_{i2} \text{ have a common face covering } F,</mrow>
+        </md>
+        and so on, until either the simplexes <m>V_{ki}^{(2)}, X_{j1}, X_{j2}, \ldots, X_{jc_j}</m> or <m>X_{i1}, X_{i2}, \ldots, X_{ic_i}</m> are exhausted; those faces of the simplexes left over which cover <m>F</m> are then defined to be boundary faces of <m>M^{(2)}</m>; from <xref ref="wilson-1928-eq-3-1" text="custom">(3.1)</xref> there are only simplexes left over when either <m>X_i</m> or <m>X_j</m> contains no points of <m>J_{21}</m>, <em>i. e.</em>, only when <m>F</m> is contained in <m>E_2 - J_{21}</m>; hence the boundary faces of <m>M^{(2)}</m> just defined are contained in <m>E_2 - J_{21}</m>.
+    </p>
+    <p>
+        2. When <m>F</m> is not covered by a boundary face of <m>\{V_{ij}^{(2)}\}</m>, the incidence relations among the covering simplexes <m>X_{i1}, X_{i2}, \ldots, X_{ic_i}, X_{j1}, X_{j2}, \ldots, X_{jc_j}</m> are so assigned that:
+        <md>
+            <mrow>\amp X_{i1} \text{ and } X_{j1} \text{ have a common face covering } F,</mrow>
+            <mrow>\amp X_{i2} \text{ and } X_{j2} \text{ have a common face covering } F,</mrow>
+        </md>
+        and so on until either the set <m>X_{i1}, X_{i2}, \ldots, X_{ic_i}</m> or the set <m>X_{j1}, X_{j2}, \ldots, X_{jc_j}</m> is exhausted, when, of the simplexes left over those faces which cover <m>F</m> are defined to be boundary faces of <m>M^{(2)}</m>; again from <xref ref="wilson-1928-eq-3-1" text="custom">(3.1)</xref>, there are
+        <!-- page 564 (PDF 570) -->
+        only such simplexes left over when either <m>X_i</m> or <m>Y_j</m>, and thus <m>F</m>, contains no point of <m>J_{21}</m>, hence the boundary faces thereby defined are contained in <m>E_2 - J_{21}</m>.
+    </p>
+    <p>
+        Thus the boundary of <m>M^{(2)}</m> is contained in <m>E_2 - J_{21}</m>; further, any two simplexes of <m>M^{(2)}</m> have either no point or an <m>h</m>-dimensional face in common, <m>(h = 0, 1, \ldots, n-1)</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 5. -->
+    <subsection xml:id="wilson-1928-art-5">
+    <title/>
+    <p>
+        To each simplex of <m>M^{(2)}</m> there has already been assigned a unique indicatrix, namely such that <m>M^{(2)}</m> covers <m>J_{21}</m> once positively; call this indicatrix the positive indicatrix. Referring to the above assignment of incidence relations we now see that this indicatrix is of opposite or the same sign in <m>E_2</m> for simplexes of common face according as they cover the same simplex or adjacent simplexes of <m>\{X_i\} + \{Y_i\}</m>; but this relation between the signs in <m>E_2</m> of indicatrices of elements with a common face is that given by the the<!-- As printed: "the the" (PDF 570). --> usual rule for simplicial manifolds, hence, given the indicatrix of an element of <m>M^{(2)}</m>, this rule determines also a unique indicatrix for each element of <m>M^{(2)}</m> which can be joined to the first element by a chain consecutive elements of which have a common face, <em>i. e.</em>, <m>M^{(2)}</m> is two sided. Further the above argument shows that when a positive indicatrix is assigned to one element of <m>M^{(2)}</m> the unique indicatrix thereby determined for every element of <m>M^{(2)}</m> which can be joined to the first mentioned element by a chain of elements of the type above used, is the above defined positive indicatrix.
+    </p>
+    <p>
+        The vertices of <m>\{V_{ij}^{(2)}\}</m> are now displaced into the corresponding vertices of <m>\{V_{ij}\}</m> whereby certain vertices of <m>\{X_{ij}\} + \{Y_{i1}\}</m> are also displaced; let <m>\overline{V}_{ij}^{(2)}</m>, <m>\overline{X}_{ij}</m> and <m>\overline{Y}_{i1}</m> be the resulting modified simplicial images in <m>E_2</m> of <m>V_{ij}^{(2)}</m>, <m>X_{ij}</m> and <m>Y_{i1}</m> respectively, the indicatrices of these new simplexes being derived from those of the corresponding old simplexes by writing the new vertices in place of the old; then writing
+        <md>
+            <mrow>\overline{M}^{(2)} \equiv \{\overline{V}_{ij}^{(2)}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\},</mrow>
+        </md>
+        we have from the above properties of <m>M^{(2)}</m> <mdash/>
+    </p>
+    <!-- Original: (5.1) -->
+    <p xml:id="wilson-1928-st-5-1">
+        (5.1) <m>\overline{M}^{(2)}</m> is two-sided; any two of its simplexes have either no point or an <m>h</m>-dimensional face in common and for sufficiently fine <m>\zeta_1</m> and <m>\zeta_2</m>
+    </p>
+    <!-- Original: (5.2) -->
+    <p xml:id="wilson-1928-st-5-2">
+        (5.2) The boundary of <m>\overline{M}^{(2)}</m> is contained in <m>E_2 - J_{22}</m>, <em>i. e.</em>, <m>\overline{M}^{(2)}</m> covers <m>J_{22}</m> once positively.
+    </p>
+    <p>
+        We now prove that any simplex <m>X_{ij}</m> or <m>Y_{i1}</m> of <m>M^{(2)}</m> can be joined to a simplex of <m>\{V_{ij}^{(2)}\}</m> by a chain in <m>M^{(2)}</m> consecutive simplexes of which have an <m>(n-1)</m>-dimensional face in common. Consider first any simplex <m>X_{ij}</m> and a simplex <m>V_{hk}^{(2)}</m> which contains points of <m>J_{11} J_{22}</m>; these two sim<!-- page 565 (PDF 571) -->plexes cover the simplexes <m>X_i</m> and <m>X_k</m> of <m>\{X_i\} + \{Y_i\}</m> respectively, which (by <xref ref="wilson-1928-st-2-5" text="custom">2.5</xref>) can be joined by a chain of simplexes of <m>\{X_i\} + \{Y_i\}</m>; let this chain be written
+        <md>
+            <mrow>X_i, X_1, X_2, \ldots, X_\alpha,\ Y_1, Y_2, \ldots, Y_\beta, \ldots,\ \Delta_\gamma,\ X_k,</mrow>
+        </md>
+        consecutive simplexes having a common <m>(n-1)</m>-dimensional face and <m>\Delta_\gamma</m> being a simplex <m>X_\gamma</m> or <m>Y_\gamma</m>; further, since <m>V_{hk}^{(2)}</m> contains points of <m>J_{22}</m>, this chain may be so chosen that each face common to two consecutive simplexes contains points of <m>J_{21}</m> and is therefore not covered by a boundary face of <m>M^{(2)}</m>. Referring to the incidence relations in <m>M^{(2)}</m> we see that no two simplexes <m>X_{lm}</m> and <m>X_{ln}</m> covering the same simplex <m>X_l</m> have a common <m>(n-1)</m>-dimensional face; hence <m>X_{ij}</m> has either a common face with a simplex <m>V_{\lambda i}^{(2)}</m> covering <m>X_i</m>, or with a simplex <m>V_{\lambda 1}^{(2)}</m> covering <m>X_1</m>, or with a simplex <m>X_{1r}</m> covering <m>X_1</m>; we have thus a chain <m>X_{ij}, V_{\lambda i}^{(2)}</m>, or a chain <m>X_{ij}, V_{\lambda 1}^{(2)}</m>, or a chain <m>X_{ij}, X_{1r}</m>; in the last case <m>X_{1r}</m> has a common face with some simplex <m>V_{\lambda 1}^{(2)}</m> or <m>V_{\lambda 2}^{(2)}</m> covering <m>X_1</m> or <m>X_2</m> respectively, or with a simplex <m>X_{2s}</m> covering <m>X_2</m>, so that we have one of the chains <m>X_{ij}, X_{1r}, V_{\lambda 1}^{(2)}</m>, or <m>X_{ij}, X_{1r}, V_{\lambda 2}^{(2)}</m> or <m>X_{ij}, X_{1r}, X_{2s}</m>; continuing this process, and noting that <m>X_{\alpha t}</m> has a common face either with some simplex <m>V_{\lambda\alpha}^{(2)}</m> covering <m>X_\alpha</m> or with <m>Y_{11}</m>, that <m>Y_{11}</m> has a common face with <m>Y_{21}</m> and so on, we either obtain a chain containing a simplex of <m>\{V_{ij}^{(2)}\}</m> before reaching <m>X_k</m> or the chain
+        <md>
+            <mrow>X_{ij},\ X_{1r},\ X_{2s},\ \ldots,\ X_{\alpha t},\ Y_{11},\ \ldots,\ Y_{\beta 1},\ \Delta_{\gamma p},\ V_{hk}^{(2)}</mrow>
+        </md>
+        (where <m>\Delta_{\gamma p}</m> is <m>X_{\gamma p}</m> or <m>Y_{\gamma 1}</m>) joining <m>X_{ij}</m> and <m>V_{hk}^{(2)}</m>. In the same way, a chain joining any simplex <m>Y_{i1}</m> to a simplex <m>V_{hk}^{(2)}</m> containing points of <m>J_{11} J_{21}</m> can be constructed, hence from the definition of <m>\overline{M}^{(2)}</m> we have.
+    </p>
+    <!-- Original: (5.3) -->
+    <p xml:id="wilson-1928-st-5-3">
+        (5.3) Any simplex of <m>\overline{M}^{(2)}</m> can be joined to a simplex of <m>\{\overline{V}_{ij}^{(2)}\}</m> by a chain in <m>\overline{M}^{(2)}</m> consecutive simplexes of which have a common <m>(n-1)</m>-dimensional face.
+    </p>
+    <p>
+        By definition, <m>\overline{V}_{ij}^{(2)}</m> is the simplicial image of <m>V_{ij}</m> in <m>E_2</m>, hence when <m>\overline{V}_{ij}^{(2)}</m> and <m>\overline{V}_{kl}^{(2)}</m> have a common <m>h</m>-dimensional face, <m>V_{ij}</m> and <m>\overline{V}_{kl}^{(2)}</m><!-- As printed: the second simplex is printed with bar and superscript, V̄_kl^(2) (PDF 571). --> have the <m>(h+1)</m> vertices of this face in common; if therefore we write
+        <md>
+            <mrow>M^{(12)} \equiv \{U_{ij}\} + \{V_{ij}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\},</mrow>
+        </md>
+        we have from <xref ref="wilson-1928-st-5-3" text="custom">(5.3)</xref> and <xref ref="wilson-1928-st-5-1" text="custom">(5.1)</xref>
+    </p>
+    <!-- Original: (5.4) -->
+    <p xml:id="wilson-1928-st-5-4">
+        (5.4) Any two simplexes of <m>M^{(12)}</m> have either no point or an <m>h</m>-dimensional face or the <m>(h+1)</m> vertices of such a face in common and are joined in <m>M^{(12)}</m> by a chain, consecutive simplexes of which have either an <m>(n-1)</m>-dimensional face or <m>n</m> vertices in common.
+    </p>
+    <p>
+        It is required to prove that, when in any chain of simplexes of
+        <!-- page 566 (PDF 572) -->
+        <m>M^{(12)}</m>, consecutive simplexes of which have <m>n</m> vertices in common<fn xml:id="wilson-1928-fn-37">Such a chain of simplexes shall be referred to briefly as a chain of simplexes or merely as a chain.</fn>, the indicatrices are related by the rule used in simplicial manifolds, the assignment of an indicatrix to one simplex of <m>M^{(12)}</m> determines a unique indicatrix for every simplex; when this is the case we shall say that <m>M^{(12)}</m> is two-sided.
+    </p>
+    <p>
+        Indicatrices are already uniquely assigned to each simplex of <m>\{U_{ij}\} + \{V_{ij}\}</m> and <m>\overline{M}^{(2)} \equiv \{\overline{V}_{ij}^{(2)}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m>, namely such that <m>\{U_{ij}\} + \{V_{ij}\}</m> covers <m>E_1</m> once positively and <m>\overline{M}^{(2)}</m> covers <m>J_{22}</m> once positively; call these the positive indicatrices; then by their definition the positive indicatrices of <m>V_{ij}</m> and <m>\overline{V}_{ij}^{(2)}</m> are identical for each <m>V_{ij}</m><fn xml:id="wilson-1928-fn-38">To see this we refer to the definition of <m>\overline{V}_{ij}^{(2)}</m> given above; and to <xref ref="wilson-1928-art-2" text="custom">§ 2</xref> where <m>V_{ij}</m> and <m>V_{ij}^{(2)}</m> are corresponding component simplexes of <m>V_i</m> and <m>V_i^{(2)}</m>, the indicatrices of <m>V_i</m> and <m>V_i^{(2)}</m> being defined as identical and those of <m>V_{ij}</m> and <m>V_{ij}^{(2)}</m> derived from those of <m>V_i</m> and <m>V_i^{(2)}</m>, <em>i. e.</em>, from the same indicatrix.</fn>.
+    </p>
+    <p>
+        The two-sidedness of <m>\overline{M}^{(2)}</m> is such that if the positive indicatrix be assigned to one of its simplexes the unique indicatrix determined for every simplex which can be joined to the first by a chain in <m>\overline{M}^{(2)}</m> is also the positive indicatrix. Consider any simplex <m>V_{ij}</m> of <m>\{V_{ij}\}</m> and any simplex <m>\Delta</m> of <m>\{V_{ij}\} + \{\overline{X}_{ij}\} + \overline{Y}_{i1}\}</m><!-- As printed: the opening brace before Ȳ_i1 is missing (PDF 572). --> joined to <m>V_{ij}</m> by a chain in <m>\{V_{ij}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m>; and the corresponding chain in <m>\overline{M}^{(2)}</m> joining <m>\overline{V}_{ij}^{(2)}</m> and the simplex <m>\overline{\Delta}</m> corresponding to <m>\Delta</m>. Since elements of the first chain have <m>n</m> vertices in common when the corresponding elements of the second have a common <m>(n-1)</m>-dimensional face, both chains determine the same indicatrix for the simplexes <m>\Delta</m> and <m>\overline{\Delta}</m>; hence referring to the above mentioned connection of the two-sidedness of <m>\overline{M}^{(2)}</m> with its positive indicatrix and the identity of the positive indicatrices of <m>V_{ij}</m> and <m>\overline{V}_{ij}^{(2)}</m> we have <mdash/> from the positive indicatrix of <m>V_{ij}</m> the rule for simplicial manifolds determines a unique indicatrix, which is identical with the positive indicatrix, for each simplex <m>\Delta</m> which is joined to <m>V_{ij}</m> by a chain in <m>\{V_{ij}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m>. By definition, the unique indicatrix determined for each simplex of <m>\{U_{ij}\} + \{V_{ij}\}</m> from <m>V_{ij}</m> by a chain wholly in <m>\{U_{ij}\} + \{V_{ij}\}</m> is the positive indicatrix. Consider finally any chain in <m>M^{(12)}</m> joining <m>V_{ij}</m> to an arbitrary simplex <m>\Delta^{(12)}</m> of <m>M^{(12)}</m>; let this chain be written <m>V_{ij}, \Delta_1, \ldots, \Delta_k, \ldots, \Delta_l, \ldots, \Delta_m, \ldots, \Delta_n, \Delta^{12}</m><!-- As printed: Δ^12, without brackets (PDF 572). --> where <m>k, l, m, n, \ldots</m> are such that
+        <md>
+            <mrow>\amp \text{none of the simplexes } V_{ij}, \Delta_1, \ldots, \Delta_k \text{ is in } \{U_{ij}\},</mrow>
+            <mrow>\amp \text{each of the simplexes } \Delta_{k+1}, \ldots, \Delta_l \text{ is in } \{U_{ij}\},</mrow>
+            <mrow>\amp \text{none of the simplexes } \Delta_{l+1}, \ldots, \Delta_m \text{ is in } \{U_{ij}\},</mrow>
+            <mrow>\amp \text{each of the simplexes } \Delta_{m+1}, \ldots, \Delta_n \text{ is in } \{U_{ij}\},</mrow>
+        </md>
+        <!-- page 567 (PDF 573) -->
+        and so on; but no <m>U_{ij}</m> has <m>n</m> vertices in common with any simplex of <m>\{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m>, hence <m>\Delta_k, \Delta_{l+1}, \Delta_m, \Delta_{n+1}, \ldots</m> are all simplexes of <m>\{V_{ij}\}</m> from which it follows that each of the chains <m>V_{ij}, \ldots, \Delta_k</m>; <m>\Delta_k, \ldots, \Delta_{l+1}</m>; <m>\Delta_{l+1}, \ldots, \Delta_m</m> and <m>\Delta_m, \ldots, \Delta_n</m> begins with a simplexes<!-- As printed: "a simplexes" (PDF 573). --> of <m>\{V_{ij}\}</m> and is wholly contained either in <m>\{U_{ij}\} + \{V_{ij}\}</m> or in <m>\{V_{ij}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m>; the first of these chains determines a positive indicatrix for <m>\Delta_k</m>, the second then determines a positive indicatrix for <m>\Delta_{l+1}</m>, the third a positive indicatrix for <m>\Delta_m</m>, and so on until finally the indicatrix assigned to <m>\Delta^{(12)}</m> is also the positive indicatrix. Hence
+    </p>
+    <!-- Original: (5.5) -->
+    <p xml:id="wilson-1928-st-5-5">
+        (5.5) <m>M^{(12)}</m> is two-sided and when the indicatrix assigned to a given element of <m>M^{(12)}</m> is the above mentioned positive indicatrix, the indicatrix thereby uniquely determined for each element of <m>M^{(12}</m><!-- As printed: the closing bracket of the superscript is missing (PDF 573). -->, is the positive indicatrix.
+    </p>
+    <p>
+        Finally from <xref ref="wilson-1928-eq-2-6" text="custom">(2.6)</xref> and <xref ref="wilson-1928-st-5-2" text="custom">(5.2)</xref>, for sufficiently fine <m>\zeta_1</m> and <m>\zeta_2</m>,
+    </p>
+    <!-- Original: (5.6) -->
+    <p xml:id="wilson-1928-st-5-6">
+        (5.6) The simplicial approximation to <m>M^{(12)}</m> in <m>E_i</m> <m>(i = 1, 2)</m> covers <m>J_{i2}</m> once positively.
+    </p>
+    </subsection>
+
+    <!-- Original: § 6. -->
+    <subsection xml:id="wilson-1928-art-6">
+    <title/>
+    <p>
+        Assume now the construction of a set <m>M^{(12\ldots l)}</m> of simplexes in which the incidence relations are such that it has the properties <xref ref="wilson-1928-st-5-4" text="custom">(5.4)</xref> and <xref ref="wilson-1928-st-5-5" text="custom">(5.5)</xref> of <m>M^{(12)}</m> and the property analogous to <xref ref="wilson-1928-st-5-6" text="custom">(5.6)</xref>, viz.:
+    </p>
+    <!-- Original: (6.1) -->
+    <p xml:id="wilson-1928-st-6-1">
+        (6.1) The simplicial approximation to <m>M^{(12\ldots l)}</m> in <m>E_i</m> covers <m>J_{il}</m> once positively, <m>(i = 1, 2, \ldots, l)</m>.
+    </p>
+    <p>
+        Let <m>M^{(12\ldots l)} \equiv \{U_i\} + \{V_i\}</m>, where each simplex <m>V_i</m> is contained in <m>E_{l+1}</m> and each <m>U_i</m> contains points not in <m>E_{l+1}</m>; assume further the maximum diameters of each <m>U_i</m> and <m>V_i</m> to be such that when one of these simplexes contains a point of <m>J_{j1}</m> it is contained in <m>E_j</m> and that when it contains a point of <m>J_{j,k+1}</m> it is contained in <m>J_{j,k}</m>, <m>(j = 1, 2, \ldots, m;\ k = 1, 2, \ldots, m-1)</m>, from which follows that no <m>U_i</m> contains a point of <m>J_{l+1,1}</m>. As in the previous paragraphs <m>U_i^{(k)}</m> and <m>V_i^{(k)}</m> represent the simplicial images of <m>U_i</m> and <m>V_i</m> respectively in <m>E_k</m>, while the indicatrices assigned to <m>U_i^{(k)}</m> and <m>V_i^{(k)}</m> are the positive indicatrices of <m>U_i</m> and <m>V_i</m> respectively in <m>M^{(12\ldots l)}</m>; hence from <xref ref="wilson-1928-st-6-1" text="custom">(6.1)</xref> we have:
+    </p>
+    <!-- Original: (6.2) -->
+    <p xml:id="wilson-1928-st-6-2">
+        (6.2) <m>\{U_i^{(k)}\} + \{V_i^{(k)}\}</m><fn xml:id="wilson-1928-fn-39">By <m>\{U_i^{(k)}\}</m> is understood the set of all simplexes <m>U_i^{(k)}</m>, <em>i. e.</em>, the suffix <m>i</m> takes all values for which the vertices of <m>U_i</m> are all in <m>E_k</m>; <em>e. g.</em> in <m>\{U_i^{(1)}\}</m> the summation is extended over a different set of the suffixes <m>i</m> from that in <m>\{U_i^{(2)}\}</m>; similarly with <m>\{V_i^{(k)}\}</m>.</fn> covers <m>J_{kl}</m> once positively, <m>(k = 1, 2, \ldots, l)</m>; then since <m>U_i</m> contains no point of <m>J_{l+1,1}</m>, there follows:
+    </p>
+    <!-- page 568 (PDF 574) -->
+    <!-- Original: (6.3) -->
+    <p xml:id="wilson-1928-st-6-3">
+        (6.3) <m>\{V_i^{(k)}\}</m> covers <m>J_{kl} J_{l+1,1}</m><!-- The second 1 of l+1 is broken in the print. --> once positively, <m>(k = 1, 2, \ldots, l)</m>. The incidence relations among the simplexes <m>V_i^{(l+1)}</m> are such that when two simplexes <m>V_i</m> and <m>V_j</m> of <m>M^{(12\ldots l)}</m> have <m>(h+1)</m> vertices in common, <m>V_i^{(l+1)}</m> and <m>V_j^{(l+1)}</m> have the <m>h</m>-dimensional face of these vertices in common. The boundary of <m>\{V_i^{l+1)}\}</m><!-- As printed: the opening bracket of the superscript is missing (PDF 574). --> consists of two sets of <m>(n-1)</m>-dimensional faces <mdash/> faces such as <m>F_u</m> whose <m>n</m> vertices belong to a simplex <m>U_i</m> and faces such as <m>F_v</m> not having this property. Since <m>U_i</m> contains points not in <m>E_{l+1}</m> we have, when the simplexes <m>U_i</m> und<!-- As printed: "und" (PDF 574). --> <m>V_i</m> are taken sufficiently small,
+    </p>
+    <p>
+        (a) <m>\{F_u\}</m> contains no point of <m>J_{l+1,1}</m>.
+    </p>
+    <p>
+        If <m>F_v</m> contain a point of <m>J_{k,l+1}</m>, <m>(k \leqq l)</m>, then it is contained in <m>J_{k,l}</m>; therefore its simplicial image in <m>E_k</m> is contained in <m>J_{kl}</m>, <em>i. e.</em>, a boundary face of <m>\{U_i^{(k)}\} + \{V_i^{(k)}\}</m> lies in <m>J_{kl}</m>; this contradicts <xref ref="wilson-1928-st-6-2" text="custom">(6.2)</xref> hence:
+    </p>
+    <p>
+        (b) <m>\{F_v\}</m> contains no point of <m>J_{k,l+1}</m>, <m>(k \leqq l)</m>.
+    </p>
+    <p>
+        From (a) und<!-- As printed: "und" (PDF 574). --> (b) the boundary of <m>\{V_i^{(l+1)}\}</m> contains no point of <m>J_{k,l+1} J_{l+1,1}</m>, <m>(k \leqq l)</m>, hence from <xref ref="wilson-1928-st-1-3" text="custom">(1.3)</xref> and <xref ref="wilson-1928-st-6-3" text="custom">(6.3)</xref> <mdash/>
+    </p>
+    <!-- Original: (6.4) -->
+    <p xml:id="wilson-1928-st-6-4">
+        (6.4) <m>\{V_i^{(l+1)}\}</m> covers <m>(J_{1,l+1} + J_{2,l+1} + \cdots + J_{l,l+1}) J_{l+1,1}</m> once positively. Let <m>\zeta_{l+1}</m> be a simplicial division of <m>E_{l+1}</m> into simplexes
+        <md>
+            <mrow>\{X_i\},\ \{Y_i\} \text{ and other simplexes,}</mrow>
+        </md>
+        of which the <m>X_i</m> and the <m>Y_i</m> satisfy the conditions analogous to <xref ref="wilson-1928-st-2-2" text="custom">(2.2)</xref>, <xref ref="wilson-1928-st-2-3" text="custom">(2.3)</xref>, <m>\ldots</m>, <xref ref="wilson-1928-st-2-5" text="custom">(2.5)</xref>, namely
+    </p>
+    <!-- Original: (6.5) -->
+    <p xml:id="wilson-1928-st-6-5">
+        (6.5) Each <m>V_i^{(l+1)}</m> is composed of simplexes <m>X_i</m> and each <m>X_i</m> is contained in one or more of the <m>V_i^{(l+1)}</m>;
+    </p>
+    <!-- Original: (6.6) -->
+    <p xml:id="wilson-1928-st-6-6">
+        (6.6) <m>\{X_i\} + \{Y_i\} \supset J_{l+1,1}</m>, <em>i. e.</em>, the boundary of <m>\{X_i\} + \{Y_i\}</m> is contained in <m>E_{l+1} - J_{l+1,1}</m>;
+    </p>
+    <!-- Original: (6.7) -->
+    <p xml:id="wilson-1928-st-6-7">
+        (6.7) When any <m>X_i</m> or <m>Y_i</m> contains points of <m>J_{k1}, J_{k2}, \ldots</m>, or <m>J_{km}</m> it is contained in <m>E_k, J_{k1}, \ldots</m>, or <m>J_{k,m-1}</m> respectively, <m>(k = 1, 2, \ldots, m)</m>; and
+    </p>
+    <!-- Original: (6.8) -->
+    <p xml:id="wilson-1928-st-6-8">
+        (6.8) Each <m>Y_i</m> contains points of <m>J_{l+1,1}</m>.
+    </p>
+    <p>
+        As in <xref ref="wilson-1928-art-3" text="custom">§ 3</xref>, each <m>X_j</m> is counted once for each <m>V_i^{(l+1)}</m> containing it and written <m>V_{ij}^{(l+1)}</m>, the indicatrix of <m>V_{ij}^{(l+1)}</m> being derived from that of <m>V_i^{(l+1)}</m>; then by <xref ref="wilson-1928-st-6-4" text="custom">(6.4)</xref>, <m>\{V_{ij}^{(l+1)}\}</m> covers <m>(J_{1,l+1} + J_{2,l+1} + \cdots + J_{l,l+1}) J_{l+1,1}</m> once positively so that when <m>X_i</m> contains points of this domain the numbers <m>p_i</m> and <m>q_i</m> of the covering simplexes <m>V_{ki}^{(l+1)}</m> are such that <m>p_i - q_i = +1</m>. When <m>X_i</m> contains no point of <m>(J_{1,l+1} + J_{2,l+1} + \cdots + J_{l,l+1}) J_{l+1,1}</m>, the number <m>p_i - q_i</m> may differ from <m>+1</m>; in this case let <m>r_i</m> be such that <m>p_i - q_i + r_i = +1</m>, let <m>c_i</m> be the absolute value of <m>r_i</m> and cover each <m>X_i</m> which contains points of <m>J_{l+1,1}</m> by the <m>c_i</m> simplexes <m>X_{i1}, X_{i2}, \ldots, X_i c_i</m><!-- As printed: the last is X_i c_i, with c_i on the line, not X_{ic_i} (PDF 574). --> whose indicatrices have the same sign in <m>E_{l+1}</m> as <m>r_i</m>; finally each <m>Y_i</m> is covered by one simplex <m>Y_{i1}</m> whose indicatrix is positive in <m>E_{l+1}</m>. Then
+        <!-- page 569 (PDF 575) -->
+        the set of simplexes
+        <md>
+            <mrow>M^{(l+1)} \equiv \{V_{ij}^{(l+1)}\} + \{X_{ij}\} + \{Y_{i1}\}</mrow>
+        </md>
+        covers <m>J_{l+1,1}</m> once positively.
+    </p>
+    <p>
+        Let <m>V_{ij}</m> be the image of <m>V_{ij}^{(l+1)}</m> in <m>V_i</m> and divide each <m>U_i</m> into simplexes <m>U_{ij}</m> in such a way that, when <m>U_{ij}^{(k)}</m> and <m>V_{ij}^{(k)}</m> are the images of <m>U_{ij}</m> and <m>V_{ij}</m> in <m>U_i^{(k)}</m> and <m>V_i^{(k)}</m> respectively, we have:
+        <md>
+            <mrow>\{U_{ij}^{(k)}\} + \{V_{ij}^{(k)}\} \text{ is a simplicial division of } \{U_i^{(k)}\} + \{V_i^{(k)}\}</mrow>
+            <mrow>(k = 1, 2, \ldots, l).</mrow>
+        </md>
+    </p>
+    <p>
+        Each vertex of <m>\{U_{ij}\} + \{V_{ij}\}</m> is now displaced into the corresponding vertex of <m>\{U_{ij}^{(h)}\} + \{V_{ij}^{(h)}\}</m>, where <m>h</m> is the least integer for which this corresponding vertex exists, and each simplex <m>U_{ij}</m> and <m>V_{ij}</m> is replaced by the simplex <m>\overline{U}_{ij}</m> or <m>\overline{V}_{ij}</m>, of any element of <m>M</m>, whose vertices are the displaced vertices of <m>U_{ij}</m> or <m>V_{ij}</m> respectively. Writing <m>\overline{M}^{(12\ldots l)} \equiv \{\overline{U}_{ij}\} + \{\overline{V}_{ij}\}</m><!-- The closing brace after V̄_ij is printed like a parenthesis. -->, since <m>M^{(12\ldots l)}</m> satisfies conditions <xref ref="wilson-1928-st-5-4" text="custom">(5.4)</xref> and <xref ref="wilson-1928-st-5-5" text="custom">(5.5)</xref> we have:
+    </p>
+    <!-- Original: (6.9) -->
+    <p xml:id="wilson-1928-st-6-9">
+        (6.9) Any two simplexes of <m>\overline{M}^{(12\ldots l)}</m> have either no point or an <m>h</m>-dimensional face or the <m>(h+1)</m> vertices of such a face in common and are joined by a chain in <m>\overline{M}^{(12\ldots l)}</m>;
+    </p>
+    <!-- Original: (6.10) -->
+    <p xml:id="wilson-1928-st-6-10">
+        (6.10) <m>\overline{M}^{(12\ldots l)}</m> is two sided; and from <xref ref="wilson-1928-st-6-1" text="custom">(6.1)</xref> when the simplexes of <m>M^{(12\ldots l)}</m> are sufficiently fine and the division <m>\zeta_{l+1}</m> is also sufficiently fine,
+    </p>
+    <!-- Original: (6.11) -->
+    <p xml:id="wilson-1928-st-6-11">
+        (6.11) The simplicial approximation to <m>\overline{M}^{(12\ldots l)}</m> in <m>E_i</m> covers <m>J_{i,l+1}</m> once positively, <m>(i = 1, 2, \ldots, l)</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 7. -->
+    <subsection xml:id="wilson-1928-art-7">
+    <title/>
+    <p>
+        The incidence relations in <m>M^{(l+1)}</m> can now be assigned. Two simplexes <m>V_{ij}^{(l+1)}</m> and <m>V_{kh}^{(l+1)}</m> are defined to have an <m>h</m>-dimensional face in common when and only when the corresponding simplexes <m>\overline{V}_{ij}</m> and <m>\overline{V}_{kh}</m> of <m>\overline{M}^{(12\ldots l)}</m> have the corresponding <m>(h+1)</m> vertices in common; the incidence relations among the <m>Y_{i1}</m> are defined to be the same as those among the corresponding simplexes <m>Y_i</m>. The remaining incidence relations are assigned by the process of <xref ref="wilson-1928-art-4" text="custom">§ 4</xref> with <m>E_{l+1}, J_{l+1,1}</m> and <m>(J_{1,l+1} + J_{2,l+1} + \cdots + J_{l,l+1}) J_{l+1,1}</m> in place of <m>E_2, J_{21}</m> and <m>J_{12} J_{21}</m> respectively. The boundary of <m>M^{(l+1)}</m> is then contained in <m>E_{l+1} - J_{l+1,1}</m>.
+    </p>
+    <p>
+        The vertices of <m>\{V_{ij}^{(l+1)}\}</m> are now displaced into the corresponding vertices of <m>\overline{V}_{ij}</m>, whereby certain vertices of <m>\{X_{ij}\} + \{Y_{i1}\}</m> are also displaced; let <m>\overline{V}_{ij}^{(l+1)}</m>, <m>\overline{X}_{ij}</m> and <m>\overline{Y}_{i1}</m> be the resulting modified simplicial images of <m>V_{ij}^{(l+1)}</m>, <m>X_{ij}</m> and <m>Y_{i1}</m> respectively in <m>E_3</m><!-- The subscript reads 3 on the zoom (PDF 575). -->, then for a sufficiently fine division <m>\zeta_{l+1}</m> and when the simplexes of <m>M^{(12\ldots l)}</m> are sufficiently fine, the boundary of <m>\overline{M}^{(l+1)} \equiv \{\overline{V}_{ij}^{(l+1)}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m> is contained in <m>E_{l+1} - J_{l+1,2}</m> and exactly as in <xref ref="wilson-1928-art-5" text="custom">§ 5</xref>, we obtain:
+    </p>
+    <!-- page 570 (PDF 576) -->
+    <!-- Original: (7.1) -->
+    <p xml:id="wilson-1928-st-7-1">
+        (7.1) Any two simplexes of <m>\overline{M}^{(l+1)}</m> have either no point or an <m>h</m>-dimensional face in common and any simplex of <m>\overline{M}^{(l+1)}</m> can be joined by a chain in <m>\overline{M}^{(l+1)}</m> to a simplex of <m>\{\overline{V}_{ij}^{(l+1)}\}</m>;
+    </p>
+    <!-- Original: (7.2) -->
+    <p xml:id="wilson-1928-st-7-2">
+        (7.2) <m>\overline{M}^{(l+1)}</m> is two sided and covers <m>J_{l+1,2}</m> once positively. Writing
+        <md>
+            <mrow>M^{(12\ldots l+1)} \equiv \{\overline{U}_{ij}\} + \{\overline{V}_{ij}\} + \{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\},</mrow>
+        </md>
+        and noting that when <m>\overline{V}_{ij}^{(l+1)}</m> and <m>\overline{V}_{kh}^{(l+1)}</m> have a common <m>p</m>-dimensional face, <m>\overline{V}_{ij}</m> and <m>\overline{V}_{kh}^{(l+1)}</m><!-- As printed: the second simplex has the superscript (l+1) (PDF 576). --> have the <m>(p+1)</m> vertices of this face in common, <xref ref="wilson-1928-st-6-9" text="custom">(6.9)</xref> and <xref ref="wilson-1928-st-7-1" text="custom">(7.1)</xref> give the result:
+    </p>
+    <!-- Original: (7.3) -->
+    <p xml:id="wilson-1928-st-7-3">
+        (7.3) Any two simplexes of <m>M^{(12\ldots l+1)}</m> have either no point or an <m>h</m>-dimensional face or the <m>(h+1)</m> vertices of such a face in common, <m>(h = 0, 1, \ldots, n-1)</m>, and can be joined by a chain in <m>M^{(12\ldots l+1)}</m>.
+    </p>
+    <p>
+        By a method entirely analogous to that used for <m>M^{(12)}</m>, from <xref ref="wilson-1928-st-6-10" text="custom">(6.10)</xref>, <xref ref="wilson-1928-st-6-11" text="custom">(6.11)</xref> and <xref ref="wilson-1928-st-7-2" text="custom">(7.2)</xref>, there results <mdash/>
+    </p>
+    <!-- Original: (7.4) -->
+    <p xml:id="wilson-1928-st-7-4">
+        (7.4) <m>M^{(12\ldots l+1)}</m> is two-sided; and by the assignment of a positive indicatrix to one of its simplexes the unique positive indicatrix thereby determined for every simplex is such that the simplicial approximation to <m>M^{(12\ldots l+1)}</m> in <m>E_i</m> covers <m>J_{i,l+1}</m> once positively, <m>(i = 1, 2, \ldots, l+1)</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 8. -->
+    <subsection xml:id="wilson-1928-art-8">
+    <title/>
+    <p>
+        Beginning with <m>M^{(12)}</m> and repeating the reasoning of the above §§ <xref ref="wilson-1928-art-6" text="custom">6</xref>, <xref ref="wilson-1928-art-7" text="custom">7</xref> for <m>l = 2, 3, \ldots, m-1</m>, we obtain the result <mdash/>
+    </p>
+    <!-- Original: (8.1) -->
+    <p xml:id="wilson-1928-st-8-1">
+        (8.1) A two-sided set of simplexes <m>M^{(12\ldots m)}</m>, any two simplexes of which have either no point or <m>(h+1)</m> vertices in common and can be joined by a chain in <m>M^{(12\ldots m)}</m>, and whose simplicial approximation in <m>E_i</m> covers <m>J_{im}</m> once positively, <m>(i = 1, 2, \ldots, m)</m>, can be constructed.
+    </p>
+    <p>
+        Let <m>A_1, A_2, \ldots, A_\nu</m> be the vertices of <m>M^{(12\ldots m)}</m> and <m>B_1, B_2, \ldots, B_\nu</m> the vertices of a <m>(\nu-1)</m>-dimensional simplex <m>S</m> of <m>R_{\nu-1}</m>; then the set of those <m>n</m>-dimensional faces of <m>S</m> such as <m>B_{\alpha_1} B_{\alpha_2} \ldots B_{\alpha_{n+1}}</m> for which the corresponding vertices <m>A_{\alpha_1}, A_{\alpha_2}, \ldots, A_{\alpha_{n+1}}</m> are vertices of a simplex of <m>M^{(12\ldots m)}</m> constitutes a closed, two-sided, <m>n</m>-dimensional pseudo-manifold <m>\mu</m>. Consider an infinite sequence <m>\mu, \mu^{(1)}, \mu^{(2)}, \ldots</m> of simplicial divisions of <m>\mu</m> such that <m>\mu^{(i+1)}</m> is a simplicial division of <m>\mu^{(i)}</m> and further such that the set of all vertices of the sequence is everywhere dense in <m>\mu</m> <mdash/> this is accomplished when in the above used <q>gemischte Zerlegung</q> of Brouwer<!-- The mark of footnote 33 is printed again here ("Brouwer³³)"); the footnote is attached on PDF 566. --> the new vertices <m>a^h</m> in <m>\mu^{(i)}</m> are introduced in <em>each</em> <m>h</m>-dimensional simplex of <m>\mu^{(i)}</m>.<fn xml:id="wilson-1928-fn-40">This is the <q>regular subdivision</q> of Veblen, <pubtitle>Analysis Situs</pubtitle>, p. 85<ndash/>86.</fn> Let each vertex <m>a^h</m> be in the centre of the containing face. Let the vertices of <m>\mu^{(1)}</m> be <m>B_1, B_2, \ldots, B_\nu, B_{\nu+1}, \ldots, B_{\nu_1}</m>; and those of <m>\mu^{(2)}</m>
+        <!-- page 571 (PDF 577) -->
+        <m>B_1, B_2, \ldots, B_\nu, \ldots, B_{\nu_1}, \ldots, B_{\nu_2}</m>; and so on, and represent <m>\mu</m> uniquely and continuously on <m>M</m> in the following way:
+    </p>
+    <p>
+        To each vertex <m>B_i</m> of <m>\mu</m> is assigned that point <m>C_i</m> of <m>M</m> which is covered by <m>A_i</m>;
+    </p>
+    <p>
+        a vertex <m>B_i</m> of <m>\mu^{(1)}</m> which is not a vertex of <m>\mu</m> is the centre of some <m>h</m>-dimensional face <m>B_{\alpha_1} B_{\alpha_2} \ldots B_{\alpha_{h+1}}</m> of <m>\mu</m>, <m>(h = 1, 2, \ldots, n)</m>, the images <m>C_{\alpha_1}, C_{\alpha_2}, \ldots, C_{\alpha_{h+1}}</m> of whose vertices have already been assigned in <m>M</m> <mdash/> to <m>B_i</m> is then assigned the centre <m>C_i</m> of the simplex <m>C_{\alpha_1} C_{\alpha_2} \ldots C_{\alpha_{h+1}}</m> of any element of <m>M</m> containing the <m>C_{\alpha_1}, C_{\alpha_2}, \ldots, C_{\alpha_{h+1}}</m>; similarly a vertex <m>B_j</m> of <m>\mu^{(2)}</m> not a vertex of <m>\mu^{(1)}</m> is the centre of some <m>h</m>-dimensional face <m>B_{\beta_1} B_{\beta_2} \ldots B_{\beta_{h+1}}</m> of <m>\mu^{(1)}</m>, <m>(h = 1, 2, \ldots, n)</m>, the images <m>C_{\beta_1}, C_{\beta_2}, \ldots, C_{\beta_{h+1}}</m> of whose vertices have already been assigned in <m>M</m> <mdash/> to <m>B_j</m> is then assigned the centre <m>C_j</m> of the simplex <m>C_{\beta_1} C_{\beta_2} \ldots C_{\beta_{h+1}}</m> with respect to any element of <m>M</m> containing <m>C_{\beta_1}, C_{\beta_2}, \ldots, C_{\beta_{h+1}}</m>; continuing in this way the image of any vertex of the sequence <m>\mu, \mu^{(1)}, \mu^{(2)}, \ldots</m> is assigned; this representation is unique and continuous and since the vertices of the sequence <m>\mu, \mu^{(1)}, \mu^{(2)}, \ldots</m> are everywhere dense in <m>\mu</m>, there is defined a unique, continuous representation of <m>\mu</m> on <m>M</m>, whose degree, by <xref ref="wilson-1928-st-8-1" text="custom">(8.1)</xref>, is <m>+1</m>; the <xref ref="wilson-1928-thm-1" text="custom">theorem 1</xref> is therefore established.
+    </p>
+    <p>
+        Let <m>M</m> be uniquely and continuously represented on a locally simplicial manifold <m>M'</m>; this representation then determines a unique continuous representation of <m>\mu</m> on <m>M'</m> <mdash/> the degree of the latter representation is called the degree with respect to <m>\mu</m> of the representation of <m>M</m> on <m>M'</m>; if <m>M</m> be simplicial this definition agrees by virtue of the multiplicative property of the degree for simplicial manifolds with the previous one for the case of representation of a simplicial on a locally simplicial manifold; the above mentimed<!-- As printed: "mentimed" (PDF 577). --> extension of Brouwer's theorem is thus proved.
+    </p>
+    </subsection>
+    </section>
+
+    <!-- Original: Part II. The topological invariance of the degree of representation and of two-sidedness for locally simplicial manifolds. -->
+    <section xml:id="wilson-1928-part-2">
+    <title>The topological invariance of the degree of representation and of two-sidedness for locally simplicial manifolds</title>
+
+    <!-- Original: § 9. -->
+    <subsection xml:id="wilson-1928-art-9">
+    <title/>
+    <p>
+        By the topological invariance of the degree of represention<!-- As printed: "represention" (PDF 577). --> for locally simplicial manifolds is understood its invariance when the system of neighbourhoods of one (or both) of the manifolds is replaced by an equivalent system<fn xml:id="wilson-1928-fn-41">In the sense of Hausdorff, <pubtitle>Grundzüge der Mengenlehre</pubtitle>, p. 260<ndash/>261</fn>; the object of the following investigation is to establish this invariance, to prove that the degree is multiplicative for successive representations and that it has the value <m>\pm 1</m> for topological representations of a manifold on itself.
+    </p>
+    <!-- page 572 (PDF 578) -->
+    <p>
+        Let <m>\alpha_1</m> and <m>\alpha_2</m> be unique continuous representations of degree <m>c_1</m> and <m>c_2</m> of the closed, two-sided, pseudo-manifolds <m>\mu_1</m> and <m>\mu_2</m> respectively on the closed; two-sided, locally simplicial manifold <m>M</m> and let the elements <m>E_i</m> and the associated inner simplexes <m>J_{i1}, J_{i2}, \ldots, J_{im}</m> be defined as in the previous chapter; let <m>\{U_i\}</m> be the set of simplexes of <m>\mu_1</m> and <m>\{V_i\}</m> those of <m>\mu_2</m>. By <m>U_i^{(k)}</m> is understood a simplicial or modified simplicial image of <m>U_i</m> in <m>E_k</m> corresponding to <m>\alpha_1</m>, <em>i. e.</em>, the images under <m>\alpha_1</m> of the vertices of <m>U_i</m> undergo a certain displacement and <m>U_i^{(k)}</m> is that simplex of <m>E_k</m> (when it exists) whose vertices are these displaced images; similarly <m>V_i^{(k)}</m> is a simplicial or modified simplicial image of <m>V_i</m> in <m>E_k</m> corresponding to <m>\alpha_2</m>; let the suffix <m>i</m> in <m>\{U_i^{(k)}\}</m> be understood to take all values for which the corresponding <m>U_i^{(k)}</m> exists; then <m>\{U_i^{(k)}\}</m> is the simplicial approximation in <m>E_k</m> to the image of <m>\mu_1</m> and with a similar convention, <m>\{V_i^{(k)}\}</m> is the simplicial approximation in <m>E_k</m> to the image of <m>\mu_2</m>.
+    </p>
+    <!-- Original: (9.1) -->
+    <p xml:id="wilson-1928-st-9-1">
+        (9.1) For sufficiently fine original simplicial divisions of <m>\mu_1</m> and <m>\mu_2</m>, <m>\{U_i^{(k)}\}</m> and <m>\{V_i^{(k)}\}</m> cover <m>J_{k1}</m> positively <m>c_1</m> and <m>c_2</m> times respectively.
+    </p>
+    <p>
+        The set of those simplexes of <m>E_k</m> each of which is covered by one or more simplexes of <m>\{U_i^{(k)}\}</m> is called the base of the approximation <m>\{U_i^{(k)}\}</m> in <m>E_k</m>; and similarly for <m>\{V_i^{(k)}\}</m>.
+    </p>
+    <p>
+        When <m>\{U_i^{(k)}\}</m> and <m>\{V_i^{(k)}\}</m> have the same base in <m>E_k</m> and if, when any simplex of this common base in<!-- As printed: "in" for "is" (PDF 578). --> covered <m>c'</m> times positively by simplexes of <m>\{U_i^{(k)}\}</m>, it is covered <m>c''</m> times by simplexes of <m>\{V_i^{(k)}\}</m> where <m>\frac{c'}{c''} = \frac{c_1}{c_2}</m>, then <m>\{U_i^{(k)}\}</m> and <m>\{V_i^{(k)}\}</m> are said to be similar in <m>E_k</m>. It is required to prove the theorem <mdash/>
+    </p>
+    <!-- Original: Theorem 2. -->
+    <theorem xml:id="wilson-1928-thm-2">
+        <statement>
+            <p>
+                Simplicial divisions of <m>\mu_1</m> and <m>\mu_2</m> together with a displacement of the images of their vertices in <m>M</m> can be defined so that the resulting modified simplicial approximations in any element of <m>M</m> are similar.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Construct a simplicial division of <m>E_1</m> into simplexes <m>X_j</m> such that each <m>U_i^{(1)}</m> and <m>V_i^{(1)}</m> is composed of one or more of the <m>X_j</m> while each <m>X_j</m> is contained in one or more of the <m>U_i^{(1)}</m> or <m>V_i^{(1)}</m>; each <m>U_i^{(1)}</m> and <m>V_i^{(1)}</m> is then divided into simplexes <m>U_{ij}^{(1)}</m> and <m>V_{ij}^{(1)}</m> respectively each of which covers an <m>X_j</m>, and the indicatrices of <m>U_{ij}^{(1)}</m> and <m>V_{ij}^{(1)}</m> are determined from those of <m>U_i^{(1)}</m> and <m>V_i^{(1)}</m> respectively by the usual rule. Then by <xref ref="wilson-1928-st-9-1" text="custom">(9.1)</xref>
+        <md>
+            <mrow>\{U_{ij}^{(1)}\} \text{ and } \{V_{ij}^{(1)}\} \text{ are similar in } E_1,</mrow>
+        </md>
+        <!-- The mark of footnote 42 stands inside the display, after {V_ij^(1)}; it is hung after the display. --><fn xml:id="wilson-1928-fn-42">By <m>\{U_{ij}^{(1)}\}</m> is understood the set of all component simplexes of <m>\{U_i^{(1)}\}</m>, and, as in previous paragraphs, by <m>\{U_i^{(1)}\}</m> the set of all existing simplexes <m>U_i^{(1)}</m>; similarly for <m>\{V_{ij}^{(1)}\}</m>.</fn>
+        <!-- page 573 (PDF 579) -->
+        having the common base <m>\{X_i\}</m> each simplex of which is covered <m>c_1</m> times by <m>\{U_{ij}^{(1)}\}</m> and <m>c_2</m> times by <m>\{V_{ij}^{(1)}\}</m>.
+    </p>
+    <p>
+        Let <m>U_{ij}</m> be the image of <m>U_{ij}^{(1)}</m> in <m>U_i</m> and <m>V_{ij}</m> the image of <m>V_{ij}^{(1)}</m> in <m>V_i</m>. For <m>h = 1, 2, \ldots, (n-1)</m> in succession, in each <m>(h+1)</m>-dimensional simplex of <m>\{U_i\}</m> and <m>\{V_i\}</m> not yet divided but having one or more divided <m>h</m>-dimensional faces, take an arbitrary point <m>a^{h+1}</m> and form the set of all simplexes such as <m>a^0 a^1 \ldots a^{h+1}</m> where <m>a^0 a^1 \ldots a^h</m> is either one of the undivided <m>h</m>-dimensional faces of the simplex containing <m>a^{h+1}</m> or a component simplex of one of its divided <m>h</m>-dimensional faces<!-- The mark of footnote 33 is printed again here ("faces³³)"); the footnote is attached on PDF 566. -->. Component simplexes of <m>U_i</m> and <m>V_i</m> thus obtained are written <m>U_{ij}</m> and <m>V_{ij}</m> respectively and those <m>U_i</m> and <m>V_i</m> undivided by the above process are re-named <m>U_{i1}</m> and <m>V_{i1}</m>; then
+        <md>
+            <mrow>\{U_{ij}\} \equiv {}_{1}\mu_1 \text{ and } \{V_{ij}\} \equiv {}_{1}\mu_2 \text{ are simplicial divisions of } \mu_1 \text{ and } \mu_2 \text{ respectively.}</mrow>
+        </md>
+    </p>
+    <p>
+        By <m>A_h</m> is understood any vertex of <m>{}_{1}\mu_1</m> or <m>{}_{1}\mu_2</m> and by <m>\overline{A}_h</m> the image of <m>A_h</m> in <m>\{U_{ij}^{(1)}\}</m> or <m>\{V_{ij}^{(1)}\}</m> when such image exists, and when not, the image of <m>A_h</m> under <m>\alpha_1</m> or <m>\alpha_2</m> respectively; if then the vertices of any simplex <m>U_{ij}</m> or <m>V_{ij}</m> be <m>A_{\alpha_1}, A_{\alpha_2}, \ldots, A_{\alpha_{n+1}}</m>, by <m>\overline{U}_{ij}^{k}</m><!-- As printed: Ū_ij^k, without brackets (PDF 579). --> or <m>\overline{V}_{ij}^{(k)}</m> is understood the simplex <m>\overline{A}_{\alpha_1} \overline{A}_{\alpha_2} \ldots \overline{A}_{\alpha_{n+1}}</m> of <m>E_k</m> when it exists.
+    </p>
+    <p>
+        Then <m>\{\overline{U}_{ij}^{(k)}\}</m> and <m>\{\overline{V}_{ij}^{(k)}\}</m> are modified simplicial approximations in <m>E_k</m> to the images of <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m> respectively; for sufficiently fine original subdivisions of <m>\mu_1</m> and <m>\mu_2</m>, when <m>\overline{U}_{ij}^{(1)}</m> or <m>\overline{V}_{ij}^{(1)}</m> contains points of <m>J_{11}</m> it is identical with <m>U_{ij}^{(1)}</m> or <m>V_{ij}^{(1)}</m> respectively, so that
+    </p>
+    <p>
+        the modified simplicial approximations <m>\{\overline{U}_{ij}^{(1)}\}</m> and <m>\{\overline{V}_{ij}^{(1)}\}</m> are similar in <m>J_{11}</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 10. -->
+    <subsection xml:id="wilson-1928-art-10">
+    <title/>
+    <p>
+        The simplexes <m>\{U_{ij}\}</m> and <m>\{V_{ij}\}</m> of <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m> are now rewritten <m>\{{}_{1}U_h\}</m> and <m>\{{}_{1}V_h\}</m> respectively, and when <m>{}_{1}U_h</m> or <m>{}_{1}V_h</m> represents the simplex previously written <m>U_{ij}</m> or <m>V_{ij}</m> respectively, then <m>{}_{1}U_h^{(k)}</m> or <m>{}_{1}V_h^{(k)}</m> represents the simplex previously written <m>\overline{U}_{ij}^{(k)}</m> or <m>\overline{V}_{ij}^{(k)}</m> respectively, so that the above modified simplicial approximations <m>\{\overline{U}_{ij}^{(k)}\}</m> and <m>\{\overline{V}_{ij}^{(k)}\}</m> are written <m>\{{}_{1}U_h^{(k)}\}</m> and <m>\{{}_{1}V_h^{(k)}\}</m>; thus
+    </p>
+    <p>
+        <m>\{{}_{1}U_i^{(1)}\}</m> and <m>\{{}_{1}V_i^{(1)}\}</m> are similar in <m>J_{11}</m>; and for sufficiently fine original simplicial divisions of <m>\mu_1</m> and <m>\mu_2</m>,
+    </p>
+    <p>
+        <m>\{{}_{1}U_i^{(2)}\}</m> and <m>\{{}_{1}V_i^{(2)}\}</m> cover <m>J_{21}</m> with degrees <m>c_1</m> and <m>c_2</m> respectively.
+    </p>
+    <p>
+        Construct a simplicial division of <m>E_2</m> into simplexes <m>X_j^{(2)}</m> such that each <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V_i^{(2)}</m> is composed of one or more of the <m>X_j^{(2)}</m> and each <m>X_j^{(2)}</m> is contained in one or more of the <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V_i^{(2)}</m>; divide each <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V^{(2)}</m><!-- As printed: ₁V^(2), without the subscript i (PDF 579). --> into simplexes <m>{}_{1}U_{ij}^{(2)}</m> and <m>{}_{1}V_{ij}^{(2)}</m> respectively each of which covers an
+        <!-- page 574 (PDF 580) -->
+        <m>X_j^{(2)}</m> and determine their indicatrices from those of <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V_i^{(2)}</m> respectively by the rule for simplicial manifolds; then
+        <md>
+            <mrow>\{{}_{1}U_{ij}^{(2)}\} \text{ and } \{{}_{1}V_{ij}^{(2)}\} \text{ are similar in } J_{21},</mrow>
+        </md>
+        <!-- The mark of footnote 43 stands inside the display, after {₁V_ij^(2)}; it is hung after the display. --><fn xml:id="wilson-1928-fn-43">As in <xref ref="wilson-1928-art-9" text="custom">§ 9</xref>, by <m>\{{}_{1}U_{ij}^{(2)}\}</m> is understood the set of all component simplexes of <m>\{{}_{1}U_i^{(2)}\}</m>; similarly for <m>\{{}_{1}V_{ij}^{(2)}\}</m>.</fn>
+        having the common base <m>\{X_j^{(2)}\}</m> of which each simplex containing points of <m>J_{21}</m> is covered <m>c_1</m> times by <m>\{{}_{1}U_{ij}^{(2)}\}</m> and <m>c_2</m> times by <m>\{{}_{1}V_{ij}^{(2)}\}</m>.
+    </p>
+    <p>
+        Those <m>{}_{1}U_i^{(1)}</m> and <m>{}_{1}V_i^{(1)}</m> for which corresponding <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V_i^{(2)}</m> exist are divided into simplexes <m>{}_{1}U_{ij}^{(1)}</m> and <m>{}_{1}V_{ij}^{(1)}</m> which are images of <m>{}_{1}U_{ij}^{(2)}</m> and <m>{}_{1}V_{ij}^{(2)}</m> in <m>{}_{1}U_i^{(1)}</m> and <m>{}_{1}V_i^{(1)}</m> respectively and the corresponding base simplexes are divided into simplexes covered by these <m>{}_{1}U_{ij}^{(1)}</m> and <m>{}_{1}V_{ij}^{(1)}</m>; the remaining simplexes of the bases of <m>\{{}_{1}U_i^{(1)}\}</m> and <m>\{{}_{1}V_i^{(1)}\}</m> in <m>E_1</m> are simplicially divided as follows <mdash/> for <m>h = 1, 2, \ldots, (n-1)</m> in succession, in each <m>(h+1)</m>-dimensional simplex not yet divided but having one or more divided <m>h</m>-dimensional faces take an arbitrary point <m>a^{h+1}</m> and construct the set of all simplexes such as <m>a^0 a^1 \ldots a^{h+1}</m> where <m>a^0 a^1 \ldots a^h</m> is either one of the undivided <m>h</m>-dimensional faces of the simplex containing <m>a^{h+1}</m> or a component simplex of one of its divided faces; the remaining simplexes of the above bases are either undivided or preserve their previous division<!-- The mark of footnote 33 is printed again here ("division³³)"); the footnote is attached on PDF 566. -->; the remaining simplexes <m>{}_{1}U_i^{(1)}</m> and <m>{}_{1}V_i^{(1)}</m> for which the corresponding <m>{}_{1}U_i^{(2)}</m> and <m>{}_{1}V_i^{(2)}</m> do not exist are now divided into simplexes <m>{}_{1}U_{ij}^{(1)}</m> and <m>{}_{1}V_{ij}^{(1)}</m> respectively each of which covers one of the simplexes <m>a^0 a^1 \ldots a^n</m>, while those whose base simplex is undivided are rewritten <m>{}_{1}U_{i1}^{(1)}</m> and <m>{}_{1}V_{i1}^{(1)}</m> respectively; by this method the <m>{}_{1}U_i^{(1)}</m> and <m>{}_{1}V_i^{(1)}</m> have all been simplicially divided in such a way that when any two simplexes <m>{}_{1}U_i^{(1)}</m> and <m>{}_{1}V_j^{(1)}</m> have a common base simplex <m>\Delta</m>, the corresponding sets of component simplexes have a simplicial division of <m>\Delta</m> as common base; hence
+        <md>
+            <mrow>\{{}_{1}U_{ij}^{(1)}\} \text{ and } \{{}_{1}V_{ij}^{(1)}\} \text{ are similar in } J_{11}.</mrow>
+        </md>
+    </p>
+    <p>
+        <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m> are now simplicially divided as follows <mdash/>
+    </p>
+    <p>
+        When <m>{}_{1}U_i^{(k)}</m> exists it is a simplicial image of <m>{}_{1}U_i</m> in <m>E_k</m>, <m>(k = 1, 2)</m>; let <m>{}_{1}U_{ij}</m> be the image of <m>{}_{1}U_{ij}^{(k)}</m> in <m>{}_{1}U_i</m> and similarly let <m>{}_{1}V_{ij}</m> be the image of <m>{}_{1}V_{ij}^{(k)}</m> in <m>{}_{1}V_i</m>; the remaining <m>{}_{1}U_i</m> and <m>{}_{1}V_i</m> are divided as follows <mdash/> for <m>h = 1, 2, \ldots, (n-1)</m> in succession, in each <m>(h+1)</m>-dimensional simplex not yet divided but having one or more divided <m>h</m>-dimensional faces take an arbitrary point <m>a^{h+1}</m> and proceed as in <xref ref="wilson-1928-art-1" text="custom">§ 1</xref><!-- As printed: "§ 1"; the construction meant is probably the one in § 9 (PDF 579). -->, writing the component simplexes <m>{}_{1}U_{ij}</m> and <m>{}_{1}V_{ij}</m> and rewriting the simplexes undivided by this process <m>{}_{1}U_{i1}</m> and <m>{}_{1}V_{i1}</m>; then
+        <md>
+            <mrow>\{{}_{1}U_{ij}\} \equiv {}_{2}\mu_1 \text{ and } \{{}_{1}V_{ij}\} \equiv {}_{2}\mu_2 \text{ are simplicial divisions of } {}_{1}\mu_1 \text{ and } {}_{1}\mu_2</mrow>
+        </md>
+        <!-- page 575 (PDF 581) -->
+        respectively, and corresponding modified simplicial approximations are the following <mdash/>
+        <md>
+            <!-- Set in the original as a block of text lines with a large brace at the left, labelled (a). The A of "Let A_h" in its first line looks upright (PDF 581); read as the italic A_h of the rest. -->
+            <mrow xml:id="wilson-1928-eq-a">\left\{\begin{array}{l} \qquad \text{Let } A_h \text{ be any vertex of } {}_{2}\mu_1 \text{ or } {}_{2}\mu_2\text{; by } \overline{A}_h \text{ is understood} \\ \quad\ \text{(1) the image of } A_h \text{ in } \{{}_{1}U_{ij}^{(2)}\} \text{ or } \{{}_{1}V_{ij}^{(2)}\} \text{ when such image exists,} \\ \text{or (2) the image of } A_h \text{ in } \{{}_{1}U_{ij}^{(1)}\} \text{ or } \{{}_{1}V_{ij}^{(1)}\} \text{ when such image exists,} \\ \qquad \text{but does not exist in case (1),} \\ \text{or (3) the image of } A_h \text{ under } \alpha \text{ or } \beta \text{ when (1) and (2) are impossible;} \end{array}\right. \tag{a}</mrow>
+        </md>
+        <!-- The full stop after "exists" at the end of (1) looks like ",." on the page (PDF 581); read as a comma. -->
+        let the vertices of any simplex <m>{}_{1}U_{ij}</m> or <m>{}_{1}V_{ij}</m> be <m>A_{\alpha_1}, A_{\alpha_2}, \ldots, A_{\alpha_{n+1}}</m>, and let <m>{}_{1}\overline{U}_{ij}^{(k)}</m> or <m>{}_{1}\overline{V}_{ij}^{(k)}</m> respectively be the simplex <m>\overline{A}_{\alpha_1} \overline{A}_{\alpha_2} \ldots \overline{A}_{\alpha_{n+1}}</m> of <m>E_k</m> when such simplex exists; <m>\{{}_{1}\overline{U}_{ij}^{(k)}\}</m> and <m>\{{}_{1}\overline{V}_{ij}^{(k)}\}</m> are the required simplicial approximations in <m>E_k</m> to the images of <m>{}_{2}\mu_1</m> and <m>{}_{2}\mu_2</m> respectively, <m>(k = 1, 2, \ldots, m)</m>; from their construction it follows that when certain of the simplexes <m>{}_{1}U_{ij}^{(1)}</m> and <m>{}_{1}V_{ij}^{(1)}</m> have a common base simplex, the corresponding simplexes <m>{}_{1}\overline{U}_{ij}^{(1)}</m> and <m>{}_{1}\overline{V}_{ij}^{(1)}</m> have a common base simplex and therefore, since <m>\{{}_{1}U_{ij}^{(1)}\}</m> and <m>\{{}_{1}V_{ij}^{(1)}\}</m> are similar in <m>J_{11}</m>, it follows that for sufficiently fine divisions <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m>,
+        <md>
+            <mrow xml:id="wilson-1928-eq-b">\{{}_{1}\overline{U}_{ij}^{(1)}\} \text{ and } \{{}_{1}\overline{V}_{ij}^{(1)}\} \text{ are similar in } J_{12}; \tag{b}</mrow>
+        </md>
+        again, when <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m> are sufficiently fine, those <m>{}_{1}\overline{U}_{ij}^{(2)}</m> and <m>{}_{1}\overline{V}_{ij}^{(2)}</m> which contain points of <m>J_{21}</m> are identical with the corresponding <m>{}_{1}U_{ij}^{(2)}</m> and <m>{}_{1}V_{ij}^{(2)}</m> so that
+        <md>
+            <mrow xml:id="wilson-1928-eq-c">\{{}_{1}\overline{U}_{ij}^{(2)}\} \text{ and } \{{}_{1}\overline{V}_{ij}^{(2)}\} \text{ are similar in } J_{21}; \tag{c}</mrow>
+        </md>
+        From <xref ref="wilson-1928-eq-a" text="custom">(a)</xref>, <xref ref="wilson-1928-eq-b" text="custom">(b)</xref> and <xref ref="wilson-1928-eq-c" text="custom">(c)</xref> we conclude <mdash/>
+    </p>
+    <p>
+        Simplicial divisions <m>{}_{2}\mu_1</m> und<!-- As printed: "und" (PDF 581). --> <m>{}_{2}\mu_2</m> of <m>\mu_1</m> and <m>\mu_2</m> respectively, and a displacement of the images under <m>\alpha_1</m> and <m>\alpha_2</m> in <m>M</m> of their vertices have been so defined that the resulting modified simplicial approximations in <m>E_k</m> are similar in <m>J_{k2}</m>, <m>(k = 1, 2)</m>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 11. -->
+    <subsection xml:id="wilson-1928-art-11">
+    <title/>
+    <p>
+        Assume now that simplicial divisions <m>{}_{l}\mu_1</m> and <m>{}_{l}\mu_2</m> of <m>\mu_1</m> and <m>\mu_2</m> respectively and a displacement of the images under <m>\alpha_1</m> and <m>\alpha_2</m> in <m>M</m> of their vertices have been so defined that the resulting modified simplicial approximations in <m>E_k</m> are similar in <m>J_{kl}</m>, <m>(k = 1, 2, \ldots, l)</m>.
+    </p>
+    <p>
+        Let <m>\{{}_{l}U_i\}</m> and <m>\{{}_{l}V_i\}</m> be the sets of simplexes of <m>{}_{l}\mu_1</m> and <m>{}_{l}\mu_2</m> respectively and <m>\{{}_{l}U_i^{(k)}\}</m> and <m>\{{}_{l}V_i^{(k)}\}</m> the corresponding modified simplicial approximations which are thus similar in <m>J_{kl}</m> <m>(k = 1, 2, \ldots, l)</m>. When the simplicial divisions <m>\{{}_{l}U_i\}</m> and <m>\{{}_{l}V_i\}</m> of <m>{}_{l}\mu_1</m> and <m>{}_{l}\mu_2</m> are sufficiently fine,
+        <md>
+            <mrow>\{{}_{l}U_i^{(l+1)}\} \text{ and } \{{}_{l}V_i^{(l+1)}\} \text{ cover } J_{l+1,1}</mrow>
+        </md>
+        with degrees <m>c_1</m> and <m>c_2</m> respectively.
+    </p>
+    <!-- page 576 (PDF 582) -->
+    <p>
+        As in the previous paragraph, construct a simplicial division of <m>E_{l+1}</m> into simplexes <m>X_j^{(l+1)}</m> such that each <m>{}_{l}U_i^{(l+1)}</m> and <m>{}_{l}V_i^{(l+1)}</m> is composed of one or more of the <m>X_j^{(l+1)}</m> and each <m>X_j^{(l+1)}</m> is contained in one or more of the <m>{}_{l}U_i^{(l+1)}</m> or the <m>{}_{l}V_i^{(l+1)}</m>; divide each <m>{}_{l}U_i^{(l+1)}</m> and <m>{}_{l}V_i^{(l+1)}</m> into simplexes <m>{}_{l}U_{ij}^{(l+1)}</m> and <m>{}_{l}V_{ij}^{(l+1)}</m> respectively each of which covers an <m>X_j^{(l+1)}</m> and determine their indicatrices from those of <m>{}_{l}U_i^{(l+1)}</m> and <m>{}_{l}V_i^{(l+1)}</m> respectively; then:
+        <md>
+            <mrow>\{{}_{l}U_{ij}^{(l+1)}\} \text{ and } \{{}_{l}V_{ij}^{(l+1)}\} \text{ are similar in } J_{l+1,1},</mrow>
+        </md>
+        havind<!-- As printed: "havind" (PDF 582). --> the common base <m>\{X_i^{(l+1)}\}</m> of which each simplex containing points of <m>J_{l+1,1}</m> is covered <m>c_1</m> times by <m>\{{}_{l}U_{ij}^{(l+1)}\}</m> and <m>c_2</m> times by <m>\{{}_{l}V_{ij}^{(l+1)}\}</m>. Again by a process analogous to that in the previous paragraph, the <m>{}_{l}U_i^{(l)}</m> and <m>{}_{l}V_i^{(l)}</m> are divided into simplexes <m>{}_{l}U_{ij}^{(l)}</m> and <m>{}_{l}V_{ij}^{(l)}</m> such that:
+        <md>
+            <mrow>\{{}_{l}U_{ij}^{(l)}\} \text{ and } \{{}_{l}V_{ij}^{(l)}\} \text{ are similar in } J_{ll}.</mrow>
+        </md>
+        Assume now that <m>{}_{l}U_i^{(k)}</m> and <m>{}_{l}V_i^{(k)}</m> have been divided into <m>{}_{l}U_{ij}^{(k)}</m> and <m>{}_{l}V_{ij}^{(k)}</m> in such a way that:
+        <md>
+            <mrow>\{{}_{l}U_{ij}^{(k)}\} \text{ and } \{{}_{l}V_{ij}^{(k)}\} \text{ are similar in } J_{kl},\ (k = l,\ l-1,\ \ldots,\ h+1);</mrow>
+        </md>
+        we require to prove that this last result is valid for <m>k = h</m>.
+    </p>
+    <p>
+        Those <m>{}_{l}U_i^{(h)}</m> and <m>{}_{l}V_i^{(h)}</m> for which one of the corresponding simplexes <m>{}_{l}U_i^{(k)}</m> and <m>{}_{l}V_i^{(k)}</m>, <m>(k = h+1, h+2, \ldots, l+1)</m> exists are divided into simplexes <m>{}_{l}U_{ij}^{(h)}</m> and <m>{}_{l}V_{ij}^{(h)}</m> which are images of <m>{}_{l}U_{ij}^{(k)}</m> and <m>{}_{l}V_{ij}^{(k)}</m> in <m>{}_{l}U_i^{(h)}</m> and <m>{}_{l}V_i^{(h)}</m> respectively and the corresponding base simplexes are divided into simplexes covered by these <m>{}_{l}U_{ij}^{(h)}</m> and <m>{}_{l}V_{ij}^{(h)}</m>; the remaining simplexes of the bases of <m>\{{}_{l}U_i^{(h)}\}</m> and <m>\{{}_{l}V_i^{(h)}\}</m> are divided by the method of the previous paragraph. Those simplexes <m>{}_{l}U_i^{(h)}</m> and <m>{}_{l}V_i^{(h)}</m> for which none of the corresponding simplexes <m>{}_{l}U_i^{(k)}</m> and <m>{}_{l}V_i^{(k)}</m> <m>(k = h+1, h+2, \ldots, l+1)</m> exist are also divided into simplexes <m>{}_{l}U_{ij}^{(h)}</m> and <m>{}_{l}V_{ij}^{(h)}</m> respectively each of which covers a simplex of the division of the bases of <m>\{{}_{l}U_i^{(h)}\}</m> and <m>\{{}_{l}V_i^{(h)}\}</m>, while those whose base simplex is undivided are rewritten <m>{}_{l}U_{i1}^{(h)}</m> and <m>{}_{l}V_{i1}^{(h)}</m> respectively; then:
+        <md>
+            <mrow>\{{}_{l}U_{ij}^{(h)}\} \text{ and } \{{}_{l}V_{ij}^{(h)}\} \text{ are similar in } J_{hl}.</mrow>
+        </md>
+        It follows that each <m>{}_{l}U_i^{(k)}</m> and <m>{}_{l}V_i^{(k)}</m> can be divided into simplexes <m>{}_{l}U_{ij}^{(k)}</m> and <m>{}_{l}V_{ij}^{(k)}</m> respectively in such a way that:
+        <md>
+            <mrow>\{{}_{l}U_{ij}^{(k)}\} \text{ and } \{{}_{l}V_{ij}^{(k)}\} \text{ are similar in } J_{kl} \quad (k = 1, 2, \ldots, l).</mrow>
+        </md>
+        Let <m>{}_{l}\mu_1</m> and <m>{}_{l}\mu_2</m> be now simplicially divided by the method analogous to that<!-- The mark of footnote 33 is printed again here ("that³³)"); the footnote is attached on PDF 566. --> used for <m>{}_{1}\mu_1</m> and <m>{}_{1}\mu_2</m>, with <m>{}_{l}U_i^{(k)}</m>, <m>{}_{l}V_i^{(k)}</m> and <m>k = 1, 2, \ldots, l</m> in place of <m>{}_{1}U_i^{(k)}</m>, <m>{}_{1}V_i^{(k)}</m> and <m>k = 1, 2</m>; we thereby obtain simplicial divisions
+        <md>
+            <mrow>\{{}_{l}U_{ij}\} \equiv {}_{l+1}\mu_1 \quad \text{and} \quad \{{}_{l}V_{ij}\} \equiv {}_{l+1}\mu_2</mrow>
+        </md>
+        of <m>{}_{l}\mu_1</m> and <m>{}_{l}\mu_2</m> respectively. To these simplicial divisions we construct modified simplicial approximations as follows <mdash/>
+    </p>
+    <!-- page 577 (PDF 583) -->
+    <p>
+        Let <m>A_h</m> be any vertex of <m>{}_{l+1}\mu_1</m> or <m>{}_{l+1}\mu_2</m>; by <m>\overline{A}_h</m> is understood the image of <m>A_h</m> in <m>\{{}_{l}U_{ij}^{(k)}\}</m> or <m>\{{}_{l}V_{ij}^{(k)}\}</m> respectively where <m>k</m> is the greatest integer not exceeding <m>l+1</m> for which such image exists, and when no such image exists, the image of <m>A_h</m> under <m>\alpha_1</m> or <m>\alpha_2</m> respectively. Let the vertices of any simplex <m>{}_{l}U_{ij}</m> or <m>{}_{l}V_{ij}</m> be <m>A_{\alpha_1}, A_{\alpha_2}, \ldots, A_{\alpha_{n+1}}</m> and let <m>{}_{l}\overline{U}_{ij}^{(k)}</m> or <m>{}_{l}\overline{V}_{ij}^{(k)}</m> respectively be the simplex <m>\overline{A}_{\alpha_1} \overline{A}_{\alpha_2} \ldots \overline{A}_{\alpha_{n+1}}</m> of <m>E_k</m>, <m>(k = 1, 2, \ldots, m)</m>, when such simplex exists; then <m>\{{}_{l}\overline{U}_{ij}^{(k)}\}</m> and <m>\{{}_{l}\overline{V}_{ij}^{(k)}\}</m> are the required simplicial approximations in <m>E_k</m>, <m>(k = 1, 2, \ldots, m)</m>, to the images of <m>{}_{l+1}\mu_1</m> and <m>{}_{l+1}\mu_2</m> respectively. As with <m>{}_{2}\mu_1</m> and <m>{}_{2}\mu_2</m> we then have <mdash/>
+    </p>
+    <p>
+        Simplicial divisions <m>{}_{l+1}\mu_1</m> and <m>{}_{l+1}\mu_2</m> of <m>\mu_1</m> and <m>\mu_2</m> respectively and a displacement of the images under <m>\alpha_1</m> and <m>\alpha_2</m> of their vertices have been so defined that the resulting modified simplicial approximations in <m>E_k</m> are similar in <m>J_{k,l+1}</m>, <m>(k = 1, 2, \ldots, l+1)</m>.
+    </p>
+    <p>
+        From the result of the previous paragraph, repetition of the above reasoning for <m>l = 2, 3, \ldots, m-1</m> establishes the <xref ref="wilson-1928-thm-2" text="custom">theorem 2</xref>.
+    </p>
+    </subsection>
+
+    <!-- Original: § 12. -->
+    <subsection xml:id="wilson-1928-art-12">
+    <title/>
+    <p>
+        Let <m>\alpha'</m> be any unique continuous representation of <m>M</m> on another locally simplicial manifold <m>M'</m> (which is first assumed to be closed and two-sided); <m>\alpha_1 \alpha'</m> and <m>\alpha_2 \alpha'</m> are then unique continuous representations of <m>\mu_1</m> and <m>\mu_2</m> respectively on <m>M'</m>; it follows from <xref ref="wilson-1928-thm-2" text="custom">theorem 2</xref> that there is a displacement of the images in <m>M'</m> of the vertices of <m>{}_{m}\mu_1</m> and <m>{}_{m}\mu_2</m> for which the corresponding modified simplicial representations in any element of <m>M'</m> are similar, hence we have:
+    </p>
+    <!-- Original: Theorem 3. -->
+    <theorem xml:id="wilson-1928-thm-3">
+        <statement>
+            <p>
+                If <m>\alpha_1</m> and <m>\alpha_2</m> be unique continuous representations of degrees <m>c_1</m> and <m>c_2</m> respectively of the pseudo-manifolds <m>\mu_1</m> and <m>\mu_2</m> on the closed, two-sided locally simplicial manifold <m>M</m>, <m>\alpha'</m> a unique continuous representation of <m>M</m> on the closed, two-sided locally simplicial manifold <m>M'</m>, <m>c_1'</m> and <m>c_2'</m> the degrees of the representations <m>\alpha_1 \alpha'</m> and <m>\alpha_2 \alpha'</m> of <m>\mu_1</m> and <m>\mu_2</m> respectively on <m>M'</m>, then <m>\frac{c_1'}{c_2'} = \frac{c_1}{c_2}</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        When <m>c_1 = c_2 = +1</m>, this theorem gives <m>c_1' = c_2'</m>; but in this case <m>c_1'</m> and <m>c_2'</m> have been defined as the degrees with respect to <m>\mu_1</m> and <m>\mu_2</m> respectively of the representation <m>\alpha'</m> of <m>M</m> on <m>M'</m>; hence:
+    </p>
+    <!-- Original: Corollary 1. (set in upright type, like Corollaries 2 to 5) -->
+    <corollary xml:id="wilson-1928-cor-1">
+        <statement>
+            <p>
+                The degree of representation of <m>M</m> on <m>M'</m> is the same with respect to any two pseudo-manifolds which cover <m>M</m> with degree <m>+1</m>.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Corollary 2. -->
+    <corollary xml:id="wilson-1928-cor-2">
+        <statement>
+            <p>
+                The degree is multiplicative for successive representations, <em>i. e.</em>, if <m>M_1</m>, <m>M_2</m> and <m>M_3</m> be closed, two-sided, locally simplicial manifolds, <m>\alpha_{12}</m> and <m>\alpha_{23}</m> representations of degree <m>c_{12}</m> and <m>c_{23}</m> of <m>M_1</m> on <m>M_2</m> and <m>M_2</m> on <m>M_3</m> respectively, and <m>c_{13}</m> the degree of the product representation <m>\alpha_{13} = \alpha_{12} \alpha_{23}</m> of <m>M_1</m> on <m>M_3</m>, then <m>c_{13} = c_{12} c_{23}</m>.
+            </p>
+        </statement>
+    </corollary>
+    <!-- page 578 (PDF 584) -->
+    <p>
+        For if <m>\mu_1</m> and <m>\mu_2</m> be pseudo-manifolds represented on <m>M_1</m> and <m>M_2</m> respectively with degree <m>+1</m>, <m>\alpha_{12}</m> determines a representation of <m>\mu_1</m> on <m>M_2</m> of degree <m>c_{12}</m>, while <m>\alpha_{23}</m> determines representations of <m>\mu_1</m> and <m>\mu_2</m> on <m>M_3</m> of degrees <m>c_{13}</m> and <m>c_{23}</m> respectively whence from <xref ref="wilson-1928-thm-3" text="custom">theorem 3</xref>,
+        <md>
+            <mrow>\frac{c_{13}}{c_{23}} = \frac{c_{12}}{+1}.</mrow>
+        </md>
+        From this result the proofs of Brouwer<fn xml:id="wilson-1928-fn-44"><articletitle>Über Jordansche Mannigfaltigkeiten</articletitle>, <pubtitle>Math. Annalen</pubtitle> 71, p. 320, §§ 5 and 6.</fn> give <mdash/>
+    </p>
+    <!-- Original: Corollary 3. -->
+    <corollary xml:id="wilson-1928-cor-3">
+        <statement>
+            <p>
+                The degree of a topological representation of one closed, two-sided, locally simplicial manifold on another is <m>\pm 1</m><fn xml:id="wilson-1928-fn-45">Brouwer, <articletitle>Über Jordansche Mannigfaltigkeiten</articletitle>, p. 324 and the remarks on p. 598.</fn>.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Corollary 4. -->
+    <corollary xml:id="wilson-1928-cor-4">
+        <statement>
+            <p>
+                One-sidedness and two-sidedness are topological invariants of locally simplicial manifolds<fn xml:id="wilson-1928-fn-46">Brouwer, op. cit. p. 324, footnote.</fn>.
+            </p>
+        </statement>
+    </corollary>
+    <!-- Original: Corollary 5. -->
+    <corollary xml:id="wilson-1928-cor-5">
+        <statement>
+            <p>
+                The degree of representation is a topological invariant for locally simplicial manifolds<fn xml:id="wilson-1928-fn-47">Brouwer, op. cit. Satz 6.</fn>.
+            </p>
+        </statement>
+    </corollary>
+    <p>
+        (Eingegangen am 30. 5. 1927.)
+    </p>
+    </subsection>
+    </section>
 </chapter>
