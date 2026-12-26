@@ -1,8 +1,924 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="haar-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über adjungierte Variationsprobleme und adjungierte Extremalflächen</title>
+    <!-- Byline as printed: "Von Alfred Haar in Szeged." -->
     <author>Alfred Haar</author>
+
+    <introduction>
+    <!-- page 481 (PDF 487) -->
     <p>
-        Not yet transcribed (printed pages 481-502).
+        Das Vorbild für die Entwicklung desjenigen Teiles der Variationsrechnung, in dem die unbekannten Funktionen von einer Veränderlichen abhängen, war stets die Theorie der geodätischen Linien auf krummen Flächen, die von Gauß begründet und insbesondere von Darboux ausgebildet wurde. Nicht nur die Untersuchungen von Jacobi und Kneser <mdash/> an denen man den Einfluß der Theorie der geodätischen Linien klar erkennt <mdash/>, sondern auch die direkte Methode der Behandlung von Variationsproblemen, die man den berühmten Arbeiten Hilberts verdankt, fußen auf der genannten Theorie<!-- Original: footnote 1 --><fn xml:id="haar-1928-fn-1">Hilbert benutzt in erster Reihe das Beispiel der geodätischen Linie, um seine Methode darzulegen (<articletitle>Über das Dirichletsche Prinzip</articletitle>, <pubtitle>Jahresbericht d. deutschen Math. Ver.</pubtitle> 8, S. 184).</fn>.
     </p>
+    <p>
+        Was nun jenen Teil der Variationsrechnung betrifft, in dem die unbekannte Funktion von zwei unabhängigen Veränderlichen abhängt, so findet man in der Flächentheorie einen besonderen Fall desselben mit großer Ausführlichkeit behandelt: die Minimalflächen, deren Theorie in einer Reihe von klassischen Arbeiten entwickelt wurde. Dabei denken wir nicht an die mit diesen Flächen zusammenhängenden Existenzfragen (Plateausches Problem), sondern in erster Reihe an Theoreme, die sich mit der Minimalfläche <q>im kleinen</q> beschäftigen, die sich also aus dem Verschwinden der ersten Variation ergeben.
+    </p>
+    <p>
+        Es liegt nun der Gedanke nahe, diesen Teil der Flächentheorie für die Variationsrechnung nützlich zu machen bzw. die in der Theorie der Minimalflächen erhaltenen Resultate auf allgemeinere Variationsprobleme zu übertragen, in Analogie dessen, was für die Theorie der geodätischen
+        <!-- page 482 (PDF 488) -->
+        Linien bereits vollzogen wurde. In der Tat gelingt dies für Variationsprobleme von der Form
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="haar-1928-eq-1" number="yes">\delta \iint f\Bigl(\frac{\partial z}{\partial x}, \frac{\partial z}{\partial y}\Bigr)\, dx\, dy = 0</mrow>
+        </md>
+        (wo der Integrand nur die Ableitungen der unbekannten Funktion enthält); dabei bedarf es natürlich einer <em>neuen Begriffsbildung</em>, in analoger Weise wie der Transversalitätsbegriff eingeführt werden mußte, um die Theorie der geodätischen Linien auf die Variationsrechnung übertragen zu können. In den folgenden Untersuchungen ist es der Begriff des <em>adjungierten Variationsproblems und der adjungierten Extremalfläche</em>, der die Übertragung der Sätze über Minimalflächen auf Variationsprobleme von der obigen Form ermöglicht.
+    </p>
+    <p>
+        In dem erwähnten Teil der Theorie der Minimalflächen spielt nämlich der von Bonnet eingeführte Begriff der adjungierten Minimalflächen eine fundamentale Rolle. Freilich wird diese Zuordnung, die jeder Minimalfläche eine andere Minimalfläche adjungiert, gewöhnlich in der Weise angegeben und studiert, daß man in der bekannten Weierstraßschen Darstellung der Minimalflächen (die jeder Minimalfläche in bestimmter Weise eine analytische Funktion zuordnet) die daselbst auftretende Funktion einer komplexen Veränderlichen durch das <m>i</m>-fache dieser Funktion ersetzt <mdash/> eine Behandlungsweise, die zur Verallgemeinerung kaum brauchbar gemacht werden kann.<!-- Original: footnote 2 --><fn xml:id="haar-1928-fn-2">Auch die ursprüngliche Bonnetsche Definition der adjungierten Minimalfläche benutzt ein ganz spezielles Koordinatensystem auf der Fläche (<pubtitle>Comptes Rendus</pubtitle> 1853, p. 532).</fn> Wenn man aber den Begriff der adjungierten Minimalfläche von der Weierstraßschen Darstellung befreit, d. h. wenn man die adjungierte Fläche in allgemeinen Gaußschen Koordinaten untersucht, so gelangt man leicht zu einer solchen Form derselben, die einer Verallgemeinerung auf Variationsprobleme von der oben angegebenen Art fähig ist.
+    </p>
+    <p>
+        Indem man auf diese Weise zu jeder Extremalfläche des Variationsproblems <xref ref="haar-1928-eq-1"/> eine adjungierte Fläche zuordnet, gelangt man zu dem springenden Punkt der folgenden Untersuchungen; diese adjungierte Fläche ist nämlich im allgemeinen Falle keine Extremalfläche des Variationsproblems <xref ref="haar-1928-eq-1"/>, wohl aber eines anderen Variationsproblems, des adjungierten Variationsproblems, das in einfacher Weise aus dem ursprünglichen ableitbar ist. Man erhält auf diese Weise eine Zuordnung, die jedem Variationsproblem von der Form <xref ref="haar-1928-eq-1"/> ein Problem derselben Form zuordnet; diese Beziehung ist involutorisch, und das Problem der Minimalflächen ist eben dadurch ausgezeichnet, daß es ein sich selbst adjungiertes Problem ist (<xref ref="haar-1928-sec-1" text="custom">§ 1</xref>).
+    </p>
+    <p>
+        Untersucht man nun die Abbildung einer Extremalfläche von <xref ref="haar-1928-eq-1"/> auf ihre adjungierte Fläche (<xref ref="haar-1928-sec-2" text="custom">§ 2</xref>), so gelangt man zu den Verallgemeinerungen
+        <!-- page 483 (PDF 489) -->
+        der erwähnten klassischen Sätze der Theorie der Minimalflächen. Von den so erhaltenen Resultaten wollen wir die folgenden hervorheben:
+    </p>
+    <p>
+        In der Theorie der Minimalflächen gilt der Satz, daß jede Minimalfläche in ihre adjungierte verbiegbar ist. In unserem allgemeineren Ideenkreis gilt der Satz, daß man auf der Extremalfläche und auf ihrer adjungierten eine solche nichteuklidische Maßbestimmung, die nur von den entsprechenden Variationsproblemen abhängt, einführen kann, daß die fragliche Abbildung in diesem Sinne eine Verbiegung ist. Damit gewinnt man das Resultat, daß durch jedes Variationsproblem in ganz bestimmter Weise eine Maßbestimmung auf seinen Extremalflächen festgelegt ist (die nur in dem Falle der Minimalflächen mit der gewöhnlichen Bogenlänge übereinstimmt); das Variationsintegral selbst wird der Flächeninhalt bei Zugrundelegung dieser Definition der Bogenlängen. Wenn man in dieser Maßbestimmung isotherme Parameter einführt, so erhält man ein Differentialgleichungssystem für die Koordinaten der Extremalfläche, das von besonders einfacher Art ist und zum Studium dieser Flächen äußerst geeignet ist. Diese Sätze sind die Verallgemeinerung der bekannten Sätze über die Darstellung der Minimalflächen durch Potentialfunktionen, und diese Differentialgleichungen leisten <mdash/> wie mir scheint <mdash/> auch in der weiteren Theorie des Variationsproblems <xref ref="haar-1928-eq-1"/> gute Dienste.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="haar-1928-sec-1">
+    <title>Begriff und Haupteigenschaften der adjungierten Extremalfläche und des adjungierten Variationsproblems</title>
+
+    <!-- Original: article 1 (renumbered by PreTeXt as a subsection of § 1) -->
+    <subsection xml:id="haar-1928-art-1">
+    <title>Bezeichnungen und Voraussetzungen</title>
+    <p>
+        Wir legen unseren Untersuchungen ein Variationsproblem von der Form
+        <md>
+            <!-- Original: (1), repeated from PDF 488 -->
+            <mrow xml:id="haar-1928-eq-1-b">\delta \iint f(z_x, z_y)\, dx\, dy = 0 \tag{1}</mrow>
+        </md>
+        zugrunde und betrachten irgendeine Extremalfläche <m>z = z(x, y)</m> desselben; wir setzen zur Abkürzung<!-- Original: footnote 3 --><fn xml:id="haar-1928-fn-3">Wir bezeichnen im folgenden die Ableitungen einer Funktion durch Hinzufügung der entsprechenden Indizes.</fn>
+        <md>
+            <mrow>z_x = p, \quad z_y = q.</mrow>
+        </md>
+        Um elegantere Formeln zu gewinnen, schreiben wir die Gleichung dieser Extremalfläche durch Einführung zweier Parameter <m>u, v</m> in der Form
+        <md>
+            <mrow>x = \xi(u, v), \quad y = \eta(u, v), \quad z = \zeta(u, v)</mrow>
+        </md>
+        und setzen
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="haar-1928-eq-2" number="yes">p_1 = \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \zeta_v \end{vmatrix}, \quad p_2 = \begin{vmatrix} \zeta_u \amp \xi_u \\ \zeta_v \amp \xi_v \end{vmatrix}, \quad p_3 = \begin{vmatrix} \xi_u \amp \eta_u \\ \xi_v \amp \eta_v \end{vmatrix}.</mrow>
+        </md>
+    </p>
+    <!-- page 484 (PDF 490) -->
+    <p>
+        Es ist dann
+        <md>
+            <mrow>\zeta(u, v) = z(\xi(u, v), \eta(u, v)) \quad \text{und} \quad p = -\frac{p_1}{p_3}, \quad q = -\frac{p_2}{p_3},</mrow>
+        </md>
+        und das vorgelegte Variationsproblem geht <mdash/> wenn man noch die Bezeichnung
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="haar-1928-eq-3" number="yes">F(p_1, p_2, p_3) = p_3 f\Bigl(-\frac{p_1}{p_3}, -\frac{p_2}{p_3}\Bigr)</mrow>
+        </md>
+        einführt <mdash/> in das folgende Problem über:
+        <md>
+            <!-- Original: (I) -->
+            <mrow xml:id="haar-1928-eq-I">\delta \iint F(p_1, p_2, p_3)\, du\, dv = 0. \tag{I}</mrow>
+        </md>
+        Wir nehmen an, daß die Integranden <m>f(p, q)</m> und <m>F(p_1, p_2, p_3)</m> für alle in Betracht kommenden Werte der Argumente hinreichend oft differenzierbare Funktionen sind; die letztere ist außerdem homogen vom ersten Grade. Folglich ist
+        <md>
+            <mrow>p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3} = F,</mrow>
+        </md>
+        und es bestehen <mdash/> wie man sich leicht überzeugt <mdash/> die Relationen
+        <md>
+            <!-- Original: (3′) -->
+            <mrow xml:id="haar-1928-eq-3p">F_{p_1} = -f_p, \quad F_{p_2} = -f_q, \quad F_{p_3} = f - p f_p - q f_q. \tag{3'}</mrow>
+        </md>
+        Es zeigen diese Formeln, daß die Ableitungen <m>F_{p_1}, F_{p_2}, F_{p_3}</m> homogene Funktionen <m>0</m>-ten Grades von <m>p_1, p_2, p_3</m> sind und daher von der Wahl der Parameter <m>u, v</m> unabhängig sind.
+    </p>
+    </subsection>
+
+    <!-- Original: article 2 (renumbered by PreTeXt as a subsection of § 1) -->
+    <subsection xml:id="haar-1928-art-2">
+    <title>Definition der adjungierten Extremalfläche</title>
+    <p>
+        Die Euler-Lagrangeschen Differentialgleichungen des Variationsproblems <xref ref="haar-1928-eq-I" text="custom">(I)</xref> lauten:
+        <md>
+            <mrow>\frac{\partial}{\partial u}\frac{\partial F}{\partial \xi_u} + \frac{\partial}{\partial v}\frac{\partial F}{\partial \xi_v} = 0, \quad \frac{\partial}{\partial u}\frac{\partial F}{\partial \eta_u} + \frac{\partial}{\partial v}\frac{\partial F}{\partial \eta_v} = 0, \quad \frac{\partial}{\partial u}\frac{\partial F}{\partial \zeta_u} + \frac{\partial}{\partial v}\frac{\partial F}{\partial \zeta_v} = 0.</mrow>
+        </md>
+        Mit Rücksicht auf die leicht verifizierbaren Relationen
+        <md>
+            <!-- The subscripts of F_{p_i} in these determinants are at the limit of the scan; read as the pattern of the shapes and of (II) (PDF 490). -->
+            <mrow>\frac{\partial F}{\partial \xi_u} = \begin{vmatrix} \eta_v \amp \zeta_v \\ F_{p_2} \amp F_{p_3} \end{vmatrix}, \quad \frac{\partial F}{\partial \eta_u} = \begin{vmatrix} \zeta_v \amp \xi_v \\ F_{p_3} \amp F_{p_1} \end{vmatrix}, \quad \frac{\partial F}{\partial \zeta_u} = \begin{vmatrix} \xi_v \amp \eta_v \\ F_{p_1} \amp F_{p_2} \end{vmatrix},</mrow>
+            <mrow>\frac{\partial F}{\partial \xi_v} = -\begin{vmatrix} \eta_u \amp \zeta_u \\ F_{p_2} \amp F_{p_3} \end{vmatrix}, \quad \frac{\partial F}{\partial \eta_v} = -\begin{vmatrix} \zeta_u \amp \xi_u \\ F_{p_3} \amp F_{p_1} \end{vmatrix}, \quad \frac{\partial F}{\partial \zeta_v} = -\begin{vmatrix} \xi_u \amp \eta_u \\ F_{p_1} \amp F_{p_2} \end{vmatrix},</mrow>
+        </md>
+        kann man diese Euler-Lagrangeschen Differentialgleichungen durch Einführung dreier Hilfsfunktionen
+        <md>
+            <mrow>\bar{\xi}(u, v), \quad \bar{\eta}(u, v), \quad \bar{\zeta}(u, v)</mrow>
+        </md>
+        (die bis auf einen konstanten Addenden eindeutig bestimmt sind) durch das folgende Differentialgleichungssystem erster Ordnung ersetzen<!-- Original: footnote 4 --><fn xml:id="haar-1928-fn-4">Es ist dies diejenige Form der Euler-Lagrangeschen Differentialgleichung, die man aus dem Verschwinden der ersten Variation <em>ohne die Existenz der zweiten Ableitungen der Extremalfunktion vorauszusetzen</em> ableiten kann. Vgl. meine Arbeit <articletitle><q>Über die Variation der Doppelintegrale</q></articletitle>, <pubtitle>Journal für die reine u. angew. Math.</pubtitle> 149, S. 1<ndash/>18. Indem ich diese Differentialgleichungen für den Fall der Minimalflächen aufstellte, erkannte ich, daß die auftretenden Hilfsfunktionen mit den Koordinaten der Bonnetschen adjungierten Minimalfläche übereinstimmen, und dieser Umstand führte mich zu den Begriffsbildungen der vorliegenden Untersuchungen.</fn>:
+        <!-- page 485 (PDF 491) -->
+        <md>
+            <!-- Original: (II) -->
+            <mrow xml:id="haar-1928-eq-II">\begin{gathered} \bar{\xi}_u = \begin{vmatrix} \eta_u \amp \zeta_u \\ F_{p_2} \amp F_{p_3} \end{vmatrix}, \quad \bar{\eta}_u = \begin{vmatrix} \zeta_u \amp \xi_u \\ F_{p_3} \amp F_{p_1} \end{vmatrix}, \quad \bar{\zeta}_u = \begin{vmatrix} \xi_u \amp \eta_u \\ F_{p_1} \amp F_{p_2} \end{vmatrix}, \\ \bar{\xi}_v = \begin{vmatrix} \eta_v \amp \zeta_v \\ F_{p_2} \amp F_{p_3} \end{vmatrix}, \quad \bar{\eta}_v = \begin{vmatrix} \zeta_v \amp \xi_v \\ F_{p_3} \amp F_{p_1} \end{vmatrix}, \quad \bar{\zeta}_v = \begin{vmatrix} \xi_v \amp \eta_v \\ F_{p_1} \amp F_{p_2} \end{vmatrix}. \end{gathered} \tag{II}</mrow>
+        </md>
+        Schreibt man diese Gleichungen in der folgenden Form
+        <md>
+            <!-- Original: (III) -->
+            <mrow xml:id="haar-1928-eq-III">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\bar{\zeta} = F_{p_2}\, d\xi - F_{p_1}\, d\eta, \tag{III}</mrow>
+        </md>
+        so erkennt man unmittelbar <mdash/> in Anbetracht dessen, daß die Ausdrücke <m>F_{p_1}, F_{p_2}, F_{p_3}</m> von der Wahl der Parameter <m>u, v</m> unabhängig sind <mdash/>, daß die Fläche
+        <md>
+            <mrow>x = \bar{\xi}(u, v), \quad y = \bar{\eta}(u, v), \quad z = \bar{\zeta}(u, v)</mrow>
+        </md>
+        bis auf eine Parallelverschiebung eindeutig festgelegt ist, insbesondere von der Wahl der Parameter <m>u, v</m> unabhängig ist. Wir nennen diese Fläche die <em>in bezug auf das vorgelegte Variationsproblem adjungierte Fläche der betrachteten Extremalfläche</em><!-- Original: footnote 5 --><fn xml:id="haar-1928-fn-5">Man erkennt unschwer, daß diese Definition im Falle der Minimalflächen <!-- The formulas of this footnote are displays in the original; a footnote holds no display, so they are set inline. --><m>F = \sqrt{p_1^2 + p_2^2 + p_3^2}</m> mit der üblichen Festlegung der adjungierten Minimalfläche übereinstimmt. Führt man nämlich auf der Minimalfläche isotherme Koordinaten ein <m>\xi_u^2 + \eta_u^2 + \zeta_u^2 = \xi_v^2 + \eta_v^2 + \zeta_v^2, \quad \xi_u \xi_v + \eta_u \eta_v + \zeta_u \zeta_v = 0,</m> so gehen die Gleichungen <xref ref="haar-1928-eq-II" text="custom">(II)</xref> in die folgenden über: <m>\bar{\xi}_u = -\xi_v, \quad \bar{\eta}_u = -\eta_v, \quad \bar{\zeta}_u = -\zeta_v,</m> <m>\bar{\xi}_v = \xi_u, \quad \bar{\eta}_v = \eta_u, \quad \bar{\zeta}_v = \zeta_u,</m> d. h. <m>\xi</m> und <m>\bar{\xi}</m>, <m>\eta</m> und <m>\bar{\eta}</m>, <m>\zeta</m> und <m>\bar{\zeta}</m> sind konjugierte Potentialfunktionen; dies ist eben die übliche Definition der adjungierten Minimalfläche.</fn>.
+    </p>
+    <p>
+        Vermöge der Gleichungen <xref ref="haar-1928-eq-III" text="custom">(III)</xref> ist nicht nur die adjungierte Fläche selbst definiert, sondern es ist auch eine Abbildung dieser Fläche auf die ursprüngliche Extremalfläche festgelegt, indem wir Punkte mit denselben Parameterwerten <m>u, v</m> einander entsprechen lassen.
+    </p>
+    <p>
+        Wir führen endlich der Symmetrie wegen die folgenden Bezeichnungen ein:
+        <md>
+            <!-- Original: (2̄), the 2 with a bar -->
+            <mrow xml:id="haar-1928-eq-2bar">\bar{p}_1 = \begin{vmatrix} \bar{\eta}_u \amp \bar{\zeta}_u \\ \bar{\eta}_v \amp \bar{\zeta}_v \end{vmatrix}, \quad \bar{p}_2 = \begin{vmatrix} \bar{\zeta}_u \amp \bar{\xi}_u \\ \bar{\zeta}_v \amp \bar{\xi}_v \end{vmatrix}, \quad \bar{p}_3 = \begin{vmatrix} \bar{\xi}_u \amp \bar{\eta}_u \\ \bar{\xi}_v \amp \bar{\eta}_v \end{vmatrix}. \tag{$\bar{2}$}</mrow>
+        </md>
+        Man erhält <mdash/> mit Rücksicht auf die Gleichungen <xref ref="haar-1928-eq-II" text="custom">(II)</xref> <mdash/>
+        <md>
+            <!-- As printed: the second row of the first determinant after the sign of equality reads "η_v ξ_v", with ξ (three stacked curves) where ζ_v is meant (PDF 491, zoomed at 600 dpi). -->
+            <mrow>\bar{p}_1 = \begin{vmatrix} F_{p_1}\zeta_u - F_{p_3}\xi_u \amp F_{p_2}\xi_u - F_{p_1}\eta_u \\ F_{p_1}\zeta_v - F_{p_3}\xi_v \amp F_{p_2}\xi_v - F_{p_1}\eta_v \end{vmatrix} = F_{p_1}^2 \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \xi_v \end{vmatrix} + F_{p_1} F_{p_2} \begin{vmatrix} \zeta_u \amp \xi_u \\ \zeta_v \amp \xi_v \end{vmatrix} +</mrow>
+            <mrow>+ F_{p_1} F_{p_3} \begin{vmatrix} \xi_u \amp \eta_u \\ \xi_v \amp \eta_v \end{vmatrix} = F_{p_1}(p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3}) = F F_{p_1},</mrow>
+        </md>
+        <!-- page 486 (PDF 492) -->
+        und in gleicher Weise die Gleichungen
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="haar-1928-eq-4" number="yes">\bar{p}_2 = F F_{p_2}, \quad \bar{p}_3 = F F_{p_3},</mrow>
+        </md>
+        die zu der Proportion
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="haar-1928-eq-5" number="yes">\bar{p}_1 : \bar{p}_2 : \bar{p}_3 = F_{p_1} : F_{p_2} : F_{p_3}</mrow>
+        </md>
+        führen.
+    </p>
+    </subsection>
+
+    <!-- Original: article 3 (renumbered by PreTeXt as a subsection of § 1) -->
+    <subsection xml:id="haar-1928-art-3">
+    <title>Definition des adjungierten Variationsproblems</title>
+    <p>
+        Für das Folgende ist nun die Tatsache von entscheidender Wichtigkeit, daß die soeben definierten <em>adjungierten Flächen</em> der Extremalflächen des vorgelegten Variationsproblems die <em>Extremalflächen eines neuen Variationsproblems sind, das durch das ursprüngliche Variationsproblem völlig bestimmt und von der Wahl der Extremalfläche unabhängig ist.</em> Wir werden dieses Variationsproblem <mdash/> das zu dem ursprünglichen <em>adjungierte Variationsproblem</em> <mdash/> einfach charakterisieren und den involutorischen Charakter dieser Beziehung beweisen, indem wir zeigen werden, daß die in bezug auf dieses letztere Variationsproblem adjungierten Flächen der Extremalflächen dieses Variationsproblems die Extremalflächen des ursprünglichen Problems sind.
+    </p>
+    <p>
+        Um dies klar zu erkennen, wollen wir zunächst <m>x, y</m> als unabhängige Variable nehmen und annehmen, daß die Gleichung der zu der Extremalfläche <m>z = z(x, y)</m> adjungierten Fläche
+        <md>
+            <mrow>\bar{x} = \bar{\xi}(x, y), \quad \bar{y} = \bar{\eta}(x, y), \quad \bar{z} = \bar{\zeta}(x, y)</mrow>
+        </md>
+        auf die Form
+        <md>
+            <mrow>\bar{z} = \bar{z}(\bar{x}, \bar{y})</mrow>
+        </md>
+        gebracht werden kann. Mit anderen Worten, wir betrachten einen Teil der Extremalfläche, wo die Determinante
+        <md>
+            <mrow>\bar{p}_3 = \begin{vmatrix} \bar{\xi}_x \amp \bar{\eta}_x \\ \bar{\xi}_y \amp \bar{\eta}_y \end{vmatrix} = F F_{p_3} = f(f - p f_p - q f_q)</mrow>
+        </md>
+        von Null verschieden ist. Alsdann sind <mdash/> wenn man zur Abkürzung
+        <md>
+            <mrow>\bar{p} = \frac{\partial \bar{z}}{\partial \bar{x}}, \quad \bar{q} = \frac{\partial \bar{z}}{\partial \bar{y}}</mrow>
+        </md>
+        einführt <mdash/> mit Rücksicht auf die Gleichungen <xref ref="haar-1928-eq-2bar" text="custom">(<m>\bar{2}</m>)</xref>, <xref ref="haar-1928-eq-3p" text="custom">(3′)</xref> und <xref ref="haar-1928-eq-4"/>
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="haar-1928-eq-6" number="yes">\begin{aligned} \bar{p} \amp = -\frac{\bar{p}_1}{\bar{p}_3} = -\frac{F_{p_1}}{F_{p_3}} = \frac{f_p}{f - p f_p - q f_q}, \\ \bar{q} \amp = -\frac{\bar{p}_2}{\bar{p}_3} = -\frac{F_{p_2}}{F_{p_3}} = \frac{f_q}{f - p f_p - q f_q}. \end{aligned}</mrow>
+        </md>
+        Es zeigen diese Gleichungen die Tatsache (die man auch aus den Gleichungen <xref ref="haar-1928-eq-5"/> entnehmen kann), daß die Richtung der Flächennormalen <m>(\bar{p}, \bar{q})</m> in einem Punkte der adjungierten Fläche nur von der Richtung der Nor<!-- page 487 (PDF 493) -->malen <m>(p, q)</m> im entsprechenden Punkte der Extremalfläche abhängt. Man verifiziert ohne Schwierigkeit die Formel
+        <md>
+            <mrow>\frac{\partial(\bar{p}, \bar{q})}{\partial(p, q)} = \frac{f}{(f - p f_p - q f_q)^3}(f_{pp} f_{qq} - f_{pq}^2);</mrow>
+        </md>
+        ist dieser Ausdruck von Null verschieden <mdash/> was wir von nun an annehmen wollen <mdash/>, so kann man die Gleichungen <xref ref="haar-1928-eq-6"/>, die man in die eine Gleichung
+        <md>
+            <!-- Original: (6′) -->
+            <mrow xml:id="haar-1928-eq-6p">\bar{p}\, dp + \bar{q}\, dq = \frac{df}{f - p f_p - q f_q} \tag{6'}</mrow>
+        </md>
+        vereinigen kann, nach <m>p</m> und <m>q</m> auflösen. Man erhält eine durchsichtige Lösungsformel, die die Symmetrie der beiden Variablenpaare <m>p, q</m> und <m>\bar{p}, \bar{q}</m> klar hervortreten läßt, in folgender Weise: Wir denken uns <m>p, q</m> durch <m>\bar{p}, \bar{q}</m> ausgedrückt und definieren die Funktion <m>\bar{f}(\bar{p}, \bar{q})</m> durch die folgende Gleichung:
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="haar-1928-eq-7" number="yes">\bar{f}(\bar{p}, \bar{q}) = \frac{1}{f - p f_p - q f_q},</mrow>
+        </md>
+        dann ist, <mdash/> in voller Analogie zu <xref ref="haar-1928-eq-6"/>, <mdash/>
+        <md>
+            <!-- Original: (6̄), the 6 with a bar -->
+            <mrow xml:id="haar-1928-eq-6bar">p = \frac{\bar{f}_{\bar{p}}}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}}, \quad q = \frac{\bar{f}_{\bar{q}}}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}}. \tag{$\bar{6}$}</mrow>
+        </md>
+        In der Tat, bringt man die Definitionsgleichung <xref ref="haar-1928-eq-7"/> <mdash/> mit Rücksicht auf <xref ref="haar-1928-eq-6"/> <mdash/> auf die Form
+        <md>
+            <!-- Original: (8) -->
+            <mrow xml:id="haar-1928-eq-8" number="yes">f(p, q)\, \bar{f}(\bar{p}, \bar{q}) = 1 + p \bar{p} + q \bar{q},</mrow>
+        </md>
+        so erhält man unmittelbar
+        <md>
+            <mrow>\bar{f}\, df + f\, d\bar{f} = (\bar{p}\, dp + \bar{q}\, dq) + (p\, d\bar{p} + q\, d\bar{q})</mrow>
+        </md>
+        und wegen <xref ref="haar-1928-eq-6p" text="custom">(6′)</xref> und <xref ref="haar-1928-eq-7"/>
+        <md>
+            <mrow>p\, d\bar{p} + q\, d\bar{q} = f\, d\bar{f} = f(\bar{f}_{\bar{p}}\, d\bar{p} + \bar{f}_{\bar{q}}\, d\bar{q}),</mrow>
+        </md>
+        d. h.
+        <md>
+            <!-- Original: (9) -->
+            <mrow xml:id="haar-1928-eq-9" number="yes">p = f \bar{f}_{\bar{p}}, \quad q = f \bar{f}_{\bar{q}}.</mrow>
+        </md>
+        Führt man diese Ausdrücke von <m>p, q</m> in die rechte Seite der Gleichung <xref ref="haar-1928-eq-8"/> ein, so ergibt sich
+        <md>
+            <!-- Original: (7̄), the 7 with a bar -->
+            <mrow xml:id="haar-1928-eq-7bar">f = \frac{1}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}}. \tag{$\bar{7}$}</mrow>
+        </md>
+        Durch Einsetzen dieses Ausdruckes an Stelle von <m>f</m> in den Gleichungen <xref ref="haar-1928-eq-9"/> erhält man die behauptete Gleichung <xref ref="haar-1928-eq-6bar" text="custom">(<m>\bar{6}</m>)</xref>.
+    </p>
+    <p>
+        Wir können unsere Formeln folgendermaßen zusammenfassen:
+    </p>
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 493–494) -->
+    <theorem xml:id="haar-1928-thm-1">
+        <statement>
+            <p>
+                Unterwirft man die Größen <m>p, q</m> den Bedingungen
+                <md>
+                    <!-- Original: (10). The page prints the old not-equal sign, two bars crossed by a vertical stroke; set as \neq. -->
+                    <mrow xml:id="haar-1928-eq-10" number="yes">f \neq 0, \quad f - p f_p - q f_q \neq 0, \quad f_{pp} f_{qq} - f_{pq}^2 \neq 0</mrow>
+                </md>
+                <!-- page 488 (PDF 494) -->
+                und führt die Größen <m>\bar{p}, \bar{q}</m> durch die Gleichungen
+                <md>
+                    <!-- Original: (6), repeated -->
+                    <mrow xml:id="haar-1928-eq-6-b">\bar{p} = \frac{f_p}{f - p f_p - q f_q}, \quad \bar{q} = \frac{f_q}{f - p f_p - q f_q}, \tag{6}</mrow>
+                </md>
+                die Funktion <m>\bar{f}(\bar{p}, \bar{q})</m> aber durch die Gleichung
+                <md>
+                    <!-- Original: (7), repeated -->
+                    <mrow xml:id="haar-1928-eq-7-b">\bar{f}(\bar{p}, \bar{q}) = \frac{1}{f - p f_p - q f_q}, \tag{7}</mrow>
+                </md>
+                oder (was damit gleichbedeutend ist)
+                <md>
+                    <!-- Original: (8), repeated -->
+                    <mrow xml:id="haar-1928-eq-8-b">f(p, q)\, \bar{f}(\bar{p}, \bar{q}) = 1 + p \bar{p} + q \bar{q} \tag{8}</mrow>
+                </md>
+                ein, so wird
+                <md>
+                    <!-- Original: (6̄), repeated -->
+                    <mrow xml:id="haar-1928-eq-6bar-b">p = \frac{\bar{f}_{\bar{p}}}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}}, \quad q = \frac{\bar{f}_{\bar{q}}}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}}, \tag{$\bar{6}$}</mrow>
+                </md>
+                ferner
+                <md>
+                    <!-- Original: (7̄), repeated -->
+                    <mrow xml:id="haar-1928-eq-7bar-b">f = \frac{1}{\bar{f} - \bar{p} \bar{f}_{\bar{p}} - \bar{q} \bar{f}_{\bar{q}}} \tag{$\bar{7}$}</mrow>
+                </md>
+                und
+                <md>
+                    <!-- Original: (9), in another form than on PDF 493 -->
+                    <mrow xml:id="haar-1928-eq-9-b">\bar{f}_{\bar{p}} = \frac{p}{f}, \quad \bar{f}_{\bar{q}} = \frac{q}{f}, \tag{9}</mrow>
+                </md>
+                <md>
+                    <!-- Original: (9̄), the 9 with a bar -->
+                    <mrow xml:id="haar-1928-eq-9bar">f_p = \frac{\bar{p}}{\bar{f}}, \quad f_q = \frac{\bar{q}}{\bar{f}}. \tag{$\bar{9}$}</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Es bestehen daher diese Zusammenhänge zwischen den Ableitungen <m>\frac{\partial z}{\partial x} = p</m>, <m>\frac{\partial z}{\partial y} = q</m> einer Extremalfläche des Variationsproblems
+        <md>
+            <!-- Original: (1), repeated -->
+            <mrow xml:id="haar-1928-eq-1-c">\delta \iint f(z_x, z_y)\, dx\, dy = 0 \tag{1}</mrow>
+        </md>
+        und den Ableitungen <m>\bar{z}_{\bar{x}} = \bar{p}</m>, <m>\bar{z}_{\bar{y}} = \bar{q}</m> ihrer adjungierten Fläche <m>\bar{z} = \bar{z}(\bar{x}, \bar{y})</m>. Wir werden zeigen, daß diese Funktion eine Extremalfunktion des Variationsproblems
+        <md>
+            <!-- Original: (1̄), the 1 with a bar -->
+            <mrow xml:id="haar-1928-eq-1bar">\delta \iint \bar{f}(\bar{z}_{\bar{x}}, \bar{z}_{\bar{y}})\, d\bar{x}\, d\bar{y} = 0 \tag{$\bar{1}$}</mrow>
+        </md>
+        ist, das wir als das zu <xref ref="haar-1928-eq-1-c" text="custom">(1)</xref> <em>adjungierte Variationsproblem</em> bezeichnen wollen.
+    </p>
+    </subsection>
+
+    <!-- Original: article 4 (renumbered by PreTeXt as a subsection of § 1) -->
+    <subsection xml:id="haar-1928-art-4">
+    <title>Fortsetzung</title>
+    <p>
+        Man kann den Zusammenhang zwischen den Integranden <m>f(p, q)</m> und <m>\bar{f}(\bar{p}, \bar{q})</m> des ursprünglichen und des adjungierten Variationsproblems in eleganter Weise geometrisch charakterisieren. Zu diesem Ende betrachten wir in einem Raum, in dem <m>X, Y, Z</m> die rechtwinkligen Koordinaten bezeichnen, die Fläche zweiter Ordnung
+        <md>
+            <mrow>Z^2 = X^2 + Y^2 + 1</mrow>
+        </md>
+        und denken daselbst den Integranden des ursprünglichen Variationsproblems durch die Fläche
+        <md>
+            <!-- Original: (11) -->
+            <mrow xml:id="haar-1928-eq-11" number="yes">Z = f(X, Y)</mrow>
+        </md>
+        <!-- page 489 (PDF 495) -->
+        realisiert. Aus den elementaren Formeln der analytischen Geometrie entnimmt man unmittelbar, daß der Pol der im Punkte <m>X, Y, Z</m> dieser letzten Fläche gezogenen Tangentialebene in bezug auf die obige Fläche zweiter Ordnung die folgenden Koordinaten besitzt:
+        <md>
+            <mrow>\bar{X} = \frac{f_X}{f - X f_X - Y f_Y}, \quad \bar{Y} = \frac{f_Y}{f - X f_X - Y f_Y}, \quad \bar{Z} = \frac{1}{f - X f_X - Y f_Y}.</mrow>
+        </md>
+        Durch Elimination von <m>X, Y</m> erhalten wir aus diesen Gleichungen
+        <md>
+            <!-- Original: (12) -->
+            <mrow xml:id="haar-1928-eq-12" number="yes">\bar{Z} = \bar{f}(\bar{X}, \bar{Y}),</mrow>
+        </md>
+        wobei <m>\bar{f}(\bar{X}, \bar{Y})</m> eben der Integrand des adjungierten Variationsproblems ist. D. h. <em>die durch die Integranden der beiden Variationsprobleme</em> (des ursprünglichen und des adjungierten) <em>festgelegten Flächen</em> <xref ref="haar-1928-eq-11"/> <em>und</em> <xref ref="haar-1928-eq-12"/> <em>sind polarreziproke Flächen in bezug auf die betrachtete Fläche zweiter Ordnung.</em>
+    </p>
+    <p>
+        Daraus erkennt man (was übrigens schon aus der völligen Symmetrie der Formeln <xref ref="haar-1928-eq-6"/>, <xref ref="haar-1928-eq-7"/>, <xref ref="haar-1928-eq-6bar" text="custom">(<m>\bar{6}</m>)</xref>, <xref ref="haar-1928-eq-7bar" text="custom">(<m>\bar{7}</m>)</xref> folgt) den <em>involutorischen Charakter des Adjungierens</em>; d. h. bildet man das adjungierte Variationsproblem des Variationsproblems <xref ref="haar-1928-eq-1bar" text="custom">(<m>\bar{1}</m>)</xref>, so gelangt man zu dem ursprünglichen <xref ref="haar-1928-eq-1-c" text="custom">(1)</xref> zurück<!-- Original: footnote 6 --><fn xml:id="haar-1928-fn-6">Auch die Ungleichungen <xref ref="haar-1928-eq-10"/> sind symmetrisch aufgebaut<!-- The u of "aufgebaut" is broken in the print (PDF 495). -->; denn man verifiziert unschwer die Relation <!-- Displayed in the original; a footnote holds no display, so it is set inline. --><m>(f_{pp} f_{qq} - f_{pq}^2)(\bar{f}_{\bar{p}\bar{p}} \bar{f}_{\bar{q}\bar{q}} - \bar{f}_{\bar{p}\bar{q}}^2) = \Bigl(\frac{1}{f \bar{f}}\Bigr)^4,</m> so daß jene Ungleichungen <mdash/> mit Rücksicht auf <xref ref="haar-1928-eq-7"/> <mdash/> äquivalent mit der Aussage sind, daß <m>f(p, q)</m> und <m>\bar{f}(\bar{p}, \bar{q})</m> endlich und von Null verschieden sind.</fn>.
+    </p>
+    <p>
+        Unsere Formeln werden eleganter, wenn man statt der bisher benutzten <m>x, y</m> wieder allgemeine Parameter <m>u, v</m> als unabhängige Veränderliche einführt, was <mdash/> nach den Bezeichnungen in <xref ref="haar-1928-art-1" text="custom">1.</xref> <mdash/> darauf hinauskommt, statt <m>f(p, q)</m> die Funktion <m>F(p_1, p_2, p_3) = p_3 f\bigl(-\frac{p_1}{p_3}, -\frac{p_2}{p_3}\bigr)</m> als Integranden des Variationsproblems zu nehmen. In entsprechender Weise setzen wir für den Integranden des adjungierten Problems
+        <md>
+            <!-- Original: (3̄), the 3 with a bar -->
+            <mrow xml:id="haar-1928-eq-3bar">\bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3) = \bar{p}_3 \bar{f}\Bigl(-\frac{\bar{p}_1}{\bar{p}_3}, -\frac{\bar{p}_2}{\bar{p}_3}\Bigr). \tag{$\bar{3}$}</mrow>
+        </md>
+        Die Relationen <xref ref="haar-1928-eq-6"/>, <xref ref="haar-1928-eq-7"/> und <xref ref="haar-1928-eq-6bar" text="custom">(<m>\bar{6}</m>)</xref>, <xref ref="haar-1928-eq-7bar" text="custom">(<m>\bar{7}</m>)</xref> erhalten dann die folgende einfache Form (mit Rücksicht auf <xref ref="haar-1928-eq-3p" text="custom">(3′)</xref>)
+        <md>
+            <!-- Original: (13) -->
+            <mrow xml:id="haar-1928-eq-13" number="yes">\bar{p}_1 = \bar{F} F_{p_1}, \quad \bar{p}_2 = \bar{F} F_{p_2}, \quad \bar{p}_3 = \bar{F} F_{p_3},</mrow>
+        </md>
+        <md>
+            <!-- Original: (13̄), the 13 with a bar -->
+            <mrow xml:id="haar-1928-eq-13bar">p_1 = F \bar{F}_{\bar{p}_1}, \quad p_2 = F \bar{F}_{\bar{p}_2}, \quad p_3 = F \bar{F}_{\bar{p}_3}, \tag{$\overline{13}$}</mrow>
+        </md>
+        die man natürlich auch unabhängig vom Vorangehenden, wie folgt begründen kann: Da nämlich <m>F_{p_1}, F_{p_2}, F_{p_3}</m> homogene Funktionen <m>0</m>-ter Ordnung sind,
+        <!-- page 490 (PDF 496) -->
+        so kann man vermöge der Gleichungen der ersten Zeile bzw. aus der Proportion <m>\bar{p}_1 : \bar{p}_2 : \bar{p}_3 = F_{p_1} : F_{p_2} : F_{p_3}</m> die Größen <m>\frac{p_1}{p_3}</m> und <m>\frac{p_2}{p_3}</m> durch <m>\frac{\bar{p}_1}{\bar{p}_3}</m> und <m>\frac{\bar{p}_2}{\bar{p}_3}</m> ausdrücken; alsdann liefert etwa die dritte Gleichung <m>\bar{F}</m> als homogene Funktion erster Ordnung von <m>\bar{p}_1, \bar{p}_2, \bar{p}_3</m>.<!-- Original: footnote 7 --><fn xml:id="haar-1928-fn-7">Auf eine andere einfache Berechnung von <m>\bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)</m> wird in <xref ref="haar-1928-art-6" text="custom">6.</xref> hingewiesen.</fn> Komponiert man die Gleichungen <xref ref="haar-1928-eq-13"/> <mdash/> die man auch in der Form
+        <md>
+            <mrow>\bar{p}_1\, dp_1 + \bar{p}_2\, dp_2 + \bar{p}_3\, dp_3 = \bar{F}\, dF</mrow>
+        </md>
+        schreiben kann <mdash/> bzw. mit <m>p_1, p_2, p_3</m>, so ergibt sich
+        <md>
+            <mrow>p_1 \bar{p}_1 + p_2 \bar{p}_2 + p_3 \bar{p}_3 = F \bar{F}</mrow>
+        </md>
+        und daraus
+        <md>
+            <mrow>\bar{F}\, dF + F\, d\bar{F} = (\bar{p}_1\, dp_1 + \bar{p}_2\, dp_2 + \bar{p}_3\, dp_3) + (p_1\, d\bar{p}_1 + p_2\, d\bar{p}_2 + p_3\, d\bar{p}_3).</mrow>
+        </md>
+        Folglich ist
+        <md>
+            <mrow>F\, d\bar{F} = p_1\, d\bar{p}_1 + p_2\, d\bar{p}_2 + p_3\, d\bar{p}_3,</mrow>
+        </md>
+        und dies ist der Inhalt der Gleichungen <xref ref="haar-1928-eq-13bar" text="custom">(<m>\overline{13}</m>)</xref>.
+    </p>
+    <p>
+        Bezeichnen wir daher <mdash/> wie in <xref ref="haar-1928-art-2" text="custom">2.</xref> <mdash/> mit <m>p_1, p_2, p_3</m> bzw. <m>\bar{p}_1, \bar{p}_2, \bar{p}_3</m> die Unterdeterminanten der aus der ursprünglichen Extremalfläche bzw. aus ihrer adjungierten Fläche gebildeten Matrix
+        <md>
+            <mrow>\begin{pmatrix} \xi_u \amp \eta_u \amp \zeta_u \\ \xi_v \amp \eta_v \amp \zeta_v \end{pmatrix} \quad \text{bzw.} \quad \begin{pmatrix} \bar{\xi}_u \amp \bar{\eta}_u \amp \bar{\zeta}_u \\ \bar{\xi}_v \amp \bar{\eta}_v \amp \bar{\zeta}_v \end{pmatrix},</mrow>
+        </md>
+        so besteht nach <xref ref="haar-1928-eq-5"/> die Proportion <m>\bar{p}_1 : \bar{p}_2 : \bar{p}_3 = F_{p_1} : F_{p_2} : F_{p_3}</m>. Führt man daher in der soeben angegebenen Weise die Funktion <m>\bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)</m> ein, so gilt nach <xref ref="haar-1928-eq-13bar" text="custom">(<m>\overline{13}</m>)</xref> die analoge Proportion
+        <md>
+            <!-- Original: (5̄), the 5 with a bar -->
+            <mrow xml:id="haar-1928-eq-5bar">p_1 : p_2 : p_3 = \bar{F}_{\bar{p}_1} : \bar{F}_{\bar{p}_2} : \bar{F}_{\bar{p}_3}. \tag{$\bar{5}$}</mrow>
+        </md>
+    </p>
+    <p>
+        Dabei ist natürlich vorausgesetzt, daß man sich auf ein solches Stück der ursprünglichen Extremalfläche beschränkt, daß die Bestimmung von <m>\bar{F}</m> aus den Gleichungen <xref ref="haar-1928-eq-13"/> möglich ist, d. h. daß man <m>\frac{p_1}{p_3}</m> und <m>\frac{p_2}{p_3}</m> aus der aus diesen entspringenden Proportion durch <m>\frac{\bar{p}_1}{\bar{p}_3}</m> und <m>\frac{\bar{p}_2}{\bar{p}_3}</m> ausdrücken kann; die Bedingungen hierfür sind in <xref ref="haar-1928-eq-10"/> bzw. in der Anmerkung <xref ref="haar-1928-fn-6" text="custom">6)</xref> angegeben worden.
+    </p>
+    </subsection>
+
+    <!-- Original: article 5 (renumbered by PreTeXt as a subsection of § 1) -->
+    <subsection xml:id="haar-1928-art-5">
+    <title>Die adjungierte Fläche als Extremalfläche des adjungierten Variationsproblems</title>
+    <p>
+        Um den Zusammenhang zwischen adjungierten Flächen und adjungiertem Variationsproblem darzulegen, greifen wir auf die Definitionsgleichung dieser Flächen zurück, die wir in der Form
+        <md>
+            <!-- Original: (III), repeated -->
+            <mrow xml:id="haar-1928-eq-III-b">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\bar{\zeta} = F_{p_2}\, d\xi - F_{p_1}\, d\eta \tag{III}</mrow>
+        </md>
+        <!-- page 491 (PDF 497) -->
+        zugrunde legen, und berechnen die analog aufgebauten Ausdrücke
+        <md>
+            <mrow>\bar{F}_{\bar{p}_3}\, d\bar{\eta} - \bar{F}_{\bar{p}_2}\, d\bar{\zeta}, \quad \bar{F}_{\bar{p}_1}\, d\bar{\zeta} - \bar{F}_{\bar{p}_3}\, d\bar{\xi}, \quad \bar{F}_{\bar{p}_2}\, d\bar{\xi} - \bar{F}_{\bar{p}_1}\, d\bar{\eta}.</mrow>
+        </md>
+        Eine einfache Rechnung ergibt mit Rücksicht auf <xref ref="haar-1928-eq-III" text="custom">(III)</xref> und <xref ref="haar-1928-eq-13bar" text="custom">(<m>\overline{13}</m>)</xref> die Gleichungen
+        <md>
+            <mrow>\bar{F}_{\bar{p}_3}\, d\bar{\eta} - \bar{F}_{\bar{p}_2}\, d\bar{\zeta} = \frac{1}{F}[p_3(F_{p_1}\, d\zeta - F_{p_3}\, d\xi) - p_2(F_{p_2}\, d\xi - F_{p_1}\, d\eta)]</mrow>
+            <mrow>= \frac{1}{F}[-(p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3})\, d\xi + F_{p_1}(p_1\, d\xi + p_2\, d\eta + p_3\, d\zeta)] = -d\xi,</mrow>
+        </md>
+        und in gleicher Weise
+        <md>
+            <!-- Original: (III) with a bar over the numeral -->
+            <mrow xml:id="haar-1928-eq-IIIbar">\bar{F}_{\bar{p}_1}\, d\bar{\zeta} - \bar{F}_{\bar{p}_3}\, d\bar{\xi} = -d\eta, \quad \bar{F}_{\bar{p}_2}\, d\bar{\xi} - \bar{F}_{\bar{p}_1}\, d\bar{\eta} = -d\zeta. \tag{$\overline{\mathrm{III}}$}</mrow>
+        </md>
+        Ausführlicher geschrieben lauten diese Gleichungen folgendermaßen:
+        <md>
+            <!-- Original: (II) with a bar over the numeral. The subscripts of the F's are at the limit of the scan; read as the pattern of (II). -->
+            <mrow xml:id="haar-1928-eq-IIbar">\begin{gathered} -\xi_u = \begin{vmatrix} \bar{\eta}_u \amp \bar{\zeta}_u \\ \bar{F}_{\bar{p}_2} \amp \bar{F}_{\bar{p}_3} \end{vmatrix}, \quad -\eta_u = \begin{vmatrix} \bar{\zeta}_u \amp \bar{\xi}_u \\ \bar{F}_{\bar{p}_3} \amp \bar{F}_{\bar{p}_1} \end{vmatrix}, \quad -\zeta_u = \begin{vmatrix} \bar{\xi}_u \amp \bar{\eta}_u \\ \bar{F}_{\bar{p}_1} \amp \bar{F}_{\bar{p}_2} \end{vmatrix}, \\ -\xi_v = \begin{vmatrix} \bar{\eta}_v \amp \bar{\zeta}_v \\ \bar{F}_{\bar{p}_2} \amp \bar{F}_{\bar{p}_3} \end{vmatrix}, \quad -\eta_v = \begin{vmatrix} \bar{\zeta}_v \amp \bar{\xi}_v \\ \bar{F}_{\bar{p}_3} \amp \bar{F}_{\bar{p}_1} \end{vmatrix}, \quad -\zeta_v = \begin{vmatrix} \bar{\xi}_v \amp \bar{\eta}_v \\ \bar{F}_{\bar{p}_1} \amp \bar{F}_{\bar{p}_2} \end{vmatrix}. \end{gathered} \tag{$\overline{\mathrm{II}}$}</mrow>
+        </md>
+        Aus diesen Gleichungen folgen aber durch Elimination von <m>\xi, \eta, \zeta</m> die Gleichungen
+        <md>
+            <mrow>\frac{\partial}{\partial u}\begin{vmatrix} \bar{\eta}_v \amp \bar{\zeta}_v \\ \bar{F}_{\bar{p}_2} \amp \bar{F}_{\bar{p}_3} \end{vmatrix} - \frac{\partial}{\partial v}\begin{vmatrix} \bar{\eta}_u \amp \bar{\zeta}_u \\ \bar{F}_{\bar{p}_2} \amp \bar{F}_{\bar{p}_3} \end{vmatrix} = \frac{\partial}{\partial u}\begin{vmatrix} \bar{\zeta}_v \amp \bar{\xi}_v \\ \bar{F}_{\bar{p}_3} \amp \bar{F}_{\bar{p}_1} \end{vmatrix} - \frac{\partial}{\partial v}\begin{vmatrix} \bar{\zeta}_u \amp \bar{\xi}_u \\ \bar{F}_{\bar{p}_3} \amp \bar{F}_{\bar{p}_1} \end{vmatrix}</mrow>
+            <mrow>= \frac{\partial}{\partial u}\begin{vmatrix} \bar{\xi}_v \amp \bar{\eta}_v \\ \bar{F}_{\bar{p}_1} \amp \bar{F}_{\bar{p}_2} \end{vmatrix} - \frac{\partial}{\partial v}\begin{vmatrix} \bar{\xi}_u \amp \bar{\eta}_u \\ \bar{F}_{\bar{p}_1} \amp \bar{F}_{\bar{p}_2} \end{vmatrix} = 0,</mrow>
+        </md>
+        die mit den Euler-Lagrangeschen Differentialgleichungen des adjungierten Variationsproblems
+        <md>
+            <!-- Original: (I) with a bar over the numeral -->
+            <mrow xml:id="haar-1928-eq-Ibar">\delta \iint \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)\, du\, dv = 0 \tag{$\overline{\mathrm{I}}$}</mrow>
+        </md>
+        übereinstimmen. Daher sind die adjungierten Flächen tatsächlich Lösungen des adjungierten Variationsproblems.
+    </p>
+    <p>
+        Die Gleichungen <xref ref="haar-1928-eq-IIbar" text="custom">(<m>\overline{\mathrm{II}}</m>)</xref> zeigen aber weiter, daß die in bezug auf das soeben angeschriebene Variationsproblem gebildete adjungierte Fläche der Extremalfläche <m>x = \bar{\xi}(u, v)</m>, <m>y = \bar{\eta}(u, v)</m>, <m>z = \bar{\zeta}(u, v)</m> diejenige Fläche ist, deren Gleichung
+        <md>
+            <mrow>x = -\xi(u, v), \quad y = -\eta(u, v), \quad z = -\zeta(u, v),</mrow>
+        </md>
+        d. h. das Spiegelbild der ursprünglichen Extremalfläche in bezug auf den Koordinatenanfangspunkt.
+    </p>
+    <p>
+        Wir gelangen daher zu dem folgenden Resultat:
+    </p>
+    <!-- page 492 (PDF 498) -->
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 498) -->
+    <theorem xml:id="haar-1928-thm-2">
+        <statement>
+            <p>
+                Die in bezug auf das Variationsproblem
+                <md>
+                    <!-- Original: (I), repeated -->
+                    <mrow xml:id="haar-1928-eq-I-b">\delta \iint F(p_1, p_2, p_3)\, du\, dv = 0 \tag{I}</mrow>
+                </md>
+                gebildete adjungierte Fläche irgendeiner Extremalfläche dieses Problems ist Extremalfläche des adjungierten Variationsproblems
+                <md>
+                    <!-- Original: (Ī), repeated -->
+                    <mrow xml:id="haar-1928-eq-Ibar-b">\delta \iint \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)\, du\, dv = 0; \tag{$\overline{\mathrm{I}}$}</mrow>
+                </md>
+                bildet man zu dieser Fläche in bezug auf dieses Variationsproblem die adjungierte Fläche, so erhält man das Spiegelbild der ursprünglichen Extremalfläche in bezug auf den Koordinatenanfangspunkt; diese Fläche ist offenbar ebenfalls Extremalfläche des ursprünglichen Variationsproblems.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="haar-1928-sec-2">
+    <title>Über die Abbildung einer Extremalfläche auf ihre adjungierte Fläche</title>
+
+    <!-- Original: article 6 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-6">
+    <title>Invarianz des Variationsintegrals</title>
+    <p>
+        Wie bereits in <xref ref="haar-1928-art-2" text="custom">2.</xref> bemerkt wurde, es liefern die Gleichungen
+        <md>
+            <!-- Original: (III), repeated. As printed: here the subscripts of F carry bars, F with subscript p̄_3, p̄_2, ..., unlike (III) on PDF 491 and 496 (PDF 498, zoomed at 600 dpi). -->
+            <mrow xml:id="haar-1928-eq-III-c">d\bar{\xi} = F_{\bar{p}_3}\, d\eta - F_{\bar{p}_2}\, d\zeta, \quad d\bar{\eta} = F_{\bar{p}_1}\, d\zeta - F_{\bar{p}_3}\, d\xi, \quad d\bar{\zeta} = F_{\bar{p}_2}\, d\xi - F_{\bar{p}_1}\, d\eta, \tag{III}</mrow>
+        </md>
+        die zur Definition der adjungierten Fläche dienten, gleichzeitig eine Abbildung zwischen diesen Flächen, indem wir Punkte beider Flächen, die zu denselben Parameterwerten gehören, einander entsprechen lassen; wir beschäftigen uns im Folgenden mit dieser Abbildung.
+    </p>
+    <p>
+        Aus der obigen Definition der adjungierten Fläche entnahmen wir in <xref ref="haar-1928-art-2" text="custom">2.</xref> die Relationen
+        <md>
+            <!-- Original: (4), repeated with all three equations -->
+            <mrow xml:id="haar-1928-eq-4-b">\bar{p}_1 = F(p_1, p_2, p_3) F_{p_1}, \quad \bar{p}_2 = F(p_1, p_2, p_3) F_{p_2}, \quad \bar{p}_3 = F(p_1, p_2, p_3) F_{p_3}; \tag{4}</mrow>
+        </md>
+        andererseits gilt auf Grund der Definition des adjungierten Variationsproblems die Gleichung
+        <md>
+            <!-- Original: (13), repeated -->
+            <mrow xml:id="haar-1928-eq-13-b">\bar{p}_1 = \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3) F_{p_1}, \quad \bar{p}_2 = \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3) F_{p_2}, \quad \bar{p}_3 = \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3) F_{p_3}. \tag{13}</mrow>
+        </md>
+        Folglich ist
+        <md>
+            <!-- Original: (14) -->
+            <mrow xml:id="haar-1928-eq-14" number="yes">F(p_1, p_2, p_3) = \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)</mrow>
+        </md>
+        oder (für jedes Gebiet <m>G</m>):
+        <md>
+            <mrow>\iint_G F(p_1, p_2, p_3)\, du\, dv = \iint_G \bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)\, du\, dv,</mrow>
+        </md>
+        d. h. das <em>Integral des ursprünglichen Variationsproblems, erstreckt über einen Teil einer Extremalfläche desselben, ist gleich dem Integral des adjungierten Variationsproblems, erstreckt über den entsprechenden Teil der adjungierten Fläche.</em>
+    </p>
+    <p>
+        Die Gleichung <xref ref="haar-1928-eq-14"/> gibt ein bequemes Mittel zur Herstellung des adjungierten Variationsproblems. Man erhält nämlich den Integranden
+        <!-- page 493 (PDF 499) -->
+        <m>\bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)</m>, wenn man aus den Gleichungen <xref ref="haar-1928-eq-4"/> <m>p_1, p_2, p_3</m> durch <m>\bar{p}_1, \bar{p}_2, \bar{p}_3</m> ausdrückt und diese Ausdrücke an Stelle der Argumente in die Funktion <m>F(p_1, p_2, p_3)</m> einsetzt.
+    </p>
+    </subsection>
+
+    <!-- Original: article 7 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-7">
+    <title>Entsprechende Richtungen</title>
+    <p>
+        Aus der Definitionsgleichung <xref ref="haar-1928-eq-III" text="custom">(III)</xref> der adjungierten Fläche folgt unmittelbar die Relation
+        <md>
+            <mrow>d\xi\, d\bar{\xi} + d\eta\, d\bar{\eta} + d\zeta\, d\bar{\zeta} = 0,</mrow>
+        </md>
+        d. h. <em>jedem Linienelement auf einer Extremalfläche entspricht auf der adjungierten Fläche ein Linienelement, das auf diesem senkrecht steht.</em>
+    </p>
+    </subsection>
+
+    <!-- Original: article 8 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-8">
+    <title>Invarianz einer nichteuklidischen Bogenlänge</title>
+    <p>
+        Um auf eine wesentlich tiefer liegende Eigenschaft der fraglichen Abbildung zu gelangen, erinnern wir an die bekannte Tatsache, daß jede Minimalfläche in ihre adjungierte Fläche verbiegbar ist. Dies ist natürlich bei allgemeinen Variationsproblemen nicht zu erwarten; wohl kann man aber auf der Extremalfläche bzw. auf der adjungierten Fläche eine nichteuklidische Maßbestimmung, die nur von dem entsprechenden Variationsproblem abhängig ist, derart angeben, daß im Sinne dieser Maßbestimmungen unsere Abbildung eine Verbiegung ist.
+    </p>
+    <p>
+        Um zu diesen Maßbestimmungen zu gelangen, verfahren wir, wie folgt: Wir bezeichnen mit <m>a, b, c</m> zunächst beliebige, später zu bestimmende Größen und betrachten die Matrix
+        <md>
+            <mrow>\begin{pmatrix} a\, d\xi \amp b\, d\eta \amp c\, d\zeta \\ a F_{p_1} \amp b F_{p_2} \amp c F_{p_3} \end{pmatrix};</mrow>
+        </md>
+        durch Anwendung der bekannten Laplaceschen Identität erhalten wir <mdash/> mit Rücksicht auf <xref ref="haar-1928-eq-III" text="custom">III</xref> <mdash/>
+        <md>
+            <mrow>(a^2\, d\xi^2 + b^2\, d\eta^2 + c^2\, d\zeta^2)(a^2 F_{p_1}^2 + b^2 F_{p_2}^2 + c^2 F_{p_3}^2)</mrow>
+            <!-- As printed: the last term in the square is "c² F_{p_3} dη", with dη where dζ is meant (PDF 499, zoomed at 600 dpi). -->
+            <mrow>\qquad - (a^2 F_{p_1}\, d\xi + b^2 F_{p_2}\, d\eta + c^2 F_{p_3}\, d\eta)^2</mrow>
+            <mrow>= \begin{vmatrix} b\, d\eta \amp c\, d\zeta \\ b F_{p_2} \amp c F_{p_3} \end{vmatrix}^2 + \begin{vmatrix} c\, d\zeta \amp a\, d\xi \\ c F_{p_3} \amp a F_{p_1} \end{vmatrix}^2 + \begin{vmatrix} a\, d\xi \amp b\, d\eta \\ a F_{p_1} \amp b F_{p_2} \end{vmatrix}^2</mrow>
+            <mrow>= b^2 c^2\, d\bar{\xi}^2 + c^2 a^2\, d\bar{\eta}^2 + a^2 b^2\, d\bar{\zeta}^2.</mrow>
+        </md>
+        Wir bringen auf der linken Seite das quadratische Glied zum Verschwinden, indem wir <m>a^2 F_{p_1}, b^2 F_{p_2}, c^2 F_{p_3}</m> bzw. gleich <m>p_1, p_2, p_3</m> wählen d. h.
+        <md>
+            <mrow>a^2 = \frac{p_1}{F_{p_1}}, \quad b^2 = \frac{p_2}{F_{p_2}}, \quad c^2 = \frac{p_3}{F_{p_3}}</mrow>
+        </md>
+        setzen; da bei dieser Wahl von <m>a, b, c</m>
+        <md>
+            <mrow>a^2 F_{p_1}^2 + b^2 F_{p_2}^2 + c^2 F_{p_3}^2 = p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3} = F</mrow>
+        </md>
+        <!-- page 494 (PDF 500) -->
+        wird, so ergibt die obige Laplacesche Identität
+        <md>
+            <mrow>F\Bigl(\frac{p_1}{F_{p_1}}\, d\xi^2 + \frac{p_2}{F_{p_2}}\, d\eta^2 + \frac{p_3}{F_{p_3}}\, d\zeta^2\Bigr) = \frac{p_1 p_2 p_3}{F_{p_1} F_{p_2} F_{p_3}}\Bigl(\frac{F_{p_1}}{p_1}\, d\bar{\xi}^2 + \frac{F_{p_2}}{p_2}\, d\bar{\eta}^2 + \frac{F_{p_3}}{p_3}\, d\bar{\zeta}^2\Bigr).</mrow>
+        </md>
+        Nun liefern aber die Relationen <xref ref="haar-1928-eq-13"/>, <xref ref="haar-1928-eq-13bar" text="custom">(<m>\overline{13}</m>)</xref> in Verbindung mit der Gleichung <xref ref="haar-1928-eq-14"/> die Zusammenhänge
+        <md>
+            <!-- Original: (13′) -->
+            <mrow xml:id="haar-1928-eq-13p">\frac{p_1}{F_{p_1}} = F^2 \frac{\bar{F}_{\bar{p}_1}}{\bar{p}_1}, \quad \frac{p_2}{F_{p_2}} = F^2 \frac{\bar{F}_{\bar{p}_2}}{\bar{p}_2}, \quad \frac{p_3}{F_{p_3}} = F^2 \frac{\bar{F}_{\bar{p}_3}}{\bar{p}_3}. \tag{13'}</mrow>
+        </md>
+        Wir können daher die rechtsstehende quadratische Form auf die folgende Gestalt bringen
+        <md>
+            <!-- The first sign of addition inside the parenthesis has a speck under it on the page (it looks like ÷); read as + (PDF 500). -->
+            <mrow>F \sqrt{\frac{p_1 p_2 p_3}{F_{p_1} F_{p_2} F_{p_3}}} \sqrt{\frac{\bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}} \Bigl(\frac{\bar{p}_1}{\bar{F}_{\bar{p}_1}}\, d\bar{\xi}^2 + \frac{\bar{p}_2}{\bar{F}_{\bar{p}_2}}\, d\bar{\eta}^2 + \frac{\bar{p}_3}{\bar{F}_{\bar{p}_3}}\, d\bar{\zeta}^2\Bigr).</mrow>
+        </md>
+        Damit gewinnen wir aber die Relation
+        <md>
+            <mrow>\sqrt{\frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}} \Bigl(\frac{p_1}{F_{p_1}}\, d\xi^2 + \frac{p_2}{F_{p_2}}\, d\eta^2 + \frac{p_3}{F_{p_3}}\, d\zeta^2\Bigr)</mrow>
+            <mrow>\qquad = \sqrt{\frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}} \Bigl(\frac{\bar{p}_1}{\bar{F}_{\bar{p}_1}}\, d\bar{\xi}^2 + \frac{\bar{p}_2}{\bar{F}_{\bar{p}_2}}\, d\bar{\eta}^2 + \frac{\bar{p}_3}{\bar{F}_{\bar{p}_3}}\, d\bar{\zeta}^2\Bigr),</mrow>
+        </md>
+        und diese liefert eben das Gewünschte.
+    </p>
+    <p>
+        Wir denken uns nämlich auf der ursprünglichen Extremalfläche eine nichteuklidische Maßbestimmung derart eingeführt, daß das Differential der Bogenlänge
+        <md>
+            <mrow>ds^2 = \sqrt{\frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}} \Bigl(\frac{p_1}{F_{p_1}}\, d\xi^2 + \frac{p_2}{F_{p_2}}\, d\eta^2 + \frac{p_3}{F_{p_3}}\, d\zeta^2\Bigr)</mrow>
+        </md>
+        sei und definieren in gleicher Weise auf der adjungierten Fläche als Differential der Bogenlänge
+        <md>
+            <!-- The bar over the last F in the denominator is not distinct from the fraction rule above it on the page; read as \bar{F} like the others (PDF 500). -->
+            <mrow>d\bar{s}^2 = \sqrt{\frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}} \Bigl(\frac{\bar{p}_1}{\bar{F}_{\bar{p}_1}}\, d\bar{\xi}^2 + \frac{\bar{p}_2}{\bar{F}_{\bar{p}_2}}\, d\bar{\eta}^2 + \frac{\bar{p}_3}{\bar{F}_{\bar{p}_3}}\, d\bar{\zeta}^2\Bigr);</mrow>
+        </md>
+        diese beiden Definitionen sind völlig <em>symmetrisch</em>, indem die Maßbestimmung auf der Extremalfläche in gleicher Weise aus der Gleichung dieser Fläche und aus dem ursprünglichen Variationsproblem aufgebaut ist, wie die Maßbestimmung auf der adjungierten Fläche aus dieser Fläche bzw. aus dem adjungierten Variationsproblem. Wir sind daher zu dem folgenden Satz gelangt:
+    </p>
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 500) -->
+    <theorem xml:id="haar-1928-thm-3">
+        <statement>
+            <p>
+                Bei Zugrundelegung dieser nichteuklidischen Maßbestimmungen ist die Abbildung der Extremalfläche auf die adjungierte Fläche eine Verbiegung.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+
+    <!-- Original: article 9 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-9">
+    <title>Das Variationsintegral als nichteuklidischer Flächeninhalt</title>
+    <!-- page 495 (PDF 501) -->
+    <p>
+        Die beiden Differentialformen <m>ds^2</m> und <m>d\bar{s}^2</m> sind gleichzeitig reell bzw. rein imaginär. Denn es folgt mit Hilfe der auf Grund der Relationen <xref ref="haar-1928-eq-13"/>, <xref ref="haar-1928-eq-13bar" text="custom">(<m>\overline{13}</m>)</xref> und <xref ref="haar-1928-eq-14"/> leicht verifizierbaren Gleichung
+        <md>
+            <mrow>\frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3} \frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3} = \frac{1}{F^4} \gt 0,</mrow>
+        </md>
+        daß die beiden in <m>ds^2</m> bzw. <m>d\bar{s}^2</m> auftretenden Wurzeln gleichzeitig reell bzw. rein imaginär sind. Wir wollen im letzteren Falle die obige Definition der Bogenlängen mit <m>i</m> multipliziert als Fundamentalform unserer Maßbestimmungen nehmen, um in jedem Falle reelle Bogenlängen zu erhalten. Dementsprechend setzen wir
+        <md>
+            <!-- Original: (15). The radical covers the first fraction only; p_i/F_{p_i} stands outside it, as printed. -->
+            <mrow xml:id="haar-1928-eq-15" number="yes">\begin{gathered} \lambda_1 = \sqrt{\pm \frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}}\, \frac{p_1}{F_{p_1}}, \quad \lambda_2 = \sqrt{\pm \frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}}\, \frac{p_2}{F_{p_2}}, \quad \lambda_3 = \sqrt{\pm \frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}}\, \frac{p_3}{F_{p_3}} \\ \bar{\lambda}_1 = \sqrt{\pm \frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}}\, \frac{\bar{p}_1}{\bar{F}_{\bar{p}_1}}, \quad \bar{\lambda}_2 = \sqrt{\pm \frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}}\, \frac{\bar{p}_2}{\bar{F}_{\bar{p}_2}}, \quad \bar{\lambda}_3 = \sqrt{\pm \frac{\bar{F} \bar{F}_{\bar{p}_1} \bar{F}_{\bar{p}_2} \bar{F}_{\bar{p}_3}}{\bar{p}_1 \bar{p}_2 \bar{p}_3}}\, \frac{\bar{p}_3}{\bar{F}_{\bar{p}_3}}, \end{gathered}</mrow>
+        </md>
+        wo <em>überall</em> das positive bzw. negative Vorzeichen zu nehmen ist; wir nehmen dasjenige Vorzeichen, das für <m>\lambda_1, \lambda_2, \lambda_3, \bar{\lambda}_1, \bar{\lambda}_2, \bar{\lambda}_3</m> reelle Werte liefert. Dann sind die Größen <m>\lambda_1, \lambda_2, \lambda_3</m> bis auf ihr Vorzeichen eindeutig bestimmt (wir werden darüber später verfügen). Da ferner <mdash/> wegen <xref ref="haar-1928-eq-13p" text="custom">(13′)</xref> <mdash/>
+        <md>
+            <mrow>\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = F^2 \sqrt{\frac{1}{F^4}},</mrow>
+        </md>
+        <!-- As printed: "λ_1, λ̄_2, λ̄_3", the first without a bar and the other two with one (PDF 501, zoomed at 600 dpi). -->
+        so wollen wir die Vorzeichen von <m>\lambda_1, \bar{\lambda}_2, \bar{\lambda}_3</m> derart bestimmen, daß
+        <md>
+            <!-- Original: (16) -->
+            <mrow xml:id="haar-1928-eq-16" number="yes">\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = 1</mrow>
+        </md>
+        ausfällt.
+    </p>
+    <p>
+        Schreiben wir nun in Anlehnung an die Flächentheorie
+        <md>
+            <!-- Original: (17) -->
+            <mrow xml:id="haar-1928-eq-17" number="yes">\begin{gathered} E^* = \lambda_1 \xi_u^2 + \lambda_2 \eta_u^2 + \lambda_3 \zeta_u^2, \quad G^* = \lambda_1 \xi_v^2 + \lambda_2 \eta_v^2 + \lambda_3 \zeta_v^2, \\ F^* = \lambda_1 \xi_u \xi_v + \lambda_2 \eta_u \eta_v + \lambda_3 \zeta_u \zeta_v, \end{gathered}</mrow>
+        </md>
+        und entsprechend für die adjungierte Fläche
+        <md>
+            <!-- Original: (17̄), the 17 with a bar. Some bars over the λ's in the second and third groups are faint (PDF 501). -->
+            <mrow xml:id="haar-1928-eq-17bar">\begin{gathered} \bar{E}^* = \bar{\lambda}_1 \bar{\xi}_u^2 + \bar{\lambda}_2 \bar{\eta}_u^2 + \bar{\lambda}_3 \bar{\zeta}_u^2, \quad \bar{G}^* = \bar{\lambda}_1 \bar{\xi}_v^2 + \bar{\lambda}_2 \bar{\eta}_v^2 + \bar{\lambda}_3 \bar{\zeta}_v^2, \\ \bar{F}^* = \bar{\lambda}_1 \bar{\xi}_u \bar{\xi}_v + \bar{\lambda}_2 \bar{\eta}_u \bar{\eta}_v + \bar{\lambda}_3 \bar{\zeta}_u \bar{\zeta}_v, \end{gathered} \tag{$\overline{17}$}</mrow>
+        </md>
+        so kann man die Integrale
+        <md>
+            <mrow>\iint |\sqrt{E^* G^* - F^{*2}}|\, du\, dv \quad \text{bzw.} \quad \iint |\sqrt{\bar{E}^* \bar{G}^* - \bar{F}^{*2}}|\, du\, dv</mrow>
+        </md>
+        bei Zugrundelegung der oben angegebenen Maßbestimmungen <em>als die nichteuklidischen Flächeninhalte</em> der Extremalfläche bzw. der adjungierten
+        <!-- page 496 (PDF 502) -->
+        Fläche betrachten. Für die Integranden erhält man einen bemerkenswerten Ausdruck; in der Tat, wendet man die Laplacesche Identität auf die Matrix
+        <md>
+            <mrow>\begin{pmatrix} \sqrt{\lambda_1}\, \xi_u \amp \sqrt{\lambda_2}\, \eta_u \amp \sqrt{\lambda_3}\, \zeta_u \\ \sqrt{\lambda_1}\, \xi_v \amp \sqrt{\lambda_2}\, \eta_v \amp \sqrt{\lambda_3}\, \zeta_v \end{pmatrix}</mrow>
+        </md>
+        an, so ergibt sich
+        <md>
+            <mrow>|E^* G^* - F^{*2}| = |\lambda_1 \lambda_2 p_3^2 + \lambda_2 \lambda_3 p_1^2 + \lambda_3 \lambda_1 p_2^2| = F^2,</mrow>
+        </md>
+        und wir erhalten das folgende Resultat
+        <md>
+            <mrow>\iint |\sqrt{E^* G^* - F^{*2}}|\, du\, dv = \iint F\, du\, dv,</mrow>
+        </md>
+        d. h. <em>das vorgelegte Variationsintegral, erstreckt auf einen Teil der Extremalfläche, ist gleich dem nichteuklidischen Flächeninhalt dieses Flächenstückes bei Zugrundelegung der oben angegebenen Maßbestimmung.</em>
+    </p>
+    <p>
+        Wir bemerken noch, daß man die Größen <m>\lambda_1, \lambda_2, \lambda_3</m> in der folgenden Form schreiben kann
+        <md>
+            <mrow>\lambda_1 = \sqrt{\pm \frac{p_1}{p_2 p_3} : \frac{\bar{p}_1}{\bar{p}_2 \bar{p}_3}}, \quad \lambda_2 = \sqrt{\pm \frac{p_2}{p_3 p_1} : \frac{\bar{p}_2}{\bar{p}_3 \bar{p}_1}}, \quad \lambda_3 = \sqrt{\pm \frac{p_3}{p_1 p_2} : \frac{\bar{p}_3}{\bar{p}_1 \bar{p}_2}}</mrow>
+        </md>
+        und entsprechend die Größen <m>\bar{\lambda}_1, \bar{\lambda}_2, \bar{\lambda}_3</m>, welche Formeln den symmetrischen Charakter dieser Größen zeigen.
+    </p>
+    </subsection>
+
+    <!-- Original: article 10 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-10">
+    <title>Isotherme Parameter</title>
+    <p>
+        Ein Blick auf die Formeln <xref ref="haar-1928-eq-15"/> zeigt, daß die Größen <m>\lambda_1, \lambda_2, \lambda_3</m> homogene Funktionen <m>0</m>-ten Grades von <m>p_1, p_2, p_3</m> sind. Dies hat zur Folge <mdash/> da das Verhältnis der Funktionaldeterminanten <m>p_1, p_2, p_3</m> bei Einführung neuer Veränderlichen an Stelle der <m>u, v</m> ungeändert bleibt <mdash/> daß <m>\lambda_1, \lambda_2, \lambda_3</m> von der Wahl der Parameter <m>u, v</m> unabhängige Funktionen auf der vorgelegten Extremalfläche bedeuten.
+    </p>
+    <p>
+        Wir wollen nun statt <m>u, v</m> neue Parameter <m>\alpha, \beta</m>
+        <md>
+            <mrow>\alpha = \alpha(u, v), \quad \beta = \beta(u, v)</mrow>
+        </md>
+        derart einführen, daß die beiden Relationen
+        <md>
+            <mrow>\lambda_1 \xi_\alpha^2 + \lambda_2 \eta_\alpha^2 + \lambda_3 \zeta_\alpha^2 = \lambda_1 \xi_\beta^2 + \lambda_2 \eta_\beta^2 + \lambda_3 \zeta_\beta^2</mrow>
+            <mrow>\lambda_1 \xi_\alpha \xi_\beta + \lambda_2 \eta_\alpha \eta_\beta + \lambda_3 \zeta_\alpha \zeta_\beta = 0</mrow>
+        </md>
+        bestehen. Dies ist stets möglich; denn ein klassischer Satz der Theorie der Differentialformen lehrt, daß wenn <m>\alpha(u, v)</m> und <m>\beta(u, v)</m> Lösungen des Differentialgleichungssystems
+        <md>
+            <mrow>\beta_u = \frac{F^* \alpha_u - E^* \alpha_v}{\sqrt{E^* G^* - F^{*2}}}, \quad \beta_v = \frac{G^* \alpha_u - F^* \alpha_v}{\sqrt{E^* G^* - F^{*2}}}</mrow>
+        </md>
+        bedeuten, die quadratische Differentialform
+        <md>
+            <mrow>\lambda_1\, d\xi^2 + \lambda_2\, d\eta^2 + \lambda_3\, d\zeta^2 = E^*\, du^2 + 2 F^*\, du\, dv + G^*\, dv^2</mrow>
+        </md>
+        <!-- page 497 (PDF 503) -->
+        in
+        <md>
+            <!-- The letter is a closed theta (an oval with a bar), not the looped ϑ of the conventions (PDF 503). -->
+            <mrow>\theta(\alpha, \beta)(d\alpha^2 + d\beta^2)</mrow>
+        </md>
+        übergeht, wobei <m>\theta(\alpha, \beta)</m> eine Funktion von <m>\alpha, \beta</m> bedeutet. Führen wir daher solche <m>\alpha, \beta</m> als neue Parameter ein, so wird
+        <md>
+            <mrow>E^* = G^*, \quad F^* = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Solche Parameter bezeichnen wir als <em>isotherme Parameter in unserer nichteuklidischen Maßbestimmung</em> auf der vorgelegten Extremalfläche, die Kurven <m>\alpha = \text{konst.}</m> bzw. <m>\beta = \text{konst.}</m> aber als isotherme Kurven.
+    </p>
+    <p>
+        In isothermen Parametern (in diesem Sinne) nehmen die Differentialgleichungen unseres Variationsproblems eine besonders einfache Gestalt an, die das Studium dieser Flächen sehr erleichtert. Es handelt sich dabei um das Analogon des bekannten Weierstraßschen Satzes, daß die Gleichungen einer Minimalfläche in isothermen Parametern (im gewöhnlichen Sinne) Potentialfunktionen sind.
+    </p>
+    <p>
+        Setzen wir zur Abkürzung
+        <md>
+            <mrow>X = \sqrt{\lambda_1}(\xi_\alpha + i \xi_\beta), \quad Y = \sqrt{\lambda_2}(\eta_\alpha + i \eta_\beta), \quad Z = \sqrt{\lambda_3}(\zeta_\alpha + i \zeta_\beta),</mrow>
+        </md>
+        so kann man die Gleichungen <m>E^* = G^*</m>, <m>F^* = 0</m>, die für die Wahl der Parameter <m>\alpha, \beta</m> charakteristisch sind, in die eine Gleichung
+        <md>
+            <!-- Original: (18) -->
+            <mrow xml:id="haar-1928-eq-18" number="yes">X^2 + Y^2 + Z^2 = 0</mrow>
+        </md>
+        zusammenfassen. Da ferner <mdash/> wegen der Invarianz unserer Bogenlänge <mdash/> gleichzeitig auch <m>\bar{E}^* = \bar{G}^*</m>, <m>\bar{F}^* = 0</m> ist, so gilt, wenn wir die entsprechende Abkürzung
+        <md>
+            <mrow>\bar{X} = \sqrt{\bar{\lambda}_1}(\bar{\xi}_\alpha + i \bar{\xi}_\beta), \quad \bar{Y} = \sqrt{\bar{\lambda}_2}(\bar{\eta}_\alpha + i \bar{\eta}_\beta), \quad \bar{Z} = \sqrt{\bar{\lambda}_3}(\bar{\zeta}_\alpha + i \bar{\zeta}_\beta)</mrow>
+        </md>
+        einführen, in gleicher Weise
+        <md>
+            <!-- Original: (19) -->
+            <mrow xml:id="haar-1928-eq-19" number="yes">\bar{X}^2 + \bar{Y}^2 + \bar{Z}^2 = 0.</mrow>
+        </md>
+        Endlich liefert die Gleichung in Nr. <xref ref="haar-1928-art-7" text="custom">7</xref>
+        <md>
+            <mrow>d\xi\, d\bar{\xi} + d\eta\, d\bar{\eta} + d\zeta\, d\bar{\zeta} = 0</mrow>
+        </md>
+        in Verbindung mit den Relationen <m>\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = 1</m> die Gleichung:
+        <md>
+            <!-- Original: (20) -->
+            <mrow xml:id="haar-1928-eq-20" number="yes">X \bar{X} + Y \bar{Y} + Z \bar{Z} = 0.</mrow>
+        </md>
+        Aus den Gleichungen <xref ref="haar-1928-eq-18"/>, <xref ref="haar-1928-eq-19"/>, <xref ref="haar-1928-eq-20"/> folgt aber ohne Schwierigkeit die Proportionalität der Größen <m>X, Y, Z</m> mit den Größen <m>\bar{X}, \bar{Y}, \bar{Z}</m>, d. h. es ist <mdash/> wenn <m>t</m> den Proportionalitätsfaktor bedeutet <mdash/>
+        <md>
+            <mrow>\bar{X} = t X, \quad \bar{Y} = t Y, \quad \bar{Z} = t Z.</mrow>
+        </md>
+        Um den Faktor <m>t</m> zu bestimmen, ziehen wir die Gleichungen <xref ref="haar-1928-eq-II" text="custom">(II)</xref> heran, die wir in der folgenden Form schreiben:
+        <!-- page 498 (PDF 504) -->
+        <md>
+            <mrow>\frac{\bar{X}}{\sqrt{\bar{\lambda}_1}} = t \sqrt{\lambda_1}\, X = F_{p_3} \frac{Y}{\sqrt{\lambda_2}} - F_{p_2} \frac{Z}{\sqrt{\lambda_3}}, \quad \frac{\bar{Y}}{\sqrt{\bar{\lambda}_2}} = t \sqrt{\lambda_2}\, Y = F_{p_1} \frac{Z}{\sqrt{\lambda_3}} - F_{p_3} \frac{X}{\sqrt{\lambda_1}},</mrow>
+            <mrow>\frac{\bar{Z}}{\sqrt{\bar{\lambda}_3}} = t \sqrt{\lambda_3}\, Z = F_{p_2} \frac{X}{\sqrt{\lambda_1}} - F_{p_1} \frac{Y}{\sqrt{\lambda_2}}.</mrow>
+        </md>
+        Aus diesem homogenen Gleichungssystem in <m>X, Y, Z</m> folgt das Verschwinden der Determinante
+        <md>
+            <mrow>\begin{vmatrix} -t \sqrt{\lambda_1} \amp \frac{F_{p_3}}{\sqrt{\lambda_2}} \amp -\frac{F_{p_2}}{\sqrt{\lambda_3}} \\ -\frac{F_{p_3}}{\sqrt{\lambda_1}} \amp -t \sqrt{\lambda_2} \amp \frac{F_{p_1}}{\sqrt{\lambda_3}} \\ \frac{F_{p_2}}{\sqrt{\lambda_1}} \amp -\frac{F_{p_1}}{\sqrt{\lambda_2}} \amp -t \sqrt{\lambda_3} \end{vmatrix}</mrow>
+            <mrow>= -\sqrt{\lambda_1 \lambda_2 \lambda_3}\, t^3 - \Bigl(\sqrt{\frac{\lambda_1}{\lambda_2 \lambda_3}}\, F_{p_1}^2 + \sqrt{\frac{\lambda_2}{\lambda_3 \lambda_1}}\, F_{p_2}^2 + \sqrt{\frac{\lambda_3}{\lambda_1 \lambda_2}}\, F_{p_3}^2\Bigr) t.</mrow>
+        </md>
+        In der soeben erhaltenen Gleichung<!-- Original: footnote 8 --><fn xml:id="haar-1928-fn-8"><m>t</m> muß offenbar von Null verschieden sein, da die Annahme <m>t = 0</m> auf <m>\bar{\xi} = \text{konst.}</m>, <m>\bar{\eta} = \text{konst.}</m>, <m>\bar{\zeta} = \text{konst.}</m> führt.</fn> für <m>t</m>
+        <md>
+            <mrow>\lambda_1 \lambda_2 \lambda_3 t^2 + (\lambda_1 F_{p_1}^2 + \lambda_2 F_{p_2}^2 + \lambda_3 F_{p_3}^2) = 0</mrow>
+        </md>
+        sind aber die beiden Koeffizienten einander gleich, denn man findet ohne Mühe
+        <md>
+            <mrow>\lambda_1 F_{p_1}^2 + \lambda_2 F_{p_2}^2 + \lambda_3 F_{p_3}^2 = \sqrt{\pm \frac{F F_{p_1} F_{p_2} F_{p_3}}{p_1 p_2 p_3}}(p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3}) = \lambda_1 \lambda_2 \lambda_3.</mrow>
+        </md>
+        Daher ist
+        <md>
+            <mrow>t^2 + 1 = 0, \quad \text{d. h.}\ t = \pm i</mrow>
+        </md>
+        und
+        <md>
+            <mrow>\bar{X} = \pm i X, \quad \bar{Y} = \pm i Y, \quad \bar{Z} = \pm i Z.</mrow>
+        </md>
+        Die wegen <xref ref="haar-1928-eq-16"/> damit äquivalenten Gleichungen
+        <md>
+            <mrow>\bar{\xi}_\alpha + i \bar{\xi}_\beta = \pm i \lambda_1(\xi_\alpha + i \xi_\beta), \quad \bar{\eta}_\alpha + i \bar{\eta}_\beta = \pm i \lambda_2(\eta_\alpha + i \eta_\beta),</mrow>
+            <mrow>\bar{\zeta}_\alpha + i \bar{\zeta}_\beta = \pm i \lambda_3(\zeta_\alpha + i \zeta_\beta)</mrow>
+        </md>
+        zeigen zunächst, daß man durch passende Wahl der Vorzeichen von <m>\lambda_1, \lambda_2, \lambda_3</m> erreichen kann <mdash/> da man über diese noch frei verfügt <mdash/> daß in diesen Gleichungen das obere Vorzeichen statthabe. Alsdann wird <mdash/> da <m>\lambda_1, \lambda_2, \lambda_3</m> reell sind <mdash/>
+        <md>
+            <!-- Original: (IV) -->
+            <mrow xml:id="haar-1928-eq-IV">\begin{aligned} \bar{\xi}_\beta \amp = \lambda_1 \xi_\alpha, \amp \quad \bar{\eta}_\beta \amp = \lambda_2 \eta_\alpha, \amp \quad \bar{\zeta}_\beta \amp = \lambda_3 \zeta_\alpha, \\ \bar{\xi}_\alpha \amp = -\lambda_1 \xi_\beta, \amp \quad \bar{\eta}_\alpha \amp = -\lambda_2 \eta_\beta, \amp \quad \bar{\zeta}_\alpha \amp = -\lambda_3 \zeta_\beta. \end{aligned} \tag{IV}</mrow>
+        </md>
+        Wir sind daher zu dem folgenden Analogon des oben genannten Weierstraßschen Satzes gelangt:
+    </p>
+    <!-- page 499 (PDF 505) -->
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 505) -->
+    <theorem xml:id="haar-1928-thm-4">
+        <statement>
+            <p>
+                Sind <m>\alpha, \beta</m> in der zugrunde gelegten nichteuklidischen Maßbestimmung isotherme Parameter, so nehmen die Differentialgleichungen unseres Variationsproblems die einfache Gestalt <xref ref="haar-1928-eq-IV" text="custom">(IV)</xref> an, wobei <m>\lambda_1, \lambda_2, \lambda_3</m> die unter <xref ref="haar-1928-eq-15"/> angegebenen Ausdrücke sind.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+
+    <!-- Original: article 11 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-11">
+    <title>Umkehrung des vorangehenden Satzes</title>
+    <!-- Original: unnumbered statement in italics, run in after the article's heading (PDF 505) -->
+    <theorem xml:id="haar-1928-thm-5">
+        <statement>
+            <p>
+                Verstehen wir unter <m>\lambda_1, \lambda_2, \lambda_3</m> die in <xref ref="haar-1928-eq-15"/> angegebenen Ausdrücke, wobei <m>F(p_1, p_2, p_3)</m> eine homogene Funktion ersten Grades, <m>p_1, p_2, p_3</m> aber die Unterdeterminanten der Matrix
+                <md>
+                    <mrow>\begin{pmatrix} \xi_\alpha \amp \eta_\alpha \amp \zeta_\alpha \\ \xi_\beta \amp \eta_\beta \amp \zeta_\beta \end{pmatrix}</mrow>
+                </md>
+                bedeuten, und sind diese Funktionen <m>\xi, \eta, \zeta</m> solche Lösungen des Differentialgleichungssystems
+                <md>
+                    <!-- Original: (IV), repeated -->
+                    <mrow xml:id="haar-1928-eq-IV-b">\begin{aligned} \bar{\xi}_\beta \amp = \lambda_1 \xi_\alpha, \amp \quad \bar{\eta}_\beta \amp = \lambda_2 \eta_\alpha, \amp \quad \bar{\zeta}_\beta \amp = \lambda_3 \zeta_\alpha, \\ \bar{\xi}_\alpha \amp = -\lambda_1 \xi_\beta, \amp \quad \bar{\eta}_\alpha \amp = -\lambda_2 \eta_\beta, \amp \quad \bar{\zeta}_\alpha \amp = -\lambda_3 \zeta_\beta, \end{aligned} \tag{IV}</mrow>
+                </md>
+                für die
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="haar-1928-eq-21" number="yes">\begin{gathered} \lambda_1 \xi_\alpha^2 + \lambda_2 \eta_\alpha^2 + \lambda_3 \zeta_\alpha^2 = \lambda_1 \xi_\beta^2 + \lambda_2 \eta_\beta^2 + \lambda_3 \zeta_\beta^2, \\ \lambda_1 \xi_\alpha \xi_\beta + \lambda_2 \eta_\alpha \eta_\beta + \lambda_3 \zeta_\alpha \zeta_\beta = 0 \end{gathered}</mrow>
+                </md>
+                ist, so ist <m>x = \xi(\alpha, \beta)</m>, <m>y = \eta(\alpha, \beta)</m>, <m>z = \zeta(\alpha, \beta)</m> eine Extremalfläche des Variationsproblems <m>\delta \iint F(p_1, p_2, p_3)\, d\alpha\, d\beta = 0</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Setzt man nämlich für einen Augenblick
+        <md>
+            <mrow>P_1 = \sqrt{\lambda_2 \lambda_3}\, \frac{p_1}{F}, \quad P_2 = \sqrt{\lambda_3 \lambda_1}\, \frac{p_2}{F}, \quad P_3 = \sqrt{\lambda_1 \lambda_2}\, \frac{p_3}{F},</mrow>
+        </md>
+        so erkennt man sofort das Bestehen der folgenden Gleichungen
+        <md>
+            <mrow>P_1 \sqrt{\lambda_1}\, \xi_\alpha + P_2 \sqrt{\lambda_2}\, \eta_\alpha + P_3 \sqrt{\lambda_3}\, \zeta_\alpha = 0, \quad P_1 \sqrt{\lambda_1}\, \xi_\beta + P_2 \sqrt{\lambda_2}\, \eta_\beta + P_3 \sqrt{\lambda_3}\, \zeta_\beta = 0,</mrow>
+            <mrow>\pm (P_1^2 + P_2^2 + P_3^2) = 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Die vektorielle Bedeutung dieser Gleichungen besteht darin, daß der Vektor vom Betrage Eins <m>(\varepsilon P_1, \varepsilon P_2, \varepsilon P_3)</m>, wo <m>\varepsilon = 1</m> oder <m>\varepsilon = i</m> ist, senkrecht auf den Vektoren <m>(\sqrt{\lambda_1}\, \xi_\alpha, \sqrt{\lambda_2}\, \eta_\alpha, \sqrt{\lambda_3}\, \zeta_\alpha)</m> und <m>(\sqrt{\lambda_1}\, \xi_\beta, \sqrt{\lambda_2}\, \eta_\beta, \sqrt{\lambda_3}\, \zeta_\beta)</m> steht, die wegen <xref ref="haar-1928-eq-21"/> von gleicher Länge sind und selbst aufeinander senkrecht stehen. Daraus folgt aber, daß das vektorielle Produkt des obigen Einheitsvektors mit jeder dieser letzteren Vektoren bis auf das Vorzeichen mit dem anderen dieser letzteren Vektoren übereinstimmt; d. h.
+        <md>
+            <mrow>\sqrt{\lambda_1}\, \xi_\alpha = \pm \varepsilon(P_3 \sqrt{\lambda_2}\, \eta_\beta - P_2 \sqrt{\lambda_3}\, \zeta_\beta), \quad \sqrt{\lambda_1}\, \xi_\beta = \mp \varepsilon(P_3 \sqrt{\lambda_2}\, \eta_\alpha - P_2 \sqrt{\lambda_3}\, \zeta_\alpha),</mrow>
+            <mrow>\sqrt{\lambda_2}\, \eta_\alpha = \pm \varepsilon(P_1 \sqrt{\lambda_3}\, \zeta_\beta - P_3 \sqrt{\lambda_1}\, \xi_\beta), \quad \sqrt{\lambda_2}\, \eta_\beta = \mp \varepsilon(P_1 \sqrt{\lambda_3}\, \zeta_\alpha - P_3 \sqrt{\lambda_1}\, \xi_\alpha),</mrow>
+            <mrow>\sqrt{\lambda_3}\, \zeta_\alpha = \pm \varepsilon(P_2 \sqrt{\lambda_1}\, \xi_\beta - P_1 \sqrt{\lambda_2}\, \eta_\beta), \quad \sqrt{\lambda_3}\, \zeta_\beta = \mp \varepsilon(P_2 \sqrt{\lambda_1}\, \xi_\alpha - P_1 \sqrt{\lambda_2}\, \eta_\alpha),</mrow>
+        </md>
+        <!-- page 500 (PDF 506) -->
+        wobei entweder überall das obere oder überall das untere Vorzeichen zu nehmen ist. Beachtet man aber die auf Grund von <xref ref="haar-1928-eq-15"/> leicht verifizierbaren Relationen
+        <md>
+            <mrow>P_1 \sqrt{\lambda_2 \lambda_3} = \pm F_{p_1}, \quad P_2 \sqrt{\lambda_3 \lambda_1} = \pm F_{p_2}, \quad P_3 \sqrt{\lambda_1 \lambda_2} = \pm F_{p_3},</mrow>
+        </md>
+        so ergeben die letzten Gleichungen durch Multiplikation mit <m>\sqrt{\lambda_1}</m> bzw. <m>\sqrt{\lambda_2}</m>, <m>\sqrt{\lambda_3}</m> in Verbindung mit dem zugrunde gelegten Differentialgleichungssystem
+        <md>
+            <mrow>\bar{\xi}_\beta = \pm \varepsilon(F_{p_3} \eta_\beta - F_{p_2} \zeta_\beta), \quad \bar{\xi}_\alpha = \pm \varepsilon(F_{p_3} \eta_\alpha - F_{p_2} \zeta_\alpha),</mrow>
+            <mrow>\bar{\eta}_\beta = \pm \varepsilon(F_{p_1} \zeta_\beta - F_{p_3} \xi_\beta), \quad \bar{\eta}_\alpha = \pm \varepsilon(F_{p_1} \zeta_\alpha - F_{p_3} \xi_\alpha),</mrow>
+            <mrow>\bar{\zeta}_\beta = \pm \varepsilon(F_{p_2} \xi_\beta - F_{p_1} \eta_\beta), \quad \bar{\zeta}_\alpha = \pm \varepsilon(F_{p_2} \xi_\alpha - F_{p_1} \eta_\alpha).</mrow>
+        </md>
+        Diese Gleichungen lehren aber (nach den Ergebnissen in <xref ref="haar-1928-art-1" text="custom">1.</xref>), daß die Funktionen <m>\xi, \eta, \zeta</m> tatsächlich eine Extremalfläche des fraglichen Variationsproblems darstellen. Aus der Realität der auftretenden Funktionen folgt übrigens <m>\varepsilon = 1</m>; daher sind <m>\bar{\xi}, \bar{\eta}, \bar{\zeta}</m> die Koordinaten der adjungierten Fläche oder des Spiegelbildes dieser Fläche in bezug auf den Koordinatenanfangspunkt.
+    </p>
+    </subsection>
+
+    <!-- Original: article 12 (renumbered by PreTeXt as a subsection of § 2) -->
+    <subsection xml:id="haar-1928-art-12">
+    <title>Analogon eines Darbouxschen Satzes</title>
+    <p>
+        Bekanntlich bewies Darboux den schönen Satz, daß falls zwei Flächen so ineinander verbiegbar sind, daß die entsprechenden Linienelemente aufeinander senkrecht stehen, so sind diese Flächen adjungierte Minimalflächen. Dieser Satz besitzt in unserem Ideenkreis das folgende Analogon:
+    </p>
+    <!-- Original: unnumbered statement in italics, without a heading (PDF 506) -->
+    <theorem xml:id="haar-1928-thm-6">
+        <statement>
+            <p>
+                Es seien <m>F(p_1, p_2, p_3)</m> und <m>\bar{F}(\bar{p}_1, \bar{p}_2, \bar{p}_3)</m> die Integranden adjungierter Variationsprobleme; wir führen auf den gegebenen Flächen
+                <md>
+                    <mrow>x = \xi(u, v), \quad y = \eta(u, v), \quad z = \zeta(u, v),</mrow>
+                </md>
+                bzw.
+                <md>
+                    <mrow>x = \bar{\xi}(u, v), \quad y = \bar{\eta}(u, v), \quad z = \bar{\zeta}(u, v)</mrow>
+                </md>
+                nichteuklidische Maßbestimmungen ein, indem wir die Bogenlängen durch die quadratischen Differentialformen
+                <md>
+                    <mrow>ds^2 = \lambda_1\, d\xi^2 + \lambda_2\, d\eta^2 + \lambda_3\, d\zeta^2</mrow>
+                </md>
+                bzw.
+                <md>
+                    <mrow>d\bar{s}^2 = \bar{\lambda}_1\, d\bar{\xi}^2 + \bar{\lambda}_2\, d\bar{\eta}^2 + \bar{\lambda}_3\, d\bar{\zeta}^2</mrow>
+                </md>
+                definieren, wobei <m>\lambda_1, \lambda_2, \lambda_3</m> bzw. <m>\bar{\lambda}_1, \bar{\lambda}_2, \bar{\lambda}_3</m> die in <xref ref="haar-1928-eq-15"/> angegebenen Ausdrücke sind (<m>\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = 1</m>). Ist die vorgelegte Abbildung zwischen beiden Flächen bei Zugrundelegung dieser Maßbestimmungen eine Verbiegung und sind ferner entsprechende Linienelemente auf beiden Flächen stets orthogonal zueinander, so sind die gegebenen Flächen Extremalflächen der entsprechenden Variationsprobleme, und die eine Fläche ist die adjungierte Fläche der anderen oder deren Spiegelbild in bezug auf den Koordinatenanfangspunkt.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 501 (PDF 507) -->
+    <p>
+        In der Tat, führt man auf der ersten der gegebenen Flächen <mdash/> wie in <xref ref="haar-1928-art-9" text="custom">9.</xref> <mdash/> in bezug auf die zugrunde gelegte Maßbestimmung isotherme Parameter <m>\alpha, \beta</m> ein, so daß
+        <md>
+            <mrow>E^* = \lambda_1 \xi_\alpha^2 + \lambda_2 \eta_\alpha^2 + \lambda_3 \zeta_\alpha^2 = \lambda_1 \xi_\beta^2 + \lambda_2 \eta_\beta^2 + \lambda_3 \zeta_\beta^2 = G^*,</mrow>
+            <mrow>F^* = \lambda_1 \xi_\alpha \xi_\beta + \lambda_2 \eta_\alpha \eta_\beta + \lambda_3 \zeta_\alpha \zeta_\beta = 0,</mrow>
+        </md>
+        so wird infolge unserer Annahmen gleichzeitig auch
+        <md>
+            <!-- The bars over the two ζ's of the first line are faint (PDF 507). -->
+            <mrow>\bar{E}^* = \bar{\lambda}_1 \bar{\xi}_\alpha^2 + \bar{\lambda}_2 \bar{\eta}_\alpha^2 + \bar{\lambda}_3 \bar{\zeta}_\alpha^2 = \bar{\lambda}_1 \bar{\xi}_\beta^2 + \bar{\lambda}_2 \bar{\eta}_\beta^2 + \bar{\lambda}_3 \bar{\zeta}_\beta^2 = \bar{G}^* = E^* = G^*,</mrow>
+            <mrow>\bar{F}^* = \bar{\lambda}_1 \bar{\xi}_\alpha \bar{\xi}_\beta + \bar{\lambda}_2 \bar{\eta}_\alpha \bar{\eta}_\beta + \bar{\lambda}_3 \bar{\zeta}_\alpha \bar{\zeta}_\beta = 0.</mrow>
+        </md>
+        Setzt man wiederum zur Abkürzung
+        <md>
+            <mrow>\sqrt{\lambda_1}(\xi_\alpha + i \xi_\beta) = X, \quad \sqrt{\lambda_2}(\eta_\alpha + i \eta_\beta) = Y, \quad \sqrt{\lambda_3}(\zeta_\alpha + i \zeta_\beta) = Z,</mrow>
+            <mrow>\sqrt{\bar{\lambda}_1}(\bar{\xi}_\alpha + i \bar{\xi}_\beta) = \bar{X}, \quad \sqrt{\bar{\lambda}_2}(\bar{\eta}_\alpha + i \bar{\eta}_\beta) = \bar{Y}, \quad \sqrt{\bar{\lambda}_3}(\bar{\zeta}_\alpha + i \bar{\zeta}_\beta) = \bar{Z},</mrow>
+        </md>
+        so lauten die obigen Gleichungen einfach
+        <md>
+            <mrow>X^2 + Y^2 + Z^2 = 0, \quad \bar{X}^2 + \bar{Y}^2 + \bar{Z}^2 = 0;</mrow>
+        </md>
+        außerdem ist <mdash/> infolge der angenommenen Orthogonalität der entsprechenden Linienelemente <mdash/>
+        <md>
+            <mrow>X \bar{X} + Y \bar{Y} + Z \bar{Z} = 0.</mrow>
+        </md>
+        Daraus folgt wiederum <mdash/> wie in <xref ref="haar-1928-art-9" text="custom">9</xref> <mdash/>
+        <md>
+            <!-- Original: (22) -->
+            <mrow xml:id="haar-1928-eq-22" number="yes">\bar{X} = t X, \quad \bar{Y} = t Y, \quad \bar{Z} = t Z,</mrow>
+        </md>
+        wo noch der Proportionalitätsfaktor <m>t</m> zu bestimmen ist. Zunächst folgt aus den letzten Relationen durch Quadrieren der Beträge und Addieren
+        <md>
+            <mrow>\bar{E}^* + \bar{G}^* = |t|^2 (E^* + G^*).</mrow>
+        </md>
+        Daher ist
+        <md>
+            <mrow>|t| = 1, \quad t = \cos\tau + i \sin\tau,</mrow>
+        </md>
+        wo <m>\tau</m> reell ist. Alsdann liefern die Gleichungen <xref ref="haar-1928-eq-22"/> mit Rücksicht auf die Realität von <m>\lambda_1, \lambda_2, \lambda_3</m> die Beziehungen
+        <md>
+            <mrow>\bar{\xi}_\alpha = \lambda_1(\xi_\alpha \cos\tau - \xi_\beta \sin\tau),</mrow>
+            <mrow>\bar{\eta}_\alpha = \lambda_2(\eta_\alpha \cos\tau - \eta_\beta \sin\tau),</mrow>
+            <mrow>\bar{\zeta}_\alpha = \lambda_3(\zeta_\alpha \cos\tau - \zeta_\beta \sin\tau).</mrow>
+        </md>
+        Komponiert man diese Gleichungen mit <m>\xi_\alpha, \eta_\alpha, \zeta_\alpha</m>, so ergibt sich links wegen der Orthogonalität der entsprechenden Linienelemente Null, also
+        <md>
+            <mrow>0 = E^* \cos\tau - F^* \sin\tau = E^* \cos\tau,</mrow>
+        </md>
+        d. h. es ist <m>\cos\tau = 0</m> also <m>t = \pm i</m>, und wir gelangen aus <xref ref="haar-1928-eq-22"/> zu dem folgenden Gleichungssystem
+        <md>
+            <mrow>\bar{\xi}_\beta = \pm \lambda_1 \xi_\alpha, \quad \bar{\eta}_\beta = \pm \lambda_2 \eta_\alpha, \quad \bar{\zeta}_\beta = \pm \lambda_3 \zeta_\alpha,</mrow>
+            <mrow>\bar{\xi}_\alpha = \mp \lambda_1 \xi_\beta, \quad \bar{\eta}_\alpha = \mp \lambda_2 \eta_\beta, \quad \bar{\zeta}_\alpha = \mp \lambda_3 \zeta_\beta.</mrow>
+        </md>
+        <!-- page 502 (PDF 508) -->
+        Da ferner <m>E^* = G^*</m> und <m>F^* = 0</m> ist, so lehrt der in <xref ref="haar-1928-art-11" text="custom">11.</xref> bewiesene Satz, daß die durch die Funktionen <m>\xi(\alpha, \beta), \eta(\alpha, \beta), \zeta(\alpha, \beta)</m> dargestellte Fläche eine Extremalfläche des Variationsproblems
+        <md>
+            <mrow>\delta \iint F(p_1, p_2, p_3)\, d\alpha\, d\beta = 0</mrow>
+        </md>
+        ist, und die durch <m>\bar{\xi}, \bar{\eta}, \bar{\zeta}</m> dargestellte Fläche ihre adjungierte Fläche oder deren Spiegelbild in bezug auf den Nullpunkt.
+    </p>
+    <p>
+        Wir haben im Vorangehenden diejenigen Sätze der Theorie der Minimalflächen auf unser zugrunde gelegtes Variationsproblem übertragen, in denen nur die ersten Ableitungen der Extremalflächen auftreten. Tatsächlich erfordern unsere Sätze nicht die Existenz der zweiten Ableitungen der Extremalfunktion, wie in Anmerkung <xref ref="haar-1928-fn-4" text="custom">4)</xref> betont wurde. Es wäre aber auch von Interesse, solche Eigenschaften der Minimalflächen zu übertragen, in denen die zweiten Ableitungen auftreten, beispielsweise zu untersuchen, wie die Verallgemeinerung des bekannten Bonnetschen Satzes in unserem Ideenkreis lautet, der die Abbildung der Krümmungskurven der Minimalfläche auf die Asymptotenkurven der adjungierten Fläche aussagt.
+    </p>
+    <p>
+        (Eingegangen am 14. 12. 1927.)
+    </p>
+    </subsection>
+    </section>
 </chapter>
