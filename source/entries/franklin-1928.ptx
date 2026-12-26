@@ -1,8 +1,265 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="franklin-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A Set of Continuous Orthogonal Functions</title>
+    <!-- Byline as printed: "Von Philip Franklin in Cambridge (Mass.) (U. S. A.)." -->
     <author>Philip Franklin</author>
+
+    <!-- page 522 (PDF 528) -->
+    <!-- Original: 1. Introduction. -->
+    <section xml:id="franklin-1928-sec-1">
+    <title>Introduction</title>
     <p>
-        Not yet transcribed (printed pages 522-529).
+        There exist continuous functions for which, at some points of the interval of orthogonality the classical Fourier series fails to converge. The analogous expansions in orthogonal functions arising from the simpler boundary value problems seem to share this property with the Fourier expansion<fn xml:id="franklin-1928-fn-1">A. Haar, <pubtitle>Math. Annalen</pubtitle> 69 (1910), pp. 331<ndash/>371.<!-- XREF: Math. Annalen 69, not in this book --></fn>. This led A. Haar to ask if the property was common to all sets of orthogonal functions. He showed that it was not by exhibiting a set of orthogonal functions giving, as the expansion of any continuous function, a series converging uniformly to the function throughout the fundamental interval. The individual functions of his set, however, are <em>discontinuous</em>, so that his example does not exclude the possibility of the property being common to all sets of <em>continuous</em> orthogonal functions. In this paper we construct a set of continuous orthogonal functions similar to Haar's set in that the expansion of any continuous function represents the function everywhere.
     </p>
+    </section>
+
+    <!-- Original: 2. Definition of the functions. -->
+    <section xml:id="franklin-1928-sec-2">
+    <title>Definition of the functions</title>
+    <p>
+        Consider the set of functions defined for <m>0 \leqq x \leqq 1</m> by
+        <md>
+            <mrow>\amp v_0 = 1, \quad v_1 = x,</mrow>
+            <mrow xml:id="franklin-1928-eq-1" number="yes">\amp v_2 = 0, \quad x \leqq \tfrac{1}{2} \quad \text{and} \quad v_2 = x - \tfrac{1}{2}, \quad x \geqq \tfrac{1}{2},</mrow>
+            <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>\amp v_n = 0, \quad x \leqq a_n \quad \text{and} \quad v_n = x - a_n, \quad x \geqq a_n</mrow>
+        </md>
+        where <m>a_n = (2n - 1 - 2^k)/2^k</m>, <m>k</m> integral and such that the highest power of <m>2</m> contained in <m>2n - 1</m> is <m>2^k</m>.
+        <!-- page 523 (PDF 529) -->
+        Thus <m>a_n</m> is the <m>n^{\text{th}}</m> term of the series
+        <md>
+            <!-- The numerators of 3/4 and 3/8 are blurred so that 3 and 8 look alike (PDF 529); read 3, as the definition of a_n gives. -->
+            <mrow>0, \tfrac{1}{2}, \tfrac{1}{4}, \tfrac{3}{4}, \tfrac{1}{8}, \tfrac{3}{8}, \tfrac{5}{8}, \tfrac{7}{8}, \tfrac{1}{16}, \ldots</mrow>
+        </md>
+        and all the <m>a_n</m> are distinct.
+    </p>
+    <p>
+        Each of these functions <m>v_i</m> is continuous for <m>0 \leqq x \leqq 1</m>, which we take as our fundamental interval. Furthermore, these functions are linearly independent, since the first two obviously are so, and if any <m>v_n</m> <m>(n \geqq 2)</m> were linearly dependent on a finite number of functions of the set not including <m>v_n</m>, it could not have a discontinuity in its derivative at <m>a_n</m>. Thus we may apply the process of orthogonalization<fn xml:id="franklin-1928-fn-2">cf. e. g. Courant-Hilbert, <pubtitle>Methoden der math. Physik</pubtitle>, Berlin 1924, p. 34.</fn> to this set and so obtain the normal and orthogonal set <m>f_n</m>, where
+        <md>
+            <mrow>f_0 \amp = 1,</mrow>
+            <!-- As printed: the sum runs from h = 1 (PDF 529). -->
+            <mrow xml:id="franklin-1928-eq-2" number="yes">f_{n+1} \amp = \Bigl[v_{n+1} - \sum_{h=1}^{n} f_h \int_0^1 f_h(t) v_{n+1}(t)\, dt\Bigr] \Big/ \pm \sqrt{\int_0^1 v_{n+1}(t)^2\, dt}.</mrow>
+        </md>
+        We find, for example
+        <md>
+            <mrow>\amp f_0 = 1, \quad f_1 = \sqrt{3}(1 - 2x),</mrow>
+            <mrow>\amp f_2 = \sqrt{3}(1 - 4x), \amp \amp x \leqq \tfrac{1}{2} \text{ and } \sqrt{3}(4x - 3), \quad x \geqq \tfrac{1}{2},</mrow>
+            <mrow xml:id="franklin-1928-eq-3" number="yes">\amp f_3 = \sqrt{3}(10 - 76x)/19, \amp \amp x \leqq \tfrac{1}{4},</mrow>
+            <mrow>\amp \phantom{f_3 = {}}\sqrt{3}(52x - 22)/19, \amp \amp \tfrac{1}{4} \leqq x \leqq \tfrac{1}{2},</mrow>
+            <mrow>\amp \phantom{f_3 = {}}\sqrt{3}(10 - 12x)/19, \amp \amp x \geqq \tfrac{1}{2}.</mrow>
+        </md>
+        The sign of these functions is not determined by <xref ref="franklin-1928-eq-2"/>, we take that sign before the radical which makes the first sign change of each <m>f_n</m> one from plus to minus. This defines in a unique way a set of continuous functions normal and orthogonal on the unit interval.
+    </p>
+    </section>
+
+    <!-- Original: 3. Convergence Properties. -->
+    <section xml:id="franklin-1928-sec-3">
+    <title>Convergence Properties</title>
+    <p>
+        The series expansion of a given function <m>F(x)</m> in terms of the functions <m>f_n</m> is
+        <md>
+            <mrow xml:id="franklin-1928-eq-4" number="yes">\sum_{i=0}^{\infty} A_i f_i(x), \quad \text{where} \quad A_i = \int_0^1 F(t) f_i(t)\, dt.</mrow>
+        </md>
+        As we shall derive the convergence properties from approximation considerations, we recall that, for any linear combination of the first <m>(n + 1)\, f_i</m>, <m>T_n = \sum_{i=0}^{n} C_i f_i</m>, we have:
+        <!-- page 524 (PDF 530) -->
+        <md>
+            <mrow xml:id="franklin-1928-eq-5" number="yes">E(T_n) \amp = \int_0^1 (F(x) - T_n(x))^2\, dx</mrow>
+            <mrow>\amp = \int_0^1 F(x)^2\, dx - \sum_{i=0}^{n} A_i^2 + \sum_{i=0}^{n} (C_i - A_i)^2.</mrow>
+        </md>
+        This shows that, for <m>n</m> fixed, the mean square error <m>E(T_n)</m> is least when <m>C_i = A_i</m>, and <m>T_n</m> is a partial sum of the series <xref ref="franklin-1928-eq-4"/>, <m>S_n = \sum_{i=1}^{n} A_i f_i</m><!-- As printed: the sum runs from i = 1 (PDF 530). -->, and also that, as <m>n</m> increases, <m>E(S_n)</m> decreases.
+    </p>
+    <p>
+        We shall now show that, if <m>F(x)</m> is continuous, for any positive <m>\varepsilon</m> there exists an <m>N(\varepsilon)</m> such that, if <m>n \gt N</m>, <m>E(S_n) \lt \varepsilon</m>. We first define a broken line function of type <m>n</m>, <m>B_n</m>, to be a continuous function, linear in each of the intervals bonded<!-- As printed: "bonded" (PDF 530). --> by consecutive points of the set <m>(b_j)</m>,
+        <md>
+            <!-- The numerator of 3/2^k is blurred so that 3 and 8 look alike (PDF 530); read 3. -->
+            <mrow xml:id="franklin-1928-eq-6" number="yes">0, \frac{1}{2^k}, \frac{2}{2^k}, \ldots a_n, a_n + \frac{1}{2^k}, a_n + \frac{3}{2^k}, \ldots 1.</mrow>
+        </md>
+        These (except for <m>1</m>) are simply the <m>a_i</m>, <m>i \leqq n</m>, arranged in order of magnitude. Every function <m>B_n</m> is clearly a linear combination of the first <m>(n + 1)\, v_i</m>, for we may reduce it to zero by subtracting the constant times <m>v_0</m> which makes it zero at <m>x = 0</m>, then the constant times <m>v_1</m> which coincides with the remainder in the first interval, then the constant times <m>v_i</m> <m>\left(i = 2^{k-1} + 1 \text{ so that } a_i = \frac{1}{2^k}\right)</m> which coincides with the new remainder in the first two intervals, and so on. As it is evident from <xref ref="franklin-1928-eq-2"/> that each <m>v_i</m> is linearly dependent on the first <m>(i + 1)\, f_j</m>, we see that each <m>B_n</m> is a linear combination of the first <m>(n + 1)\, f_j</m>, i. e. it is a <m>T_n</m>.
+    </p>
+    <p>
+        From the continuity of <m>F(x)</m> in the closed interval <m>0 \leqq x \leqq 1</m>, we infer the existence of a <m>\delta(\varepsilon)</m> such that <m>|F(x_1) - F(x_2)| \lt \varepsilon</m>, whenever <m>|x_1 - x_2| \lt \delta</m>. If <m>K</m> is an integer for which
+        <md>
+            <mrow xml:id="franklin-1928-eq-7" number="yes">\frac{1}{2^K} \lt \delta(\varepsilon), \qquad N = 2^K</mrow>
+        </md>
+        may be taken as <m>N(\varepsilon)</m>. For, as all the points <m>m/2^K</m> <m>(m = 1, 2, 3 \ldots 2^K - 1)</m> are points <m>a_i</m> with <m>i \leqq N</m>, the broken line function which agrees with <m>F(x)</m> at <m>0</m>, <m>1</m> and these points, and is linear in the intervals determined by them is a <m>B_n</m> and hence a <m>T_n</m> for any <m>n \gt N</m>. But, for this function, from <xref ref="franklin-1928-eq-7"/> we have
+        <md>
+            <mrow xml:id="franklin-1928-eq-8" number="yes">|F(x) - T_n(x)| \lt \varepsilon,</mrow>
+        </md>
+        so that <m>E(T_n)</m> and hence <m>E(S_n) \lt \varepsilon</m>.
+    </p>
+    <p>
+        We shall next prove that when <m>n</m> exceeds the <m>N</m> of <xref ref="franklin-1928-eq-7"/>, <m>S_n(x)</m> uniformly approximates <m>F(x)</m>. A characteristic property of <m>S_n(x)</m> is the fact
+        <!-- page 525 (PDF 531) -->
+        that it is the <m>T_n</m> which minimizes <m>E(T_n)</m>. To apply this property, we need a lower limit for <m>E_{12}(T_n)</m>, the contribution to <m>E(T_n)</m> from an interval <m>x_1 \leqq x \leqq x_2</m>, in which <m>T_n</m> is a linear function of <m>x</m>. We assume that
+        <md>
+            <mrow xml:id="franklin-1928-eq-9" number="yes">x_2 - x_1 = D \lt \delta(\varepsilon).</mrow>
+        </md>
+        Consequently, if <m>L(x)</m> is the linear function for which
+        <md>
+            <mrow xml:id="franklin-1928-eq-10" number="yes">L(x_1) = F(x_1) \quad \text{and} \quad L(x_2) = F(x_2),</mrow>
+        </md>
+        we will have throughout the interval <m>x_1 x_2</m>
+        <md>
+            <mrow xml:id="franklin-1928-eq-11" number="yes">|F(x) - L(x)| \lt \varepsilon \qquad (x_1 \leqq x \leqq x_2).</mrow>
+        </md>
+        It follows from this that, in this interval
+        <md>
+            <mrow xml:id="franklin-1928-eq-12" number="yes">|F(x) - T_n(x)| \gt |L(x) - T_n(x)| - \varepsilon.</mrow>
+        </md>
+        Recalling that <m>L(x)</m> und<!-- As printed: "und" (PDF 531). --> <m>T_n(x)</m> are both linear in the interval <m>x_1 x_2</m> and putting
+        <md>
+            <mrow xml:id="franklin-1928-eq-13" number="yes">H_1 = |F(x_1) - T_n(x_1)|, \qquad H_2 = |F(x_2) - T_n(x_2)|,</mrow>
+        </md>
+        we find for the right member of <xref ref="franklin-1928-eq-12"/>:
+        <md>
+            <mrow xml:id="franklin-1928-eq-14" number="yes">|L(x) - T_n(x)| - \varepsilon = \frac{1}{D} |(H_2 \pm H_1) x - H_2 x_1 \mp H_1 x_2| - \varepsilon,</mrow>
+        </md>
+        the upper and lower signs corresponding to the cases in which <m>T_n(x_1)</m> and <m>T_n(x_2)</m> are on opposite sides of, or on the same side of <m>L(x)</m>. If we take the upper signs, and integrate the square of this expression over the parts of the interval <m>x_1 x_2</m> where the expression is positive, we find
+        <md>
+            <mrow xml:id="franklin-1928-eq-15" number="yes">E_{12}(T_n) \gt\frac{D[(H_1 - \varepsilon)^3 + (H_2 - \varepsilon)^3]}{3(H_1 + H_2)},</mrow>
+        </md>
+        when <m>H_1</m> and <m>H_2</m> are both <m>\geqq \varepsilon</m>. If either of these is <m>\lt \varepsilon</m> the corresponding parenthesis does not appear in <xref ref="franklin-1928-eq-15"/>, but as it is negative, it may be inserted without destroying the inequality. If at least one of the H's is <m>\gt 4\varepsilon</m>, we shall have
+        <md>
+            <mrow xml:id="franklin-1928-eq-16" number="yes">\frac{1}{H_1 + H_2} \gt\frac{1}{2[(H_1 - \varepsilon) + (H_2 - \varepsilon)]},</mrow>
+        </md>
+        and in view of this, <xref ref="franklin-1928-eq-15"/> becomes:
+        <md>
+            <mrow xml:id="franklin-1928-eq-17" number="yes">E_{12}(T_n) \gt\frac{D}{12} [(H_1 - \varepsilon)^2 + (H_2 - \varepsilon)^2], \qquad \mathrm{Max}(H_1, H_2) \gt 4\varepsilon.</mrow>
+        </md>
+        When the lower signs in <xref ref="franklin-1928-eq-14"/> are used, we have in place of <xref ref="franklin-1928-eq-15"/>:
+        <md>
+            <mrow xml:id="franklin-1928-eq-18" number="yes">E_{12}(T_n) \gt\frac{D[(H_1 - \varepsilon)^3 - (H_2 - \varepsilon)^3 - \varepsilon^2 (H_1 - H_2)]}{3(H_1 - H_2)}.</mrow>
+        </md>
+        <!-- page 526 (PDF 532) -->
+        When <m>H_1</m> and <m>H_2</m> are both <m>\geqq \varepsilon</m>, the last term in the numerator does not appear. As after division by the denominator it is negative, its presence merely strengthens the inequality. We have inserted it so that <xref ref="franklin-1928-eq-18"/> will apply to the case in which one of the <m>H</m>'s, say <m>H_1</m> is <m>\lt \varepsilon</m>. Here the first term does not appear, and may not be supplied by itself since it is a positive multiple of the denominator. However, in view of our second condition, when <m>H_1 \lt \varepsilon</m>, <m>H_2 \gt 4\varepsilon</m>, and
+        <md>
+            <mrow xml:id="franklin-1928-eq-19" number="yes">\frac{(H_1 - \varepsilon)^3}{H_1 - H_2} - \varepsilon^2 \lt 0,</mrow>
+        </md>
+        so that these two terms may be inserted together. As it is easily seen that <xref ref="franklin-1928-eq-18"/> implies <xref ref="franklin-1928-eq-17"/>, this last inequality gives a lower limit for <m>E_{12}(T_n)</m> which holds in all cases.
+    </p>
+    <p>
+        Let us now consider <m>S_n</m>, which is linear in the intervals bounded by the <m>b_j</m> of <xref ref="franklin-1928-eq-6"/>. We put
+        <md>
+            <mrow xml:id="franklin-1928-eq-20" number="yes">H_j = |F(b_j) - S_n(b_j)|.</mrow>
+        </md>
+        Let <m>M</m> be the greatest of the quantities <m>H_j</m>, and <m>b_g</m> one of the points at which <m>H_g = M</m>. Suppose that <m>M \gt 4\varepsilon</m>, and let <m>b_p</m> be the first point to the left of <m>b_g</m> at which <m>H_p \leqq 4\varepsilon</m> (or <m>0</m>, if no such point exists) and <m>b_q</m> (or <m>1</m>) the first such point to the right. We will compare <m>S_n</m> with a particular <m>T_n</m>, obtained from it by the following process. For values of <m>x</m> outside the interval <m>b_p \leqq x \leqq b_q</m>, <m>T_n(x)</m> coincides with <m>S_n(x)</m>. Inside this interval, we put
+        <md>
+            <mrow xml:id="franklin-1928-eq-21" number="yes">\amp T_n(b_p) = S_n(b_p) \;\; (\text{or } F(0)), \quad T_n(b_q) = S_n(b_q) \;\; (\text{or } F(1)),</mrow>
+            <mrow>\amp \qquad\qquad\qquad T_n(b_i) = F(b_i) \qquad\qquad (p \lt i \lt q).</mrow>
+        </md>
+    </p>
+    <p>
+        In view of the linear character of <m>T_n</m> in the intervals between the <m>b_j</m>, it is defined by these values.
+    </p>
+    <p>
+        To compare the mean square errors <m>E(S_n)</m> and <m>E(T_n)</m>, we need merely compare the contributions from the interval <m>b_p b_q</m>. Applying <xref ref="franklin-1928-eq-17"/>, we find
+        <md>
+            <mrow xml:id="franklin-1928-eq-22" number="yes">E_{pq}(S_n) \gt\frac{3}{2} (b_q - b_p) \varepsilon^2 + \frac{D}{12} (M - \varepsilon)^2 - 4 D \varepsilon^2.</mrow>
+        </md>
+        Here <m>D = \frac{1}{2^k}</m>, so that the elementary <m>b_j</m> intervals are at least <m>D</m>, and at most <m>2D</m> in width. For <m>T_n</m>, we obviously have
+        <md>
+            <mrow xml:id="franklin-1928-eq-23" number="yes">E_{pq}(T_n) \lt (b_q - b_p) \varepsilon^2 + 100 D \varepsilon^2,</mrow>
+        </md>
+        <!-- A speck stands above the comma after the epsilon, so that it looks like a semicolon (PDF 532); read as a comma. -->
+        since the numerical error is at most <m>\varepsilon</m>, cf. <xref ref="franklin-1928-eq-8"/>, except in the end intervals, where it is at most <m>5\varepsilon</m>. From <xref ref="franklin-1928-eq-22"/> and <xref ref="franklin-1928-eq-23"/> we find:
+        <!-- page 527 (PDF 533) -->
+        <md>
+            <mrow xml:id="franklin-1928-eq-24" number="yes">E_{pq}(S_n) - E_{pq}(T_n) \gt\frac{D}{12} (M - \varepsilon)^2 - 104 D \varepsilon^2 + \frac{1}{2} (b_q - b_p) \varepsilon^2,</mrow>
+        </md>
+        and since
+        <md>
+            <mrow xml:id="franklin-1928-eq-25" number="yes">E_{pq}(S_n) - E_{pq}(T_n) = E(S_n) - E(T_n) \lt 0,</mrow>
+        </md>
+        we must have<fn xml:id="franklin-1928-fn-3">By a longer calculation, which treats the cases more in detail, we may show that, in fact, <m>M \lt 17\varepsilon</m>.</fn>
+        <md>
+            <mrow xml:id="franklin-1928-eq-26" number="yes">M \lt 37\varepsilon.</mrow>
+        </md>
+        Thus all the <m>H_j \lt 37\varepsilon</m>, and in consequence
+        <md>
+            <mrow xml:id="franklin-1928-eq-27" number="yes">|F(x) - S_n(x)| \lt 38\varepsilon \qquad (n \gt N(\varepsilon)),</mrow>
+        </md>
+        which proves our contention about uniform approximation. We may express this result as
+    </p>
+    <!-- Original: Theorem I. -->
+    <theorem xml:id="franklin-1928-thm-I">
+        <title>I</title>
+        <statement>
+            <p>
+                If any function <m>F(x)</m>, continuous in the interval <m>0 \leqq x \leqq 1</m>, be expanded in a series of constant multiples of the functions <m>f_j</m> <xref ref="franklin-1928-eq-3"/>, the resulting series <xref ref="franklin-1928-eq-4"/> will converge to <m>F(x)</m> at all points of the unit interval, and, in fact, uniformly.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Let us next treat the case in which <m>F(x)</m> is a measurable function with summable square in the unit interval. Such a runction<!-- As printed: "runction" (PDF 533). --> can be approximated to an arbitrary degree of exactness, in the sense of least squares, by a continuous function<fn xml:id="franklin-1928-fn-4">cf. e. g. E. W. Hobson, <pubtitle>Theory of functions of a Real Variable</pubtitle>, 2nd ed., Cambridge 1921, vol. 1, p. 584.<!-- "2nd": the "nd" is a superscript on the page (PDF 533). --></fn>, <m>C(x)</m>, so that
+        <md>
+            <mrow xml:id="franklin-1928-eq-28" number="yes">\int_0^1 [F(x) - C(x)]^2\, dx \lt \eta^2.</mrow>
+        </md>
+        As we have shown above, <xref ref="franklin-1928-eq-8"/>, that there exists a <m>T_n</m> for which
+        <md>
+            <mrow xml:id="franklin-1928-eq-29" number="yes">\int_0^1 [C(x) - T_n(x)]^2\, dx \lt \eta^2,</mrow>
+        </md>
+        for this function <m>E(T_n) \lt 4\eta^2</m>. This implies the same relation for <m>E(S_n)</m>, and shows that for the functions now treated the expansion<!-- The final n of "expansion" is broken on the page (PDF 533). --> will converge in the mean.
+    </p>
+    <p>
+        If, at any point of the unit interval, <m>F(x)</m> is continuous, we may show that the expansion converges there in the ordinary sense. Let, then, <m>x_c</m> be a point of continuity of <m>F(x)</m>, and <m>x_1 x_2</m> an interval such that
+        <md>
+            <!-- As printed: "x_2 - x = x - x_1", the x without the subscript c (PDF 533). -->
+            <mrow xml:id="franklin-1928-eq-30" number="yes">|F(x) - F(x_c)| \lt \varepsilon, \quad x_1 \leqq x \leqq x_2; \quad x_2 - x = x - x_1.</mrow>
+        </md>
+    </p>
+    <p>
+        Let us take <m>n</m> so large that <m>\frac{1}{2^k}</m> is small compared with <m>x_2 - x_1</m>, and
+        <!-- page 528 (PDF 534) -->
+        for <m>S_n</m> consider the <m>H_j</m> for the <m>b_j</m> of the interval <m>x_1 x_2</m> here defined by
+        <md>
+            <mrow xml:id="franklin-1928-eq-31" number="yes">H_j = |F(x_c) - S_n(b_j)| \qquad (x_1 \leqq b_j \leqq x_2).</mrow>
+        </md>
+        If more than <m>1/P</m> of these <m>H_j</m> were <m>\geqq 4\varepsilon</m>, from <xref ref="franklin-1928-eq-17"/> we would have
+        <md>
+            <mrow xml:id="franklin-1928-eq-32" number="yes">E(S_n) \geqq E_{12}(S_n) \gt(x_2 - x_1) \varepsilon^2 / P.</mrow>
+        </md>
+        As <m>E(S_n)</m> approaches zero as <m>n</m> increases, we may take <m>n</m> so large that <m>1/P \lt \frac{1}{4}</m>. When this is done, <m>\frac{3}{4}</m> of the <m>H_j \lt 4\varepsilon</m>, and in particular <m>b_j</m> for which this holds exist on both sides of <m>x_c</m> in the interval <m>x_1 x_2</m>. Calling <m>b_p</m> the first such point to the left of <m>x_c</m>, and <m>b_q</m> the first one to the right, we may use the argument given above to establish <xref ref="franklin-1928-eq-27"/>, to show that each of the <m>H_j</m> for <m>b_j</m> adjacent to <m>x_c</m> (or for <m>x_c</m> itself if that is a <m>b_j</m>) <m>\lt 37\varepsilon</m>, and hence
+        <md>
+            <mrow xml:id="franklin-1928-eq-33" number="yes">|F(x_c) - S_n(x_c)| \lt 38\varepsilon \qquad (n \gt N_1(\varepsilon)).</mrow>
+        </md>
+    </p>
+    <p>
+        This proves the convergence of <m>S_n</m> to <m>F(x)</m> at any point of continuity, and an obvious modification of the argument shows that the convergence is uniform for any closed interval in which <m>F(x)</m> is continuous. We have thus established:
+    </p>
+    <!-- Original: Theorem II. -->
+    <theorem xml:id="franklin-1928-thm-II">
+        <title>II</title>
+        <statement>
+            <p>
+                If any measurable function <m>F(x)</m>, with summable square in the interval <m>0 \leqq x \leqq 1</m>, be expanded in a series of constant multiples of the functions <m>f_j</m> <xref ref="franklin-1928-eq-3"/>, the resulting series <xref ref="franklin-1928-eq-4"/> will converge to <m>F(x)</m> at all points of continuity. Further, in any closed interval of continuity the convergence will be uniform. Over the whole interval, the series converges in the mean to <m>F(x)</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        The consideration of simple examples shows that if the function <m>F(x)</m> is continuous in each of the intervals <m>x_1 x_2</m> and <m>x_2 x_3</m>, but discontinuous at <m>x_2</m>, the series will in general oscillate between two finite values at <m>x_2</m>.
+    </p>
+    </section>
+
+    <!-- Original: 4. Other Functions. -->
+    <section xml:id="franklin-1928-sec-4">
+    <title>Other Functions</title>
+    <p>
+        We have based the set of function used, <m>f_i</m> <xref ref="franklin-1928-eq-3"/>, on the functions <m>v_i</m> <xref ref="franklin-1928-eq-1"/> with breaks at <m>a_n</m>, the proper fractions with denominators integral powers of <m>2</m>. Similarly, we could obtain an orthogonal set of broken line functions from any other set of points <m>p_n</m>. For such a set to have the convergence properties of theorems <xref ref="franklin-1928-thm-I" text="custom">I</xref> and <xref ref="franklin-1928-thm-II" text="custom">II</xref>, it is sufficient that the points <m>p_n</m> be everywhere dense on the unit interval and enumerated in such a way that, of the intervals marked off at any stage by these points, the ratio of the greatest interval to the least remains uniformly bounded for the entire set. With this restriction on the <m>p_n</m>, the theorems can be proved essentially as above.
+    </p>
+    </section>
+
+    <!-- page 529 (PDF 535) -->
+    <!-- Original: 5. Application to the Haar set. -->
+    <section xml:id="franklin-1928-sec-5">
+    <title>Application to the Haar set</title>
+    <p>
+        The set of discontinuous functions used by Haar may be obtained by applying the process of orthogonalization <xref ref="franklin-1928-eq-2"/> to the derivatives of our functions <m>v_i</m> <xref ref="franklin-1928-eq-1"/>. As the linear combinations of them are step functions, the deductions made from <xref ref="franklin-1928-eq-5"/> show that the set is complete. As, in a step function, any one step may be altered without disturbing the rest of the function, it is obvious from the minimum property that in any interval between adjacent points of discontinuity <m>b_j</m>, <m>S_n(x)</m> must lie between the greatest and least values of <m>F(x)</m> in the interval. From this remark most of the convergence theorems given by Haar may be deduced immediately without further calculation.
+    </p>
+    <p>
+        Massachusetts Institute of Technology.
+    </p>
+    <p>
+        (Eingegangen am 20. 12. 1927.)
+    </p>
+    </section>
 </chapter>
