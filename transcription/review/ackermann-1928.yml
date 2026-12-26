@@ -1,0 +1,31 @@
+entry: ackermann-1928
+decisions:
+  - pdf_page: 647
+    where: "every \\sim in the entry (first at the definition of Φ_1 and 'Das Zeichen ~ bedeutet ...')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a plain swung dash ~ and defines it in words as equality of truth value; \\sim is the only reading of that shape, so no new rule is needed."
+  - pdf_page: 648
+    where: "Beweis of the Hilfssatz, display of the pairs, second pair"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the first letter of the second pair is open at the top like an italic u, unlike the closed a after it. This is a wrong letter in a formula, so it is now kept as printed, 'u + i', with an 'As printed' comment. It does not change the sense."
+  - pdf_page: 653
+    where: "§ 4 heading, between y and z_1 in the arguments of 𝔄"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The zoom shows a clear full point after y. Under the formula-misprint rule it is now kept as 'y. z_1' with an 'As printed' comment."
+  - pdf_page: 654
+    where: "§ 4, paragraph 'Jedem Element des neuen Bereichs ...', line 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'r. B.' (italic r) for 'z. B.'. This is a real misprint, so it is now kept as printed with an 'As printed' comment."
+summary: "Three printed misprints that had been quietly corrected ('u + i' on PDF 648, 'y. z_1' in the § 4 heading, 'r. B.' on PDF 654) are now kept as printed, each with a comment. The check's \\sim finding is rejected because the page prints a plain swung dash."
