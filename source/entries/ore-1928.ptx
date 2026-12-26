@@ -309,7 +309,7 @@
         </statement>
     </theorem>
     <p>
-        Die Bezeichnung primitiv in diesem Satze bedeutet, daß <m>p^f - 1</m> der kleinste Exponent ist, wofür <m>\tau</m> einer Kongruenz <xref ref="ore-1928-k1-eq-24" text="custom">(24)</xref> genügt.
+        Die Bezeichnung primitiv in diesem Satze bedeutet, daß <m>p^{f-1}</m><!-- As printed: "p^{f-1}", the whole f-1 set as the exponent; the exponent of (24) is p^f - 1 (PDF 663). --> der kleinste Exponent ist, wofür <m>\tau</m> einer Kongruenz <xref ref="ore-1928-k1-eq-24" text="custom">(24)</xref> genügt.
     </p>
     <p>
         Für jede nicht durch <m>\mathfrak{P}</m> teilbare Zahl <m>\omega</m> in <m>K</m> besteht dann eine Kongruenz
@@ -989,6 +989,7 @@
         </md>
         wird. Nach <xref ref="ore-1928-k2-eq-21" text="custom">(21)</xref> erhält man daraus die gewünschte trinomische Kongruenz für <m>\pi'</m>
         <md>
+            <!-- The exponent in the modulus is faintly inked: the letter shows no ascender and looks like an e; read as k+1, as in every modulus above it and as the argument needs (PDF 674). -->
             <mrow xml:id="ore-1928-k2-eq-22">\pi'^p + \pi_0^{c+1} \tau^b \pi'^r + \pi_0 \beta_0 (1 \pm \omega_1^p \beta_0^{\gamma} \pi_0^{\gamma}) \equiv 0 \pmod{\mathfrak{P}^{k+1}}. \tag{22}</mrow>
         </md>
     </p>
