@@ -1,0 +1,24 @@
+entry: bohr-1928
+decisions:
+  - pdf_page: 363
+    where: "Byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Every entry of the book gives only the name in <author> and keeps the printed byline ('Von ... in Kopenhagen.') in a comment, as here (gruss, ackermann, alexits, baldus)."
+  - pdf_page: 363
+    where: "Opening paragraph, title of Weyl's paper"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints „Integralgleichungen und fastperiodische Funktionen“ in quotation marks; conventions.md keeps a title's quotation marks inside the element, so it is now <articletitle><q>...</q></articletitle> as in baldus-1928."
+  - pdf_page: 364
+    where: "§ 1, second paragraph, 'Funktionen F(x)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the F looks about as heavy as the bold H beside it, but the subscripted capitals F_W, H_W on PDF 370 print just as heavy, so in this heavily inked type the weight settles nothing. F(x) is a generic member of the set Φ, not the class F of f. p. functions (which the text introduces later in bold), so plain F is the reading that makes sense. The choice does not change the mathematics."
+summary: "Three findings: the quotation marks around Weyl's paper title were restored inside <articletitle>. The byline finding is settled by the book-wide practice, and the doubtful bold F(x) keeps the plain reading."
