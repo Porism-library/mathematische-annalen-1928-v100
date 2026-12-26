@@ -1,8 +1,918 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="mahler-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über einen Satz von Mellin</title>
+    <!-- Byline as printed: "Von Kurt Mahler in Göttingen." -->
     <author>Kurt Mahler</author>
+
+    <!-- The articles 1.–19. are numbered straight through both chapters; each is a paragraphs
+         whose title is its printed number. No display of this article carries a number. -->
+
+    <introduction>
+    <!-- page 384 (PDF 390) -->
     <p>
-        Not yet transcribed (printed pages 384-398).
+        In seiner Arbeit<!-- Original: footnote 1 --><fn xml:id="mahler-1928-fn-1"><pubtitle>Acta soc. scient. fennicae</pubtitle> 29 (1900), Nr. 4.</fn>: <q><articletitle>Eine Formel für den Logarithmus transzendenter Funktionen von endlichem Geschlecht</articletitle></q> bewies Hj. Mellin, daß die Reihe
+        <md>
+            <mrow>f(s) = \sum_1^\infty \cdots \sum_1^\infty f(n_1 \ldots n_p)^{-s},</mrow>
+        </md>
+        wo <m>f(x_1 \ldots x_p)</m> ein Polynom in <m>p</m> Veränderlichen mit Koeffizienten von positivem Realteil ist, sich in die ganze <m>s</m>-Ebene als eine meromorphe Funktion fortsetzen lasse, die allein Pole auf der reellen Achse besitzt. Er gab ferner eine Abschätzung von <m>|f(s)|</m>, wenn <m>s</m> parallel der imaginären Achse ins Unendliche rückt. Diese Abschätzung und zwar in besserer Form, ferner die Fortsetzbarkeit bewies E. Landau auf ganz andere Art<!-- Original: footnote 2 --><fn xml:id="mahler-1928-fn-2"><pubtitle>Archiv der Math. und Physik</pubtitle> (3) 24 (1915), 2. Heft.</fn> im Falle <m>p = 1</m> in der Arbeit: <q><articletitle>Über einen Mellinschen Satz</articletitle></q>. In der vorliegenden Arbeit wird der Mellinsche Satz für den allgemeinen Fall, daß weder <m>f(x_1 \ldots x_p)</m>, noch der höchste homogene Bestandteil hiervon im ersten <q>Oktanten</q>:
+        <md>
+            <mrow>x_1 \gt 0, \quad x_2 \gt 0, \quad \ldots, \quad x_p \gt 0</mrow>
+        </md>
+        <!-- The r of "Eulerschen" is broken in the print ("Eule.schen"). -->
+        verschwindet, aufs neue und zwar mit ganz elementaren Mitteln, besonders der Eulerschen Summenformel, bewiesen. Je nach den Realitätsannahmen, die über <m>f(x_1 \ldots x_p)</m> gemacht sind, werden andere Abschätzungen von <m>f(s)</m> in Streifen parallel der imaginären Achsen erhalten, Abschätzungen, die die Mellinsche und Landausche als Sonderfall enthalten.
     </p>
+    </introduction>
+
+    <!-- Original: Kapitel I. (no title) -->
+    <section xml:id="mahler-1928-kap-1">
+    <title/>
+
+    <!-- Original: I. (part I of Kapitel I, no title) -->
+    <subsection xml:id="mahler-1928-kap-1-teil-1">
+    <title/>
+
+    <!-- Original: 1. -->
+    <paragraphs xml:id="mahler-1928-art-1">
+    <title>1</title>
+    <p>
+        Mit <m>x_1, x_2, \ldots, x_p</m> seien <m>p</m> nichtnegative reelle Variable bezeichnet:
+        <md>
+            <mrow>x_l \geqq 0 \qquad (l = 1, 2, \ldots, p).</mrow>
+        </md>
+        <!-- page 385 (PDF 391) -->
+        Weiter seien
+        <md>
+            <mrow>f(x_1 x_2 \ldots x_p) \amp = f(x)</mrow>
+            <mrow>g(x_1 x_2 \ldots x_p) \amp = g(x)</mrow>
+        </md>
+        <!-- "im homogene Bestandteile" as printed. -->
+        zwei Polynome mit beliebigen komplexen Koeffizienten vom Grade <m>m</m> und <m>n</m>. Sie zerfallen folgendermaßen im homogene Bestandteile:
+        <md>
+            <mrow>f(x) \amp = f_m(x) + f_{m-1}(x) + \cdots + f_0(x)</mrow>
+            <mrow>g(x) \amp = g_n(x) + g_{n-1}(x) + \cdots + g_0(x).</mrow>
+        </md>
+        Der Index gibt dabei die Dimension an.
+    </p>
+    <p>
+        Sei zur Abkürzung
+        <md>
+            <mrow>v = \left|\sqrt{x_1^2 + x_2^2 + \cdots + x_p^2}\right|.</mrow>
+        </md>
+        Das Polynom <m>f(x)</m> gehöre zu einer der folgenden drei Klassen, von denen jede eine Unterklasse der vorherigen ist:
+        <md>
+            <mrow>\text{A:} \amp \quad |f(x)| \gt 0 \quad \text{für alle } x_l \geqq 0; \amp \amp \quad |f_m(x)| \gt 0 \quad \text{für } v \gt 0</mrow>
+            <mrow>\text{B:} \amp \quad R(f(x)) \gt 0 \quad \text{für alle } x_l \geqq 0; \amp \amp \quad R(f_m(x)) \gt 0 \quad \text{für } v \gt 0</mrow>
+            <mrow>\text{C:} \amp \quad f(x) \gt 0 \quad \text{für alle } x_l \geqq 0; \amp \amp \quad f_m(x) \gt 0 \quad \text{für } v \gt 0.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="mahler-1928-art-2">
+    <title>2</title>
+    <p>
+        <m>f_m(x)</m> ist in dem beschränkten Bereich <m>v = 1</m> stetig und von Null verschieden; daher existieren zwei positive Konstante <m>c_1, c_2</m>, so daß gleichmäßig für alle <m>x</m>:
+        <md>
+            <mrow>2 c_1 \leqq \left|f_m\left(\frac{x}{v}\right)\right| \leqq \frac{c_2}{2}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>2 c_1 v^m \leqq |f_m(x)| \leqq \frac{c_2}{2} v^m</mrow>
+        </md>
+        ist. Folglich ist von einer Grenze <m>v_0 \geqq 0</m> an:
+        <md>
+            <mrow>c_1 v^m \leqq |f(x)| \leqq c_2 v^m \quad \text{für } v \geqq v_0.</mrow>
+        </md>
+        Weiter gibt es eine positive Konstante <m>c_3</m>, so daß
+        <md>
+            <mrow>|g(x)| \leqq c_3 v^n \quad \text{für } v \geqq v_0</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        In der Zerlegung
+        <md>
+            <mrow>f(x) = f_m(x)(1 + r(x)); \qquad r(x) = \frac{f_{m-1}(x) + f_{m-2}(x) + \cdots + f_0(x)}{f_m(x)}</mrow>
+        </md>
+        befriedigt <m>r(x)</m> die Ungleichung
+        <md>
+            <!-- As printed: "\geqq" (the sense needs \leqq); read at 600 dpi. -->
+            <mrow>|v\, r(x)| \geqq c_4 \quad \text{für} \quad v \geqq v_0,</mrow>
+        </md>
+        wenn <m>c_4</m> eine hinreichend große positive Konstante bedeutet. Ist also <m>\delta</m> ein beliebiger positiver echter Bruch, so gibt es hierzu eine Zahl <m>v_1 = v_1(\delta) \geqq v_0</m>, so daß zugleich
+        <md>
+            <mrow>|r(x)| \leqq \delta \qquad |\operatorname{arc}(1 + r(x))| \leqq \delta \qquad \text{für } v \geqq v_1(\delta)</mrow>
+        </md>
+        <!-- page 386 (PDF 392) -->
+        ist und erst recht
+        <md>
+            <!-- A speck stands before the second absolute value bar; not transcribed. -->
+            <mrow>|\tau\, r(x)| \leqq \delta \qquad |\operatorname{arc}(1 + \tau\, r(x))| \leqq \delta \qquad \text{für } 0 \leqq \tau \leqq 1,\ v \geqq v_1(\delta).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="mahler-1928-art-3">
+    <title>3</title>
+    <p>
+        Da <m>f_m(x)</m> in dem endlichen und einfach zusammenhängenden Bereich <m>v = 1</m> stetig und von Null verschieden ist, so stellt hier <m>\log f_m(x)</m> eine eindeutige und stetige Funktion dar, wenn noch der Zweig des Logarithmus in einem beliebigen Punkt beliebig ausgewählt wird. Wir definieren allgemein:
+        <md>
+            <mrow>\log f_m(x) = \log f_m\left(\frac{x}{v}\right) + m \log v \quad \text{für } v \gt 0.</mrow>
+        </md>
+        Diese Funktion ist eindeutig und stetig; es gibt eine positive Konstante <m>M</m>, so daß
+        <md>
+            <mrow>|J(\log f_m(x))| \leqq M \quad \text{für } v \gt 0</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Vermöge der vorigen Ungleichungen für <m>r(x)</m> wird ferner durch die Forderung
+        <md>
+            <mrow>\bigl|J\bigl(\log(1 + \tau\, r(x))\bigr)\bigr| \leqq \frac{\pi}{2} \quad \text{für } v \geqq v_1(\delta)</mrow>
+        </md>
+        eine in den <m>x_l</m> und <m>\tau</m> stetige Funktion <m>\log(1 + \tau\, r(x))</m> definiert.
+    </p>
+    <p>
+        Schließlich wird durch
+        <md>
+            <mrow>\log f(x) = \log f_m(x) + \log(1 + r(x)) \quad \text{für } v \geqq v_1(\delta)</mrow>
+        </md>
+        eine eindeutige und stetige Funktion erhalten. <m>f(x)</m> ist noch in dem endlichen einfach zusammenhängenden Bereich <m>0 \leqq v \leqq v_1</m> stetig und von Null verschieden; <m>\log f(x)</m> läßt sich also auch hierher als eindeutige und stetige Funktion fortsetzen, so daß damit <m>\log f(x)</m> als eindeutige und stetige Funktion im ganzen Bereich der Veränderlichen definiert ist. Vermöge dieser Definition existiert eine positive Konstante <m>N</m>, so daß für alle <m>x_l \geqq 0</m>
+        <md>
+            <mrow>\bigl|J\bigl(\log(f(x))\bigr)\bigr| \leqq N</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Gehört <m>f(x)</m> zur Klasse A, so können die Zahlen <m>M</m> und <m>N</m> beliebig groß werden; dagegen darf man ohne Einschränkung fordern:
+    </p>
+    <p>
+        wenn <m>f(x)</m> zur Klasse B gehört:
+        <md>
+            <mrow>0 \leqq M \lt \frac{\pi}{2}, \qquad 0 \leqq N \lt \frac{\pi}{2};</mrow>
+        </md>
+    </p>
+    <p>
+        wenn <m>f(x)</m> zur Klasse C gehört:
+        <md>
+            <mrow>M = N = 0.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 4. -->
+    <paragraphs xml:id="mahler-1928-art-4">
+    <title>4</title>
+    <p>
+        Sei <m>s = \sigma + ti</m> eine komplexe Veränderliche und
+        <md>
+            <mrow>f_m(x)^{-s} \amp = e^{-s \log f_m(x)}</mrow>
+            <mrow>f(x)^{-s} \amp = e^{-s \log f(x)}</mrow>
+            <mrow>(1 + \tau\, r(x))^{-s} \amp = e^{-s \log(1 + \tau r(x))},</mrow>
+        </md>
+        <!-- page 387 (PDF 393) -->
+        mit den früher definierten Zweigen des Logarithmus. Verstehen wir unter <m>c_5</m> die Konstante
+        <md>
+            <mrow>c_5 = \max\left(c_1, c_2, \frac{1}{c_1}, \frac{1}{c_2}\right),</mrow>
+        </md>
+        so ist nach den vorherigen Abschätzungen:
+        <md>
+            <mrow>|f_m(x)^{-s}| \leqq c_5^{|\sigma|} e^{M|t|} v^{-m\sigma} \qquad \text{für } v \geqq 0</mrow>
+            <mrow>\left.\begin{aligned} |f(x)^{-s}| \amp \leqq c_5^{|\sigma|} e^{N|t|} v^{-m\sigma} \\ |g(x) f_m(x)^{-s}| \amp \leqq c_3 c_5^{|\sigma|} e^{M|t|} v^{n-m\sigma} \\ |g(x) f(x)^{-s}| \amp \leqq c_3 c_5^{|\sigma|} e^{N|t|} v^{n-m\sigma} \end{aligned}\right\} \quad \text{für } v \geqq v_0.</mrow>
+        </md>
+        Weiter gibt es einen positiven echten Bruch <m>\delta_0</m>, so daß gleichmäßig
+        <md>
+            <!-- The minus sign in the exponent n - m\sigma is broken in the print (only a dot shows). -->
+            <mrow>|g(x) f(x)^{-s}| \leqq c_3 c_5^{|\sigma|} e^{N|t|} v^{n-m\sigma} \quad \text{für } v \leqq w,\ w \geqq v_1(\delta)</mrow>
+        </md>
+        ist, wenn
+        <md>
+            <mrow>0 \lt \delta \leqq \delta_0.</mrow>
+        </md>
+        Schließlich besteht die Ungleichung:
+        <md>
+            <mrow>|(1 + \tau\, r(x))^{-s}| \leqq (1 - \delta)^{-|\sigma|} e^{\delta|t|} \quad \text{für } 0 \leqq \tau \leqq 1,\ v \geqq v_1(\delta).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 5. -->
+    <paragraphs xml:id="mahler-1928-art-5">
+    <title>5</title>
+    <p>
+        Die Zahlen
+        <md>
+            <mrow>u_l = \frac{x_l}{v} \geqq 0 \qquad (l = 1, 2, \ldots, p)</mrow>
+        </md>
+        befriedigen die Identität
+        <md>
+            <mrow>u_1^2 + u_2^2 + \cdots + u_p^2 = 1.</mrow>
+        </md>
+        Deutet man die <m>x_l</m> als rechtwinklige Koordinaten in einem <m>p</m>-dimensionalen Raum, so liegt der Punkt <m>u_l</m> auf dem ersten <q>Oktanten</q> <m>O</m> der Einheitskugel. Das Oberflächendifferential <m>d\omega</m> dieser Einheitskugel befriedigt die identische Gleichung:
+        <md>
+            <mrow>dx_1\, dx_2 \ldots dx_p = v^{p-1}\, dv\, d\omega.</mrow>
+        </md>
+    </p>
+    </paragraphs>
+    </subsection>
+
+    <!-- Original: II. (part II of Kapitel I, no title) -->
+    <subsection xml:id="mahler-1928-kap-1-teil-2">
+    <title/>
+
+    <!-- Original: 6. -->
+    <paragraphs xml:id="mahler-1928-art-6">
+    <title>6</title>
+    <p>
+        Das Integral
+        <md>
+            <mrow>J(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, g(x) f(x)^{-s}\, dx_1\, dx_2 \ldots dx_p</mrow>
+        </md>
+        geht vermöge der letzten Formel über in
+        <md>
+            <mrow>J(s) = \int_O \int_0^\infty v^{p-1} g(uv) f(uv)^{-s}\, dv\, d\omega.</mrow>
+        </md>
+        Dies Integral zerlegen wir in
+        <md>
+            <mrow>J(s) = \int_O \int_0^w + \int_O \int_w^\infty = J_1(s, w) + J_2(s, w) \qquad (w \geqq v_1(\delta))</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- page 388 (PDF 394) -->
+    <!-- Original: 7. -->
+    <paragraphs xml:id="mahler-1928-art-7">
+    <title>7</title>
+    <p>
+        Das Integral <m>J_1(s, w)</m> wird über einen endlichen Bereich erstreckt, der Integrand ist in <m>s</m> regulär, in <m>u_l, v</m> stetig. Daher stellt <m>J_1(s, w)</m> eine ganze Funktion von <m>s</m> dar. Nach den Abschätzungen in <xref ref="mahler-1928-art-4" text="custom">4.</xref> ist
+        <md>
+            <mrow>|J_1(s, w)| \leqq c_3 c_6 c_5^{|\sigma|} e^{N|t|} w^{p+n-m\sigma} \qquad c_6 = \int_O d\omega.</mrow>
+        </md>
+        Wird <m>\sigma</m> auf das endliche Intervall
+        <md>
+            <mrow>\sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        beschränkt, so gilt folglich gleichmäßig in <m>\sigma</m>:
+        <md>
+            <mrow>J_1(s, w) = O(e^{N|t|}).</mrow>
+        </md>
+        Wenn <m>f(x)</m> zur Klasse C gehört, so ist <m>J_1(s, w)</m> in diesem Streifen sogar beschränkt.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 8. -->
+    <paragraphs xml:id="mahler-1928-art-8">
+    <title>8</title>
+    <p>
+        Im Integral
+        <md>
+            <mrow>J_2(s, w) = \int_O \int_w^\infty v^{p-1-ms} g(uv) f_m(u)^{-s} \{1 + r(uv)\}^{-s}\, dv\, d\omega</mrow>
+        </md>
+        gestattet der letzte Faktor folgende abbrechende Taylorentwicklung:
+        <md>
+            <mrow>\{1 + r(uv)\}^{-s} = \sum_0^{k-1} \binom{-s}{l} r(uv)^l + \amp</mrow>
+            <mrow>\amp + k \binom{-s}{k} r(uv)^k \int_0^1 \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau;</mrow>
+        </md>
+        dabei bedeutet <m>k</m> eine beliebige natürliche Zahl. <m>J_2(s, w)</m> kann daher zerlegt werden:
+        <md>
+            <!-- As printed: the binomial's lower entry is k (the sum runs over l); read at 600 dpi. -->
+            <mrow>J_2(s, w) = \sum_0^{k-1} \binom{-s}{k} M_l(s, w) + N_k(s, w),</mrow>
+        </md>
+        und hier ist
+        <md>
+            <!-- The lower limit w of the inner integral is damaged in the print. -->
+            <mrow>M_l(s, w) = \int_O \int_w^\infty v^{p-1-ms} g(uv) f_m(u)^{-s} r(uv)^l\, dv\, d\omega,</mrow>
+            <mrow>N_k(s, w) =</mrow>
+            <mrow>= \int_O \int_w^\infty \int_0^1 k \binom{-s}{k} v^{p-1-ms} g(uv) f_m(u)^{-s} r(uv)^k \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau\, dv\, d\omega</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 9. -->
+    <paragraphs xml:id="mahler-1928-art-9">
+    <title>9</title>
+    <p>
+        Im Integral <m>M_l(s, w)</m> ist
+        <md>
+            <mrow>g(uv) \amp = v^n \{g_n(u) + v^{-1} g_{n-1}(u) + \cdots + v^{-n} g_0(u)\},</mrow>
+            <mrow>r(uv) \amp = v^{-1} \left\{\frac{f_{m-1}(u)}{f_m(u)} + v^{-1} \frac{f_{m-2}(u)}{f_m(u)} + \cdots + v^{-(m-1)} \frac{f_0(u)}{f_m(u)}\right\},</mrow>
+        </md>
+        folglich:
+        <md>
+            <mrow>g(uv)\, r(uv)^l = v^{n-l} \sum_{h=0}^{n+(m-1)l} A_h^{(l)}(u)\, v^{-h}; \qquad A_0^{(0)} = g_n(u).</mrow>
+        </md>
+        Dabei sind die <m>A_h^{(l)}(u)</m> rationale Funktionen und auf <m>O</m> stetig.
+    </p>
+    <p>
+        <!-- page 389 (PDF 395) -->
+        <m>M_l(s, w)</m> nimmt also die Form an:
+        <md>
+            <mrow>M_l(s, w) = \sum_{h=0}^{n+(m-1)l} \int_O \int_w^\infty v^{n+p-ms-l-h-1} A_h^{(l)}(u) f_m(u)^{-s}\, dv\, d\omega.</mrow>
+        </md>
+        Wenn
+        <md>
+            <mrow>\sigma \gt \frac{n+p}{m}</mrow>
+        </md>
+        ist, darf die Integration nach <m>v</m> ohne weiteres ausgeführt werden. Man erhält dann
+        <md>
+            <mrow>M_l(s, w) \amp = \sum_0^{n+(m-1)l} \frac{C_h^{(l)}(s, w)}{ms + l + h - n - p};</mrow>
+            <mrow>C_h^{(l)}(s, w) \amp = w^{n+p-ms-h-l} \int_O A_h^{(l)}(u) f_m(u)^{-s}\, d\omega.</mrow>
+        </md>
+        Analog wie bei <m>J_1(s, w)</m> folgt, daß die <m>C_h^{(l)}(s, w)</m> ganze Funktionen von <m>s</m> sind, in jedem endlichen Intervall
+        <md>
+            <mrow>\sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        befriedigen sie gleichmäßig die Abschätzung
+        <md>
+            <mrow>C_h^{(l)}(s, w) = O(e^{M|t|});</mrow>
+        </md>
+        sie sind also beschränkt, wenn <m>f(x)</m> zur Klasse C gehört.
+    </p>
+    <p>
+        <m>M_l(s, w)</m> ist somit eine meromorphe Funktion mit einfachen Polen höchstens bei
+        <md>
+            <mrow>s = \frac{n+p-l-h}{m} \qquad (h = 0, 1, \ldots, n + (m-1)l)</mrow>
+        </md>
+        mit dem Residuum
+        <md>
+            <mrow>\frac{1}{m} C_h^{(l)}\left(\frac{n+p-l-h}{m}, w\right);</mrow>
+        </md>
+        natürlich hängt diese Zahl nur scheinbar von <m>w</m> ab. Wenn sie verschwindet, so ist <m>M_l(s, w)</m> an den betreffenden Stellen regulär.
+    </p>
+    <p>
+        Insbesondere <m>M_0(s, w)</m> und keine der anderen Funktionen <m>M_l(s, w)</m> besitzt bei
+        <md>
+            <mrow>s = \frac{n+p}{m}</mrow>
+        </md>
+        einen einfachen Pol, mit dem Residuum
+        <md>
+            <mrow>\lambda = \frac{1}{m} \int_O g_n(u) f_m(u)^{-\frac{n+p}{m}}\, d\omega.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Funktionen <m>M_l(s, w)</m> befriedigen gleichmäßig in jedem endlichen Streifen
+        <md>
+            <mrow>\sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        <!-- page 390 (PDF 396) -->
+        für große <m>|t|</m> die Abschätzung
+        <md>
+            <mrow>M_l(s, w) = O(e^{M|t|}).</mrow>
+        </md>
+        Wenn <m>f(x)</m> zur Klasse C gehört, so ist <m>M_l(s, w)</m> in diesem Streifen sogar beschränkt.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 10. -->
+    <paragraphs xml:id="mahler-1928-art-10">
+    <title>10</title>
+    <p>
+        Der Integrand von
+        <md>
+            <mrow>N_k(s, w) =</mrow>
+            <mrow>= \int_O \int_w^\infty \int_0^1 k \binom{-s}{k} v^{p-1-ms} g(uv) f_m(u)^{-s} r(uv)^k \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau\, dv\, d\omega</mrow>
+        </md>
+        besitzt nach den früheren Abschätzungen die Majorante:
+        <md>
+            <!-- As printed: "v^{p-1-ms}" with s, not \sigma, in this majorant; read at 900 dpi. -->
+            <mrow>k \left|\binom{-s}{k}\right| \cdot v^{p-1-ms} \cdot c_3 c_5^{|\sigma|} e^{M|t|} v^n \cdot c_4^k v^{-k} \cdot (1 - \delta)^{-|\sigma|-k} \cdot e^{\delta|t|}</mrow>
+        </md>
+        oder anders geschrieben:
+        <md>
+            <mrow>k \left|\binom{-s}{k}\right| \cdot \{c_3 c_4^k c_5^{|\sigma|} (1 - \delta)^{-|\sigma|-k}\} \cdot e^{(M+\delta)|t|} \cdot v^{n+p-1-k-m\sigma}.</mrow>
+        </md>
+        Wird <m>s</m> auf den endlichen Bereich
+        <md>
+            <mrow>\sigma \geqq \frac{n+p-k+\varepsilon}{m}, \qquad |s| \leqq R,</mrow>
+        </md>
+        wo <m>\varepsilon</m> und <m>R^{-1}</m> zwei sehr kleine positive Konstanten sind, beschränkt, so konvergiert folglich das Integral für <m>N_k(s, w)</m> absolut und gleichmäßig; also ist <m>N_k(s, w)</m> in der Halbebene
+        <md>
+            <mrow>\sigma \gt \frac{n+p-k}{m}</mrow>
+        </md>
+        eine reguläre Funktion. In einem endlichen Streifen
+        <md>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        ist gleichmäßig in <m>\sigma</m> für große <m>|t|</m>:
+        <md>
+            <mrow>N_k(s, w) = O(|t|^k e^{(M+\delta)|t|}).</mrow>
+        </md>
+        Sei jetzt <m>\vartheta</m> eine beliebig kleine positive Konstante, <m>\delta = \frac{\vartheta}{2}</m> gewählt, also <m>w \geqq v_1\left(\frac{\vartheta}{2}\right)</m> hinreichend groß; wegen
+        <md>
+            <mrow>|t|^k = O\left(e^{\frac{\vartheta}{2}|t|}\right)</mrow>
+        </md>
+        ist alsdann
+        <md>
+            <mrow>N_k(s, w) = O(e^{(M+\vartheta)|t|}),</mrow>
+        </md>
+        wie klein auch <m>\vartheta</m> sei. Gehört <m>f(x)</m> zur Klasse B, ist also <m>M \lt \frac{\pi}{2}</m>, so kann <m>\vartheta</m> so klein gewählt werden, daß auch
+        <md>
+            <mrow>M + \vartheta \lt \frac{\pi}{2}</mrow>
+        </md>
+        <!-- page 391 (PDF 397) -->
+        ist. Wenn dagegen <m>f(x)</m> zur Klasse C gehört, so kann eine viel bessere Abschätzung im Streifen
+        <md>
+            <!-- As printed: denominator k (elsewhere m); read on the zoom. -->
+            <mrow>\frac{n+p-k}{k} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        erhalten werden. Im Integranden von <m>N_k(s, w)</m> bleibt jetzt <m>f_m(u)</m> und <m>1 + \tau\, r(uv)</m> immer positiv; der Integrand besitzt folglich die Majorante
+        <md>
+            <mrow>k \left|\binom{-s}{k}\right| \{c_3 c_4^k c_5^{|\sigma|} (1 - \delta)^{-|\sigma|-k}\} v^{n+p-1-k-m\sigma}</mrow>
+        </md>
+        und daher ist jetzt gleichmäßig für große <m>|t|</m>:
+        <md>
+            <mrow>N_k(s, w) = O\left(\left|\binom{-s}{k}\right|\right) = O(|t|^k).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 11. -->
+    <paragraphs xml:id="mahler-1928-art-11">
+    <title>11</title>
+    <p>
+        Wir fassen die letzten Ergebnisse zusammen. In der Zerlegung
+        <md>
+            <mrow>J(s) = J_1(s, w) + \sum_0^{k-1} \binom{-s}{l} M_l(s, w) + N_k(s, w)</mrow>
+        </md>
+        ist hiernach:
+    </p>
+    <p>
+        <m>J_1(s, w)</m> eine ganze Funktion;
+    </p>
+    <p>
+        <m>M_l(s, w)</m> eine meromorphe Funktion mit einfachen Polen höchstens bei
+        <md>
+            <mrow>s = \frac{n+p-l-h}{m} \qquad (h = 0, 1, 2, \ldots, n + (m-1)l)</mrow>
+        </md>
+        mit dem Residuum
+        <md>
+            <mrow>\frac{1}{m} C_h^{(l)}\left(\frac{n+p-l-h}{m}, w\right);</mrow>
+        </md>
+    </p>
+    <p>
+        <m>N_k(s, w)</m> eine reguläre Funktion für
+        <md>
+            <!-- As printed: denominator k (elsewhere m); read on the zoom. -->
+            <mrow>\sigma \gt \frac{n+p-k}{k}.</mrow>
+        </md>
+    </p>
+    <p>
+        Folglich ist auch <m>J(s)</m> in dieser Halbebene analytisch, mit den einfachen Polen höchstens bei
+        <md>
+            <mrow>s = \frac{n+p-h}{m} \qquad (h = 0, 1, \ldots, k-1);</mrow>
+        </md>
+        hiervon scheiden jedoch die Stellen
+        <md>
+            <mrow>0, -1, -2, \ldots</mrow>
+        </md>
+        gewiß als regulär aus, da in dem Summanden
+        <md>
+            <mrow>\binom{-s}{l} M_l(s, w)</mrow>
+        </md>
+        der erste Faktor bei
+        <md>
+            <mrow>s = 0, -1, \ldots -(l-1)</mrow>
+        </md>
+        <!-- page 392 (PDF 398) -->
+        verschwindet, die einfachen Pole des zweiten Faktors aber alle größer oder gleich
+        <md>
+            <mrow>\frac{n+p-l-[n+(m-1)l]}{m} \gt -l</mrow>
+        </md>
+        sind.
+    </p>
+    <p>
+        Im Streifen
+        <md>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        ist
+        <md>
+            <mrow>\binom{-s}{l} = O(|t|^k) = O(e^{\vartheta|t|}),</mrow>
+        </md>
+        also nach den früheren Abschätzungen im Fall A und B:
+        <md>
+            <mrow>J(s) = O(e^{N|t|}) + \sum_0^{k-1} O(e^{(M+\vartheta)|t|}) + O(e^{(M+\vartheta)|t|}) = O(e^{S|t|}),</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>S = \max(M + \vartheta, N).</mrow>
+        </md>
+        Liegt der Fall B vor, so ist <m>M \lt \frac{\pi}{2}</m>, <m>N \lt \frac{\pi}{2}</m>; da <m>\vartheta</m> beliebig klein sein darf, also auch <m>S \lt \frac{\pi}{2}</m>.
+    </p>
+    <p>
+        Wenn hingegen <m>f(x)</m> zur Klasse C gehört, so gilt die schärfere Abschätzung
+        <md>
+            <!-- The exponent of the middle |t| is broken in the print; it reads as k. -->
+            <mrow>J(s) = O(1) + \sum_0^{k-1} O(|t|^k) + O(|t|^k) = O(|t|^k).</mrow>
+        </md>
+    </p>
+    <p>
+        Bei den vorigen Überlegungen durfte <m>k</m> jede natürliche Zahl bedeuten. Wählt man <m>k = 1</m>, so ergibt sich, daß <m>J(s)</m> in der Halbebene
+        <md>
+            <mrow>\sigma \gt \frac{n+p}{m}</mrow>
+        </md>
+        konvergiert. Nimmt man dagegen für <m>k</m> eine sehr große Zahl, so ergibt sich die Fortsetzbarkeit von <m>J(s)</m> als meromorphe Funktion in die ganze Ebene.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 12. -->
+    <paragraphs xml:id="mahler-1928-art-12">
+    <title>12</title>
+    <p>
+        Zusammengefaßt lautet das Ergebnis dieses Kapitels somit:
+    </p>
+    </paragraphs>
+
+    <!-- Original: Satz I. (ends article 12) -->
+    <theorem xml:id="mahler-1928-satz-1">
+        <title>I</title>
+        <statement>
+            <p>
+                Das Integral
+                <md>
+                    <mrow>J(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, g(x) f(x)^{-s}\, dx_1 \ldots dx_p</mrow>
+                </md>
+                konvergiert in der Halbebene
+                <md>
+                    <mrow>\sigma \gt \frac{n+p}{m}</mrow>
+                </md>
+                und stellt hier eine reguläre Funktion dar. <m>J(s)</m> läßt sich in die ganze Ebene als meromorphe Funktion fortsetzen, mit einfachen Polen höchstens an den Stellen
+                <md>
+                    <!-- The sign is printed as = with a vertical stroke: \neq. -->
+                    <mrow>s = \frac{n+p-h}{m} \qquad \left(\begin{array}{l} h = 0, 1, 2, \ldots \\ s \neq 0, -1, -2, \ldots \end{array}\right).</mrow>
+                </md>
+                <!-- page 393 (PDF 399) -->
+                Insbesondere besitzt <m>J(s)</m> im rechtesten Pol:
+                <md>
+                    <mrow>s = \frac{n+p}{m}</mrow>
+                </md>
+                das Residuum
+                <md>
+                    <mrow>\lambda = \frac{1}{m} \int_O g_n(u) f_m(u)^{-\frac{n+p}{m}}\, d\omega.</mrow>
+                </md>
+            </p>
+            <!-- From here to the end of the Satz the original sets the text upright, not italic. -->
+            <p>
+                In jedem endlichen Streifen
+                <md>
+                    <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2 \qquad (k = 0, 1, 2, \ldots)</mrow>
+                </md>
+                besteht die Abschätzung
+                <md>
+                    <mrow>J(s) = O(e^{S|t|})</mrow>
+                </md>
+                für große <m>|t|</m> gleichmäßig in <m>\sigma</m>. Wenn <m>f(x)</m> zur Klasse B gehört und für <m>\log f(x)</m> der Hauptwert genommen wird, so wird
+                <md>
+                    <mrow>0 \leqq S \lt \frac{\pi}{2};</mrow>
+                </md>
+                ist endlich <m>f(x)</m> zur Klasse C gehörig, so besteht sogar die schärfere Abschätzung
+                <md>
+                    <mrow>J(s) = O(|t|^k)</mrow>
+                </md>
+                für große <m>|t|</m> gleichmäßig in <m>\sigma</m>, wenn man für <m>\log f(x)</m> den reellen Wert nimmt.
+            </p>
+        </statement>
+    </theorem>
+    </subsection>
+    </section>
+
+    <!-- Original: Kapitel II. (no title) -->
+    <section xml:id="mahler-1928-kap-2">
+    <title/>
+
+    <!-- Original: 13. -->
+    <paragraphs xml:id="mahler-1928-art-13">
+    <title>13</title>
+    <p>
+        Die bekannte Eulersche Summenformel
+        <md>
+            <mrow>\sum_1^\infty \mathfrak{F}(w) = \int_0^\infty \mathfrak{F}(x)\, dx + \sum_{l=1}^{k-1} \frac{(-1)^{l+1} B_l}{l!} \mathfrak{F}^{(l-1)}(0) + \int_0^\infty \frac{(-1)^{k-1}}{(k-1)!} \sigma_k(x) \mathfrak{F}^{(k)}(x)\, dx,</mrow>
+        </md>
+        in der <m>k</m> eine natürliche Zahl, <m>B_l</m> die <m>l</m>-te Bernoullische Zahl und <m>\sigma_k(x)</m> das <m>k</m>-te Bernoullische Polynom mit dem Argument <m>x - [x]</m> bedeutet, darf z. B. auf solche komplexe Funktionen <m>\mathfrak{F}(x)</m> der reellen, nichtnegativen Veränderlichen <m>x</m> angewandt werden, die <m>k</m>-mal stetig differenzierbar sind und für welche in der obigen Gleichung die Summe links und die beiden Integrale rechts absolut konvergieren und die Gleichungen
+        <md>
+            <mrow>\lim_{x \to +\infty} \mathfrak{F}^{(l)}(x) = 0 \qquad (l = 1, 2, \ldots, k)</mrow>
+        </md>
+        erfüllt sind.
+    </p>
+    <p>
+        Mit den Abkürzungen
+        <md>
+            <mrow>h_l^{(k)}(x) \amp = (-1)^l \frac{B_l}{l!} \qquad \text{für } l = 0, 1, \ldots, k-1</mrow>
+            <mrow>h_k^{(k)}(x) \amp = \frac{(-1)^{k-1}}{(k-1)!} \sigma_k(x)</mrow>
+        </md>
+        <!-- page 394 (PDF 400) -->
+        nimmt die Eulersche Formel die Gestalt an:
+        <md>
+            <mrow>\sum_1^\infty \mathfrak{F}(w) = \sum_{l=0}^{k} \int_0^\infty h_l^{(k)}(x) \mathfrak{F}^{(l)}(x)\, dx.</mrow>
+        </md>
+        Offenbar bleiben in dieser Formel die Funktionen <m>h_l^{(k)}(x)</m> unterhalb einer Konstanten, die von <m>l</m> nicht abhängt:
+        <md>
+            <mrow>|h_l^{(k)}(x)| \leqq \varrho_k \qquad (l = 0, 1, 2, \ldots, k).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 14. -->
+    <paragraphs xml:id="mahler-1928-art-14">
+    <title>14</title>
+    <p>
+        Seien jetzt <m>x_1, x_2, \ldots, x_p</m> wieder <m>p</m> nichtnegative reelle Veränderliche und <m>k_1, k_2, \ldots, k_p</m> <m>p</m> natürliche Zahlen, ferner
+        <md>
+            <mrow>\mathfrak{F}(x_1 x_2 \ldots x_p) = \mathfrak{F}(x)</mrow>
+        </md>
+        eine Funktion mit stetigen Ableitungen:
+        <md>
+            <mrow>\mathfrak{F}_{l_1 l_2 \ldots l_p}(x) = \frac{\partial^{l_1 + l_2 + \cdots + l_p} \mathfrak{F}(x)}{\partial x_1^{l_1}\, \partial x_2^{l_2} \ldots \partial x_p^{l_p}} \qquad \left(\begin{array}{l} l_\nu = 0, 1, \ldots, k_\nu \\ \nu = 1, 2, \ldots, p \end{array}\right).</mrow>
+        </md>
+        Eine <m>p</m>-malige Anwendung der Eulerschen Summenformel ergibt die allgemeine Gleichung:
+        <md>
+            <mrow>\sum_{w_1=1}^\infty \cdots \sum_{w_p=1}^\infty \mathfrak{F}(w_1 \ldots w_p) = \sum_{l_1=0}^{k_1} \cdots \sum_{l_p=0}^{k_p} \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, h_{l_1}^{(k_1)}(x_1) \ldots h_{l_p}^{(k_p)}(x_p)\, \mathfrak{F}_{l_1 \ldots l_p}(x)\, dx_1 \ldots dx_p.</mrow>
+        </md>
+        Diese Formel darf z. B. angewandt werden, wenn die Summe links und die
+        <md>
+            <mrow>(k_1 + 1)(k_2 + 1) \ldots (k_p + 1)</mrow>
+        </md>
+        Integrale rechts absolut konvergieren.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 15. -->
+    <paragraphs xml:id="mahler-1928-art-15">
+    <title>15</title>
+    <p>
+        Sei
+        <md>
+            <mrow>k_1 = k_2 = \cdots = k_p = k,</mrow>
+            <mrow>\mathfrak{F}(x) = g(x) f(x)^{-s}</mrow>
+        </md>
+        mit den Polynomen <m>f(x)</m> und <m>g(x)</m> des vorigen Kapitels. In den Integralen
+        <md>
+            <mrow>J_{l_1 \ldots l_p}(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, h_{l_1}^{(k)}(x_1) \ldots h_{l_p}^{(k)}(x_p)\, \mathfrak{F}_{l_1 \ldots l_p}(x)\, dx_1 \ldots dx_p</mrow>
+        </md>
+        ergibt sich für <m>\mathfrak{F}_{l_1 \ldots l_p}(x)</m> durch Differenzieren
+        <md>
+            <mrow>\mathfrak{F}_{l_1 \ldots l_p}(x) = \sum_{h=0}^{l} \binom{-s}{h} \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}, \qquad l = \sum_{\nu=1}^{p} l_\nu,</mrow>
+        </md>
+        wobei <m>\varphi_{l_1 \ldots l_p}^{(h)}(x)</m> ein von <m>s</m> unabhängiges Polynom in den Veränderlichen <m>x</m> vom Grade
+        <md>
+            <mrow>n + hm - l</mrow>
+        </md>
+        ist; ist diese Zahl negativ, so verschwindet das Polynom identisch.
+    </p>
+    </paragraphs>
+
+    <!-- page 395 (PDF 401) -->
+    <!-- Original: 16. -->
+    <paragraphs xml:id="mahler-1928-art-16">
+    <title>16</title>
+    <p>
+        Im Falle
+        <md>
+            <mrow>0 \leqq l_\nu \leqq k - 1 \qquad (\nu = 1, 2, \ldots, p)</mrow>
+        </md>
+        kann <m>J_{l_1 \ldots l_p}(s)</m> zerlegt werden in der Form:
+        <md>
+            <mrow>J_{l_1 \ldots l_p}(s) = c(l_1 l_2 \ldots l_p) \sum_{h=0}^{l} \binom{-s}{h} \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}\, dx_1 \ldots dx_p,</mrow>
+        </md>
+        wobei
+        <md>
+            <mrow>c(l_1 l_2 \ldots l_p) = h_{l_1}^{(k)}(x_1) \ldots h_{l_p}^{(k)}(x_p)</mrow>
+        </md>
+        eine absolute Konstante ist.
+    </p>
+    <p>
+        Das Teilintegral
+        <md>
+            <mrow>J_{l_1 \ldots l_p}^{(h)}(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}\, dx_1 \ldots dx_p</mrow>
+        </md>
+        ist gerade von der Gestalt der Funktion <m>J(s)</m>, auf die sich Satz <xref ref="mahler-1928-satz-1" text="custom">I</xref> bezieht. Aus diesem Satz ergibt sich, daß <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in der Halbebene
+        <md>
+            <!-- As printed: "=" (the sense needs >); read at 700 dpi. -->
+            <mrow>\sigma = \frac{n+p-l}{m}</mrow>
+        </md>
+        absolut konvergiert; <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> besitzt einfache Pole höchstens bei
+        <md>
+            <!-- The sign is printed as = with a vertical stroke: \neq. -->
+            <mrow>s = \frac{n+p-l-j}{m} \qquad \left(\begin{array}{l} j = 0, 1, 2, \ldots \\ s \neq 0, -1, -2, \ldots \end{array}\right).</mrow>
+        </md>
+        Speziell ist
+        <md>
+            <mrow>J_{0, 0, \ldots, 0}(s) = J_{0, 0, \ldots, 0}^{(0)}(s) = J(s);</mrow>
+        </md>
+        allein diese Funktion besitzt bei
+        <md>
+            <mrow>s = \frac{n+p}{m}</mrow>
+        </md>
+        einen einfachen Pol, mit dem Residuum <m>\lambda</m>.
+    </p>
+    <p>
+        In dem Streifen
+        <md>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        besteht gleichmäßig in <m>\sigma</m> für große <m>|t|</m> die Abschätzung
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}^{(h)}(s) = O(e^{S|t|});</mrow>
+        </md>
+        gehört <m>f(x)</m> zur Klasse C, so läßt sich diese Abschätzung verbessern zu
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}^{(h)}(s) = O(|t|^g) \qquad (g = \max(k - l, 0)).</mrow>
+        </md>
+    </p>
+    <p>
+        Sei nun <m>T</m> eine Zahl, die größer als <m>S</m> ist:
+        <md>
+            <mrow>T \gt S;</mrow>
+        </md>
+        im Falle, daß <m>f(x)</m> zur Klasse B gehört, also <m>S \lt \frac{\pi}{2}</m> ist, nehmen wir auch
+        <md>
+            <mrow>T \lt \frac{\pi}{2}</mrow>
+        </md>
+        <!-- page 396 (PDF 402) -->
+        an. Es ist dann im Streifen
+        <md>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        für große <m>|t|</m>:
+        <md>
+            <!-- The second letter in the exponent T - S is broken in the print; it reads as S. -->
+            <mrow>\binom{-s}{h} = O(|t|^h) = O(e^{(T-S)|t|})</mrow>
+        </md>
+        und daher nach den obigen Abschätzungen:
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}(s) = O(e^{T|t|}),</mrow>
+        </md>
+        und wenn <m>f(x)</m> zur Klasse C gehört, genauer:
+    </p>
+    <p>
+        für <m>l \leqq k</m>:
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}(s) = O(|t|^{g+l}) = O(|t|^k),</mrow>
+        </md>
+    </p>
+    <p>
+        für <m>l \geqq k</m>:
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}(s) = O(|t|^l).</mrow>
+        </md>
+    </p>
+    <p>
+        Da nun auf jeden Fall
+        <md>
+            <mrow>l \leqq k \cdot p</mrow>
+        </md>
+        ist, so besteht die Abschätzung unabhängig von <m>l</m>:
+        <md>
+            <mrow>J_{l_1 l_2 \ldots l_p}(s) = O(|t|^{pk}).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 17. -->
+    <paragraphs xml:id="mahler-1928-art-17">
+    <title>17</title>
+    <p>
+        Sei weiter mindestens eine der Zahlen
+        <md>
+            <mrow>l_1, l_2, \ldots, l_p</mrow>
+        </md>
+        gleich <m>k</m>. Wegen der Darstellung
+        <md>
+            <!-- The first subscript of J is blurred in the print (it could be read as l_2); read as l_1. -->
+            <mrow>J_{l_1 \ldots l_p}(s) \amp = \sum_{h=0}^{l} \binom{-s}{h} J_{l_1 \ldots l_p}^{(h)}(s),</mrow>
+            <mrow>J_{l_1 \ldots l_p}^{(h)}(s) \amp = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, h_{l_1}^{(k)}(x_1) \ldots h_{l_p}^{(k)}(x_p)\, \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}\, dx_1 \ldots dx_p</mrow>
+        </md>
+        ergibt sich die absolute und gleichmäßige Konvergenz von <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> und damit von <m>J_{l_1 \ldots l_p}(s)</m> in dem Bereich
+        <md>
+            <mrow>\sigma \geqq \frac{n+p-k+\varepsilon}{m}, \quad |s| \leqq R.</mrow>
+        </md>
+        Denn es ist mit einer positiven Konstanten <m>c_{l_1 \ldots l_p}^{(h)}</m>:
+        <md>
+            <mrow>|\varphi_{l_1 \ldots l_p}^{(h)}(x)| \leqq v^{hm+n-l} c_{l_1 \ldots l_p}^{(h)} \quad \text{für} \quad v \geqq v_0;</mrow>
+        </md>
+        hieraus ergibt sich, ähnlich wie im ersten Kapitel, die Behauptung, da außerdem <m>l \geqq k</m> und
+        <md>
+            <mrow>|h_{l_1}^{(k)}(x_1) \ldots h_{l_p}^{(k)}(x_p)| \leqq \varrho_k^p</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        <!-- page 397 (PDF 403) -->
+        <m>J_{l_1 \ldots l_p}(s)</m> ist somit in den Halbebenen
+        <md>
+            <mrow>\sigma \gt \frac{n+p-k}{m}</mrow>
+        </md>
+        regulär. Man findet wie im ersten Kapitel, daß im Streifen
+        <md>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+        </md>
+        gleichmäßig in <m>\sigma</m> für große <m>|t|</m>
+        <md>
+            <mrow>J_{l_1 \ldots l_p}^{(h)}(s) = O(e^{S|t|}),</mrow>
+        </md>
+        und folglich
+        <md>
+            <mrow>J_{l_1 \ldots l_p}(s) = O(e^{T|t|})</mrow>
+        </md>
+        ist. Wenn aber <m>f(x)</m> zur Klasse C gehört, so bleibt <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in jenem Streifen sogar beschränkt und folglich ist für große <m>|t|</m>
+        <md>
+            <mrow>J_{l_1 \ldots l_p}(s) = O(|t|^l) = O(|t|^{kp}).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 18. -->
+    <paragraphs xml:id="mahler-1928-art-18">
+    <title>18</title>
+    <p>
+        Das Integral
+        <md>
+            <mrow>J(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, g(x) f(x)^{-s}\, dx_1 \ldots dx_p</mrow>
+        </md>
+        konvergiert nach früher in der Halbebene
+        <md>
+            <mrow>\sigma \gt \frac{n+p}{m}</mrow>
+        </md>
+        absolut. Nach einem bekannten Cauchyschen Konvergenzsatz konvergiert daher auch
+        <md>
+            <mrow>Z(s) = \sum_{w_1=1}^\infty \cdots \sum_{w_p=1}^\infty g(w) f(w)^{-s}</mrow>
+        </md>
+        in dieser Halbebene absolut.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 19. -->
+    <paragraphs xml:id="mahler-1928-art-19">
+    <title>19</title>
+    <p>
+        Nach den letzten vier Abschnitten sind daher für
+        <md>
+            <mrow>\sigma \gt \frac{n+p}{m}</mrow>
+        </md>
+        die Voraussetzungen der Eulerschen Summenformel erfüllt, so daß von ihr Gebrauch gemacht werden darf. Aus den früheren Ergebnissen folgt dann, da <m>k</m> jede natürliche Zahl sein kann:
+    </p>
+    </paragraphs>
+
+    <!-- Original: Satz II. (ends article 19) -->
+    <theorem xml:id="mahler-1928-satz-2">
+        <title>II</title>
+        <statement>
+            <p>
+                Die Summe
+                <md>
+                    <mrow>Z(s) = \sum_{w_1=1}^\infty \cdots \sum_{w_p=1}^\infty g(w) f(w)^{-s}</mrow>
+                </md>
+                konvergiert in der Halbebene
+                <md>
+                    <!-- As printed: "=" (the sense needs >); read at 600 dpi. -->
+                    <mrow>\sigma = \frac{n+p}{m}</mrow>
+                </md>
+                <!-- page 398 (PDF 404) -->
+                und stellt hier eine reguläre Funktion dar. <m>Z(s)</m> läßt sich in die ganze Ebene als meromorphe Funktion fortsetzen, mit einfachen Polen höchstens bei
+                <md>
+                    <!-- The sign is printed as = with a vertical stroke: \neq. -->
+                    <mrow>s = \frac{n+p-h}{m} \qquad \left(\begin{array}{l} h = 0, 1, 2, 3, \ldots \\ s \neq 0, -1, -2, -3, \ldots \end{array}\right).</mrow>
+                </md>
+                Insbesondere besitzt <m>Z(s)</m> im rechtesten Pol
+                <md>
+                    <mrow>s = \frac{n+p}{m}</mrow>
+                </md>
+                das Residuum
+                <md>
+                    <mrow>\lambda = \frac{1}{m} \int_O g_n(u) f_m(u)^{-\frac{n+p}{m}}\, d\omega.</mrow>
+                </md>
+            </p>
+            <!-- From here to the end of the Satz the original sets the text upright, not italic. -->
+            <p>
+                In jedem endlichen Streifen
+                <md>
+                    <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2 \qquad (k = 0, 1, 2, \ldots)</mrow>
+                </md>
+                gilt gleichmäßig in <m>\sigma</m> für große <m>|t|</m> die Abschätzung
+                <md>
+                    <mrow>Z(s) = O(e^{T|t|});</mrow>
+                </md>
+                gehört <m>f(x)</m> zur Klasse B und nimmt man für <m>\log f(x)</m> den Hauptwert, so kann
+                <md>
+                    <mrow>0 \leqq T \lt \frac{\pi}{2}</mrow>
+                </md>
+                angenommen werden; gehört <m>f(x)</m> zur Klasse C, so gilt endlich die schärfere Abschätzung
+                <md>
+                    <mrow>Z(s) = O(|t|^{kp}),</mrow>
+                </md>
+                wenn man für <m>\log f(x)</m> den reellen Wert nimmt.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Place and date, printed letter-spaced ("Krefeld") at the end of the article. -->
+    <p>
+        Krefeld, den 29. März 1927.
+    </p>
+    <!-- Date of receipt, printed centred at the end of the article. -->
+    <p>
+        (Eingegangen am 11. 11. 1927.)
+    </p>
+    </section>
 </chapter>

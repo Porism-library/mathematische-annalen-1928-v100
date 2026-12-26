@@ -1,0 +1,10 @@
+entry: mahler-1928
+decisions:
+  - pdf_page: 390
+    where: "Byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints 'Von Kurt Mahler in Göttingen.' A chapter's <author> in PreTeXt holds the author's name and has no place for an affiliation. Putting 'in Göttingen' inside it would make the place part of the name. The full printed byline is kept word for word in the comment directly above <author>. If a book-wide way to show affiliations is wanted, that is a decision for conventions.md, not for this entry."
+summary: "One finding (codex) is rejected: the affiliation 'in Göttingen' has no place in a PreTeXt chapter <author>, and the printed byline is already kept in a comment. Claude reported nothing, and the transcription is unchanged."
