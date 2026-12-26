@@ -1,0 +1,39 @@
+entry: behr-1928
+decisions:
+  - pdf_page: 728
+    where: "byline"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A chapter's author element in PreTeXt holds only the name; 'in Köln' is kept in the byline comment, as in the other entries."
+  - pdf_page: 730
+    where: "§ 2, Ad 1.: 'z. B. Ehen zwischen brünetten ...'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'Ehen' (marriages), which the sense needs (Gattenwahl); no OCR damage."
+  - pdf_page: 734
+    pdf_pages: [734, 735, 743, 745, 750, 752, 754, 756]
+    where: "bracketed references [nach (20a)], [nach (21)], [nach (37)], [nach (55a)] (twice), [s. (55)], [siehe (75b)], [siehe (77a)], 'und nach (100):' inside displays"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "All nine sit inside mathematics (md/mrow), where PreTeXt cannot hold an xref; the printed text is kept."
+  - pdf_page: 742
+    where: "display (50), last subscript at the right"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints a bare 'a' with blank paper after it before the gutter; the transcription had supplied a_n. Now _{a} with an As-printed comment."
+  - pdf_page: 746
+    where: "display (66), second entry of the upper row in the first line and in the last factor"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi both places show the same open-topped u_2, like the u's around it, while o_1 and o_n are closed ovals; the transcription had set o_2. Now u_2 in both places with an As-printed comment (o_2 is meant)."
+summary: "Two printed misprints that the transcription had silently set right are restored as printed with comments: the bare subscript a at the end of (50) and u_2 for o_2 in two places in (66). 'Ehen' is correct, the byline affiliation stays in its comment, and the nine references inside displays can't be xrefs in PreTeXt."
