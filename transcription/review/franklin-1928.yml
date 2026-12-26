@@ -1,0 +1,25 @@
+entry: franklin-1928
+decisions:
+  - pdf_page: 528
+    where: "introduction, 'functions of his set', 'his example'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The paper is in English; the page prints 'his' (Haar's set); 'bis' is the German word counted elsewhere in the volume."
+  - pdf_page: 529
+    where: "§ 3, sentence before (5), 'the first (n + 1) f_i'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the letter has the top hook of the italic f, same as f_i in T_n = sum C_i f_i on the next line; its descender is faintly inked. t (the integration variable) would make no sense here."
+  - pdf_page: 530
+    pdf_pages: [530, 532]
+    where: "§ 4, 'coincides' (three times)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the English word 'coincides' (OCR reads 'ooincides'); 'coineides' elsewhere in the book is OCR damage, not a reading for this English paper."
+summary: "Three findings, all rejected: 'his' and 'coincides' are correct English words on the page, and the letter in '(n + 1) f_i' on p. 529 is an f with a faint descender, not a t. No changes to the transcription."
