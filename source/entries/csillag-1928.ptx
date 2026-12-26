@@ -378,7 +378,7 @@
     <p>
         Wir schreiben Anfang und Ende von <xref ref="csillag-1928-eq-4-2" text="custom">4.2</xref> zusammenfassend
         <md>
-            <mrow xml:id="csillag-1928-eq-4-3">g_i^+(\varrho) \lt 12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g(\varrho+2\varepsilon)}{\varepsilon} \right]^{\delta} \qquad (i = 1, 2, \ldots, n). \tag{4.3}</mrow>
+            <mrow xml:id="csillag-1928-eq-4-3">g_i^+(\varrho) \lt 12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g(\varrho+2\varepsilon)}{\varepsilon} \right]^{\delta} \qquad (i = 1, 2, \ldots, n). \tag{4.3}</mrow><!-- The exponent of the bracket is printed as a small blob (PDF 380); read as δ, as in (4.1) and (4.2). -->
         </md>
     </p>
     <p>
@@ -639,10 +639,10 @@
             <p>
                 Laut Voraussetzung haben <m>f(z), f'(z), f''(z)</m> keine Nullstellen. Es gibt also ganze Funktionen <m>g(z), h(z), k(z)</m>, für die
                 <md>
-                    <mrow>f(z) \amp = e^{g(z)},</mrow>
+                    <mrow xml:id="csillag-1928-eq-6-4">f(z) \amp = e^{g(z)}, \tag{6.4}</mrow>
                     <mrow>f'(z) \amp = g'(z)\, e^{g(z)} = e^{h(z)+g(z)}, \quad g'(z) = e^{h(z)},</mrow>
                     <mrow>f''(z) \amp = [h'(z) + g'(z)]\, e^{g(z)+h(z)} = e^{g(z)+h(z)+k(z)},</mrow>
-                    <mrow xml:id="csillag-1928-eq-6-4">h'(z) + e^{h(z)} \amp = e^{k(z)}. \tag{6.4}</mrow>
+                    <mrow>h'(z) + e^{h(z)} \amp = e^{k(z)}.</mrow>
                 </md>
             </p>
             <p>
@@ -874,7 +874,7 @@
     </p>
     <!-- page 382 (PDF 388) -->
     <p>
-        Nach Voraussetzung ist <m>\lim\limits_{\varrho=1} g(\varrho)\, (1 - \varrho)^{\Omega} = +\infty</m><!-- The upper limit has no bar here, and the exponent is faint; read as Ω, as in Hilfssatz B (PDF 388). -->, also für ein gewisses <m>\varrho' \gt \varrho_0</m>
+        Nach Voraussetzung ist <m>\mathop{\overline{\lim}}\limits_{\varrho=1} g(\varrho)\, (1 - \varrho)^{\Omega} = +\infty</m>, also für ein gewisses <m>\varrho' \gt \varrho_0</m>
         <md>
             <mrow>\frac{1}{g(\varrho')} \lt \frac{(1 - \varrho')^{\frac{1}{\omega}}}{2^{\frac{1}{\omega}}}</mrow>
         </md>
