@@ -1,8 +1,944 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="neumann-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der Gesellschaftsspiele</title>
+    <!-- Byline as printed: "Von J. v. Neumann in Berlin." (the volume's list of contents says "in Göttingen") -->
     <author>J. v. Neumann</author>
+
+    <!-- page 295 (PDF 301) -->
+    <!-- Original: Einleitung (unnumbered heading), with the articles 1. and 2.  A chapter's introduction takes neither a title nor paragraphs, so the Einleitung is a section, which PreTeXt numbers 1 (and I. to V. become 2 to 6). -->
+    <section xml:id="neumann-1928-einleitung">
+    <title>Einleitung</title>
+    <!-- Original: 1. -->
+    <paragraphs xml:id="neumann-1928-einl-1">
+    <title>1</title>
     <p>
-        Not yet transcribed (printed pages 295-320).
+        <!-- The footnote mark 1) stands on the last word of the title, "Gesellschaftsspiele¹)"; PreTeXt allows no footnote in a title, so the note hangs on the first words of the text. --><!-- Original: footnote 1 --><fn xml:id="neumann-1928-fn-1">Der Inhalt dieser Arbeit ist (mit einigen Kürzungen) am 7. XII. 1926 der Göttinger Math. Ges. vorgetragen worden.</fn>Die Frage, deren Beantwortung die vorliegende Arbeit anstrebt, ist die folgende:
     </p>
+    <p>
+        <em><m>n</m> Spieler, <m>S_1, S_2, \ldots, S_n</m>, spielen ein gegebenes Gesellschaftsspiel <m>\mathfrak{G}</m>. Wie muß einer dieser Spieler, <m>S_m</m>, spielen, um dabei ein möglichst günstiges Resultat zu erzielen?</em>
+    </p>
+    <p>
+        Die Fragestellung ist allgemein bekannt, und es gibt wohl kaum eine Frage des täglichen Lebens, in die dieses Problem nicht hineinspielte; trotzdem ist der Sinn dieser Frage kein eindeutig klarer. Denn sobald <m>n \gt 1</m> ist (d. h. ein eigentliches Spiel vorliegt), hängt das Schicksal eines jeden Spielers außer von seinen eigenen Handlungen auch noch von denen seiner Mitspieler ab; und deren Benehmen ist von genau denselben egoistischen Motiven beherrscht, die wir beim ersten Spieler bestimmen möchten. Man fühlt, daß ein gewisser Zirkel im Wesen der Sache liegt.
+    </p>
+    <p>
+        Wir müssen also versuchen, zu einer klaren Fragestellung zu kommen. Was ist zunächst ein Gesellschaftsspiel? Es fallen unter diesen Begriff sehr viele, recht verschiedenartige Dinge: von der Roulette bis zum Schach, vom Bakkarat bis zum Bridge liegen ganz verschiedene Varianten des Sammelbegriffes <q>Gesellschaftsspiel</q> vor. Und letzten Endes kann auch irgendein Ereignis, mit gegebenen äußeren Bedingungen und gegebenen Handelnden (den absolut freien Willen der letzteren vorausgesetzt), als Gesellschaftsspiel angesehen werden, wenn man seine Rückwirkungen auf die in ihm handelnden Personen betrachtet<!-- Original: footnote 2 --><fn xml:id="neumann-1928-fn-2">Es ist das Hauptproblem der klassischen Nationalökonomie: was wird, unter gegebenen äußeren Umständen, der absolut egoistische <q>homo œconomicus</q> tun?</fn>. Was ist nun das gemeinsame Merkmal aller dieser Dinge?
+    </p>
+    <!-- page 296 (PDF 302) -->
+    <p>
+        Man darf wohl annehmen, daß es dieses ist:
+    </p>
+    <p>
+        <em>Ein Gesellschaftsspiel besteht aus einer bestimmten Reihe von Ereignissen, deren jedes auf endlich viele verschiedene Arten ausfallen kann. Bei gewissen unter diesen Ereignissen hängt der Ausfall vom Zufall ab, d. h.: es ist bekannt, mit welchen Wahrscheinlichkeiten die einzelnen möglichen Resultate eintreten werden, aber niemand vermag sie zu beeinflussen. Die übrigen Ereignisse aber hängen vom Willen der einzelnen Spieler <m>S_1, S_2, \ldots, S_n</m> ab. D. h.: es ist bei jedem dieser Ereignisse bekannt, welcher Spieler <m>S_m</m> seinen Ausfall bestimmt, und von den Resultaten welcher anderer (<q>früherer</q>) Ereignisse er im Moment seiner Entscheidung bereits Kenntnis hat. Nachdem der Ausfall aller Ereignisse bereits bekannt ist, kann nach einer festen Regel berechnet werden, welche Zahlungen die Spieler <m>S_1, S_2, \ldots, S_n</m> aneinander zu leisten haben.</em>
+    </p>
+    <p>
+        Es ist leicht, diese mehr qualitative Erklärung in die Form einer exakten Definition zu bringen. Diese Definition des Gesellschaftsspieles würde so lauten:
+    </p>
+    <!-- Original: unnumbered definition set in italics, page 296 (PDF 302) to page 297 (PDF 303); marked up as a definition by the reviewers' standing rule. -->
+    <definition xml:id="neumann-1928-def-gesellschaftsspiel">
+    <statement>
+    <p>
+        Um ein Gesellschaftsspiel <m>\mathfrak{G}</m> vollständig zu beschreiben, sind die folgenden Angaben notwendig, die zusammen die <q>Spielregel</q> ergeben:
+    </p>
+    <p xml:id="neumann-1928-def-alpha">
+        <m>\alpha</m>) Es muß angegeben werden, wie viele vom Zufall abhängige Ereignisse oder <q>Ziehungen</q> und wieviel vom Willen der einzelnen Spieler abhängige Ereignisse oder <q>Schritte</q> erfolgen. Diese Anzahlen seien <m>z</m> bzw. <m>s</m>, die <q>Ziehungen</q> bezeichnen wir mit <m>E_1, E_2, \ldots, E_z</m>, die <q>Schritte</q> mit <m>F_1, F_2, \ldots, F_s</m>.
+    </p>
+    <p xml:id="neumann-1928-def-beta">
+        <m>\beta</m>) Es muß angegeben werden, auf wie viele Arten jede <q>Ziehung</q> <m>E_\mu</m> und jeder <q>Schritt</q> <m>F_\nu</m> ausfallen kann. Diese Anzahlen seien <m>M_\mu</m> bzw. <m>N_\nu</m> (<m>\mu = 1, 2, \ldots, z</m>, <m>\nu = 1, 2, \ldots, s</m>). Wir bezeichnen die betreffenden Resultate kurz mit ihren Nummern <m>1, 2, \ldots, M_\mu</m> bzw. <m>1, 2, \ldots, N_\nu</m>.
+    </p>
+    <p xml:id="neumann-1928-def-gamma">
+        <m>\gamma</m>) Bei jeder <q>Ziehung</q> <m>E_\mu</m> müssen die Wahrscheinlichkeiten <m>\alpha_\mu^{(1)}, \alpha_\mu^{(2)}, \ldots, \alpha_\mu^{(M_\mu)}</m> der einzelnen Resultate <m>1, 2, \ldots, M_\mu</m> gegeben sein. Natürlich ist
+        <md>
+            <mrow>\alpha_\mu^{(1)} \geqq 0,\ \alpha_\mu^{(2)} \geqq 0, \ldots, \alpha_\mu^{(M_\mu)} \geqq 0,</mrow>
+            <mrow>\alpha_\mu^{(1)} + \alpha_\mu^{(2)} + \ldots + \alpha_\mu^{(M_\mu)} = 1.</mrow>
+        </md>
+    </p>
+    <p xml:id="neumann-1928-def-delta">
+        <m>\delta</m>) Bei jedem <q>Schritt</q> <m>F_\nu</m> muß erstens derjenige Spieler <m>S_m</m> angegeben sein, der den Ausfall dieses <q>Schrittes</q> bestimmt (<q>dessen Schritt</q> <m>F_\nu</m> ist): <m>S_{(F_\nu)}</m>. Ferner müssen die Nummern aller <q>Ziehungen</q> und <q>Schritte</q> angegeben sein, über deren Ausfall er im Momente seiner Entscheidung über <m>F_\nu</m> Kenntnis hat. (Diese <q>Ziehungen</q> und <q>Schritte</q> nennen wir <q>früher</q> als <m>F_\nu</m>.)
+    </p>
+    <p>
+        Damit die ganze Sache möglich ist und zeitlich-kausal vorstellbar sei, darf es keine Zyklen <m>F_{\nu_1}, F_{\nu_2}, \ldots, F_{\nu_p}</m>, <m>F_{\nu_{p+1}} = F_{\nu_1}</m> geben, derart, daß stets <m>F_{\nu_q}</m> <q>früher</q> ist, als <m>F_{\nu_{q+1}}</m> (<m>q = 1, 2, \ldots, p</m>).
+    </p>
+    <!-- page 297 (PDF 303) -->
+    <p xml:id="neumann-1928-def-epsilon">
+        <m>\varepsilon</m>) Schließlich müssen <m>n</m> Funktionen <m>f_1, f_2, \ldots, f_n</m> gegeben sein. Jede von ihnen ist abhängig von <m>z + s</m> Variablen, die bzw. die Werte
+        <md>
+            <mrow>1, 2, \ldots, M_1;\quad 1, 2, \ldots, M_2;\quad \ldots;\quad 1, 2, \ldots, M_z;</mrow>
+            <mrow>1, 2, \ldots, N_1;\quad 1, 2, \ldots, N_2;\quad \ldots;\quad 1, 2, \ldots, N_s</mrow>
+        </md>
+        durchlaufen. Diese Funktionen haben reelle Zahlen als Werte, und es gilt identisch
+        <md>
+            <mrow>f_1 + f_2 + \ldots + f_n \equiv 0.</mrow>
+        </md>
+        Wenn nun im Laufe einer zu Ende gespielten Partie die Resultate der <m>z</m> <q>Ziehungen</q> und der <m>s</m> <q>Schritte</q> bzw. <m>x_1, x_2, \ldots, x_z</m>, <m>y_1, y_2, \ldots, y_s</m> (<m>x_\mu = 1, 2, \ldots, M_\mu</m>, <m>y_\nu = 1, 2, \ldots, N_\nu</m>; <m>\mu = 1, 2, \ldots, z</m>, <m>\nu = 1, 2, \ldots, s</m>) waren, so erhalten die Spieler <m>S_1, S_2, \ldots, S_n</m> voneinander<!-- Original: footnote 3 --><fn xml:id="neumann-1928-fn-3">Die Identität <!-- set on a line of its own in the footnote --><m>f_1 + f_2 + \ldots + f_n \equiv 0</m> drückt aus, daß die Spieler nur aneinander Zahlungen leisten, die Gesamtheit aber weder gewinnt noch verliert.</fn> die Summen
+        <md>
+            <mrow>f_1(x_1, \ldots, x_z,\ y_1, \ldots, y_s),\quad f_2(x_1, \ldots, x_z,\ y_1, \ldots, y_s),\quad \ldots,</mrow>
+            <mrow>f_n(x_1, \ldots, x_z,\ y_1, \ldots, y_s).</mrow>
+        </md>
+    </p>
+    </statement>
+    </definition>
+    <p>
+        (Trotz der etwas langatmigen Beschreibung handelt es sich hier, wenn man genau zusieht, um recht einfache und klare Dinge. Übrigens hätten wir die Definition in mehreren Beziehungen etwas allgemeiner fassen können: so hätten wir z. B. zulassen können, daß die <m>M_\mu</m>, <m>N_\nu</m> und <!-- As printed: the index (μ) is a superscript here and the result number a subscript, the other way round from γ). --><m>\alpha_1^{(\mu)}, \alpha_2^{(\mu)}, \ldots, \alpha_{M_\mu}^{(\mu)}</m> von den Resultaten der <q>früheren</q> <q>Ziehungen</q> und <q>Schritte</q> abhängen, u. ä.; indessen überzeugt man sich leicht davon, daß dabei nichts wesentlich Neues herauskommt.)
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-einl-2">
+    <title>2</title>
+    <p>
+        Mit dieser Definition ist der Begriff des Gesellschaftsspieles genau umschrieben. Es tritt aber auch ganz klar in Erscheinung, was wir bereits am Anfang von <xref ref="neumann-1928-einl-1" text="custom">1.</xref> berührten, daß nämlich die Ausdrucksweise: <q><m>S_m</m> sucht ein möglichst günstiges Resultat zu erzielen</q> eine recht unklare ist. Ein für den Spieler <m>S_m</m> möglichst günstiges Resultat ist offenbar ein möglichst großer Wert von <m>f_m</m>, aber wie soll überhaupt irgendein Wert von <m>f_m</m> durch <m>S_m</m> <q>erzielt</q> werden? <m>S_m</m> ist ja allein gar nicht in der Lage, den Wert von <m>f_m</m> festzulegen! <m>f_m</m> hängt von den Variablen <m>x_1, \ldots, x_z</m>, <m>y_1, \ldots, y_s</m> ab, und von diesen wird nur ein Teil durch den Willen von <m>S_m</m> bestimmt (nämlich diejenigen <m>y_\nu</m>, für die <m>S_m</m> den <q>Schritt</q> <m>F_\nu</m> hat, d. h. <m>S_{(F_\nu)} = S_m</m> ist); die übrigen Variablen hängen vom Willen der Mitspieler (nämlich alle übrigen <m>y_\nu</m>) oder vom Zufall (nämlich alle <m>x_\mu</m>) ab.
+    </p>
+    <p>
+        In unserem Falle ist der <q>unvoraussehbare</q> Zufall noch der leichter zu beherrschende Faktor. In der Tat: nehmen wir an, ein <m>f_m</m> hinge außer von jenen <m>y_\nu</m>, die <m>S_m</m> bestimmt (<m>S_{(F_\nu)} = S_m</m>), nur von den <m>x_\mu</m> (die vom
+        <!-- page 298 (PDF 304) -->
+        Zufall bestimmt werden) ab. Dann wird <m>S_m</m> jedenfalls das Folgende voraussehen können: Wenn ich auf eine bestimmte Weise spiele, so habe ich die und die Resultate (d. i. Werte von <m>f_m</m>) mit den und den Wahrscheinlichkeiten zu erwarten (die Wahrscheinlichkeiten <m>\alpha_1^{(\mu)}, \alpha_2^{(\mu)}, \ldots, \alpha_{M_\mu}^{(\mu)}</m> sind ja gegeben) <mdash/> unabhängig davon, nach welchen Prinzipien die übrigen Spieler handeln! Wenn wir nun annehmen, daß unter <q>günstigstem Resultat</q><!-- the closing quotation mark is broken on the page --> ein möglichst hoher Erwartungswert zu verstehen ist (und diese oder eine ähnliche Annahme muß gemacht werden, um die Methoden der Wahrscheinlichkeitsrechnung anwenden zu können<!-- Original: footnote 4 --><fn xml:id="neumann-1928-fn-4">Die bekannten Einwände gegen den Erwartungswert (die seine Ersetzung durch die sog. moralische Hoffnung u. ä. erstreben), wollen wir unberücksichtigt lassen: es sind andere Schwierigkeiten, die den Gegenstand unserer Betrachtungen bilden.</fn>), so ist die Aufgabe prinzipiell gelöst. Denn es handelt sich um ein einfaches Maximumproblem: <m>S_m</m> muß die Werte der von ihm zu bestimmenden unter den Variablen <m>y_\nu</m> so wählen, daß der (allein von diesen abhängige) Erwartungswert von <m>f_m</m> möglichst groß wird.
+    </p>
+    <p>
+        Dieser Typus von Gesellschaftsspielen ist es, der in der Wahrscheinlichkeitsrechnung, in der sog. <q>Theorie der Glücksspiele</q> behandelt wird. Ein charakteristisches Beispiel hierfür ist die Roulette: es sind <m>k + 1</m> Spieler da (<m>S_1, \ldots, S_k</m> sind die <q>Pointeurs</q>, <m>S_{k+1}</m> der <q>Bankier</q>), <m>S_{k+1}</m> hat überhaupt keinen Einfluß auf das Spiel<!-- Original: footnote 5 --><fn xml:id="neumann-1928-fn-5">Er hat es auch nicht nötig, denn auf Grund der Spielregeln gewinnt er pro Partie 2·70%<!-- printed "2·70⁰/₀": the percent sign of the period, with a raised decimal point --> nach dem Umsatz.</fn> und das Resultat von <m>S_l</m>, <m>f_l</m>, (<m>l = 1, 2, \ldots, k</m>) ist allein vom Zufall und von seinen eigenen Handlungen abhängig<!-- Original: footnote 6 --><fn xml:id="neumann-1928-fn-6">Wie man auf Grund der vorhergehenden Fußnote vermuten wird, ist das in diesem Falle eindeutig zu erzielende Resultat für das Verhalten der Pointeurs ein recht triviales: sie müssen möglichst den Umsatz 0 haben, je näher sie ihm kommen, desto besser!</fn>.
+    </p>
+    <p>
+        Schon der Name <q>Glücksspiele</q> zeigt, daß das Hauptgewicht auf die vom Zufall abhängigen Variablen <m>x_\mu</m>, und nicht auf die vom Willen der Spieler abhängigen Variablen <m>y_\nu</m>, gelegt wird. Aber gerade das ist es, was uns hier beschäftigen wird. Es soll versucht werden, die Rückwirkungen der Spieler aufeinander zu untersuchen, die Konsequenzen des (für alles soziale Geschehen so charakteristischen!) Umstandes, daß jeder Spieler auf die Resultate aller anderen einen Einfluß hat und dabei nur am eigenen interessiert ist.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: I. -->
+    <section xml:id="neumann-1928-sec-I">
+    <title>Allgemeine Vereinfachungen</title>
+    <!-- Original: 1. -->
+    <paragraphs xml:id="neumann-1928-I-1">
+    <title>1</title>
+    <p>
+        Die in der Einleitung gegebene Definition des Gesellschaftsspieles ist ziemlich kompliziert, was angesichts des Umstandes, daß es beliebig verwickelte Gesellschaftsspiele geben kann, motiviert erscheinen mag. Trotz<!-- page 299 (PDF 305) -->dem lassen sich alle in dieser Definition enthaltenen Gesellschaftsspiele auf eine viel einfachere Normalform bringen; sozusagen auf die einfachstdenkbare Form überhaupt. Wir behaupten nämlich:
+    </p>
+    <p>
+        Es genügt, Gesellschaftsspiele folgender Art zu betrachten:
+    </p>
+    <p>
+        <!-- As printed: capital Z here (and in "μ = 1, 2, ..., Z" on page 300), where the Einleitung writes the number of draws as z. -->Es ist <m>Z = 1</m> (d. h. es findet nur eine <q>Ziehung</q> statt).
+    </p>
+    <p>
+        Es ist <m>s = n</m>, und zwar ist der <m>\nu</m>-te <q>Schritt</q> der des Spielers <m>S_\nu</m> (<m>S_{(F_\nu)} = S_\nu</m>).
+    </p>
+    <p>
+        Die Relation <q>früher</q> besteht nie (d. h. jeder Spieler muß seine Dispositionen treffen, ohne etwas über die anderen oder die <q>Ziehung</q> zu wissen).
+    </p>
+    <p>
+        Das Spiel verläuft also so: Jeder Spieler <m>S_m</m> (<m>m = 1, 2, \ldots, n</m>) wählt eine Zahl <m>1, 2, \ldots, N_m</m> aus, ohne die Wahlen der übrigen zu kennen; und dann findet eine Ziehung statt, bei der die Zahlen <m>1, 2, \ldots, M</m> mit den Wahrscheinlichkeiten <m>\alpha_1, \alpha_2, \ldots, \alpha_M</m> herauskommen können. Die Resultate der Spieler sind (wenn die <q>Ziehung</q> und die <m>n</m> <q>Schritte</q> <m>x, y_1, y_2, \ldots, y_n</m> ergaben):
+        <md>
+            <mrow>f_1(x, y_1, \ldots, y_n),\quad f_2(x, y_1, \ldots, y_n),\quad \ldots,\quad f_n(x, y_1, \ldots, y_n).</mrow>
+        </md>
+    </p>
+    <p>
+        Daß diese scheinbar sehr weitgehende Einschränkung der Möglichkeiten in Wahrheit keine wesentliche ist, können wir so einsehen:
+    </p>
+    <p>
+        Die <q>Schritte</q> des Spielers <m>S_m</m> (die mit <m>S_{(F_\nu)} = S_m</m>) seien diejenigen mit den Nummern <m>\nu_1^{(m)}, \nu_2^{(m)}, \ldots, \nu_{\sigma_m}^{(m)}</m>. Es ist klar, daß die Annahme, <m>S_m</m> könnte schon vor Beginn des Spieles sagen, welche Wahlen er bei diesen Schritten treffen wird, eine unstatthafte ist; d. h. eine Beschränkung seiner Willensfreiheit und eine Änderung (Verschlechterung) seiner Chancen mit sich bringt. Denn der Entschluß von <m>S_m</m> bei jedem dieser <q>Schritte</q> wird ja im allgemeinen wesentlich dadurch beeinflußt werden, wie die Resultate derjenigen <q>Ziehungen</q> und <q>Schritte</q> waren, von denen er im Momente des Entschlusses Kenntnis hat.
+    </p>
+    <p>
+        Demgegenüber darf wohl angenommen werden, daß er bereits vor Anfang des Spieles auf die folgende Frage zu antworten weiß: Wie wird der <m>\nu_k^{(m)}</m>-te <q>Schritt</q> ausfallen (<m>k = 1, 2, \ldots, \sigma_m</m>), wenn die Resultate aller <q>Ziehungen</q> und <q>Schritte</q> vorliegen, die <q>früher</q> als <m>\nu_k^{(m)}</m> sind? D. h. daß der Spieler von vornherein weiß, wie er in einer genau umschriebenen Situation handeln wird; daß er mit einer fertigen Theorie ins Spiel geht. Selbst wenn dies bei einem Spieler nicht der Fall ist, leuchtet es wohl ein, daß eine derartige Annahme keineswegs seine Chancen verschlechtert.
+    </p>
+    <p>
+        Demgemäß definieren wir die <q>Spielmethode</q> des Spielers <m>S_m</m> folgendermaßen:
+    </p>
+    <!-- Original: unnumbered definition set in italics, page 299 (PDF 305) to page 300 (PDF 306); marked up as a definition by the reviewers' standing rule. -->
+    <definition xml:id="neumann-1928-def-spielmethode">
+    <statement>
+    <p>
+        Um die <q>Spielmethode</q> eines Spielers <m>S_m</m> (<m>m = 1, 2, \ldots, n</m>) vollständig zu beschreiben, sind die folgenden Angaben notwendig:
+    </p>
+    <!-- page 300 (PDF 306) -->
+    <p>
+        <m>S_m</m> habe, wie oben, die <q>Schritte</q> mit den Nummern <m>\nu_1^{(m)}, \nu_2^{(m)}, \ldots, \nu_{\sigma_m}^{(m)}</m>. Bei der Entschlußfassung zum <m>\nu_k^{(m)}</m>-ten <q>Schritte</q> (<m>k = 1, 2, \ldots, \sigma_m</m>) vorliegend, d. h. <q>früher</q> als dieser, seien die <q>Ziehungen</q> und <q>Schritte</q> mit den bzw. Nummern <!-- As printed: the second ν has no bar, unlike the first and the last. --><m>\bar{\mu}_1^{(m,k)}, \bar{\mu}_2^{(m,k)}, \ldots, \bar{\mu}_{\alpha_{m,k}}^{(m,k)}</m> und <m>\bar{\nu}_1^{(m,k)}, \nu_2^{(m,k)}, \ldots, \bar{\nu}_{\beta_{m,k}}^{(m,k)}</m>.
+    </p>
+    <p>
+        Es muß dann für jede mögliche Kombination von Resultaten der genannten <q>Ziehungen</q> und <q>Schritte</q> (es sind ihrer offenbar nur endlich viele möglich) angegeben werden, wie der Entschluß von <m>S_m</m> über den <m>\nu_k^{(m)}</m>-ten <q>Schritt</q> lauten (d. h. wie dieser Schritt ausfallen) wird.
+    </p>
+    </statement>
+    </definition>
+    <p>
+        Man sieht sofort, daß es für <m>S_m</m> nur endlich viele Spielmethoden gibt, wir bezeichnen diese mit <m>\mathfrak{S}_1^{(m)}, \mathfrak{S}_2^{(m)}, \ldots, \mathfrak{S}_{\Sigma_m}^{(m)}</m>.
+    </p>
+    <p>
+        Nun zeigt man offenbar ganz leicht (und dabei kommt die Annahme von <xref ref="neumann-1928-einl-1" text="custom">Einleitung 1.</xref>, Definition des Gesellschaftsspieles <xref ref="neumann-1928-def-delta" text="custom"><m>\delta</m></xref>, über das Fehlen von Zyklen zur Anwendung), daß der Verlauf des Spieles auf eine mögliche und eindeutige Weise beschrieben ist, wenn angegeben wird:
+        <ol marker="1.">
+            <li xml:id="neumann-1928-I-1-item-1"><em>Welcher <q>Spielmethoden</q></em> <m>\overline{\mathfrak{S}}^{(1)}, \overline{\mathfrak{S}}^{(2)}, \ldots, \overline{\mathfrak{S}}^{(n)}</m> <em>sich bzw. die Spieler</em> <m>S_1, S_2, \ldots, S_n</m> <em>bedienen.</em></li>
+            <li xml:id="neumann-1928-I-1-item-2"><em>Was die Resultate der <q>Ziehungen</q></em> <m>E_1, E_2, \ldots, E_z</m> <em>sind.</em></li>
+        </ol>
+    </p>
+    <p>
+        Man beachte dabei die zwei folgenden Umstände: Erstens liegt es im Wesen des Begriffes der <q>Spielmethode</q>, daß alles, was ein Spieler über die Handlungen seiner Mitspieler und dem Ausfall von <q>Ziehungen</q> erfahren oder folgern kann, bereits innerhalb der <q>Spielmethode</q> Berücksichtigung findet. Folglich muß die Wahl der Spielmethode selbst bei jedem Spieler in absoluter Unkenntnis der Wahlen der übrigen Spieler und der Resultate der <q>Ziehungen</q> erfolgen.
+    </p>
+    <p>
+        Zweitens ist hierdurch das getrennte Erfolgen der Ziehungen <m>E_1, E_2, \ldots, E_z</m> (wobei bei <m>E_\mu</m>, <m>\mu = 1, 2, \ldots, Z</m>, die Zahlen <m>1, 2, \ldots, M_\mu</m> mit den bzw. Wahrscheinlichkeiten <m>\alpha_\mu^{(1)}, \alpha_\mu^{(2)}, \ldots, \alpha_\mu^{(M_\mu)}</m> herauskommen können) ganz gleichgültig geworden: die Spieler müssen ja unabhängig davon handeln, d. h. ihre <q>Spielmethoden</q> wählen. Dann hindert uns aber nichts, diese <m>z</m> Ziehungen zu einer einzigen Ziehung <m>H</m> zusammenzuziehen, wobei die Zahlenkomplexe
+        <md>
+            <mrow>x_1, x_2, \ldots, x_z \qquad (x_\mu = 1, 2, \ldots, M_\mu,\quad \mu = 1, 2, \ldots, z)</mrow>
+        </md>
+        mit den bzw. Wahrscheinlichkeiten <m>\alpha_1^{(x_1)} \cdot \alpha_2^{(x_2)} \cdot \ldots \cdot \alpha_z^{(x_z)}</m> herauskommen können; oder was dasselbe ist: die Zahlen <m>1, 2, \ldots, M</m> (<m>M = M_1 \cdot M_2 \cdot \ldots \cdot M_z</m>) mit den entsprechenden Wahrscheinlichkeiten, die wir <m>\beta_1, \beta_2, \ldots, \beta_M</m> nennen wollen.
+    </p>
+    <p>
+        Wir können also <xref ref="neumann-1928-I-1-item-2" text="custom">2.</xref> folgendermaßen modifizieren:
+    </p>
+    <p xml:id="neumann-1928-I-1-item-2prime">
+        2′. <em>Es muß angegeben werden, was das Resultat der <q>Ziehung</q></em> <m>H</m> <em>ist.</em> (<m>H</m> <em>kann die Resultate</em> <m>1, 2, \ldots, M</m> <em>mit den bzw. Wahrscheinlichkeiten</em> <m>\beta_1, \beta_2, \ldots, \beta_M</m> <em>haben.</em>)
+    </p>
+    <!-- page 301 (PDF 307) -->
+    <p>
+        Nun sind die in <xref ref="neumann-1928-I-1-item-1" text="custom">1.</xref> angegebenen Wahlen der Spieler <m>S_1, S_2, \ldots, S_n</m> (als <q>Schritte</q> aufgefaßt) und die in <xref ref="neumann-1928-I-1-item-2prime" text="custom">2′.</xref> angegebene <q>Ziehung</q> (unter Berücksichtigung des Umstandes, daß jeder <q>Schritt</q> in absoluter Unkenntnis der übrigen Umstände erfolgt) dem ursprünglichen Gesellschaftsspiele <m>\mathfrak{G}</m> vollkommen äquivalent; und sie bilden ihrerseits offenbar ein Gesellschaftsspiel <m>\mathfrak{G}'</m>, das in der Tat von der am Anfang dieses Paragraphen erwähnten einfachen Form ist.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-I-2">
+    <title>2</title>
+    <p>
+        Als letztes, von unserem Gesichtspunkt aus unwesentliches Element soll jetzt auch noch die <q>Ziehung</q> aus dem Spiele eliminiert werden; das geschieht dadurch, daß wir an Stelle der tatsächlichen Ergebnisse für die einzelnen Spieler ihre Erwartungswerte betrachten. Genauer:
+    </p>
+    <p>
+        Wenn die Spieler <m>S_1, S_2, \ldots, S_n</m> die <q>Spielmethoden</q>
+        <md>
+            <!-- As printed: the last superscript is (1), not (n). -->
+            <mrow>\mathfrak{S}_{u_1}^{(1)}, \mathfrak{S}_{u_2}^{(2)}, \ldots, \mathfrak{S}_{u_n}^{(1)} \qquad (u_m = 1, 2, \ldots, \Sigma_m,\quad m = 1, 2, \ldots, n)</mrow>
+        </md>
+        wählten (wir können übrigens bereits davon absehen, daß es sich um <q>Spielmethoden</q> und nicht um eigentliche <q>Schritte</q> handelt, und einfach von den Wahlen <m>u_1, u_2, \ldots, u_n</m> sprechen), und bei der <q>Ziehung</q> <m>H</m> die Zahl <m>v</m> (<m>= 1, 2, \ldots, M</m>) herauskam, so seien die Ergebnisse für die Spieler <m>S_1, S_2, \ldots, S_n</m> bzw.
+        <md>
+            <mrow>f_1(v, u_1, \ldots, u_n),\quad f_2(v, u_1, \ldots, u_n),\quad \ldots,\quad f_n(v, u_1, \ldots, u_n).</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn nun nur die Wahlen <m>u_1, u_2, \ldots, u_n</m> bekannt sind, die <q>Ziehung</q> <m>v</m> aber noch nicht, so sind die Erwartungswerte der <m>f_1, f_2, \ldots, f_n</m> diese:
+        <md>
+            <mrow>g_m(u_1, \ldots, u_n) = \sum_{v=1}^{M} \beta_v f_m(v, u_1, \ldots, u_n) \qquad (m = 1, 2, \ldots, n)</mrow>
+        </md>
+        (Aus <!-- As printed: "f_1 + f_1", the second term not f_2. --><m>f_1 + f_1 + \ldots + f_n \equiv 0</m> folgt <m>g_1 + g_2 + \ldots + g_n \equiv 0</m>.) Es ist ganz im Geiste der Methode der Wahrscheinlichkeitsrechnung, wenn wir von der <q>Ziehung</q> überhaupt absehen und so tun, als ob es nur auf die Erwartungswerte <m>g_1, g_2, \ldots, g_n</m> ankäme. Damit gewinnen wir aber den folgenden, noch weiter schematisierten und vereinfachten Grundtypus des Gesellschaftsspieles.
+    </p>
+    <p>
+        <em>Jeder der Spieler</em> <m>S_1, S_2, \ldots, S_n</m> <em>wählt eine Zahl, und zwar</em> <m>S_m</m> <em>eine der Zahlen</em> <m>1, 2, \ldots, \Sigma_m</m><!-- Original: footnote 7 --><fn xml:id="neumann-1928-fn-7">Wir könnten auch noch alle <m>\Sigma_m</m> gleich machen, indem wir ein <m>\Sigma</m> annehmen, das nicht kleiner ist als irgend ein <m>\Sigma_m</m>, und jedesmal den <m>\Sigma_m</m>-ten Fall in <m>\Sigma - \Sigma_m + 1</m> Unterfälle weiter teilen, von denen jeder genau dieselbe Wirkung hat, wie der ursprüngliche. Diese Vereinfachung ist aber unwesentlich.</fn> (<m>m = 1, 2, \ldots, n</m>). <em>Jeder hat seinen Entschluß zu fassen, ohne über die Resultate der Wahlen seiner Mitspieler Kenntnis zu haben. Wenn sie die Wahlen</em> <m>x_1, x_2, \ldots, x_n</m> <em>getroffen haben</em>
+        <!-- page 302 (PDF 308) -->
+        (<m>x_m = 1, 2, \ldots, \Sigma_m</m>, <m>m = 1, 2, \ldots, n</m>), <em>so erhalten sie bzw. die folgenden Summen:</em>
+        <md>
+            <mrow>g_1(x_1, \ldots, x_n),\quad g_2(x_1, \ldots, x_n),\quad \ldots,\quad g_n(x_1, \ldots, x_n).</mrow>
+        </md>
+        (<em>Dabei ist identisch</em> <m>g_1 + g_2 + \ldots + g_n \equiv 0</m>.)
+    </p>
+    <p>
+        Damit ist diejenige Form der Spielregel erreicht, die (trotzdem sie, wie wir soeben zeigten, im wesentlichen nichts an Allgemeinheit verloren hat), nur noch die für uns wesentlichen Merkmale des Gesellschaftsspieles zeigt. Vom <q>Glücksspiel</q> ist nichts mehr da: die Handlungen aller Spieler bestimmen das Resultat restlos (weil ja so operiert wird, als ob es ein jeder von ihnen nur auf den Erwartungswert abgesehen hätte). Aber dafür tritt das am Ende der Einleitung hervorgehende Prinzip in voller Schärfe in Erscheinung: jedes <m>g_m</m> hängt von allen <m>x_1, x_2, \ldots, x_n</m> ab.
+    </p>
+    <p>
+        <!-- As printed: "nur" ends one line and begins the next. -->Der aus der Wahrscheinlichkeitsrechnung bekannte Fall: <m>g_m</m> hängt nur nur von <m>x_m</m> ab (was natürlich nicht für alle <m>m</m> eintreten kann), erscheint nun als vollkommen trivial.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="neumann-1928-sec-II">
+    <title>Der Fall <m>n = 2</m></title>
+    <!-- Original: 1. -->
+    <paragraphs xml:id="neumann-1928-II-1">
+    <title>1</title>
+    <p>
+        Weiter können wir zunächst in der bisherigen Allgemeinheit nicht kommen, es erweist sich vielmehr als zweckmäßig, jetzt den einfachsten Fall für <m>n</m> zu betrachten. Der Fall <m>n = 0</m> ist sinnlos, der Fall <m>n = 1</m> (wegen <m>g_1 + \ldots + g_n \equiv 0</m>) ebenfalls, beidemal ist kein eigentliches Gesellschaftsspiel vorhanden. Es ist also der Fall <m>n = 2</m>, der nun in Frage kommt.
+    </p>
+    <p>
+        Da <m>g_1 + g_2 \equiv 0</m> ist, kann <m>g_1 = g</m>, <m>g_2 = -g</m> gesetzt werden. Dann lautet die Beschreibung des allgemeinen 2-Personen-Spieles so:
+    </p>
+    <p>
+        <em>Die Spieler</em> <m>S_1, S_2</m> <em>wählen irgendwelche der Zahlen</em> <m>1, 2, \ldots, \Sigma_1</m> <em>bzw.</em> <m>1, 2, \ldots, \Sigma_2</m> <em>und zwar jeder ohne die Wahl des anderen zu kennen. Wenn sie die Zahlen</em> <m>x</m> <em>bzw.</em> <m>y</m> <em>gewählt haben, so erhalten sie die Summen</em> <m>g(x, y)</m> <em>bzw.</em> <m>-g(x, y)</m>.
+    </p>
+    <p>
+        Dabei kann nun <m>g(x, y)</m> jede beliebige Funktion (definiert für <m>x = 1, 2, \ldots, \Sigma_1</m>, <m>y = 1, 2, \ldots, \Sigma_2</m>!) sein.
+    </p>
+    <p>
+        Es ist leicht, sich ein Bild von den Tendenzen zu machen, die in einem solchen 2-Personen-Spiele miteinander kämpfen: Es wird von zwei Seiten am Werte von <m>g(x, y)</m> hin und her gezerrt, nämlich durch <m>S_1</m>, der ihn möglichst groß, und durch <m>S_2</m>, der ihn möglichst klein machen will. <m>S_1</m> gebietet über die Variable <m>x</m>, und <m>S_2</m> über die Variable <m>y</m>. Was wird geschehen?
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-II-2">
+    <title>2</title>
+    <p>
+        Wenn <m>S_1</m> die Zahl <m>x</m> (<m>x = 1, 2, \ldots, \Sigma_1</m>) gewählt hat, so hängt sein Resultat <m>g(x, y)</m> auch noch von der Wahl <m>y</m> des <m>S_2</m> ab, ist aber
+        <!-- page 303 (PDF 309) -->
+        jedenfalls <m>\geqq \operatorname{Min}_y g(x, y)</m>. Und diese untere Grenze kann durch geeignete Wahl von <m>x</m> gleich <m>\operatorname{Max}_x \operatorname{Min}_y g(x, y)</m> (und nicht größer!) gemacht werden. D. h. wenn <m>S_1</m> es will, so kann er <m>g(x, y)</m> (unabhängig von <m>S_2</m>!) jedenfalls
+        <md>
+            <mrow>\geqq \operatorname{Max}_x \operatorname{Min}_y g(x, y)</mrow>
+        </md>
+        machen. Ebenso zeigt man: wenn <m>S_2</m> es will, so kann er <m>g(x, y)</m> (unabhängig von <m>S_1</m>!) jedenfalls
+        <md>
+            <mrow>\leqq \operatorname{Min}_y \operatorname{Max}_x g(x, y)</mrow>
+        </md>
+        machen.
+    </p>
+    <p>
+        Wenn nun
+        <md>
+            <mrow>\operatorname{Max}_x \operatorname{Min}_y g(x, y) = \operatorname{Min}_y \operatorname{Max}_x g(x, y) = M</mrow>
+        </md>
+        ist, so folgt aus dem Obigen, sowie daraus, daß <m>S_1</m> das <m>g(x, y)</m> möglichst groß und <m>S_2</m> es möglichst klein machen will, daß <m>g(x, y)</m> den Wert <m>M</m> haben wird. Denn <m>S_1</m> hat das Interesse, es groß zu machen, und kann verhindern, daß es kleiner als <m>M</m> wird; <m>S_2</m> hingegen hat das Interesse, es klein zu machen und kann verhindern, daß es größer als <m>M</m> wird. Folglich wird es den Wert <m>M</m> haben.
+    </p>
+    <p>
+        Nun ist zwar allgemein
+        <md>
+            <mrow>\operatorname{Max}_x \operatorname{Min}_y g(x, y) \leqq \operatorname{Min}_y \operatorname{Max}_x g(x, y),</mrow>
+        </md>
+        aber es besteht keineswegs stets das <m>=</m>-Zeichen. Es ist vielmehr leicht, solche <m>g(x, y)</m> anzugeben, bei denen das <m>\lt</m>-Zeichen gilt, wo also diese Überlegung versagt. Das einfachste derartige Beispiel ist das folgende:
+        <md>
+            <mrow>\Sigma_1 = \Sigma_2 = 2, \quad \amp g(1, 1) = \phantom{-}1,\quad g(1, 2) = -1,</mrow>
+            <mrow>\amp g(2, 1) = -1,\quad g(2, 2) = \phantom{-}1.</mrow>
+        </md>
+    </p>
+    <p>
+        (Es ist offenbar <m>\operatorname{Max}\operatorname{Min} = -1</m> und <m>\operatorname{Min}\operatorname{Max} = 1</m>.)
+    </p>
+    <p>
+        Ein anderes Beispiel ist die sog. <q>Morra</q><!-- Original: footnote 8 --><fn xml:id="neumann-1928-fn-8">Auch <q>Verbrecher-Bakkarat</q> oder <q>Knobeln</q> genannt. In der üblichen Formulierung heißen 1, 2, 3 <q>Papier</q>, <q>Stein</q>, <q>Schere</q> (<q>Papier verdeckt den Stein, Stein schleift die Schere, Schere schneidet das Papier</q>).</fn>:
+        <md>
+            <!-- As printed: g(3, 3) twice in the last line; the middle entry would be g(3, 2). -->
+            <mrow>\Sigma_1 = \Sigma_2 = 3, \quad \amp g(1, 1) = \phantom{-}0,\quad g(1, 2) = \phantom{-}1,\quad g(1, 3) = -1,</mrow>
+            <mrow>\amp g(2, 1) = -1,\quad g(2, 2) = \phantom{-}0,\quad g(2, 3) = \phantom{-}1,</mrow>
+            <mrow>\amp g(3, 1) = \phantom{-}1,\quad g(3, 3) = -1,\quad g(3, 3) = \phantom{-}0.</mrow>
+        </md>
+    </p>
+    <p>
+        (Auch hier ist <m>\operatorname{Max}\operatorname{Min} = -1</m> und <m>\operatorname{Min}\operatorname{Max} = 1</m>.)
+    </p>
+    <p>
+        Daß diese Schwierigkeit auftritt, kann man sich auch so klarmachen: <m>\operatorname{Max}_x \operatorname{Min}_y g(x, y)</m> ist das beste Resultat, das <m>S_1</m> erzielen kann, wenn ihn <m>S_2</m> vollkommen durchschaut: wenn <m>S_2</m>, sooft <m>S_1</m> <m>x</m> spielt, ein solches <m>y</m>
+        <!-- page 304 (PDF 310) -->
+        spielt, das <m>g(x, y) = \operatorname{Min}_y g(x, y)</m> wird. (Auf Grund der Spielregeln durfte <m>S_2</m> nicht wissen, was <m>S_1</m> spielen wird, er mußte also aus anderen Gründen wissen, wie <m>S_1</m> spielt, das ist es, was wir mit <q>durchschauen</q> andeuten wollen.) Ebenso ist <m>\operatorname{Min}_y \operatorname{Max}_x g(x, y)</m> das beste Resultat, das <m>S_2</m> erzielen kann, wenn ihn <m>S_1</m> durchschaut hat. Wenn die beiden Zahlen gleich sind, so bedeutet dies: es ist gleichgültig, welcher von den beiden Spielern der feinere Psychologe ist, das Spiel ist so unempfindlich, daß immer dasselbe herauskommt. Es ist klar, daß dies bei den beiden angeführten Spielen nicht der Fall ist: hier kommt alles darauf an, den Gegner zu durchschauen, zu erraten, ob er 1 oder 2 (bzw. 1, 2 oder 3) wählen wird.
+    </p>
+    <p>
+        Die Verschiedenheit der zwei Größen <m>\operatorname{Max}\operatorname{Min}</m> und <m>\operatorname{Min}\operatorname{Max}</m> bedeutet eben, daß von den zwei Spielern <m>S_1</m> und <m>S_2</m> nicht jeder gleichzeitig der klügere sein kann.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="neumann-1928-II-3">
+    <title>3</title>
+    <p>
+        Es gelingt aber trotzdem mittels eines Kunstgriffes, die Gleichheit der zwei oben erwähnten Ausdrücke zu erzwingen.
+    </p>
+    <p>
+        Zu diesem Zwecke werden die Verhaltungsmöglichkeiten der Spieler <m>S_1, S_2</m> folgendermaßen erweitert: Es wird von <m>S_1</m> nicht verlangt, daß er sich am Anfang des Spieles für irgendeine der Zahlen <m>1, 2, \ldots, \Sigma_1</m> entscheide. Er soll nur <m>\Sigma_1</m> Wahrscheinlichkeiten
+        <md>
+            <mrow>\xi_1, \xi_2, \ldots, \xi_{\Sigma_1} \qquad (\xi_1 \geqq 0,\ \xi_2 \geqq 0, \ldots, \xi_{\Sigma_1} \geqq 0,\ \xi_1 + \xi_2 + \ldots + \xi_{\Sigma_1} = 1)</mrow>
+        </md>
+        angeben und sodann die Zahlen <m>1, 2, \ldots, \Sigma_1</m> aus einer Urne mit den Wahrscheinlichkeiten <m>\xi_1, \xi_2, \ldots, \xi_{\Sigma_1}</m> ziehen. Er wählt dann die gezogene Zahl. Dies scheint zwar eine Beeinträchtigung seines freien Entschlusses zu sein: denn nicht er bestimmt <m>x</m>; ist es aber nicht: denn will er unbedingt ein bestimmtes <m>x</m> haben, so kann er <m>\xi_x = 1</m>, <m>\xi_u = 0</m> (für <!-- printed as the old sign "=|=", written \neq --><m>u \neq x</m>) festsetzen. Demgegenüber schützt er sich gegen das <q>Durchschaut-werden</q>: denn wenn etwa <m>\xi_1 = \xi_2 = \frac{1}{2}</m> ist, so vermag niemand (selbst er nicht!) vorauszusagen, ob er 1 oder 2 wählen wird!
+    </p>
+    <p>
+        Ebenso soll <m>S_2</m> verfahren: auch er wählt nur <m>\Sigma_2</m> Wahrscheinlichkeiten <m>\eta_1, \eta_2, \ldots, \eta_{\Sigma_2}</m>, und verfährt entsprechend.
+    </p>
+    <p>
+        Die Gesamtheit der <m>\xi_1, \xi_2, \ldots, \xi_{\Sigma_1}</m> wollen wir mit <m>\xi</m> und die Gesamtheit der <m>\eta_1, \eta_2, \ldots, \eta_{\Sigma_2}</m> mit <m>\eta</m> bezeichnen. Wenn <m>S_1</m> <m>\xi</m> und <m>S_2</m> <m>\eta</m> wählt, so hat <m>S_1</m> den Erwartungswert
+        <md>
+            <mrow>h(\xi, \eta) = \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} g(p, q) \xi_p \eta_q</mrow>
+        </md>
+        und <m>S_2</m> den Erwartungswert <m>-h(\xi, \eta)</m>. Die neue Funktion <m>h(\xi, \eta)</m> umfaßt die alte <m>g(x, y)</m> offenbar im folgenden Sinne: wenn <m>\xi_x = \eta_y = 1</m> und <m>\xi_u = \eta_v = 0</m> (für <m>u \neq x</m>, <m>v \neq y</m>) ist, so ist <m>h(\xi, \eta) = g(x, y)</m>.
+    </p>
+    <!-- page 305 (PDF 311) -->
+    <p>
+        Nun können wir für <m>h(\xi, \eta)</m> genau dieselben Überlegungen anstellen, wie vorhin für <m>g(x, y)</m>. Wenn <m>S_1</m> <m>\xi</m> gewählt hat, so ist sein Erwartungswert mindestens <m>\operatorname{Min}_\eta h(\xi, \eta)</m>; er kann also den minimalen Erwartungswert <m>\operatorname{Max}_\xi \operatorname{Min}_\eta h(\xi, \eta)</m> (unabhängig von <m>S_2</m>!) erzwingen. Ebenso kann <m>S_2</m> verhindern, daß der Erwartungswert von <m>S_1</m> den maximalen Wert <m>\operatorname{Min}_\eta \operatorname{Max}_\xi h(\xi, \eta)</m> übersteigt. Wieder ist
+        <md>
+            <!-- The subscript of the second Min is faint (it looks like a comma); read as η. -->
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta h(\xi, \eta) \leqq \operatorname{Min}_\eta \operatorname{Max}_\xi h(\xi, \eta).</mrow>
+        </md>
+        und es fragt sich, ob stets das <m>=</m>-Zeichen gilt.
+    </p>
+    <p>
+        Man beachte, daß wir diesmal bessere Aussichten haben als bei <m>g(x, y)</m>: denn <m>g(x, y)</m> konnte irgendeine Funktion sein, während <m>h(\xi, \eta)</m> eine Bilinearform ist! Trotzdem also <m>h(\xi, \eta)</m> eigentlich eine Verallgemeinerung von <m>g(x, y)</m> ist, ist es als Funktion von viel einfacherem Typus als dieses. In der Tat werden wir im <xref ref="neumann-1928-sec-III" text="custom">Abschnitt 3</xref> beweisen, daß die Relation
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta h(\xi, \eta) = \operatorname{Min}_\eta \operatorname{Max}_\xi h(\xi, \eta)</mrow>
+        </md>
+        (<m>\operatorname{Max}_\xi</m> erstreckt über alle <m>\xi</m> mit <!-- The second-order subscripts of the Σ in this line and the next are faint; as read on the zoom: Σ₁, Σ₂ here and Σ₂, Σ₁ in the next line, and the next line prints ξ in its middle term.  See the notes. --><m>\xi_1 \geqq 0, \ldots, \xi_{\Sigma_1} \geqq 0</m>, <m>\xi_1 + \ldots + \xi_{\Sigma_2} = 1</m>, <m>\operatorname{Min}_\eta</m> erstreckt über alle <m>\eta</m> mit <m>\eta_1 \geqq 0, \ldots, \xi_{\Sigma_2} \geqq 0</m>, <m>\eta_1 + \ldots + \eta_{\Sigma_1} = 1</m>) für alle Bilinearformen <m>h(\xi, \eta)</m> besteht.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 4. -->
+    <paragraphs xml:id="neumann-1928-II-4">
+    <title>4</title>
+    <p>
+        Wir setzen (unter Vorwegnahme des Resultates)
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta h(\xi, \eta) = \operatorname{Min}_\eta \operatorname{Max}_\xi h(\xi, \eta) = M.</mrow>
+        </md>
+        Die Menge derjenigen <m>\xi</m>, für die <m>\operatorname{Min}_\eta h(\xi, \eta)</m> seinen Maximalwert <m>M</m> annimmt, sei <m>\mathfrak{A}</m>; die Menge derjenigen <m>\eta</m>, für die <m>\operatorname{Max}_\xi h(\xi, \eta)</m> seinen Minimalwert <m>M</m> annimmt, sei <m>\mathfrak{B}</m>. Aus diesen Definitionen folgen dann die folgenden Relationen ohne weiteres:
+        <ol marker="1.">
+            <li xml:id="neumann-1928-II-4-rel-1"><em>Wenn</em> <m>\xi</m> <em>zu</em> <m>\mathfrak{A}</m> <em>gehört, so ist stets</em> <m>h(\xi, \eta) \geqq M</m>.</li>
+            <li xml:id="neumann-1928-II-4-rel-2"><em>Wenn</em> <m>\eta</m> <em>zu</em> <m>\mathfrak{B}</m> <em>gehört, so ist stets</em> <m>h(\xi, \eta) \leqq M</m>.</li>
+            <li xml:id="neumann-1928-II-4-rel-3"><em>Wenn</em> <m>\xi</m> <em>nicht zu</em> <m>\mathfrak{A}</m> <em>gehört, so gibt es ein</em> <m>\eta</m> <em>mit</em> <m>h(\xi, \eta) \lt M</m>.</li>
+            <li xml:id="neumann-1928-II-4-rel-4"><em>Wenn</em> <m>\eta</m> <em>nicht zu</em> <m>\mathfrak{B}</m> <em>gehört, so gibt es ein</em> <m>\xi</m> <em>mit</em> <m>h(\xi, \eta) \gt M</m>.</li>
+            <li xml:id="neumann-1928-II-4-rel-5"><em>Wenn</em> <m>\xi</m> <em>zu</em> <m>\mathfrak{A}</m> <em>und</em> <m>\eta</m> <em>zu</em> <m>\mathfrak{B}</m> <em>gehört, so ist</em> <m>h(\xi, \eta) = M</m>.</li>
+        </ol>
+    </p>
+    <p>
+        Auf Grund dieser Relationen <xref ref="neumann-1928-II-4-rel-1" text="custom">1.</xref> bis <xref ref="neumann-1928-II-4-rel-5" text="custom">5.</xref> ist man wohl berechtigt zu erklären:
+    </p>
+    <p>
+        <m>S_1</m> <em>bzw.</em> <m>S_2</m> <em>muß jedenfalls einen zu</em> <m>\mathfrak{A}</m> <em>gehörigen Komplex</em> <m>\xi</m> <em>bzw. einen zu</em> <m>\mathfrak{B}</m> <em>gehörigen Komplex</em> <m>\eta</m> <em>wählen, einerlei welchen. Eine Partie hat für</em> <m>S_1</m> <em>bzw.</em> <m>S_2</m> <em>den Wert</em> <m>M</m> <em>bzw.</em> <m>-M</m>.
+    </p>
+    <p>
+        Ein 2-Personen-Spiel ist offenbar als <q>gerecht</q> zu bezeichnen, wenn <m>M = 0</m> ist; und als <q>symmetrisch</q>, wenn die Spieler <m>S_1, S_2</m> dieselben Rollen haben. D. h. wenn bei Vertauschung von <m>\xi</m> und <m>\eta</m> (dies setzt
+        <!-- page 306 (PDF 312) -->
+        natürlich <m>\Sigma_1 = \Sigma_2</m> voraus) sich auch <m>h(\xi, \eta)</m> und <m>-h(\xi, \eta)</m> vertauschen, also wenn
+        <md>
+            <mrow>h(\xi, \eta) = -h(\eta, \xi)</mrow>
+        </md>
+        oder, was dasselbe ist,
+        <md>
+            <mrow>g(x, y) = -g(y, x)</mrow>
+        </md>
+        ist. Also: wenn die Bilinearform <m>h(\xi, \eta)</m>, oder auch die Matrix <m>g(x, y)</m>, schiefsymmetrisch ist. In diesem Falle ist es natürlich auch <q>gerecht</q>, was man so einsehen kann:
+        <md>
+            <mrow>-\operatorname{Max}_\xi \operatorname{Min}_\eta h(\xi, \eta) \amp = \operatorname{Min}_\xi \operatorname{Max}_\eta {-h(\xi, \eta)} = \operatorname{Min}_\xi \operatorname{Max}_\eta h(\eta, \xi)</mrow>
+            <mrow>\amp = \operatorname{Min}_\eta \operatorname{Max}_\xi h(\xi, \eta),</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>-M = M, \quad M = 0</mrow>
+        </md>
+        <!-- The footnote mark 9) stands at the end of the display "M = 0⁹)."; PreTeXt allows no footnote in a display, so it follows the display. --><!-- Original: footnote 9 --><fn xml:id="neumann-1928-fn-9">Dabei ist <m>\operatorname{Max}\operatorname{Min} = \operatorname{Min}\operatorname{Max}</m> benützt worden, d. h. unser relativ tiefer Satz über Bilinearformen. Trivial, d. h. aus <m>\operatorname{Max}\operatorname{Min} \leqq \operatorname{Min}\operatorname{Max}</m>, folgt hier offenbar nur <!-- set on a line of its own in the footnote --><m>\operatorname{Max}\operatorname{Min} \leqq 0</m>, <m>\operatorname{Min}\operatorname{Max} \geqq 0</m>. <!-- New paragraph in the original: --> Während der endgültigen Abfassung dieser Arbeit wurde mir die Note von Herrn E. Borel in den <pubtitle>Comptes rendus</pubtitle> vom 10. Jan. 1927 (<!-- As printed: "linéares". --><articletitle>Sur les systèmes de formes linéares <ellipsis/> et la théorie du jeu</articletitle>, S. 52<ndash/>55) bekannt. Borel formuliert die auf Bilinearformen bezügliche Frage für ein symmetrisches 2-Personen-Spiel und stellt fest, daß keine Beispiele für <m>\operatorname{Max}\operatorname{Min} \lt \operatorname{Min}\operatorname{Max}</m> bekannt sind. <!-- New paragraph in the original: --> Unser vorstehendes Resultat beantwortet seine Fragestellung.</fn>.
+    </p>
+    <p>
+        Man überzeugt sich leicht, daß in unseren zwei Beispielen (in <xref ref="neumann-1928-II-2" text="custom">2.</xref>) <m>M = 0</m> ist, und zwar umfaßt <m>\mathfrak{A}</m> nur <m>\xi_1 = \xi_2 = \frac{1}{2}</m> bzw. <m>\xi_1 = \xi_2 = \xi_3 = \frac{1}{3}</m>, und <m>\mathfrak{B}</m> <m>\eta_1 = \eta_2 = \frac{1}{2}</m> bzw. <m>\eta_1 = \eta_2 = \eta_3 = \frac{1}{3}</m>. D. h.: beide Spiele sind gerecht (die <q>Morra</q> ist sogar symmetrisch), und in beiden muß jeder Spieler alle Zahlen durcheinander wählen, und zwar alle mit der gleichen Wahrscheinlichkeit.
+    </p>
+    <p>
+        Es ist vielleicht nicht uninteressant, noch auf den folgenden Umstand mit Nachdruck hinzuweisen. Trotzdem im <xref ref="neumann-1928-sec-I" text="custom">Abschnitte 1.</xref> der Zufall (durch die Einführung der Erwartungswerte und Streichung der <q>Ziehungen</q>) aus den zu betrachtenden Gesellschaftsspielen eliminiert wurde, ist er hier wieder von selbst aufgetreten: selbst wenn die Spielregel keinerlei <q>hazarde</q> Elemente enthält (d. h. Ziehungen aus Urnen) <mdash/> wie etwa die beiden Beispiele aus <xref ref="neumann-1928-II-2" text="custom">2.</xref> <mdash/>, ist es doch unumgänglich notwendig, das <q>hazarde</q> Element, bei der Angabe der Verhaltungsmaßregeln für die Spieler, wieder in Betracht zu ziehen. Das Zufallsabhängige (<q>hazarde</q>, <q>statistische</q>) liegt so tief im Wesen des Spieles (wenn nicht im Wesen der Welt) begründet, daß es gar nicht erforderlich ist, es durch die Spielregel künstlich einzuführen: auch wenn in der formalen Spielregel davon keine Spur ist, bricht es sich von selbst die Bahn.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- page 307 (PDF 313) -->
+    <!-- Original: III. -->
+    <section xml:id="neumann-1928-sec-III">
+    <title>Beweis des Satzes <m>\operatorname{Max}\operatorname{Min} = \operatorname{Min}\operatorname{Max}</m></title>
+    <!-- Original: 1. -->
+    <paragraphs xml:id="neumann-1928-III-1">
+    <title>1</title>
+    <p>
+        Wir ändern etwas unsere Bezeichnungen ab, indem wir für <m>\Sigma_1, \Sigma_2</m> bzw. <m>M + 1</m>, <m>N + 1</m> schreiben, und für <m>g(p, q)</m> <m>\alpha_{pq}</m>. Wir haben dann:
+        <md>
+            <mrow>h(\xi, \eta) = \sum_{p=1}^{M+1} \sum_{q=1}^{N+1} \alpha_{pq} \xi_p \eta_q.</mrow>
+        </md>
+        Infolge der Bedingungen
+        <md>
+            <mrow>\xi_1 + \ldots + \xi_M + \xi_{M+1} = 1, \qquad \eta_1 + \ldots + \eta_N + \eta_{N+1} = 1</mrow>
+        </md>
+        ist der Komplex <m>\xi</m> bereits durch <m>\xi_1, \ldots, \xi_M</m> bestimmt, und ebenso der Komplex <m>\eta</m> bereits durch <m>\eta_1, \ldots, \eta_N</m>. Es ist dann (wir haben keinen Anlaß, die Koeffizienten zu bestimmen):
+        <md>
+            <!-- The η_q of the first sum is damaged in the print. -->
+            <mrow>h(\xi, \eta) = \sum_{p=1}^{M} \sum_{q=1}^{N} u_{pq} \xi_p \eta_q + \sum_{p=1}^{M} v_p \xi_p + \sum_{q=1}^{N} w_q \eta_q + r.</mrow>
+        </md>
+        Wir werden auch hiervon nur einen Teil benutzen, indem wir stetige Funktionen zweier Variablenreihen <m>f(\xi, \eta)</m> mit der folgenden Eigenschaft untersuchen werden:
+    </p>
+    <!-- Original: the property "(K).", set in italics without a heading; marked up as a definition by the reviewers' standing rule. -->
+    <definition xml:id="neumann-1928-def-K">
+    <title>(K)</title>
+    <statement>
+    <p>
+        Wenn <m>f(\xi', \eta) \geqq A</m>, <m>f(\xi'', \eta) \geqq A</m> ist, so ist auch für jedes <m>0 \leqq \vartheta \leqq 1</m>, <m>\xi = \vartheta \xi' + (1 - \vartheta) \xi''</m> (d. h. <m>\xi_p = \vartheta \xi_p' + (1 - \vartheta) \xi_p''</m>, <m>p = 1, 2, \ldots, M</m>) <m>f(\xi, \eta) \geqq A</m>. Wenn <m>f(\xi, \eta') \leqq A</m>, <m>f(\xi, \eta'') \leqq A</m> ist, so ist auch für jedes <m>0 \leqq \vartheta \leqq 1</m>, <m>\eta = \vartheta \eta' + (1 - \vartheta) \eta''</m> (d. h. <m>\eta_q = \vartheta \eta_q' + (1 - \vartheta) \eta_q''</m>, <m>q = 1, 2, \ldots, N</m>) <m>f(\xi, \eta) \leqq A</m>.
+    </p>
+    </statement>
+    </definition>
+    <p>
+        (Daß das sowohl in den <m>\xi</m> wie in den <m>\eta</m> lineare <m>h(\xi, \eta)</m> diese Eigenschaft <xref ref="neumann-1928-def-K" text="custom">(K)</xref> hat, ist klar.) Für diese Funktionen <m>f(\xi, \eta)</m> werden wir beweisen:
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta f(\xi, \eta) = \operatorname{Min}_\eta \operatorname{Max}_\xi f(\xi, \eta),</mrow>
+        </md>
+        wobei <m>\operatorname{Max}_\xi</m> über <m>\xi_1 \geqq 0, \ldots, \xi_M \geqq 0</m>, <m>\xi_1 + \ldots + \xi_M \leqq 1</m> und <m>\operatorname{Min}_\eta</m> über <m>\eta_1 \geqq 0, \ldots, \eta_N \geqq 0</m>, <m>\eta_1 + \ldots + \eta_N \leqq 1</m> zu erstrecken ist. Dies können wir auch so schreiben:
+        <md>
+            <mrow>\amp \mathop{\operatorname{Max}_{\xi_1}}\limits_{\substack{\xi_1 \geqq 0\\ \xi_1 \leqq 1}} \mathop{\operatorname{Max}_{\xi_2}}\limits_{\substack{\xi_2 \geqq 0\\ \xi_1 + \xi_2 \leqq 1}} \ldots \mathop{\operatorname{Max}_{\xi_M}}\limits_{\substack{\xi_M \geqq 0\\ \xi_1 + \ldots + \xi_M \leqq 1}} \mathop{\operatorname{Min}_{\eta_1}}\limits_{\substack{\eta_1 \geqq 0\\ \eta_1 \leqq 1}} \mathop{\operatorname{Min}_{\eta_2}}\limits_{\substack{\eta_2 \geqq 0\\ \eta_1 + \eta_2 \leqq 1}} \ldots \mathop{\operatorname{Min}_{\eta_N}}\limits_{\substack{\eta_N \geqq 0\\ \eta_1 + \ldots + \eta_N \leqq 1}} f(\xi, \eta)</mrow>
+            <!-- The page prints two dots after the second Min; read as an ellipsis. -->
+            <mrow>= \amp \mathop{\operatorname{Min}_{\eta_1}}\limits_{\substack{\eta_1 \geqq 0\\ \eta_1 \leqq 1}} \mathop{\operatorname{Min}_{\eta_2}}\limits_{\substack{\eta_2 \geqq 0\\ \eta_1 + \eta_2 \leqq 1}} \ldots \mathop{\operatorname{Min}_{\eta_N}}\limits_{\substack{\eta_N \geqq 0\\ \eta_1 + \ldots + \eta_N \leqq 1}} \mathop{\operatorname{Max}_{\xi_1}}\limits_{\substack{\xi_1 \geqq 0\\ \xi_1 \leqq 1}} \mathop{\operatorname{Max}_{\xi_2}}\limits_{\substack{\xi_2 \geqq 0\\ \xi_1 + \xi_2 \leqq 1}} \ldots \mathop{\operatorname{Max}_{\xi_M}}\limits_{\substack{\xi_M \geqq 0\\ \xi_1 + \ldots + \xi_M \leqq 1}} f(\xi, \eta).</mrow>
+        </md>
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-III-2">
+    <title>2</title>
+    <p>
+        Wir führen die folgenden Bezeichnungen ein:
+        <md>
+            <mrow>M^{\xi_r} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s) \amp = \mathop{\operatorname{Max}_{\xi_r}}\limits_{\substack{\xi_r \geqq 0\\ \xi_1 + \ldots + \xi_r \leqq 1}} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s),</mrow>
+            <mrow>M^{\eta_s} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s) \amp = \mathop{\operatorname{Min}_{\eta_s}}\limits_{\substack{\eta_s \geqq 0\\ \eta_1 + \ldots + \eta_s \leqq 1}} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s).</mrow>
+        </md>
+    </p>
+    <!-- page 308 (PDF 314) -->
+    <p>
+        Wie man sieht, hebt <m>M^{\xi_r}</m> bzw. <!-- The subscript of η here is very small and could be read as r; read as s, as in the line before and in α). --><m>M^{\eta_s}</m> die Abhängigkeit des <m>f</m> von <m>\xi_r</m> bzw. <m>\eta_s</m> auf. Wir wollen beweisen: wenn <m>f</m> der Bedingung <xref ref="neumann-1928-def-K" text="custom">(K)</xref> (in <xref ref="neumann-1928-III-1" text="custom">1.</xref>) genügt, so ist
+        <md>
+            <!-- As printed: the last exponents are ξ_p and η_q, not ξ_M and η_N. -->
+            <mrow>\amp M^{\xi_1} M^{\xi_2} \ldots M^{\xi_p} M^{\eta_1} M^{\eta_2} \ldots M^{\eta_q} f</mrow>
+            <mrow>= \amp M^{\eta_1} M^{\eta_2} \ldots M^{\eta_q} M^{\xi_1} M^{\xi_2} \ldots M^{\xi_p} f.</mrow>
+        </md>
+        Der Beweis ist offenbar geführt, wenn die zwei folgenden Behauptungen bewiesen sind:
+    </p>
+    <p xml:id="neumann-1928-III-2-alpha">
+        <m>\alpha</m>) Wenn <m>f = f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s)</m> stetig ist und die Eigenschaft <xref ref="neumann-1928-def-K" text="custom">(K)</xref> hat, so gilt dasselbe von <m>M^{\xi_r} f</m> und <m>M^{\eta_s} f</m>.
+    </p>
+    <p xml:id="neumann-1928-III-2-beta">
+        <m>\beta</m>) Wenn <m>f = f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s)</m> stetig ist und die Eigenschaft <xref ref="neumann-1928-def-K" text="custom">(K)</xref> hat, so ist
+        <md>
+            <mrow>M^{\xi_r} M^{\eta_s} f = M^{\eta_s} M^{\xi_r} f.</mrow>
+        </md>
+    </p>
+    <p>
+        Zuerst beweisen wir <xref ref="neumann-1928-III-2-alpha" text="custom"><m>\alpha</m>)</xref>. Es genügt aber <m>M^{\xi_r} f</m> zu betrachten: für <m>M^{\eta_s} f</m> verlaufen die Überlegungen ebenso.
+    </p>
+    <p>
+        Es ist
+        <md>
+            <!-- As printed: the first η in the argument of f* has no subscript. -->
+            <mrow>M^{\xi_r} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s) \amp = f^*(\xi_1, \ldots, \xi_{r-1}, \eta, \ldots, \eta_s)</mrow>
+            <mrow>\amp = \mathop{\operatorname{Max}_{\xi_r}}\limits_{\substack{\xi_r \geqq 0\\ \xi_1 + \ldots + \xi_r \leqq 1}} f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s).</mrow>
+        </md>
+        Daß aus der Stetigkeit von <m>f</m> die von <m>f^*</m> folgt, ist klar. Es müssen noch die zwei Eigenschaften in <xref ref="neumann-1928-def-K" text="custom">(K)</xref> untersucht werden.
+    </p>
+    <p>
+        Erstens sei
+        <md>
+            <mrow>f^*(\xi_1', \ldots, \xi_{r-1}', \eta_1, \ldots, \eta_s) \geqq A, \quad f^*(\xi_1'', \ldots, \xi_{r-1}'', \eta_1, \ldots, \eta_s) \geqq A,</mrow>
+        </md>
+        <!-- A speck over the a of "Maximalwerten" looks like an accent; not transcribed. -->Die <m>f^*</m> entsprechen Maximalwerten von <m>f</m> in endlichen Intervallen, die, da <m>f</m> stetig ist, angenommen werden; etwa für <m>\xi_r'</m> bzw. <m>\xi_r''</m>. Dann ist
+        <md>
+            <mrow>f(\xi_1', \ldots, \xi_r', \eta_1, \ldots, \eta_s) \geqq A, \quad f(\xi_1'', \ldots, \xi_r'', \eta_1, \ldots, \eta_s) \geqq A,</mrow>
+        </md>
+        und weil <m>f</m> dem <xref ref="neumann-1928-def-K" text="custom">(K)</xref> genügt (wir setzen <m>\xi_1 = \vartheta \xi_1' + (1 - \vartheta) \xi_1'', \ldots, \xi_{r-1} = \vartheta \xi_{r-1}' + (1 - \vartheta) \xi_{r-1}''</m> und <m>\xi_r = \vartheta \xi_r' + (1 - \vartheta) \xi_r''</m>)
+        <md>
+            <mrow>f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s) \geqq A.</mrow>
+        </md>
+        Dabei folgt aus
+        <md>
+            <mrow>\xi_r' \geqq 0, \quad \xi_1' + \ldots + \xi_r' \leqq 1, \quad \xi_r'' \geqq 0, \quad \xi_1'' + \ldots + \xi_r'' \leqq 1</mrow>
+        </md>
+        sofort
+        <md>
+            <mrow>\xi_r \geqq 0, \quad \xi_1 + \ldots + \xi_r \leqq 1.</mrow>
+        </md>
+        Also ist für das Maximum <m>f^*</m> um so mehr
+        <md>
+            <mrow>f^*(\xi_1, \ldots, \xi_{r-1}, \eta_1, \ldots, \eta_s) \geqq A.</mrow>
+        </md>
+    </p>
+    <!-- page 309 (PDF 315) -->
+    <p>
+        Zweitens sei
+        <md>
+            <!-- As printed: a full point, not a comma, after the dots in the second term. -->
+            <mrow>f^*(\xi_1, \ldots, \xi_{r-1}, \eta_1', \ldots, \eta_s') \leqq A, \quad f^*(\xi_1, \ldots. \xi_{r-1}, \eta_1'', \ldots, \eta_s'') \leqq A.</mrow>
+        </md>
+        Wegen der Maximaleigenschaft von <m>f^*</m> gilt für alle <m>\xi_r</m> mit
+        <md>
+            <mrow>\xi_r \geqq 0, \quad \xi_1 + \ldots + \xi_r \leqq 1</mrow>
+        </md>
+        dann
+        <md>
+            <!-- As printed: the first term is f* (with ξ_r among its arguments), the second f; and a full point, not a comma, after the dots in the first term. -->
+            <mrow>f^*(\xi_1, \ldots, \xi_r, \eta_1', \ldots. \eta_s') \leqq A, \quad f(\xi_1, \ldots, \xi_r, \eta_1'', \ldots, \eta_s'') \leqq A.</mrow>
+        </md>
+        Da <m>f</m> dem <xref ref="neumann-1928-def-K" text="custom">(K)</xref> genügt, hat dies wieder
+        <md>
+            <mrow>f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s) \leqq A</mrow>
+        </md>
+        (<m>\eta_1 = \vartheta \eta_1' + (1 - \vartheta) \eta_1'', \ldots, \eta_s = \vartheta \eta_s' + (1 - \vartheta) \eta_s''</m>) zur Folge; und da das für alle oben genannte <m>\xi_r</m> gilt,
+        <md>
+            <mrow>f^*(\xi_1, \ldots, \xi_{r-1}, \eta_1, \ldots, \eta_s) \leqq A.</mrow>
+        </md>
+        Damit ist unsere Behauptung <xref ref="neumann-1928-III-2-alpha" text="custom"><m>\alpha</m>)</xref> restlos bewiesen.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="neumann-1928-III-3">
+    <title>3</title>
+    <p>
+        Weiter soll nun gezeigt werden, daß stets (d. h. für alle <m>\xi_1, \ldots, \xi_{r-1}</m>, <m>\eta_1, \ldots, \eta_{s-1}</m>) <m>M^{\xi_r} M^{\eta_s} f = M^{\eta_s} M^{\xi_r} f</m> ist. Wenn wir in <m>f(\xi_1, \ldots, \xi_r, \eta_1, \ldots, \eta_s)</m> die Variablen <m>\xi_1, \ldots, \xi_{r-1}</m>, <m>\eta_1, \ldots, \eta_{s-1}</m> festhalten, so genügt es, als Funktion von <m>\xi_r, \eta_s</m> allein, offenbar auch noch der Bedingung <xref ref="neumann-1928-def-K" text="custom">(K)</xref>. Es bleibt also übrig zu beweisen (wir schreiben <m>\xi, \eta</m> für <m>\xi_r, \eta_s</m>):
+    </p>
+    <!-- Original: unnumbered statement set in italics, page 309 (PDF 315); marked up as a claim by the reviewers' standing rule. -->
+    <claim xml:id="neumann-1928-claim-saddle">
+    <statement>
+    <p>
+        Wenn <m>f(\xi, \eta)</m> eine stetige Funktion ist, und wenn aus <m>f(\xi', \eta) \geqq A</m>, <m>f(\xi'', \eta) \geqq A</m> für <m>\xi' \leqq \xi \leqq \xi''</m> <m>f(\xi, \eta) \geqq A</m> folgt, und aus <m>f(\xi, \eta') \leqq A</m>, <m>f(\xi, \eta'') \leqq A</m> für <m>\eta' \leqq \eta \leqq \eta''</m> <m>f(\xi, \eta) \leqq A</m> folgt, so ist
+        <md>
+            <mrow>\mathop{\operatorname{Max}_\xi}\limits_{0 \leqq \xi \leqq a} \mathop{\operatorname{Min}_\eta}\limits_{0 \leqq \eta \leqq b} f(\xi, \eta) = \mathop{\operatorname{Min}_\eta}\limits_{0 \leqq \eta \leqq b} \mathop{\operatorname{Max}_\xi}\limits_{0 \leqq \xi \leqq a} f(\xi, \eta).</mrow>
+        </md>
+    </p>
+    </statement>
+    </claim>
+    <p>
+        (Wir schreiben <m>a</m> und <m>b</m> für <m>1 - \xi_1 - \ldots - \xi_{r-1}</m> bzw. <m>1 - \eta_1 - \ldots - \eta_{s-1}</m>.)
+    </p>
+    <p>
+        Die zu beweisende Behauptung kann auch so formuliert werden: Es gibt einen <q>Sattelpunkt</q> <m>\xi_0, \eta_0</m> (<m>0 \leqq \xi_0 \leqq a</m>, <m>0 \leqq \eta_0 \leqq b</m>), d. h. <m>f(\xi_0, \eta)</m> nimmt in <m>0 \leqq \eta \leqq b</m> sein Minimum für <m>\eta = \eta_0</m> an, und <m>f(\xi, \eta_0)</m> nimmt in <m>0 \leqq \xi \leqq a</m> sein Maximum für <m>\xi = \xi_0</m> an.
+    </p>
+    <p>
+        In der Tat ist erstens jedenfalls
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta f(\xi, \eta) \leqq \operatorname{Min}_\eta \operatorname{Max}_\xi f(\xi, \eta),</mrow>
+        </md>
+        und zweitens folgt aus der soeben formulierten Behauptung
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta f(\xi, \eta) \amp \geqq \operatorname{Min}_\eta f(\xi_0, \eta) = f(\xi_0, \eta_0)</mrow>
+            <mrow>\operatorname{Min}_\eta \operatorname{Max}_\xi f(\xi, \eta) \amp \leqq \operatorname{Max}_\xi f(\xi, \eta_0) = f(\xi_0, \eta_0),</mrow>
+        </md>
+        also
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta f(\xi, \eta) = \operatorname{Min}_\eta \operatorname{Max}_\xi f(\xi, \eta) = f(\xi_0, \eta_0).</mrow>
+        </md>
+        Es gilt also, zwei <m>\xi_0, \eta_0</m> von der genannten Beschaffenheit zu finden.
+    </p>
+    <!-- page 310 (PDF 316) -->
+    <p>
+        <m>\xi</m> sei fest gegeben, für welche Werte von <m>\eta</m> in <m>0 \leqq \eta \leqq b</m> nimmt <m>f(\xi, \eta)</m> sein Minimum an? Die Antwort ist leicht: Wegen der Stetigkeit von <m>f</m> ist diese Menge abgeschlossen und wegen der zweiten Voraussetzung über <m>f</m> (aus <m>f(\xi, \eta') \leqq A</m>, <m>f(\xi, \eta'') \leqq A</m> folgt <m>f(\xi, \eta) \leqq A</m> für alle <m>\eta' \leqq \eta \leqq \eta''</m>) ist sie konvex; die einzigen abgeschlossenen und konvexen Zahlenmengen sind aber die Intervalle (mit Endpunkten). Diese Menge wird also ein Teilintervall des Intervalles <m>0, b</m> sein; wir nennen es <m>K'(\xi)</m>, <m>K''(\xi)</m>.
+    </p>
+    <p>
+        Wenn <m>\eta</m> fest gegeben ist, so sieht man ebenso ein, daß diejenigen <m>\xi</m> in <m>0 \leqq \xi \leqq a</m>, für die <m>f(\xi, \eta)</m> sein Maximum annimmt, ein Teilintervall (mit Endpunkten) von <m>0, a</m> bilden; wir nennen es <m>L'(\eta)</m>, <m>L''(\eta)</m>.
+    </p>
+    <p>
+        Offenbar ist stets <m>K'(\xi) \leqq K''(\xi)</m>, <m>L'(\eta) \leqq L''(\eta)</m>. Ferner folgt aus der Stetigkeit von <m>f(\xi, \eta)</m>, daß <m>K'(\xi)</m>, <m>L'(\eta)</m> nach unten, und <m>K''(\xi)</m>, <m>L''(\eta)</m> nach oben halbstetige Funktionen sind<!-- Original: footnote 10 --><fn xml:id="neumann-1928-fn-10">Wir wollen den Beweis für <m>K'(\xi)</m> skizzieren, für die drei anderen Funktionen geht er ebenso. <!-- New paragraph in the original: --> Wenn <m>K'(\xi) = 0</m> ist, ist die Behauptung trivial, da stets <m>K'(\zeta) \geqq 0</m> ist; es sei also <m>K'(\xi) \gt 0</m>. Für <m>0 \leqq \eta \leqq K'(\xi) - \varepsilon</m> (<m>\varepsilon \gt 0</m>) ist stets <m>f(\xi, \eta) \neq \operatorname{Min}_\eta f(\xi, \eta)</m>, und da <m>f(\xi, \eta)</m> stetig ist, <!-- As printed: ≦ and "− δ" here and in the next formula. --><m>f(\xi, \eta) \leqq \operatorname{Min}_\eta f(\xi, \eta) - \delta</m> (für ein geeignetes <m>\delta \gt 0</m>). Wenn also <m>\zeta</m> genügend nahe bei <m>\xi</m> liegt, so ist noch immer <m>f(\zeta, \eta) \leqq \operatorname{Min}_\eta f(\zeta, \eta) - \frac{1}{2}\delta</m> (weil sowohl <m>f(\zeta, \eta)</m> als auch <m>\operatorname{Min}_\eta f(\zeta, \eta)</m> stetig ist); d. h. <m>f(\zeta, \eta)</m> nimmt sein Minimum (in <m>\eta</m>, für <m>0 \leqq \eta \leqq b</m>) in <m>0 \leqq \eta \leqq K'(\xi) - \varepsilon</m> nirgends an. Also muß <!-- a speck after "muß" on the page; not transcribed --><!-- As printed: K without primes in the next formula. --><m>K(\zeta) \geqq K(\xi) - \varepsilon</m>. Das ist aber gerade die behauptete Halbstetigkeit nach unten.</fn>.
+    </p>
+    <p>
+        Nun sei wieder <m>\xi^*</m> fest gegeben. Wir bilden die Menge aller <m>\xi^{**}</m> mit der folgenden Eigenschaft: Es gibt ein <m>\eta^*</m>, so daß <m>f(\xi^*, \eta)</m> seinen Minimalwert (in <m>0 \leqq \eta \leqq b</m>) in <m>\eta = \eta^*</m> annimmt, und <m>f(\xi, \eta^*)</m> seinen Maximalwert (in <m>0 \leqq \xi \leqq a</m>) in <m>\xi = \xi^{**}</m> annimmt. D. h.: die Vereinigungsmenge aller Intervalle <m>L'(\eta^*) \leqq \xi^{**} \leqq L''(\eta^*)</m>, wenn <m>\eta^*</m> das ganze Intervall <!-- As printed: no star on the last ξ, a blank where it would stand. --><m>K'(\xi^*) \leqq \eta^* \leqq K''(\xi\;)</m> durchläuft.
+    </p>
+    <p>
+        Im Intervalle <m>K'(\xi^*) \leqq \eta^* \leqq K''(\xi^*)</m> nimmt die nach unten halbstetige Funktion <m>L'(\eta^*)</m> ihr Minimum und die nach oben halbstetige Funktion <m>L''(\eta^*)</m> ihr Maximum an; also hat die Menge der <m>\xi^{**}</m> sowohl ein kleinstes als auch ein größtes Element. Sie enthält aber auch jedes dazwischen liegende <m>\xi'</m>, was man sich so klarmachen kann: Wäre das nicht der Fall, so läge jedes Intervall <m>L'(\eta^*)</m>, <m>L''(\eta^*)</m> ganz vor oder ganz nach <m>\xi'</m>, und es gäbe solche von jeder Sorte (die zum kleinsten bzw. größten <m>\xi^{**}</m> gehörigen). Da <m>\eta^*</m> ein Intervall durchläuft, hätten die beiden Sorten von <m>\eta^*</m> einen gemeinsamen Häufungspunkt <m>\eta'</m>. Da in beliebiger Nähe von <m>\eta'</m> also sowohl <m>L'(\eta^*) \leqq \xi'</m> als auch <m>L''(\eta^*) \geqq \xi'</m> vorkommt (und <m>L'</m>, <m>L''</m> nach unten bzw. oben halbstetig ist), muß <m>L'(\eta') \leqq \xi'</m>, <m>L''(\eta') \geqq \xi'</m> sein; d. h. <m>\xi'</m> gehört doch zu einem der Intervalle: zu <m>L'(\eta')</m>, <m>L''(\eta')</m>.
+    </p>
+    <!-- page 311 (PDF 317) -->
+    <p>
+        Unsere <m>\xi^{**}</m> bilden also ein Teilintervall (mit Endpunkten) von <m>0, a</m>, wir nennen es <m>H'(\xi^*)</m>, <m>H''(\xi^*)</m>. <m>H'(\xi^*)</m> ist das Minimum der <m>L'(\eta^*)</m>, <m>H''(\xi^*)</m> das Maximum der <m>L''(\eta^*)</m>, für <m>K'(\xi^*) \leqq \eta^* \leqq K''(\xi^*)</m>. Man sieht leicht ein, daß wieder <m>H'(\xi^*)</m> nach unten und <m>H''(\xi^*)</m> nach oben halbstetig ist (dies folgt aus den entsprechenden Eigenschaften von <m>K'(\xi^*)</m>, <m>K''(\xi^*)</m> und <m>L'(\eta^*)</m>, <m>L''(\eta^*)</m>).
+    </p>
+    <p>
+        Wir sind offenbar am Ziele, wenn wir ein <m>\xi^*</m> (<m>0 \leqq \xi^* \leqq a</m>) ausfindig machen können, welches gleichzeitig ein <m>\xi^{**}</m> ist, d. h. eines mit <m>H'(\xi^*) \leqq \xi^* \leqq H''(\xi^*)</m>.
+    </p>
+    <p>
+        Gäbe es kein solches <m>\xi^*</m>, so läge jedes Intervall <m>H'(\xi^*)</m>, <m>H''(\xi^*)</m> ganz vor oder ganz nach <m>\xi^*</m>, und es gäbe solche von jeder Sorte (nämlich <m>\xi^* = a</m> bzw. <m>\xi^* = 0</m>). Da <m>\xi^*</m> ein Intervall durchläuft, hätten die beiden Sorten von <m>\xi^*</m> einen gemeinsamen Häufungspunkt <m>\xi'</m>. Da in beliebiger Nähe von <m>\xi'</m> also sowohl <m>H'(\xi^*) \leqq \xi^*</m> <!-- As printed: "also auch" (for "als auch"). -->also auch <m>H''(\xi^*) \geqq \xi^*</m> vorkommt (und <m>H'</m>, <m>H''</m> nach unten bzw. nach oben halbstetig ist), muß <m>H'(\xi') \leqq \xi'</m>, <m>H''(\xi') \geqq \xi'</m> sein; d. h. <m>\xi'</m> gehört doch zum Intervalle <m>H'(\xi')</m>, <m>H''(\xi')</m>.
+    </p>
+    <p>
+        Damit ist aber die letzte Behauptung (und somit auch die Behauptung <xref ref="neumann-1928-III-2-beta" text="custom"><m>\beta</m>)</xref>) bewiesen. Wir haben also unseren Satz restlos bewiesen.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: IV. -->
+    <section xml:id="neumann-1928-sec-IV">
+    <title>Der Fall <m>n = 3</m></title>
+    <!-- Original: article 1. of IV carries no printed number; the text refers to it as "1." (pages 312, 315). -->
+    <p xml:id="neumann-1928-IV-1">
+        Nachdem wir in den <xref ref="neumann-1928-sec-II" text="custom">Abschnitten II</xref>, <xref ref="neumann-1928-sec-III" text="custom">III</xref> den Fall <m>n = 2</m> erledigt haben, wenden wir uns dem nächst komplizierten Falle <m>n = 3</m> zu.
+    </p>
+    <p>
+        Es liege also ein 3-Personen-Spiel vor, das im Sinne der Beschreibung am Ende des <xref ref="neumann-1928-sec-I" text="custom">Abschnittes I</xref> durch drei Funktionen <m>g_1, g_2, g_3</m> von drei Variablen <m>x, y, z</m> (<m>x = 1, 2, \ldots, \Sigma_1</m>, <m>y = 1, 2, \ldots, \Sigma_2</m>, <m>z = 1, 2, \ldots, \Sigma_3</m>) charakterisiert ist; dabei gilt identisch
+        <md>
+            <mrow>g_1 + g_2 + g_3 \equiv 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Es war im Falle <m>n = 2</m> möglich, den Wert einer Partie für jeden Spieler <m>S_1, S_2</m> zwingend zu bestimmen, es ergab sich:
+        <md>
+            <mrow>\text{Wert für } S_1 \amp = \phantom{-}\operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} g(p, q) \xi_p \eta_q = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} g_1(p, q) \xi_p \eta_q,</mrow>
+            <mrow>\text{Wert für } S_2 \amp = -\operatorname{Min}_\eta \operatorname{Max}_\xi \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} g(p, q) \xi_p \eta_q = \operatorname{Max}_\eta \operatorname{Min}_\xi \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} g_2(p, q) \xi_p \eta_q,</mrow>
+        </md>
+        wobei gilt
+        <md>
+            <mrow>\text{Wert für } S_1 + \text{Wert für } S_2 = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Versuchen wir nun auch im Falle <m>n = 3</m> die Werte einer Partie für die drei Spieler <m>S_1, S_2, S_3</m> zu berechnen! Nehmen wir etwa an, diese Werte wären bzw. <m>w_1, w_2, w_3</m>. Dann ist es klar, daß diese Werte, um
+        <!-- page 312 (PDF 318) -->
+        allgemein und ohne jede weitere Erörterung befriedigend zu sein, die folgende Eigenschaft haben müßten: Keine zwei Spieler dürfen in der Lage sein, sich durch Koalition beim Spiele einen größeren Erwartungswert verschaffen zu können, als die Summe der ihnen zugeteilten <q>Werte einer Partie</q>. Ferner muß <m>w_1 + w_2 + w_3 = 0</m> sein: denn die Spieler leisten ja nur Zahlungen aneinander.
+    </p>
+    <p>
+        Wenn aber
+        <md>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} (g_1(pqr) + g_2(pqr)) \xi_{pq} \eta_r = M_{1,2},</mrow>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} (g_1(pqr) + g_3(pqr)) \xi_{pr} \eta_q = M_{1,3},</mrow>
+            <mrow>\operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} (g_2(pqr) + g_3(pqr)) \xi_{qr} \eta_p = M_{2,3}</mrow>
+        </md>
+        gesetzt wird (die <m>\xi_{pq}</m> bilden ein System von Wahrscheinlichkeiten, ebenso die <m>\eta_r</m>; analog für <m>\xi_{pr}, \eta_q</m> und <m>\xi_{qr}, \eta_p</m>), so können <m>S_1</m> und <m>S_2</m>, dadurch daß sie koalieren, ein gewöhnliches 2-Personen-Spiel gegen <m>S_3</m> spielen und sich dabei (nach dem vorhin Gesagten) den Erwartungswert <m>M_{1,2}</m> erzwingen; ebenso <m>S_1</m> und <m>S_3</m> den Erwartungswert <m>M_{1,3}</m>; und <m>S_2</m> und <m>S_3</m> den Erwartungswert <m>M_{2,3}</m>. Also muß
+        <md>
+            <mrow>w_1 + w_2 \geqq M_{1,2}, \quad w_1 + w_3 \geqq M_{1,3}, \quad w_2 + w_3 \geqq M_{2,3},</mrow>
+            <mrow>w_1 + w_2 + w_3 = 0</mrow>
+        </md>
+        sein. Dies ist offenbar dann und nur dann möglich, wenn
+        <md>
+            <mrow>M_{1,2} + M_{1,3} + M_{2,3} \leqq 0</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Nun ist, wie wir in <xref ref="neumann-1928-IV-2" text="custom">2.</xref> zeigen werden, stets
+        <md>
+            <mrow>M_{1,2} + M_{1,3} + M_{2,3} \geqq 0,</mrow>
+        </md>
+        und es ist leicht, Beispiele anzugeben, wo das <m>\gt</m>-Zeichen gilt. Ein solches 3-Personen-Spiel ist z. B. das folgende:
+    </p>
+    <p>
+        <m>\Sigma_1 = \Sigma_2 = \Sigma_3 = 3</m>. <em>Wenn es unter den</em> <m>x_1, x_2, x_3</m> (<em>d. h. den Wahlen der</em> <m>S_1, S_2, S_3</m>, <em>wir schrieben dafür bisher auch</em> <m>x, y, z</m>) <em>zwei solche gibt, daß</em> <m>x_\mu = \nu</m>, <m>x_\nu = \mu</m> <em>ist, so bilden</em> <m>\mu, \nu</m> <em>ein <q>echtes Paar</q>. Es gibt offenbar entweder kein echtes Paar oder ein einziges.</em>
+    </p>
+    <p>
+        <em>Wenn es kein <q>echtes Paar</q> gibt, so sei</em> <m>g_1 = g_2 = g_3 = 0</m>. <em>Wenn es ein <q>echtes Paar</q> gibt, so sei es</em> <m>\mu, \nu</m>, <em>und die dritte der Zahlen</em> <m>1, 2, 3</m> <em>sei</em> <m>\lambda</m>. <em>Dann sei</em> <m>g_\mu = g_\nu = 1</m>, <m>g_\lambda = -2</m>.
+    </p>
+    <p>
+        Bei diesem Spiele ist offenbar <m>M_{1,2} = M_{1,3} = M_{2,3} = 2</m> (irgend zwei koalierte <m>S_\mu</m>, <m>S_\nu</m> können, indem sie <m>\nu</m> bzw. <m>\mu</m> wählen, ein <q>echtes Paar</q> bilden und dadurch dem dritten, <m>S_\lambda</m>, die Summe 2 abnehmen!), also <m>M_{1,2} + M_{1,3} + M_{2,3} = 6 \gt 0</m>.
+    </p>
+    <!-- page 313 (PDF 319) -->
+    <p>
+        Der Sinn des Versagens eines jeden Wertungsversuches bei diesem Spiele ist offenbar der folgende: Um die Summe 2 zu gewinnen, brauchen sich nur irgendwelche der drei Spieler zusammenzutun, sie können dann den dritten ohne weiteres ausplündern, trotzdem die Spielregel absolut symmetrisch, d. h. das Spiel formal gerecht ist<!-- Original: footnote 11 --><fn xml:id="neumann-1928-fn-11">Man sieht hieran, daß unser Beispiel alles andere als ein Fall von <q>Pathologie</q> von Spielen ist: es ist vielmehr ein in praxi recht häufiger und charakteristischer Fall. Im Einklang damit werden wir in <xref ref="neumann-1928-IV-3" text="custom">IV, 3.</xref> und <xref ref="neumann-1928-V-1" text="custom">V, 1.</xref> sehen, daß es sogar der allgemeine Fall des 3-Personen-Spieles ist.</fn>. Aus der Symmetrie würde folgen, daß der Wert für jeden Spieler gleich 0 sein muß, dies ist aber offenbar falsch: Zwei Spieler brauchen nur zu wollen, und sie können sich dann den Gewinn 2 verschaffen! Wie ist dieser Widerspruch aufzulösen?
+    </p>
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-IV-2">
+    <title>2</title>
+    <p>
+        Gehen wir systematisch vor. Es ist stets
+        <md>
+            <mrow>M_{1,2} + M_{1,3} + M_{2,3} \geqq 0.</mrow>
+        </md>
+        <!-- The footnote mark 12) stands at the end of the display; PreTeXt allows no footnote in a display, so it follows the display. --><!-- Original: footnote 12 --><fn xml:id="neumann-1928-fn-12">Inhaltlich ist dies ohne weiteres klar: <m>S_2</m> und <m>S_3</m> können in Koalition gegen <m>S_1</m> bestenfalls <m>M_{2,3}</m> erzwingen, also <m>S_1</m> für sich allein (gegen alle) bestenfalls <m>-M_{2,3}</m> (wegen unseres Satzes über das 2-Personen-Spiel); ebenso kann <m>S_2</m> für sich allein bestenfalls <m>-M_{1,3}</m> erzwingen. Koaliert können aber <m>S_1</m> und <m>S_2</m> bestenfalls <m>M_{1,2}</m> erzwingen; <q>l'union fait la force</q>, d. h. <!-- set on a line of its own in the footnote --><m>-M_{2,3} - M_{1,3} \leqq M_{1,2}</m>, <m>M_{1,2} + M_{1,3} + M_{2,3} \geqq 0</m>.</fn>
+        Denn es ist offenbar:
+        <md>
+            <mrow>M_{1,2} \amp = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} (g_1(pqr) + g_2(pqr)) \xi_{pq} \eta_r</mrow>
+        </md>
+        (auf Grund unseres Satzes über 2-Personen-Spiele)
+        <md>
+            <!-- As printed: no closing parenthesis after g_2(pqr) in the first line. -->
+            <mrow>\amp = \phantom{-}\operatorname{Min}_\eta \operatorname{Max}_\xi \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} (g_1(pqr) + g_2(pqr) \xi_{pq} \eta_r</mrow>
+            <mrow>\amp = -\operatorname{Max}_\eta \operatorname{Min}_\xi \sum_{p=1}^{\Sigma_1} \sum_{q=1}^{\Sigma_2} \sum_{r=1}^{\Sigma_3} g_3(pqr) \xi_{pq} \eta_r,</mrow>
+        </md>
+        wir müssen also
+        <md>
+            <mrow>\amp \operatorname{Max}_{\eta'} \operatorname{Min}_{\xi'} \sum_{p,q,r} g_3(pqr) \xi_{pq}' \eta_r' + \operatorname{Max}_{\eta''} \operatorname{Min}_{\xi''} \sum_{p,q,r} g_2(pqr) \xi_{pr}'' \eta_q''</mrow>
+            <mrow>+ \amp \operatorname{Max}_{\eta'''} \operatorname{Min}_{\xi'''} \sum_{p,q,r} g_1(pqr) \xi_{qr}''' \eta_p''' \leqq 0</mrow>
+        </md>
+        beweisen, d. h. für alle Systeme <m>\bar{\eta}', \bar{\eta}'', \bar{\eta}'''</m>
+        <md>
+            <mrow>\amp \operatorname{Min}_{\xi'} \sum_{p,q,r} g_3(pqr) \xi_{pq}' \bar{\eta}_r' + \operatorname{Min}_{\xi''} \sum_{p,q,r} g_2(pqr) \xi_{pr}'' \bar{\eta}_q''</mrow>
+            <mrow>+ \amp \operatorname{Min}_{\xi'''} \sum_{p,q,r} g_1(pqr) \xi_{qr}''' \bar{\eta}_p''' \leqq 0.</mrow>
+        </md>
+    </p>
+    <!-- page 314 (PDF 320) -->
+    <p>
+        Dies ist aber der Fall, es genügt ja
+        <md>
+            <!-- The subscripts of the first factors are hard to read: as read on the zoom, q in the first equation and r in the second.  See the notes. -->
+            <mrow>\xi_{pq}' = \bar{\eta}_q''' \bar{\eta}_q'', \qquad \xi_{pr}'' = \bar{\eta}_r''' \bar{\eta}_r', \qquad \xi_{qr}''' = \bar{\eta}_q'' \bar{\eta}_r'</mrow>
+        </md>
+        zu setzen, dann wird (wegen <m>g_1 + g_2 + g_3 \equiv 0</m>)
+        <md>
+            <!-- The three primes on the last factor of the first term are broken in the print; the g of the second term is damaged.  The subscripts of the second and third factors of the last term are read as p and q.  See the notes. -->
+            <mrow>\sum_{p,q,r} g_3(pqr) \bar{\eta}_r' \bar{\eta}_q'' \bar{\eta}_p''' + \sum_{p,q,r} g_2(pqr) \bar{\eta}_r' \bar{\eta}_q'' \bar{\eta}_p''' + \sum_{p,q,r} g_1(pqr) \bar{\eta}_r' \bar{\eta}_p'' \bar{\eta}_q''' = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Daß das Zeichen <m>\gt</m> wirklich vorkommt, haben wir gesehen, der Fall des Zeichens <m>=</m> ist also als ein ausgearteter Grenzfall anzusehen.
+    </p>
+    <p>
+        Nehmen wir nun an, der Spieler <m>S_1</m> erhebt Anspruch auf einen Gewinn von <m>w_1</m> pro Partie. Wie kann er seinen Anspruch durchsetzen? Offenbar auf zwei Wegen.
+    </p>
+    <p>
+        Erstens kann er versuchen allein zu spielen. Dann gerät er im wesentlichen in ein 2-Personen-Spiel, in dem er auf der einen Seite steht und <m>S_2, S_3</m> auf der anderen (koaliert). Der Wert dieses Spieles für ihn ist also <m>-M_{2,3}</m> pro Partie. Diese Lösung kommt also nur für <m>w_1 \leqq -M_{2,3}</m> in Frage; nehmen wir daher <m>w_1 \gt -M_{2,3}</m> an.
+    </p>
+    <p>
+        Dann bleibt nur die zweite Möglichkeit übrig: er muß versuchen <m>S_2</m> oder <m>S_3</m> zum Bundesgenossen zu bekommen. Da er im Bunde mit <m>S_2</m> oder <m>S_3</m> pro Partie die Summe <m>M_{1,2}</m> oder <m>M_{1,3}</m> gewinnen kann, aber davon <m>w_1</m> für sich behalten will, so kann er <m>S_2</m> die Summe <m>M_{1,2} - w_1</m> pro Partie als Preis des Bündnisses anbieten, und <m>S_3</m> die Summe <m>M_{1,3} - w_1</m>. Es ist jedoch vollkommen ausgeschlossen, daß <m>S_2</m> oder <m>S_3</m> dieses Angebot annimmt, wenn sie miteinander verbündet mehr als <m>(M_{1,2} - w_1) + (M_{1,3} - w_1)</m> pro Partie gewinnen können. D. h. wenn
+        <md>
+            <mrow>(M_{1,2} - w_1) + (M_{1,3} - w_1) \lt M_{2,3}, \quad w_1 \gt \frac{1}{2} (M_{1,2} + M_{1,3} - M_{2,3})</mrow>
+        </md>
+        ist.
+    </p>
+    <p>
+        Wir können also sagen: <m>S_1</m> hat gar keine Aussicht, einen Anspruch <m>w_1</m> durchzusetzen, der
+        <md>
+            <mrow>\gt -M_{2,3}, \quad \gt \frac{1}{2} (M_{1,2} + M_{1,3} - M_{2,3})</mrow>
+        </md>
+        ist. Die zweite Zahl ist <m>\geqq</m> als die erste (wegen <m>M_{1,2} + M_{1,3} + M_{2,3} \geqq 0</m>), also muß jedenfalls
+        <md>
+            <mrow>w_1 \leqq \frac{1}{2} (M_{1,2} + M_{1,3} - M_{2,3}) = \bar{w}_1</mrow>
+        </md>
+        sein. Ebenso kann gezeigt werden: es muß
+        <md>
+            <mrow>w_2 \amp \leqq \frac{1}{2} (M_{1,2} + M_{2,3} - M_{1,3}) = \bar{w}_2,</mrow>
+            <mrow>w_3 \amp \leqq \frac{1}{2} (M_{1,3} + M_{2,3} - M_{1,2}) = \bar{w}_3</mrow>
+        </md>
+        sein.
+    </p>
+    <!-- page 315 (PDF 321) -->
+    <p>
+        Nun sind aber diese oberen Grenzen für die Ansprüche der drei Spieler, <m>\bar{w}_1, \bar{w}_2, \bar{w}_3</m>, ohne weiteres realisierbar. Denn wenn sich etwa <m>S_1, S_2</m> verbünden, so können sie (gegen <m>S_3</m>) den Gewinn <m>M_{1,2} = \bar{w}_1 + \bar{w}_2</m> erzielen; und ebenso können sich <m>S_1, S_3</m> bzw. <m>S_2, S_3</m> durch ein Bündnis die Gewinne <m>M_{1,3} = \bar{w}_1 + \bar{w}_3</m> bzw. <m>M_{2,3} = \bar{w}_2 + \bar{w}_3</m> pro Partie sichern. Also: die höchstmöglichen und dabei dennoch vollkommen motivierten Ansprüche der drei Spieler <m>S_1, S_2, S_3</m> sind bzw. <m>\bar{w}_1, \bar{w}_2, \bar{w}_3</m> (als Gewinn pro Partie).
+    </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="neumann-1928-IV-3">
+    <title>3</title>
+    <p>
+        Inwiefern ist aber diese Wertung mit der in <xref ref="neumann-1928-IV-1" text="custom">1.</xref> erkannten Unmöglichkeit einer allgemeinen Wertung vereinbar? Wenn <m>M_{1,2} + M_{1,3} + M_{2,3} = 0</m> ist, so besteht ja keine Schwierigkeit: dann ist
+        <md>
+            <mrow>\bar{w}_1 = -M_{2,3}, \quad \bar{w}_2 = -M_{1,3}, \quad \bar{w}_3 = -M_{1,2},</mrow>
+        </md>
+        d. h. jeder Spieler kann seinen Ansprüchen allein, auch ohne Hilfe eines anderen (und einer möglichen Koalition seiner Gegner trotzend), Geltung verschaffen. Es können also alle drei Spieler ihre Ansprüche gleichzeitig durchsetzen, demgemäß ist auch
+        <md>
+            <mrow>\bar{w}_1 + \bar{w}_2 + \bar{w}_3 = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Anders ist es für <m>M_{1,2} + M_{1,3} + M_{2,3} \gt 0</m>. Wegen
+        <md>
+            <mrow>\bar{w}_1 \gt -M_{2,3}, \quad \bar{w}_2 \gt -M_{1,3}, \quad \bar{w}_3 \gt -M_{1,2}</mrow>
+        </md>
+        kann dann kein Spieler seinen Anspruch allein durchsetzen, und wegen
+        <md>
+            <mrow>\bar{w}_1 + \bar{w}_2 + \bar{w}_3 = \frac{1}{2} (M_{1,2} + M_{1,3} + M_{2,3}) \gt 0</mrow>
+        </md>
+        können niemals alle drei zugleich befriedigt werden. Aber wegen
+        <md>
+            <mrow>\bar{w}_1 + \bar{w}_2 = M_{1,2}, \quad \bar{w}_1 + \bar{w}_3 = M_{1,3}, \quad \bar{w}_2 + \bar{w}_3 = M_{2,3}</mrow>
+        </md>
+        ist jedes Paar von Spielern, welches sich (zum Ausplündern des dritten) verbündet, des Erfolges gewiß: sie können ihre Ansprüche voll befriedigen, der dritte wird freilich pro Partie nur bzw. <m>-M_{2,3}</m>, <m>-M_{1,3}</m>, <m>-M_{1,2}</m> erhalten, und daher um <m>\frac{1}{2}(M_{1,2} + M_{1,3} + M_{2,3})</m> hinter seinem motivierten Anspruch zurückbleiben.
+    </p>
+    <p>
+        Dies kann auch so formuliert werden: Jeder der drei Spieler <m>S_1, S_2, S_3</m> muß trachten, sich mit einem anderen Spieler zu verbünden. Wenn ihm das gelingt, so erhält er pro Partie die bzw. Summe
+        <md>
+            <mrow>\frac{1}{2} (M_{1,2} + M_{1,3} - M_{2,3}), \qquad \frac{1}{2} (M_{1,2} + M_{2,3} - M_{1,3}),</mrow>
+            <mrow>\frac{1}{2} (M_{1,3} + M_{2,3} - M_{1,2}),</mrow>
+        </md>
+        <!-- page 316 (PDF 322) -->
+        wenn es ihm aber nicht gelingt (d. h. wenn die zwei anderen koalieren), so erhält er bzw. nur
+        <md>
+            <mrow>-M_{2,3}, \quad -M_{1,3}, \quad -M_{1,2}.</mrow>
+        </md>
+        Eine noch etwas variierte Beschreibung des Sachverhaltes, die vielleicht die prägnanteste ist, ist die folgende:
+    </p>
+    <p xml:id="neumann-1928-IV-3-alpha">
+        <m>\alpha</m>) <em>Eine Partie hat für die Spieler</em> <m>S_1, S_2, S_3</m> <em>die bzw. <q>Grundwerte</q></em>
+        <md>
+            <mrow>v_1 = \frac{1}{3} (M_{1,2} + M_{1,3} - 2 M_{2,3}), \qquad v_2 = \frac{1}{3} (M_{1,2} + M_{2,3} - 2 M_{1,3}),</mrow>
+            <mrow>v_3 = \frac{1}{3} (M_{1,3} + M_{2,3} - 2 M_{1,2}).</mrow>
+        </md>
+        <em>Das ist eine regelrechte Wertung da</em> <m>v_1 + v_2 + v_3 = 0</m> <em>ist.</em>
+    </p>
+    <p xml:id="neumann-1928-IV-3-beta">
+        <m>\beta</m>) <em>Aber über die <q>Grundwerte</q> hinaus besteht für irgend zwei Spieler, die sich gegen den dritten verbünden, die Möglichkeit, je</em> <m>\frac{1}{6} D</m> <em>zu gewinnen, während der dritte (gleichfalls über seinen <q>Grundwert</q> hinaus)</em> <m>\frac{1}{3} D</m> <em>verliert. Dabei ist</em>
+        <md>
+            <mrow>D = M_{1,2} + M_{1,3} + M_{2,3} \gt 0</mrow>
+        </md>
+        <!-- The footnote mark 13) stands at the end of the display; PreTeXt allows no footnote in a display, so it follows the display. --><!-- Original: footnote 13 --><fn xml:id="neumann-1928-fn-13">Es ist übrigens <!-- set on a line of its own in the footnote --><m>v_1 = -M_{2,3} + \frac{1}{3} D</m>, <m>v_2 = -M_{1,3} + \frac{1}{3} D</m>, <m>v_3 = -M_{1,2} + \frac{1}{3} D</m>.</fn>.
+    </p>
+    <p>
+        (Auch der zuerst behandelte Fall <m>D = M_{1,2} + M_{1,3} + M_{2,3} = 0</m> kann in diese Formulierung mit einbezogen werden: <xref ref="neumann-1928-IV-3-alpha" text="custom"><m>\alpha</m>)</xref> ist das dortige Resultat und <xref ref="neumann-1928-IV-3-beta" text="custom"><m>\beta</m>)</xref> fällt wegen <m>D = 0</m> fort.)
+    </p>
+    <p>
+        Man sieht an dieser Lösung sofort: das 3-Personen-Spiel ist etwas wesentlich anderes als das von zwei Personen. Die eigentliche Spielmethode der einzelnen Spieler tritt zurück: sie bietet nichts Neues, da die (unbedingt eintretende) Bildung von Koalitionen das Spiel zu einem 2-Personen-Spiele macht. Aber der Wert der Partie für einen Spieler hängt nicht nur von der Spielregel ab, er wird vielmehr ganz entscheidend dadurch beeinflußt (wenigstens, sobald <m>D \gt 0</m> ist), welche der drei an sich gleichmöglichen Koalitionen <m>S_1, S_2</m>; <m>S_1, S_3</m>; <m>S_2, S_3</m> zustande gekommen ist. Es macht sich geltend, was dem schablonenmäßigen und ganz ausgeglichenen 2-Personen-Spiele noch völlig fremd ist: der Kampf.
+    </p>
+    </paragraphs>
+    </section>
+
+    <!-- Original: V. -->
+    <section xml:id="neumann-1928-sec-V">
+    <title>Ansätze für <m>n \gt 3</m></title>
+    <!-- Original: 1. -->
+    <paragraphs xml:id="neumann-1928-V-1">
+    <title>1</title>
+    <p>
+        Für <m>n \gt 3</m> ist es bis jetzt nicht gelungen, allgemeingültige Resultate zu erzielen. Der beste Wegweiser, der hier zur Verfügung steht, mag die Analogie zu den bereits erledigten Fällen <m>n = 2, 3</m> sein; diese sollen deshalb hier noch einmal zusammengestellt werden:
+    </p>
+    <!-- page 317 (PDF 323) -->
+    <p>
+        <m>n = 2</m>. <em>Es wird definiert:</em>
+        <md>
+            <mrow>M = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p,q} g_1(pq) \xi_p \eta_q</mrow>
+        </md>
+        <!-- The footnote mark 14) stands at the end of this display and again at the end of the display for M_{2,3} below, with one footnote 14; the note covers both, and is attached here, at its first mark.  The footnote follows the display, since PreTeXt allows no footnote in one. --><!-- Original: footnote 14 --><fn xml:id="neumann-1928-fn-14">Die <m>\operatorname{Max}_\xi</m> und <m>\operatorname{Min}_\eta</m> sind zu erstrecken über alle Systeme von Wahrscheinlichkeiten, d. h. wir verlangen <!-- set on lines of their own in the footnote --><m>\text{alle } \xi_p \geqq 0,\ \sum_p \xi_p = 1</m>; <m>\text{alle } \xi_{pq} \geqq 0,\ \sum_{pq} \xi_{pq} = 1</m>; usw. und analog <m>\text{alle } \eta_p \geqq 0,\ \sum_p \eta_p = 1</m>; usw.</fn>.
+        <!-- The page prints "Parue", its t and i broken; read as "Partie". --><em>Das Spiel hat für die Spieler</em> <m>S_1, S_2</m> <em>die bzw. Werte</em> <m>M</m>, <m>-M</m> <em>pro Partie.</em>
+    </p>
+    <p>
+        <m>n = 3</m>. <em>Es wird definiert:</em>
+        <md>
+            <mrow>M_{1,2} \amp = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p,q,r} (g_1(pqr) + g_2(pqr)) \xi_{pq} \eta_r</mrow>
+            <mrow>M_{1,3} \amp = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p,q,r} (g_1(pqr) + g_3(pqr)) \xi_{pr} \eta_q</mrow>
+            <!-- The page prints "p, q, r," under the sum, with a trailing comma; the repeated footnote mark 14) at the end of this line is not printed again (see the note at its first mark). -->
+            <mrow>M_{2,3} \amp = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p,q,r} (g_2(pqr) + g_3(pqr)) \xi_{qr} \eta_p</mrow>
+            <mrow>D \amp = M_{1,2} + M_{1,3} + M_{2,3}.</mrow>
+        </md>
+        <em>Es ist</em> <m>D \geqq 0</m>, <em>und es sind zwei Fälle zu unterscheiden, je nachdem, ob</em> <m>D = 0</m> <em>oder</em> <m>D \gt 0</m> <em>ist.</em>
+    </p>
+    <p>
+        <m>D = 0</m>. <em>In diesem Falle hat das Spiel für</em> <m>S_1, S_2, S_3</m> <em>die bzw. Werte</em> <m>-M_{2,3}</m>, <m>-M_{1,3}</m>, <m>-M_{1,2}</m> <em>pro Partie.</em>
+    </p>
+    <p>
+        <m>D \gt 0</m>. <em>In diesem Falle hat das Spiel für</em> <m>S_1, S_2, S_3</m> <em>die bzw. <q>Grundwerte</q></em> <m>-M_{2,3} + \frac{1}{3} D</m>, <m>-M_{1,3} + \frac{1}{3} D</m>, <m>-M_{1,2} + \frac{1}{3} D</m> <em>pro Partie. Zu den <q>Grundwerten</q> ist aber noch ein weiteres Glied zu addieren, um die richtigen Werte zu erhalten; dieses rührt daher, daß irgend zwei Spieler, die sich gegen den dritten verbünden (einerlei welche zwei!), sich über den <q>Grundwert</q> hinaus noch einen Gewinn von je</em> <m>\frac{1}{6} D</m> <em>pro Partie verschaffen können, während der dritte Spieler</em> <m>\frac{1}{3} D</m> <em>pro Partie (über seinen Grundwert hinaus) verliert.</em>
+    </p>
+    <p>
+        Aus dieser Zusammenstellung sieht man klar: der Fall <m>n = 2</m> und der Fall <m>n = 3</m>, <m>D = 0</m> gehören zum selben Typus. Dagegen repräsentiert der Fall <m>n = 3</m>, <m>D \gt 0</m> (wie bereits am Schlusse von <xref ref="neumann-1928-sec-IV" text="custom">IV</xref> festgestellt wurde) einen neuen Typus. Wir wollen diese zwei Typen als den eindeutigen bzw. den symmetrisch-mehrdeutigen bezeichnen; es ist wohl zu erkennen, was mit diesen Benennungen gemeint ist.
+    </p>
+    <p>
+        Besteht nun Aussicht, daß sich auch für <m>n \gt 3</m> alle Gesellschaftsspiele auf diese zwei Typen bringen lassen? Oder hat man mit der Möglichkeit neuer Komplikationen zu rechnen? Es wäre insbesondere das Auftreten von asymmetrisch-mehrdeutigen Typen ins Auge zu fassen, d. h. von solchen, bei denen die entscheidenden Koalitions-Möglichkeiten nicht mehr
+        <!-- page 318 (PDF 324) -->
+        symmetrisch über alle Spieler verteilt sind. (Bei <m>n = 3</m> ist das ja nicht der Fall: die eventuellen Asymmetrien der Spielregel gehen völlig in den <q>Grundwerten</q> der drei Spieler auf, zur Koalitionsbildung aber sind alle Spieler gleichfähig: denn alle drei Koalitionen <m>S_1, S_2</m>; <m>S_1, S_3</m>; <m>S_2, S_3</m> kommen gleichmäßig in Betracht.) Diese Frage soll im folgenden etwas näher betrachtet werden.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 2. -->
+    <paragraphs xml:id="neumann-1928-V-2">
+    <title>2</title>
+    <p>
+        Um ein allgemeines <m>n</m>-Personen-Spiel zu charakterisieren, führen wir die folgenden Konstanten ein:
+        <md>
+            <!-- As printed: the last index of η lacks its p, "η_{p_{ν_1}, ..., ν_{n-k}}". -->
+            <mrow>M_{\{\mu_1, \mu_2, \ldots, \mu_k\}} = \operatorname{Max}_\xi \operatorname{Min}_\eta \sum_{p_1=1}^{\Sigma_1} \sum_{p_2=1}^{\Sigma_2} \ldots</mrow>
+            <mrow>\sum_{p_n=1}^{\Sigma_n} (g_{\mu_1}(p_1, \ldots, p_n) + \ldots + g_{\mu_k}(p_1, \ldots, p_n)) \xi_{p_{\mu_1}, \ldots, p_{\mu_k}} \eta_{p_{\nu_1}, \ldots, \nu_{n-k}},</mrow>
+        </md>
+        wobei <m>\mu_1, \mu_2, \ldots, \mu_k</m> irgendwelche <m>k</m> verschiedene unter den Zahlen <m>1, 2, \ldots, n</m> sind und <m>\nu_1, \nu_2, \ldots, \nu_{n-k}</m> die übrigen (<m>\operatorname{Max}_\xi</m> ist zu nehmen für alle <m>\xi_{p_{\mu_1}, \ldots, p_{\mu_k}} \geqq 0</m>, <m>\sum \xi_{p_{\mu_1}, \ldots, p_{\mu_k}} = 1</m>, und <m>\operatorname{Min}_\eta</m> für alle <!-- As printed: the η here carry no p in their indices. --><m>\eta_{\nu_1, \ldots, \nu_{n-k}} \geqq 0</m>, <m>\sum \eta_{\nu_1, \ldots, \nu_{n-k}} = 1</m>). <m>M_{\{\mu_1, \mu_2, \ldots, \mu_k\}}</m> ist offenbar diejenige Summe, deren Gewinn pro Partie die koalierten Spieler <m>S_{\mu_1}, \ldots, S_{\mu_k}</m> gegen die koalierten Spieler <m>S_{\nu_1}, \ldots, S_{\nu_{n-k}}</m> erzwingen können (das Spiel ist ja nur ein 2-Personen-Spiel).
+    </p>
+    <p>
+        Offenbar ist <m>M_{\{\,\}} = 0</m>. Ferner folgt aus unserem Satze über 2-Personen-Spiele, daß <m>M_{\{\mu_1, \ldots, \mu_k\}} = -M_{\{\nu_1, \ldots, \nu_{n-k}\}}</m> ist. Schließlich seien <m>\mu_1, \ldots, \mu_k</m>; <m>\nu_1, \ldots, \nu_l</m>; <m>\varrho_1, \ldots, \varrho_{n-k-l}</m> drei zueinander komplementäre Teilmengen von <m>1, 2, \ldots, n</m>. Wenn die Spieler <m>S_{\mu_1}, \ldots, S_{\mu_k}</m>, ferner <m>S_{\nu_1}, \ldots, S_{\nu_l}</m> und <m>S_{\varrho_1}, \ldots, S_{\varrho_{n-k-l}}</m> fest koaliert sind, so ist dies ein 3-Personen-Spiel, und es ist (wir versehen die auf dieses letztere Spiel bezüglichen Größen mit einem Akzent)
+        <md>
+            <mrow>M_{1,2}' \amp = M_{\{\mu_1, \ldots, \mu_k, \nu_1, \ldots, \nu_l\}}</mrow>
+            <!-- As printed: the label of this line reads M'_{2,3}, the same as the next line (for M'_{1,3}).  See the notes. -->
+            <mrow>M_{2,3}' \amp = M_{\{\mu_1, \ldots, \mu_k, \varrho_1, \ldots, \varrho_{n-k-l}\}} = -M_{\{\nu_1, \ldots, \nu_l\}},</mrow>
+            <mrow>M_{2,3}' \amp = M_{\{\nu_1, \ldots, \nu_l, \varrho_1, \ldots, \varrho_{n-k-l}\}} = -M_{\{\mu_1, \ldots, \mu_k\}}.</mrow>
+        </md>
+        Nach unseren Resultaten über 3-Personen-Spiele ist aber
+        <md>
+            <mrow>M_{1,2}' + M_{1,3}' + M_{2,3}' \geqq 0,</mrow>
+        </md>
+        d. h.
+        <md>
+            <mrow>M_{\{\mu_1, \ldots, \mu_k, \nu_1, \ldots, \nu_l\}} \geqq M_{\{\mu_1, \ldots, \mu_k\}} + M_{\{\nu_1, \ldots, \nu_l\}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Zusammenfassend kann also gesagt werden:
+    </p>
+    <p>
+        <em>Ein gegebenes</em> <m>n</m><em>-Personen-Spiel ordnet jeder Teilmenge</em> <m>\mu_1, \mu_2, \ldots, \mu_k</m> <em>von</em> <m>1, 2, \ldots, n</m> <em>eine Konstante</em> <m>M_{\{\mu_1, \ldots, \mu_k\}}</m> <em>zu (nämlich diejenige Summe, deren Gewinn pro Partie die Koalition der Spieler</em> <m>S_{\mu_1}, \ldots, S_{\mu_k}</m> <em>gegen die Koalition der übrigen erzwingen kann). Das System der Konstanten</em> <m>M_{\{\mu_1, \ldots, \mu_k\}}</m> <em>erfüllt stets die folgenden drei Bedingungen:</em>
+        <!-- page 319 (PDF 325) -->
+        <ol marker="1.">
+            <li xml:id="neumann-1928-V-2-cond-1"><m>M_{\{\,\}} = 0</m>.</li>
+            <li xml:id="neumann-1928-V-2-cond-2"><m>M_{\{\mu_1, \ldots, \mu_k\}} + M_{\{\nu_1, \ldots, \nu_{n-k}\}} = 0</m>, <em>wenn</em> <m>\mu_1, \ldots, \mu_k</m> und <m>\nu_1, \ldots, \nu_{n-k}</m> <em>komplementäre Teilmengen von</em> <m>1, 2, \ldots, n</m> <em>sind.</em></li>
+            <li xml:id="neumann-1928-V-2-cond-3"><m>M_{\{\mu_1, \ldots, \mu_k, \nu_1, \ldots, \nu_l\}} \geqq M_{\{\mu_1, \ldots, \mu_k\}} + M_{\{\nu_1, \ldots, \nu_l\}}</m>, wenn <m>\mu_1, \ldots, \mu_k</m> und <m>\nu_1, \ldots, \nu_l</m> <!-- The letters of "elementfremde" and the s of "sind" are damaged in the print. --><em>elementfremde Teilmengen von</em> <m>1, 2, \ldots, n</m> <em>sind</em><!-- Original: footnote 15 --><fn xml:id="neumann-1928-fn-15">Inhaltlich ist diese Behauptung ebenso klar, wie die in <xref ref="neumann-1928-fn-12" text="custom">Fußnote 12) S. 313</xref><!-- the page sets the 12) as a superscript footnote numeral --> betrachtete.</fn>.</li>
+        </ol>
+    </p>
+    <p>
+        Es ist nicht schwer, die Umkehrung zu beweisen, d. h. zu jedem System von Zahlen <m>M_{\{\mathfrak{M}\}}</m> (<m>\mathfrak{M}</m> durchläuft alle <m>2^n</m> Teilmengen von <m>1, 2, \ldots, n</m>), das den Bedingungen <xref ref="neumann-1928-V-2-cond-1" text="custom">1.</xref><mdash/><xref ref="neumann-1928-V-2-cond-3" text="custom">3.</xref> genügt, ein Gesellschaftsspiel anzugeben, bei dem die genannten Konstanten eben diese Werte <m>M_{\{\mathfrak{M}\}}</m> haben. Wir sehen davon ab, hier ein solches Beispiel <mdash/> das keineswegs tiefliegend ist <mdash/> durchzudiskutieren.
+    </p>
+    </paragraphs>
+
+    <!-- Original: 3. -->
+    <paragraphs xml:id="neumann-1928-V-3">
+    <title>3</title>
+    <p>
+        Ich glaube die Vermutung aussprechen zu dürfen, daß die Wert- und Koalitionsverhältnisse bei einem Gesellschaftsspiele durch diese <m>2^n</m> Konstanten allein bestimmt sind. Für <m>n = 2, 3</m> ist das, wie wir sahen, der Fall<!-- Original: footnote 16 --><fn xml:id="neumann-1928-fn-16">Es ist für <m>n = 2</m> <!-- set on a line of its own in the footnote --><m>M_{\{\,\}} = 0</m>, <m>M_{\{1\}} = M</m>, <m>M_{\{2\}} = -M</m>, <m>M_{\{1,2\}} = 0</m>; und für <!-- the n is damaged in the print --><m>n = 3</m> <!-- set on two lines of their own in the footnote --><m>M_{\{\,\}} = 0</m>, <m>M_{\{1\}} = -M_{2,3}</m>, <m>M_{\{2\}} = -M_{1,3}</m>, <m>M_{\{3\}} = -M_{1,2}</m>, <m>M_{\{1,2\}} = M_{1,2}</m>, <m>M_{\{1,3\}} = M_{1,3}</m>, <m>M_{\{2,3\}} = M_{2,3}</m>, <m>M_{\{1,2,3\}} = 0</m>.</fn>, für <m>n \gt 3</m> steht der allgemeine Beweis noch aus. Denn während bei <m>n = 2</m> überhaupt nicht koaliert werden kann und bei <m>n = 3</m> nur auf eine Art (nämlich <q>zwei gegen einen</q>), wachsen die Möglichkeiten für <m>n = 3</m> rasch an: schon bei <m>n = 4</m> muß man entscheiden, ob Koalitionen <q>drei gegen einen</q> oder <q>zwei gegen zwei</q> sich bilden werden, d. h. bei welchen Bündnissen die daran beteiligten Spieler die besten Chancen haben werden. Bei <m>n = 4</m> gelingt noch die Diskussion der Hauptfälle (allein auf Grund der <m>M_{\{\mathfrak{M}\}}</m>!), aber eine befriedigende allgemeine Theorie fehlt zur Zeit noch.
+    </p>
+    <p>
+        Wenn unsere Vermutung richtig ist, so haben wir damit alle Gesellschaftsspiele auf eine letzte natürliche Normalform gebracht: jedes System von <m>2^n</m> Konstanten <m>M_{\{\mathfrak{M}\}}</m>, die den Bedingungen <xref ref="neumann-1928-V-2-cond-1" text="custom">1.</xref><mdash/><xref ref="neumann-1928-V-2-cond-3" text="custom">3.</xref> genügen, stellt eine Klasse <q>taktisch äquivalenter</q> Gesellschaftsspiele vor<!-- Original: footnote 17, printed on pages 319 and 320; the line "(Fortsetzung der Fußnote 17 auf nächster Seite.)" at the foot of page 319 is a printer's note and is not transcribed. --><fn xml:id="neumann-1928-fn-17">Eine gewisse Normierungsmöglichkeit für die <m>M_{\{\mathfrak{M}\}}</m> besteht noch darin, daß man, in Analogie zu den <q>Werten</q> (einer Partie) für <m>n = 2</m> und den <q>Grundwerten</q> für <m>n = 3</m>, <q>Grundwerte</q> <m>v_1, v_2, \ldots, v_n</m> für die Spieler <m>S_1, S_2, \ldots, S_n</m> einführt. Für den darüber hinausgehenden Teil des Spieles erhält man dann natürlich die neuen Konstanten <!-- set on a line of its own in the footnote; the letter after "in" under the sum is a blot at this size, read as 𝔐 (see the notes) --><m>M_{\{\mathfrak{M}\}}^* = M_{\{\mathfrak{M}\}} - \sum_{p \text{ in } \mathfrak{M}} v_p</m>. <!-- page 320 (PDF 326) --> Man wählt die <m>v_p</m> zweckmäßigerweise so, daß <!-- set on a line of its own in the footnote --><m>M_{\{1\}}^* = M_{\{2\}}^* = \ldots = M_{\{n\}}^*</m>, <m>v_1 + v_2 + \ldots + v_n = 0</m> ist, d. h. jeder Spieler für sich allein gleichstark ist, und nur in den Koalitionsmöglichkeiten Unterschiede bestehen. <!-- New paragraph in the original: --> (Aus <xref ref="neumann-1928-V-2-cond-1" text="custom">1.</xref><mdash/><xref ref="neumann-1928-V-2-cond-3" text="custom">3.</xref> folgert man leicht, daß der gemeinsame Wert der <!-- set on a line of its own in the footnote --><m>M_{\{1\}}^*, M_{\{2\}}^*, \ldots, M_{\{n\}}^* \leqq 0</m> ist; wenn er <m>= 0</m> ist, so sind alle <m>M_{\mathfrak{M}}^* = 0</m>, d. h. das Spiel <mdash/> nach Auszahlung der <q>Grundwerte</q> <mdash/> eindeutig. Er gibt somit eine Art Maß für die Mehrdeutigkeit des Spieles, d. h. die taktischen Möglichkeiten, die es bietet).</fn>.
+    </p>
+    <!-- page 320 (PDF 326) -->
+    <p>
+        Zum Schlusse möchte ich noch bemerken, daß in einem demnächst erscheinenden Nachtrage eine numerische Berechnung von einigen bekannten 2-Personen-Spielen erfolgen soll (Poker, allerdings mit gewissen schematisierenden Vereinfachungen, Bakkarat). Die Übereinstimmung der dabei herauskommenden Resultate mit den bekannten Faustregeln der Spieler (so z. B. der Beweis der Notwendigkeit des <q>Bluffens</q> beim Poker) kann als eine empirische Bestätigung der Resultate unserer Theorie angesehen werden.
+    </p>
+    <p>
+        (Eingegangen am 24. 7. 1927.)
+    </p>
+    </paragraphs>
+    </section>
 </chapter>
