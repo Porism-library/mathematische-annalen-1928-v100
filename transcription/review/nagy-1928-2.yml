@@ -1,0 +1,10 @@
+entry: nagy-1928-2
+decisions:
+  - pdf_page: 192
+    where: "§ 6, Satz XVI, first line (\"Maximal-Klassen-index\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi: the letter after 'Maxi' is an italic m whose first stroke is thin and lightly inked, not an n; the word reads 'Maximal', as in Satz XV and XVII on the same page. The transcription matches."
+summary: "The one finding (a possible 'Maxinal' misprint in Satz XVI) is rejected: the page prints 'Maximal' with a faintly inked m, and the transcription already reads that. No changes were made to the entry."
