@@ -1,0 +1,40 @@
+entry: wilson-1928
+decisions:
+  - pdf_page: 558
+    where: "Byline"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'Wilfrid Wilson in Amsterdam'; as in every entry of the book (gruss-1928, hopf-1928), author holds the name and the place is kept in the byline comment, which this entry has."
+  - pdf_page: 558
+    pdf_pages: [558, 559, 560, 561, 562, 563, 566, 567, 577, 584]
+    where: "cited titles in footnotes 2, 4, 8, 10 (three titles), 12, 15, 16, 21, 22, 24, 27, 33, 35, 41, 44, 45"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints every one of these titles in quotation marks („…“ or “…”); the conventions keep a title's quotation marks inside its element, as hopf-1928 does (<articletitle><q>…</q></articletitle>). Added q inside each articletitle/pubtitle. The other titles (Math. Annalen, Analysis Situs, Amsterdam Proceedings, the Acta) are printed without quotes and are unchanged."
+  - pdf_page: 558
+    pdf_pages: [558, 559, 562, 563, 564, 566, 576, 579, 580, 582]
+    where: "repeated footnote marks (notes 3, 7, 9, 13, 24, 27, 33)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "A doubled footnote mark is settled by the standing rules: the note is attached once and the repeated printed mark is recorded in a comment, as done here."
+  - pdf_page: 575
+    where: "(6.10), last words before (6.11)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the page prints 'sufficiently fire,'; the transcription had silently corrected it to 'fine'. Now kept as printed with an As-printed comment."
+  - pdf_page: 584
+    where: "Footnote 45, 'the remarks on p. 598'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The footnote cites Brouwer, Über Jordansche Mannigfaltigkeiten (Math. Annalen 71), p. 324, and 'the remarks on p. 598' are in that same volume 71 (Brouwer's own remarks), not p. 598 of this volume (hopf-1928, printed later than this paper, received 30. 5. 1927). No XREF into this book belongs here."
+summary: "Claude found nothing. Of the Codex findings, the quotation marks printed around cited titles (16 notes, 10 pages) were restored as q inside the title elements, and the silently corrected 'fire' (PDF 575) is now kept as printed with a comment. The byline, the repeated footnote marks and the p. 598 reference were rejected."
