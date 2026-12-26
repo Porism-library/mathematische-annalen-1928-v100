@@ -1,8 +1,233 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="holder-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Der zweite Mittelwertssatz der Integralrechnung für komplexe Größen</title>
+    <!-- Byline as printed: "Von Otto Hölder in Leipzig." -->
     <author>Otto Hölder</author>
+
+    <!-- page 438 (PDF 444) -->
+    <!-- Original: 1. -->
+    <section xml:id="holder-1928-sec-1">
+    <title>Formulierung des Satzes</title>
     <p>
-        Not yet transcribed (printed pages 438-444).
+        Nehmen wir zunächst im reellen Intervall <m>a \ldots b</m> die reelle Funktion <m>f(x)</m> als monoton und beschränkt, <m>\varphi(x)</m> dagegen als eine nur im Riemannschen Sinne integrierbare reelle Funktion an, so kann das Integral
+        <md>
+            <mrow xml:id="holder-1928-eq-1" number="yes">\int_a^b f(x)\, \varphi(x)\, dx \qquad (a \lt b)</mrow>
+        </md>
+        nach dem zweiten Mittelwertssatz in jede der beiden Formen
+        <md>
+            <mrow xml:id="holder-1928-eq-2" number="yes">[f(a+0) - f(b-0)]\, M_1 + f(b-0) \int_a^b \varphi(x)\, dx</mrow>
+        </md>
+        und
+        <md>
+            <mrow xml:id="holder-1928-eq-3" number="yes">f(a+0) \int_a^b \varphi(x)\, dx + [f(b-0) - f(a+0)]\, M_2</mrow>
+        </md>
+        gesetzt werden. Es bedeutet dabei <m>M_1</m> einen Mittelwert aus den Werten, die unter der Bedingung <m>a \leqq x \leqq b</m> von dem Integral
+        <md>
+            <mrow xml:id="holder-1928-eq-4" number="yes">\int_a^x \varphi(\alpha)\, d\alpha</mrow>
+        </md>
+        angenommen werden, und <m>M_2</m> einen Mittelwert aus den von dem Integral
+        <md>
+            <mrow xml:id="holder-1928-eq-5" number="yes">\int_x^b \varphi(\alpha)\, d\alpha</mrow>
+        </md>
+        unter derselben Bedingung angenommenen Werten.
     </p>
+    <p>
+        In dem vorliegenden, reellen Fall kann man
+        <md>
+            <mrow>M_1 = \int_a^{\xi} \varphi(x)\, dx, \qquad M_2 = \int_{\xi'}^b \varphi(x)\, dx</mrow>
+        </md>
+        <!-- page 439 (PDF 445) -->
+        setzen. Führt man diese Ausdrücke in <xref ref="holder-1928-eq-2"/> und <xref ref="holder-1928-eq-3"/> ein, so erkennt man, daß man <m>\xi' = \xi</m> nehmen und die Formeln <xref ref="holder-1928-eq-2"/> und <xref ref="holder-1928-eq-3"/> ineinander umrechnen kann. Man gewinnt daraus dann auch unmittelbar die dritte, symmetrische Gestalt
+        <md>
+            <mrow>f(a+0) \int_a^{\xi} \varphi(x)\, dx + f(b-0) \int_{\xi}^b \varphi(x)\, dx</mrow>
+        </md>
+        der Formel, die am häufigsten erwähnt wird, aber für das Folgende nicht in Betracht kommt.
+    </p>
+    <p>
+        Es scheint nun noch nicht bemerkt worden zu sein, daß der Mittelwertssatz in den beiden Formen <xref ref="holder-1928-eq-2"/> und <xref ref="holder-1928-eq-3"/> auch dann gültig ist, wenn zwar <m>f(x)</m> nach wie vor eine monotone und beschränkte reelle Funktion, aber <m>\varphi(x)</m> eine <em>komplexe</em>, im Riemannschen Sinne integrierbare<fn xml:id="holder-1928-fn-1">Dies soll heißen, daß die aus einer Teilung des Intervalls hervorgehende Summe <m>\sum \Delta_\nu D_\nu</m> für unendliche Verkleinerung der Intervallteile <m>\Delta</m> gegen Null geht, wobei <m>D_\nu</m> die obere Grenze der Absolutbeträge der Differenzen bedeutet für irgend zwei im Intervall <m>\Delta_\nu</m> genommene Werte der Funktion.</fn> Funktion des im <em>reellen</em> Intervall <m>a \ldots b</m> beweglichen Argumentes bedeutet.
+    </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="holder-1928-sec-2">
+    <title>Komplexe Mittelwerte</title>
+    <p>
+        Für diese Verallgemeinerung des Satzes kommt es vor allem darauf an, was unter einem <q>Mittelwert</q> von komplexen Größen zu verstehen ist. Denkt man sich eine Anzahl von komplexen Zahlen <m>\zeta_1, \zeta_2, \ldots, \zeta_n</m>, die zugleich durch Punkte der komplexen Zahlenebene vorgestellt sind, und bildet man aus ihnen mit Hilfe der reell positiven und von Null verschiedenen <q>Gewichte</q> <m>\alpha_1, \alpha_2, \ldots, \alpha_n</m> den Ausdruck
+        <md>
+            <mrow xml:id="holder-1928-eq-6" number="yes">\frac{\alpha_1 \zeta_1 + \alpha_2 \zeta_2 + \ldots + \alpha_n \zeta_n}{\alpha_1 + \alpha_2 + \ldots + \alpha_n},</mrow>
+        </md>
+        so ist dieser durch einen Punkt der komplexen Zahlenebene vorgestellt, der (als innerer oder als Grenzpunkt) dem kleinsten konvexen, um die obigen <m>n</m> Punkte gezogenen Polygon angehört<fn xml:id="holder-1928-fn-2">Die geometrische Deutung, die Schwarz und Fejér einem Satz von Gauß gegeben haben (Gauß, <pubtitle>Werke</pubtitle> 3 (1876), S. 112, Anm.; Fejér, <pubtitle>Comptes Rendus</pubtitle> 145 (1907), S. 460), hat mich hier auf die richtige Auffassung geführt.<!-- The volume number of Gauß's Werke is printed in bold, a worn digit read as 3 (flat top, as the 3 of the date on PDF 450); the OCR has 8. --><!-- XREF: Gauß, Werke 3, not in this book --><!-- XREF: Comptes Rendus 145, not in this book --></fn>.
+    </p>
+    <p>
+        Sind jetzt komplexe Werte
+        <md>
+            <mrow xml:id="holder-1928-eq-7" number="yes">\zeta, \zeta', \zeta'', \ldots</mrow>
+        </md>
+        in eventuell unendlicher Zahl gegeben, deren darstellende Punkte wir uns aber in einem ganz im Endlichen gelegenen Teil der komplexen Zahlenebene denken wollen, so kann man auf folgende Weise ein kleinstes, konvexes
+        <!-- page 440 (PDF 446) -->
+        und abgeschlossenes Gebiet definieren, dem die Punkte <xref ref="holder-1928-eq-7"/> angehören. Man nimmt aus den Werten <xref ref="holder-1928-eq-7"/> irgendwelche: <m>\zeta_1, \zeta_2, \ldots, \zeta_n</m>, in endlicher aber beliebiger Zahl, heraus und bildet aus ihnen mit beliebigen Gewichten den Ausdruck <xref ref="holder-1928-eq-6"/>. Die sämtlichen komplexen Zahlen, die man auf diese Weise erhält, oder denen man durch solche Zahlen unendlich nahe kommen kann, stellen das in der Zahlenebene zu definierende Gebiet vor.
+    </p>
+    <p>
+        Man kann auch geometrisch folgendermaßen definieren:
+        <ol marker="1.">
+            <li>Man geht von den Punkten <xref ref="holder-1928-eq-7"/> aus;</li>
+            <li>so oft zwei Punkte dem Gebiet angehören, fügt man die Punkte ihrer Verbindungsstrecke dem Gebiet hinzu und fährt mit allen neuen Punkten in derselben Weise fort;</li>
+            <li>außer den Punkten, die so erreicht werden, fügt man noch deren Grenzpunkte hinzu.</li>
+        </ol>
+    </p>
+    <p>
+        Daß sich diese geometrische Definition mit der vorigen deckt, ersieht man durch die Überlegung, daß die für <m>n = 2</m> genommene Formel <xref ref="holder-1928-eq-6"/>:
+        <md>
+            <mrow>\frac{\alpha_1}{\alpha_1 + \alpha_2}\, \zeta_1 + \frac{\alpha_2}{\alpha_1 + \alpha_2}\, \zeta_2</mrow>
+        </md>
+        bei passender Wahl der Gewichte <m>\alpha_1</m> und <m>\alpha_2</m> <em>jeden</em> zwischen <m>\zeta_1</m> und <m>\zeta_2</m> auf der Verbindungsstrecke liegenden Punkt vorstellen kann, und daß die Gleichung
+        <md>
+            <mrow>\amp \frac{\alpha_1 \zeta_1 + \alpha_2 \zeta_2 + \ldots + \alpha_n \zeta_n}{\alpha_1 + \alpha_2 + \ldots + \alpha_n}</mrow>
+            <mrow>= \amp \frac{\alpha_1 + \alpha_2 + \ldots + \alpha_{n-1}}{\alpha_1 + \alpha_2 + \ldots + \alpha_n} \cdot \frac{\alpha_1 \zeta_1 + \alpha_2 \zeta_2 + \ldots + \alpha_{n-1} \zeta_{n-1}}{\alpha_1 + \alpha_2 + \ldots + \alpha_{n-1}} + \frac{\alpha_n}{\alpha_1 + \alpha_2 + \ldots + \alpha_n} \cdot \zeta_n</mrow>
+        </md>
+        eine sukzessive Konstruktion des durch <xref ref="holder-1928-eq-6"/> dargestellten Punktes erkennen läßt<fn xml:id="holder-1928-fn-3">Entsprechend der sukzessiven Konstruktion des Schwerpunktes bei <m>n</m> einzelnen Massen.</fn>, während andererseits jede homogene lineare Funktion der betrachteten Art (mit Koeffizienten, die positiv sind und die Summe 1 haben) von solchen linearen Funktionen wieder eine solche lineare Funktion wird.
+    </p>
+    <p>
+        Man erkennt ferner, daß auch die Verbindungsstrecke zweier Grenzpunkte stets vollständig zum Gebiet gehört, da jeder Punkt einer solchen Strecke durch solche Punkte, die erreicht werden, angenähert werden kann. Nun erkennt man auch aus der geometrischen Betrachtung, daß die konstruierte Punktmenge zusammenhängend und konvex<fn xml:id="holder-1928-fn-4">Ich schließe mich hier der Definition von Minkcwski<!-- As printed: "Minkcwski", the fourth letter an open c (or an o with its right side broken), zoomed at 800 dpi on PDF 446. --> an, wonach die Punktmenge (das Gebiet) konvex ist, wenn die ganze (geradlinige) Verbindungsstrecke zweier Punkte der Menge zur Menge gehört.</fn> und wegen der Hinzurechnung der Grenzpunkte abgeschlossen ist, und daß jede die
+        <!-- page 441 (PDF 447) -->
+        vorgegebenen Punkte <xref ref="holder-1928-eq-7"/> enthaltende konvexe und abgeschlossene Punktmenge die jetzt konstruierte Menge enthalten muß. Wir haben also in der Tat das kleinste konvexe und abgeschlossene Gebiet mit den Punkten <xref ref="holder-1928-eq-7"/> definiert. Jede in diesem Gebiet oder auf seiner Grenze gelegene komplexe Zahl soll als <em>Mittelwert</em> aus den Zahlen <xref ref="holder-1928-eq-7"/> in Anspruch genommen werden.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="holder-1928-sec-3">
+    <title>Der Beweis</title>
+    <p>
+        Der formale Teil des Beweises ist so ziemlich derselbe wie im reellen Fall<fn xml:id="holder-1928-fn-5">M. vgl. z. B. meine Ausführungen in den <pubtitle>Göttinger Gelehrten Anzeigen</pubtitle> 1894, S. 519<ndash/>522 oder P. du Bois-Reymond, <pubtitle>Journ. f. d. reine u. angew. Math.</pubtitle> 79 (1875), S. 42. Übrigens dürfte die Anordnung des Textes sich auch im reellen Fall noch mehr empfehlen.<!-- XREF: Göttinger Gelehrte Anzeigen 1894, not in this book --><!-- XREF: Journ. f. d. reine u. angew. Math. 79, not in this book --></fn>. Man betrachtet an Stelle des Integrals <xref ref="holder-1928-eq-1"/> die Summe
+        <md>
+            <!-- The n of the upper limit nu = n - 1 is faint and broken on the page (PDF 447). -->
+            <mrow xml:id="holder-1928-eq-8" number="yes">\sum_{\nu=0}^{\nu=n-1} f(\xi_\nu) \int_{x_\nu}^{x_{\nu+1}} \varphi(x)\, dx.</mrow>
+        </md>
+        Dabei sollen die Grenzen <m>a</m> und <m>b</m> des obigen Integrals auch mit <m>x_0</m> und <m>x_n</m> bezeichnet, und im Intervall von <m>a</m> bis <m>b</m> die Werte <m>x_1, x_2, \ldots, x_{n-1}</m> der Reihe nach eingeschaltet sein, während <m>\xi_0, \xi_1, \xi_2 \ldots \xi_{n-1}</m> Argumentwerte bedeuten, die irgendwie in den einzelnen Teilintervallen liegen. Es wird nun die Summe <xref ref="holder-1928-eq-8"/> durch partielle Summation in
+        <md>
+            <mrow>\sum_{\nu=0}^{\nu=n-2} \left\{(f(\xi_\nu) - f(\xi_{\nu+1})) \sum_{\varrho=0}^{\varrho=\nu} \int_{x_\varrho}^{x_{\varrho+1}} \varphi(x)\, dx\right\} + f(\xi_{n-1}) \sum_{\varrho=0}^{\varrho=n-1} \int_{x_\varrho}^{x_{\varrho+1}} \varphi(x)\, dx,</mrow>
+        </md>
+        d. h. in
+        <md>
+            <!-- UNREADABLE: PDF page 447, the digit of the upper limit n - 2 of the sum in (9) is broken away; 2 supplied, as in the display before it. -->
+            <mrow xml:id="holder-1928-eq-9" number="yes">\sum_{\nu=0}^{n-2} \left\{(f(\xi_\nu) - f(\xi_{\nu+1})) \int_a^{x_{\nu+1}} \varphi(x)\, dx\right\} + f(\xi_{n-1}) \int_a^b \varphi(x)\, dx</mrow>
+        </md>
+        übergeführt. Die Differenz zwischen <xref ref="holder-1928-eq-1"/> und <xref ref="holder-1928-eq-8"/> ist
+        <md>
+            <mrow>\sum_{\nu=0}^{\nu=n-1} \int_{x_\nu}^{x_{\nu+1}} \{(f(x) - f(\xi_\nu))\, \varphi(x)\, dx\}.</mrow>
+        </md>
+    </p>
+    <p>
+        Werden jetzt die Intervallteile unendlich klein gemacht, so wird, wie man aus der Integrabilität der Funktionen erkennt, der Absolutbetrag dieser komplexen Differenz unendlich klein; dasselbe gilt aber auch von der absoluten Differenz zwischen dem zweiten Glied von <xref ref="holder-1928-eq-9"/> und der Größe
+        <md>
+            <mrow>f(b-0) \int_a^b \varphi(x)\, dx.</mrow>
+        </md>
+        Man kommt deshalb zu der Gleichung
+        <!-- page 442 (PDF 448) -->
+        <md>
+            <mrow>\amp \int_a^b f(x)\, \varphi(x)\, dx - f(b-0) \int_a^b \varphi(x)\, dx</mrow>
+            <mrow>= \amp [f(\xi_0) - f(\xi_{n-1})]\, \frac{\displaystyle\sum_{\nu=0}^{n-2} \left\{(f(\xi_\nu) - f(\xi_{\nu+1})) \int_a^{x_{\nu+1}} \varphi(x)\, dx\right\}}{\displaystyle\sum_{\nu=0}^{n-2} (f(\xi_\nu) - f(\xi_{\nu+1}))} + \varepsilon,</mrow>
+        </md>
+        wo
+        <md>
+            <mrow>\lim \varepsilon = 0</mrow>
+        </md>
+        ist für den Fall, daß die Teilintervalle unendlich klein werden<fn xml:id="holder-1928-fn-6">Da mit <m>f(\xi_0) - f(\xi_{n-1})</m> multipliziert und dividiert worden ist, ist vorausgesetzt, daß <m>f(x)</m> nicht im ganzen Innern des Intervalles <m>a \ldots b</m> konstant ist. Im umgekehrten Fall bedürfte aber die Gleichung <xref ref="holder-1928-eq-2"/> keines Beweises.</fn>.
+    </p>
+    <p>
+        Da nun die in eckige Klammer geschlossene Größe dem Wert <m>f(a+0) - f(b-0)</m> unendlich nahe kommt, und der obige Bruch, in dem alle Differenzen, soweit sie von Null verschieden sind, dasselbe Vorzeichen haben, einen Ausdruck von der Form <xref ref="holder-1928-eq-6"/> vorstellt, der aus den Größen
+        <md>
+            <mrow>\zeta_\nu = \int_a^{x_{\nu+1}} \varphi(x)\, dx \qquad (\nu = 0, 1, 2, \ldots, n-2)</mrow>
+        </md>
+        gebildet ist, so kann man in der Tat durch Ausdrücke der genannten Form dem Quotienten
+        <md>
+            <mrow>\frac{\displaystyle\int_a^b f(x)\, \varphi(x)\, dx - f(b-0) \int_a^b \varphi(x)\, dx}{f(a+0) - f(b-0)}</mrow>
+        </md>
+        unendlich nahe kommen. Es ist also dieser Quotient gleich einem Mittelwert <m>M_1</m> aus den, jetzt komplexen, Größen <xref ref="holder-1928-eq-4"/>, womit die Formel <xref ref="holder-1928-eq-2"/> bewiesen ist.
+    </p>
+    <p>
+        Schreibt man die Glieder der Summe <xref ref="holder-1928-eq-8"/> in umgekehrter Ordnung
+        <md>
+            <mrow>\sum_{\nu=n-1}^{\nu=0} f(\xi_\nu) \int_{x_\nu}^{x_{\nu+1}} \varphi(x)\, dx,</mrow>
+        </md>
+        so ergibt die in gewöhnlicher Weise ausgeführte partielle Summation
+        <md>
+            <mrow>\sum_{\nu=n-1}^{\nu=1} \left\{(f(\xi_\nu) - f(\xi_{\nu-1})) \int_{x_\nu}^b \varphi(x)\, dx\right\} + f(\xi_0) \int_a^b \varphi(x)\, dx,</mrow>
+        </md>
+        und man erhält durch die entsprechende Überlegung den Mittelwertssatz in der Form <xref ref="holder-1928-eq-3"/>, in welcher ein Mittelwert der jetzt komplexen Größen <xref ref="holder-1928-eq-5"/> auftritt.
+    </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="holder-1928-sec-4">
+    <title>Beispiel</title>
+    <p>
+        Das folgende Beispiel soll zeigen, daß der eben bewiesene Satz für eine komplexe Funktion <m>\varphi(x)</m> reellen Arguments mehr ergibt als die
+        <!-- page 443 (PDF 449) -->
+        Anwendung des reellen Mittelwertssatzes auf das in den reellen und imaginären Teil gespaltene Integral. Ich nehme
+        <md>
+            <mrow xml:id="holder-1928-eq-10" number="yes">\int_0^{+\infty} \frac{e^{ix}\, dx}{1 + \psi(x)},</mrow>
+        </md>
+        wobei für das reelle, aus der nächsten Nähe von 0 bis <m>+\infty</m> wachsende <m>x</m> die reelle Funktion <m>\psi(x)</m> monoton von 0 bis <m>+\infty</m> wachsen soll. Wenn
+        <md>
+            <mrow>\frac{1}{1 + \psi(x)} = f(x), \qquad e^{ix} = \varphi(x)</mrow>
+        </md>
+        gesetzt wird, sind die Bedingungen des Mittelwertssatzes erfüllt. Ich führe das Integral zunächst nur über den Intervallausschnitt <m>\omega \ldots \omega'</m> <m>(\omega \lt \omega')</m> und erhalte aus der ersten Formulierung <xref ref="holder-1928-eq-2"/> des Mittelwertssatzes die Gleichung
+        <md>
+            <mrow xml:id="holder-1928-eq-11" number="yes">\int_\omega^{\omega'} \frac{e^{ix}\, dx}{1 + \psi(x)} = \left[\frac{1}{1 + \psi(\omega + 0)} - \frac{1}{1 + \psi(\omega' - 0)}\right] M_1 + \frac{1}{1 + \psi(\omega' - 0)} \int_\omega^{\omega'} e^{ix}\, dx,</mrow>
+        </md>
+        wo <m>M_1</m> einen Mittelwert aus den Größen
+        <md>
+            <mrow xml:id="holder-1928-eq-12" number="yes">\int_\omega^x e^{i\alpha}\, d\alpha \qquad (\omega \leqq x \leqq \omega')</mrow>
+        </md>
+        bedeutet. Da nun
+        <md>
+            <mrow>\int_\omega^x e^{i\alpha}\, d\alpha = -i\, (e^{ix} - e^{i\omega})</mrow>
+        </md>
+        ist, erkennt man zunächst, daß alle die Integrale <xref ref="holder-1928-eq-12"/>, und also auch alle ihre Mittelwerte absolut kleiner oder gleich 2 sind. Im Hinblick darauf zeigt aber die Formel <xref ref="holder-1928-eq-11"/>, daß das über den Intervallausschnitt <m>\omega \ldots \omega'</m> geführte Integral mit <m>\omega \to +\infty</m> gegen Null geht, daß somit das Integral <xref ref="holder-1928-eq-10"/> konvergent ist.
+    </p>
+    <p>
+        Jetzt kann man in der Gleichung <xref ref="holder-1928-eq-11"/> den Wert <m>\omega'</m> gegen <m>+\infty</m> gehen lassen. Man erhält, wenn noch <m>\omega = 0</m> gesetzt wird,
+        <md>
+            <mrow xml:id="holder-1928-eq-13" number="yes">\int_0^{+\infty} \frac{e^{ix}\, dx}{1 + \psi(x)} = \overline{M}_1,</mrow>
+        </md>
+        wo nun <m>\overline{M}_1</m> einen Mittelwert aus den Integralen
+        <md>
+            <mrow xml:id="holder-1928-eq-14" number="yes">\int_0^x e^{i\alpha}\, d\alpha = i - i\, e^{ix} \qquad (0 \leqq x \lt +\infty)</mrow>
+        </md>
+        bedeutet.
+    </p>
+    <p>
+        Den Ausdruck <xref ref="holder-1928-eq-14"/> untersuche ich geometrisch. Er ist in der Zahlenebene durch den Vektor vorgestellt, der von dem Punkt <m>i\, e^{ix}</m> des Einheitskreises nach dem Punkt <m>+i</m> hinführt. Denkt man sich nun alle die von
+        <!-- page 444 (PDF 450) -->
+        <m>+i</m> nach den Punkten des Einheitskreises führenden Vektoren (s. <xref ref="holder-1928-fig-1" text="custom">Fig. 1</xref>) von <m>+i</m> aus ins Entgegengesetzte verkehrt und dann dieses ganze System, indem es als ein starres Gebilde betrachtet wird, so parallel verschoben, daß der Punkt <m>+i</m> in den Nullpunkt gebracht wird, so ergeben die Endpunkte der betrachteten Vektoren schließlich die Peripherie des in <xref ref="holder-1928-fig-2" text="custom">Fig. 2</xref> schraffierten Kreises. In diesem Kreis ist uns also jetzt jenes kleinste konvexe Gebiet gegeben. Der komplexe Mittelwert <m>\overline{M}_1</m>, d. h. nach Gleichung <xref ref="holder-1928-eq-13"/> das Integral <xref ref="holder-1928-eq-10"/>, muß sich als ein Punkt der schraffierten Kreisscheibe darstellen. Macht nun der nach diesem Punkt vom Nullpunkt aus gezogene Vektor mit der positiven reellen Achse den Winkel <m>\gamma</m>, so ist <m>2\vartheta \sin\gamma</m> die Länge des Vektors, wobei
+        <md>
+            <mrow>0 \leqq \vartheta \leqq 1, \qquad 0 \leqq \gamma \leqq \pi,</mrow>
+        </md>
+        und es ist unser Integral <xref ref="holder-1928-eq-10"/> durch <m>2\vartheta \sin\gamma\, (\cos\gamma + i \sin\gamma)</m> ausgedrückt.
+    </p>
+
+    <sidebyside widths="40% 45%" margins="5%">
+        <figure xml:id="holder-1928-fig-1">
+            <caption/>
+            <image source="holder-1928-figure-1">
+                <description><p>The unit circle in the complex plane, its centre at the origin 0, with the real axis labelled <q>+reell. A</q> and the point <q>+i</q> marked at the top of the circle on the imaginary axis. From +i five arrows run to points of the circle: one to the upper left part of the circle, three to points of its lower half on the left of the imaginary axis, and one to a point of its lower half on the right.</p></description>
+            </image>
+        </figure>
+        <figure xml:id="holder-1928-fig-2">
+            <caption/>
+            <image source="holder-1928-figure-2">
+                <description><p>A square with corners −1, +1, +1+2i and −1+2i, its lower side on the real axis (<q>+reell. A</q>) and the imaginary axis (<q>+im. A.</q>) through its middle. Inscribed in it is the shaded circle of radius 1 about i, touching the real axis at 0 and the upper side at 2i. A brace marks the diameter from 0 to 2i with the length 2. From 0 a vector, labelled 2ϑ sin γ, runs into the circle at the angle γ with the real axis; its prolongation meets the circle, and the angle γ is marked again at the top, between the imaginary axis and the chord from 2i.</p></description>
+            </image>
+        </figure>
+    </sidebyside>
+
+    <p>
+        Hätte man das Integral <xref ref="holder-1928-eq-10"/> in den reellen und den imaginären Teil zerlegt und auf jeden der Teile den reellen Mittelwertssatz angewendet, so hätte sich nur ergeben, daß der reelle Teil dem Intervall <m>-1 \ldots +1</m>, die imaginäre Koordinate dem Intervall <m>0 \ldots 2</m> angehört<fn xml:id="holder-1928-fn-7">Eine Betrachtung, die der Herleitung der Gleichung <xref ref="holder-1928-eq-13"/> über die Gleichung <xref ref="holder-1928-eq-11"/> hinweg völlig analog ist, zeigt nämlich, daß die Integrale <!-- Displayed in the original; a footnote allows no md. --><m>\displaystyle\int_0^{\infty} \frac{\cos x\, dx}{1 + \psi(z)}, \qquad \int_0^{\infty} \frac{\sin x}{1 + \psi(x)}\, dx</m><!-- UNREADABLE: PDF page 450, the upper limits of both integrals are broken in the print (the first like a small x or a damaged infinity sign, the second two specks); infinity supplied, as the integrals over 0 ... +infinity that the sentence requires. --><!-- As printed: psi(z), with z, in the first denominator; psi(x) in the second. --> beziehungsweise Mittelwerte sind von <!-- Displayed in the original; a footnote allows no md. --><m>\displaystyle\int_0^x \cos\alpha\, d\alpha, \qquad \int_0^x \sin\alpha\, d\alpha,</m> wenn <m>x</m> im Intervall <m>0 \ldots +\infty</m> variiert.</fn>. Hieraus ergäbe sich also bloß, daß das Integral durch einen Punkt der Quadratfläche (<xref ref="holder-1928-fig-2" text="custom">Fig. 2</xref>) vorgestellt ist.
+    </p>
+    <!-- Date of receipt, printed centred at the end of the article. -->
+    <p>
+        (Eingegangen am 29. 3. 1928.)
+    </p>
+    </section>
 </chapter>
