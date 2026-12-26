@@ -1,8 +1,987 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="csillag-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Untersuchungen über die Borelschen Verallgemeinerungen des Picardschen Satzes</title>
+    <!-- Byline as printed: "Von Paul Csillag in Budapest." -->
     <author>Paul Csillag</author>
+
+    <!-- page 367 (PDF 373) -->
+    <introduction xml:id="csillag-1928-einleitung">
+    <!-- Original heading: "Einleitung." (centred, bold, above the first paragraph).  The schema allows no title on an introduction, so the heading is carried by the introduction element itself (as in alexits-1928). -->
     <p>
-        Not yet transcribed (printed pages 367-383).
+        E. Borel betrachtet in einer bekannten Arbeit<fn xml:id="csillag-1928-fn-1"><articletitle>Sur les zéros des fonctions entières</articletitle>, <pubtitle>Acta mathematica</pubtitle> 20.</fn> Identitäten von der Form <m>\sum_{i=1}^{n} a_i(z)\, e^{g_i(z)} = a_0(z)</m>, wo sämtliche Funktionen ganze transzendente Funktionen bedeuten und die <m>a_i(z)</m> überdies <q>schwächer</q> wachsen wie alle Quotienten <m>e^{g_i(z)} / e^{g_k(z)}</m>.
     </p>
+    <p>
+        Sein <mdash/> in strenger Weise durch O. Blumenthal<fn xml:id="csillag-1928-fn-2"><pubtitle>Principes de la théorie des fonctions entières d'ordre infini</pubtitle>. Paris 1910. Vergleiche außerdem: R. Nevanlinna, <articletitle>Einige Eindeutigkeitssätze usw.</articletitle>, <pubtitle>Acta mathematica</pubtitle> 48. Hier wird ein spezieller Fall des Borelschen Satzes bewiesen. Ein Teil des Beweises ist mit den Rechnungen unseres <xref ref="csillag-1928-sec-2" text="custom">§ 2</xref> nahe verwandt.</fn> durchgeführter <mdash/> Beweis zu dem Satze, daß unter diesen Voraussetzungen sämtliche <m>a_i(z)</m> identisch verschwinden, stützt sich wesentlich auf Abschätzungen der Minima ganzer Funktionen auf <em>gewissen</em> Kreisen durch die Modulmaxima eben dieser Funktionen<fn xml:id="csillag-1928-fn-3">Vergleiche dazu: Valiron, <articletitle>Recherches sur le théorème de Picard etc.</articletitle>, <pubtitle>Annales de l'école normale sup.</pubtitle> 39.</fn>.
+    </p>
+    <p>
+        Ich habe gefunden, daß es nicht unzweckmäßig ist, eine andere Tatsache zum Beweise ähnlicher Sätze zu benutzen. Diese Tatsache betrifft die Abschätzung des Quotienten zweier im Einheitskreise regulären analytischen Funktionen auf <em>jedem</em> Kreise, die daselbst auch in bezug auf Vielfachheit dieselben Nullstellen besitzen und im Nullpunkt den Wert Eins haben.
+    </p>
+    <p>
+        Diese Abschätzung lautet:
+        <md>
+            <mrow>\operatorname{Max} \left| \frac{f_1(z)}{f_2(z)} \right|_{|z|=r_1} \lt \left[ \operatorname{Max} |f_1(z)|_{|z|=r_2} \operatorname{Max} |f_2(z)|_{|z|=r_2} \right]^{\frac{2r_1}{r_2-r_1}}</mrow>
+            <mrow>0 \lt r_1 \lt r_2 \lt 1.</mrow>
+        </md>
+    </p>
+    <!-- page 368 (PDF 374) -->
+    <p>
+        Der Beweis dieses Hilfssatzes (<xref ref="csillag-1928-sec-3" text="custom">3.</xref>) gelingt leicht mit Hilfe einer Funktion, die die Herren<!-- The "e" of "Herren" is printed raised and small (PDF 374). --> C. Carathéodory und L. Fejér zum Beweise der Jensenschen Ungleichung benutzt haben<fn xml:id="csillag-1928-fn-4"><pubtitle>Comptes Rendus</pubtitle> 145 (1907).</fn>.
+    </p>
+    <p>
+        Mit Hilfe dieses Hilfssatzes werden wir unter anderem folgende Verallgemeinerung des Borelschen Satzes beweisen:
+    </p>
+    <p>
+        Wir betrachten die ganzen transzendenten Funktionen der komplexen Variablen <m>z</m>:
+        <md>
+            <mrow>g_1(z), g_2(z), \ldots, g_n(z),</mrow>
+            <mrow>a_0(z), a_1(z), a_2(z), \ldots, a_n(z);</mrow>
+        </md>
+        und die Identität zwischen ihnen
+        <md>
+            <mrow>a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z)} = a_0(z);</mrow>
+        </md>
+        ferner die reelle, monoton ins Unendliche wachsende Funktion der reellen Variablen <m>\varrho = |z|</m>
+        <md>
+            <mrow>g^+(\varrho) = g_1^+(\varrho) + g_2^+(\varrho) + \dots + g_n^+(\varrho),</mrow>
+        </md>
+        wo <m>g_i^+(\varrho)</m> das Maximum des Realteiles von <m>g_i(z)</m> auf dem Kreise <m>|z| = \varrho</m> bedeutet.
+    </p>
+    <p>
+        Wir setzen voraus, daß die Funktionen <m>a_i(z)</m> <m>(i = 1, 2, \ldots, n)</m> durch <m>g^+(\varrho)</m> abschätzbar sind<fn xml:id="csillag-1928-fn-5">Dieser in (<xref ref="csillag-1928-sec-1" text="custom">1.</xref>) näher ausgeführte Begriff der Abschätzbarkeit ist im wesentlichen mit den Borel-Blumenthalschen Begriffen identisch. Er ist aber vielleicht den aus den Cauchyschen Integralsätzen stammenden Abschätzungen leichter anzupassen.</fn>, d. h. es gäbe eine positive Zahl <m>\delta \lt 1</m>, so daß für jedes positive <m>\varrho</m> und <m>\varepsilon \leqq \varrho</m>
+        <md>
+            <mrow>\log \sum_{i=0}^{n} \operatorname{Max} |a_i(z)|_{|z|=\varrho} \lt \left[ \frac{\varrho\, g^+(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Behauptung unseres Hauptresultats ist, daß unter diesen Voraussetzungen konstante Zahlen <m>c_1, c_2, \ldots, c_n</m> existieren, die nicht alle verschwinden, und für die in <m>z</m> identisch
+        <md>
+            <mrow>\sum_{i=1}^{n} c_i\, a_i(z)\, e^{g_i(z)} = 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir verallgemeinern diesen Satz für Funktionen, die eine isolierte wesentlich singuläre Stelle haben (<xref ref="csillag-1928-sec-7" text="custom">7.</xref>) und für Funktionen, die im Einheitskreis regulär sind und daselbst genügend schnell wachsen (<xref ref="csillag-1928-sec-8" text="custom">8.</xref>). Wir deduzieren aus unserem Satze als Korollar den Satz des Herrn E. Borel (<xref ref="csillag-1928-sec-5" text="custom">5.</xref>) und Verallgemeinerungen gewisser Sätze von Herrn G. Pólya (<xref ref="csillag-1928-sec-6" text="custom">6.</xref>)<fn xml:id="csillag-1928-fn-6">W. Saxer, <articletitle><q>Über die Picardschen Ausnahmewerte sukzessiver Derivierten</q></articletitle>. Ausführung Pólyascher Beweisideen. <pubtitle>Math. Zeitschr.</pubtitle> 17. Außerdem: W. Saxer, <articletitle><q>Sur les valeurs exceptionelles des dérivées successives des fonctions meromorphes</q></articletitle>, <pubtitle>Compt. Rend.</pubtitle> 182 (1926).</fn>. Wir
+        <!-- page 369 (PDF 375) -->
+        hoffen binnen kurzem auf andere Anwendungen unserer Methode, insbesondere des Hilfssatzes (<xref ref="csillag-1928-sec-3" text="custom">3.</xref>), an anderer Stelle zurückzukommen.
+    </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="csillag-1928-sec-1">
+    <title>Funktionenfamilien, die zu einer monoton wachsenden Funktion gehören</title>
+    <p>
+        Wir untersuchen in dieser Arbeit hauptsächlich ganze transzendente Funktionen, und außerdem solche analytische Funktionen, die im Einheitskreise regulär sind.
+    </p>
+    <p>
+        Um beide Fälle zusammenzufassen, bezeichnen wir mit <m>r</m> die Einheit oder <m>+\infty</m>.
+    </p>
+    <p>
+        Wir bezeichnen außerdem mit
+        <md>
+            <mrow>\varrho \lt r, \quad \varepsilon \leqq \varrho, \quad \delta \lt 1</mrow>
+        </md>
+        positive Zahlen, mit <m>z</m> eine komplexe Variable, mit <m>f(z)</m> eine für <m>|z| \lt r</m> regulär-analytische Funktion, mit <m>M(\varrho)</m> eine für <m>0 \lt \varrho \lt r</m> positive monoton wachsende Funktion, für die erstens
+        <md>
+            <mrow xml:id="csillag-1928-eq-1-1">\lim_{\varrho=r} M(\varrho) = +\infty, \tag{1.1}</mrow>
+        </md>
+        zweitens
+        <md>
+            <!-- The label is printed "(1.2.)", with a final period; it is cited as "(1.2)". -->
+            <mrow xml:id="csillag-1928-eq-1-2">\liminf_{\varrho=r} \frac{M(\varrho)}{\varrho} \gt 0 \tag{1.2.}</mrow>
+        </md>
+        ist. [Die Bedingung <xref ref="csillag-1928-eq-1-2" text="custom">(1.2)</xref> besagt <xref ref="csillag-1928-eq-1-1" text="custom">(1.1)</xref> gegenüber nur dann etwas Neues, wenn <m>r = \infty</m> ist.]
+    </p>
+    <p>
+        Wir sagen, daß <m>f(z)</m> zu <m>M(\varrho)</m> <em>gehört</em> oder durch <m>M(\varrho)</m> <em>abschätzbar</em> ist, wenn für feste <m>\delta \lt 1</m>, <m>r \gt \varrho_0 \gt 0</m> und für jedes <m>\varrho \gt \varrho_0</m>, <m>\varepsilon \leqq \varrho</m>, <m>\varrho + \varepsilon \lt r</m>
+        <md>
+            <mrow xml:id="csillag-1928-eq-1-3">\log \operatorname*{Max}_{|z|=\varrho} |f(z)| \leqq \left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}. \tag{1.3}</mrow>
+        </md>
+    </p>
+    <p>
+        Daß wir <q><m>\delta</m></q> fest nennen, besagt genauer folgendes: <m>\delta</m> ist eine nur von der Natur der Funktionen <m>f(z)</m> und <m>M(\varrho)</m> abhängender echter Bruch. Eine Aussage: aus der Abschätzbarkeit von <m>f(z)</m> folgt die von <m>g(z)</m>, bedeutet also nur, daß aus der Ungleichheit <xref ref="csillag-1928-eq-1-3" text="custom">(1.3)</xref> folgt für <m>\varrho \gt \varrho_0'</m>, <m>\varepsilon \lt \varrho</m> bei einem <m>\delta' \lt 1</m> (wo <m>\delta'</m> vielleicht größer ist als <m>\delta</m>)
+        <md>
+            <mrow>\log \operatorname*{Max}_{|z|=\varrho} |g(z)| \leqq \left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta'}.</mrow>
+        </md>
+    </p>
+    <p>
+        Dieser Begriff von Abschätzbarkeit hat folgende Eigenschaften:
+    </p>
+    <p>
+        a) Eine Konstante gehört zu einer beliebigen <m>M(\varrho)</m>.
+    </p>
+    <p>
+        b) Wenn <m>f_1(z)</m> und <m>f_2(z)</m> zu <m>M(\varrho)</m> gehören, so gehören <m>f_1(z) + f_2(z)</m>, <m>f_1(z) f_2(z)</m> ebenfalls zu <m>M(\varrho)</m>.
+    </p>
+    <!-- page 370 (PDF 376) -->
+    <p>
+        c) Aus a) und b) folgt: Wenn <m>f_1(z), f_2(z), \ldots, f_n(z)</m> zu <m>M(\varrho)</m> gehören, so gehört jede ganze rationale Funktion von diesen Funktionen ebenfalls zu <m>M(\varrho)</m>.
+    </p>
+    <p>
+        d) Wenn <m>f(z)</m> zu <m>M(\varrho)</m> gehört, so gehört auch <m>f'(z)</m> zu <m>M(\varrho)</m>.
+    </p>
+    <proof xml:id="csillag-1928-proof-d">
+        <p>
+            <md>
+                <mrow>\operatorname{Max} |f'(z)|_{|z|=\varrho} \amp = \frac{1}{2\pi} \operatorname{Max} \left| \int\limits_{|t|=\varrho+\frac{\varepsilon}{2}} \frac{f(t)\, dt}{(t-z)^2} \right|_{|z|=\varrho}</mrow>
+                <mrow>\amp \leqq \frac{4\left(\varrho+\frac{\varepsilon}{2}\right)}{\varepsilon^2} \operatorname{Max} |f(z)|_{|z|=\varrho+\frac{\varepsilon}{2}}</mrow>
+            </md>
+            und weiter nach <xref ref="csillag-1928-eq-1-3" text="custom">(1.3)</xref>, wenn wir statt <m>\varrho</m> und <m>\varepsilon</m> <m>\varrho + \frac{\varepsilon}{2}</m> und <m>\frac{\varepsilon}{2}</m> setzen,
+            <md>
+                <mrow>\operatorname{Max} |f'(z)|_{|z|=\varrho} \leqq \frac{4\left(\varrho+\frac{\varepsilon}{2}\right)}{\varepsilon^2}\, e^{\left[ \frac{2\left(\varrho+\frac{\varepsilon}{2}\right) M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}</mrow>
+            </md>
+            folglich wegen <m>\varrho \gt \frac{1}{2}</m> und <m>\frac{\varrho}{\varepsilon} \gt 1</m> für ein gewisses positives <m>\kappa</m>
+            <md>
+                <mrow>\lt 6 \left(\frac{\varrho}{\varepsilon}\right)^2 e^{\left[ \frac{3\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}} \lt e^{\kappa \left(\frac{\varrho}{\varepsilon}\right)^{\delta} + 3^{\delta} \left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}</mrow>
+            </md>
+            und weiter wegen <xref ref="csillag-1928-eq-1-1" text="custom">(1.1)</xref> für ein geeignetes positives <m>\kappa_1</m>
+            <md>
+                <mrow>\lt e^{\kappa_1 \left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}</mrow>
+            </md>
+            für genügend große <m>\varrho</m> wegen <xref ref="csillag-1928-eq-1-1" text="custom">(1.1)</xref>
+            <md>
+                <mrow>\lt e^{\left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta_1}}, \quad \delta_1 = \delta + (1-\delta)\delta \lt 1.</mrow>
+            </md>
+        </p>
+    </proof>
+    <p>
+        e) Wenn <m>f(z)</m> zu <m>M(\varrho)</m> gehört, so gehören nach d) alle Derivierten von <m>f(z)</m> zu <m>M(\varrho)</m>.
+    </p>
+    <p>
+        f) Aus c) und e) folgt: Wenn die Funktionen <m>f_1(z), f_2(z), \ldots, f_n(z)</m> zu <m>M(\varrho)</m> gehören, so ist jedes Polynom, welches aus diesen Funktionen und aus ihren Derivierten gebildet ist, durch <m>M(\varrho)</m> abschätzbar.
+    </p>
+    <p>
+        g) Wenn <m>f^+(\varrho)</m> das Maximum des Realteiles von <m>f(z)</m> auf dem Kreise <m>|z| = \varrho</m> bezeichnet und <m>f(z)</m> von solcher Beschaffenheit ist, daß <m>\lim\limits_{\varrho=r} f^+(\varrho) = \infty</m>, so ist <m>f(z)</m> durch <m>M(\varrho) = f^+(\varrho)</m> abschätzbar, und zwar für ein beliebig kleines <m>\delta</m>.
+    </p>
+    <p>
+        h) Aus den Beweisen erhellt, daß die Eigenschaften a)<ellipsis/>g) der Abschätzbarkeit bestehen bleiben, wenn wir den Begriff dahin modifizieren,
+        <!-- page 371 (PDF 377) -->
+        daß wir <xref ref="csillag-1928-eq-1-3" text="custom">(1.3)</xref> nicht für eine feste Zahl <m>\delta \lt 1</m>, sondern für beliebig kleine <m>\delta</m> postulieren.
+    </p>
+    <p>
+        i) Wenn <m>M_1(\varrho) \lt M_2(\varrho)</m> für <m>0 \lt \varrho \lt r</m>, so ist jede Funktion, die durch <m>M_1(\varrho)</m> abschätzbar ist, auch durch <m>M_2(\varrho)</m> abschätzbar.
+    </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="csillag-1928-sec-2">
+    <title>Die linearen Identitäten von der Form: <m>a_1 e^{g_1} + a_2 e^{g_2} + \dots + a_n e^{g_n} = a</m></title>
+    <p>
+        Wir betrachten die für <m>|z| \lt r</m> regulär-analytischen Funktionen
+        <md>
+            <mrow xml:id="csillag-1928-eq-2-1">a_0(z), a_1(z), a_2(z), \ldots, a_n(z), \tag{2.1}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="csillag-1928-eq-2-2">g_1(z), g_2(z), \ldots, g_n(z). \tag{2.2}</mrow>
+        </md>
+    </p>
+    <p>
+        Wir betrachten außerdem die reelle Funktion
+        <md>
+            <mrow xml:id="csillag-1928-eq-2-3">g(\varrho) = g_1^+(\varrho) + g_2^+(\varrho) + \dots + g_n^+(\varrho). \tag{2.3}</mrow>
+        </md>
+        <m>g_i^+(\varrho)</m> bedeutet wie in (<xref ref="csillag-1928-sec-1" text="custom">1.</xref>) das Maximum des Realteiles von <m>g_i(z)</m>.
+    </p>
+    <p>
+        Wir setzen voraus, daß die Funktionen <m>a_i(z)</m> zu <m>g(\varrho)</m> gehören, und daß die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref>, <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref> der Identität
+        <md>
+            <!-- As printed: the last exponent reads g_n(z_1), with a subscript 1 on its argument (PDF 377). -->
+            <mrow xml:id="csillag-1928-eq-2-4">a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z_1)} = a_0(z) \tag{2.4}</mrow>
+        </md>
+        genügen.
+    </p>
+    <p>
+        Differenzieren wir <xref ref="csillag-1928-eq-2-4" text="custom">(2.4)</xref> <m>n - 1</m>-mal, so bekommen wir <m>n - 1</m> weitere Identitäten
+        <md>
+            <mrow xml:id="csillag-1928-eq-2-5">\sum_{l=1}^{n} a_l^{(i)}(z)\, e^{g_l(z)} = a_0^{(i)}(z) \qquad (i = 1, 2, \ldots, n-1), \tag{2.5}</mrow>
+        </md>
+        wo die <m>a_l^{(i)}(z)</m> Polynome sind, in denen als Variable die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref>, <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref> und ihre Derivierten figurieren.
+    </p>
+    <p>
+        Da die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref> laut Voraussetzung, die Funktionen <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref> laut (<xref ref="csillag-1928-sec-1" text="custom">1.</xref>) Eigenschaft g) zu <m>g(\varrho)</m> gehören, so gehören die Funktionen <m>a_l^{(i)}(z)</m> laut (<xref ref="csillag-1928-sec-1" text="custom">1.</xref>) Eigenschaft f) ebenfalls zu <m>g(\varrho)</m>.
+    </p>
+    <p>
+        Eliminieren wir aus den <m>n</m> Identitäten <xref ref="csillag-1928-eq-2-4" text="custom">(2.4)</xref>, <xref ref="csillag-1928-eq-2-5" text="custom">(2.5)</xref> <m>n - 1</m> der Funktionen <m>g_l(z)</m>, so bekommen wir weitere <m>n</m> Identitäten
+        <md>
+            <!-- The subscript of the exponent is read as i; in this type a second-order subscript i looks like l (compare (4.2), PDF 380). -->
+            <mrow xml:id="csillag-1928-eq-2-6">A_0(z)\, e^{g_i(z)} = A_i(z), \tag{2.6}</mrow>
+        </md>
+        wo die Funktionen <m>A_0(z), A_i(z)</m> aus den Elementen <m>a_l^{(i)}(z_1)</m><!-- As printed: "z_1" (PDF 377). --> gebildete Determinanten bedeuten. Sie gehören also ebenfalls zu <m>g(\varrho)</m>.
+    </p>
+    <p>
+        Im speziellen ist
+        <md>
+            <mrow>A_0(z) = |a_l^{(i)}(z)| = \left| \frac{d^i \left[ a_l(z)\, e^{g_l(z)} \right]}{dz^i}\, e^{-g_l(z)} \right| = e^{-g_1(z)} \ldots e^{-g_n(z)} \left| \frac{d^i \left[ a_l(z)\, e^{g_l(z)} \right]}{dz^i} \right|.</mrow>
+        </md>
+    </p>
+    <!-- page 372 (PDF 378) -->
+    <p>
+        Daraus folgt, daß, wenn <m>A_0(z)</m> identisch verschwindet, so verschwindet auch identisch die Wronskische Determinante
+        <md>
+            <mrow>\left| \frac{d^i \left[ a_l(z)\, e^{g_l(z)} \right]}{dz^i} \right|.</mrow>
+        </md>
+    </p>
+    <p>
+        In diesem Falle existiert die lineare identische Relation von der Form
+        <md>
+            <mrow xml:id="csillag-1928-eq-2-7">c_1 a_1(z)\, e^{g_1(z)} + \dots + c_n a_n(z)\, e^{g_n(z)} = 0, \tag{2.7}</mrow>
+        </md>
+        wo die komplexen Konstanten <m>c_i</m> nicht alle Null sind, was wir auch so ausdrücken können:
+        <md>
+            <mrow>|c_1| + |c_2| + \dots + |c_n| \gt 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Wir beweisen als Hauptsatz das Bestehen einer Relation von der Form <xref ref="csillag-1928-eq-2-7" text="custom">(2.7)</xref>. Zu diesem Zwecke setzen wir immer voraus, daß <m>A_0(z)</m> nicht identisch verschwindet und leiten daraus einen Widerspruch her.
+    </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="csillag-1928-sec-3">
+    <title>Hilfssatz über die Abschätzung der Quotienten zweier Funktionen, die dieselben Nullstellen besitzen</title>
+    <!-- Original: Hilfssatz. (unnumbered) -->
+    <lemma xml:id="csillag-1928-hilfssatz">
+        <statement>
+            <p>
+                Wir betrachten zwei im Kreise <m>|z| \lt r</m> reguläranalytische Funktionen mit den Potenzreihenentwicklungen um den Nullpunkt
+                <md>
+                    <!-- As printed: "f_1(z_1)" on the left of (3.1), and again in (3.5) and (3.9) (PDF 378-379). -->
+                    <mrow xml:id="csillag-1928-eq-3-1">f_1(z_1) = z^k + \dots \tag{3.1}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-2">f_2(z) = z^k + \dots. \tag{3.2}</mrow>
+                </md>
+            </p>
+            <p>
+                Die beiden Funktionen sollen im Kreise <m>|z| \lt r</m> auch in bezug auf Vielfachheit dieselben Nullstellen besitzen. Wenn
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-3">\operatorname{Max} |f_1(z)|_{|z|=\varrho} = M_1(\varrho) \tag{3.3}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-4">\operatorname{Max} |f_2(z)|_{|z|=\varrho} = M_2(\varrho) \tag{3.4}</mrow>
+                </md>
+                und <m>\varrho + \varepsilon \lt r</m><!-- The plus sign is printed broken (PDF 378). -->, so gilt die Abschätzung:
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-5">\operatorname{Max} \left| \frac{f_1(z_1)}{f_2(z)} \right|_{|z|=\varrho} \lt \left[ \frac{M_1(\varrho+\varepsilon)\, M_2(\varrho+\varepsilon)}{(\varrho+\varepsilon)^{2k}} \right]^{\frac{2\varrho}{\varepsilon}} \tag{3.5}</mrow>
+                </md>
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Wir bezeichnen die gemeinsamen von Null verschiedenen Nullstellen von <m>f_1(z)</m>, <m>f_2(z)</m>, die absolut kleiner sind als <m>\varrho + \varepsilon</m>, mit
+                <md>
+                    <mrow>z_1, z_2, \ldots, z_l.</mrow>
+                </md>
+            </p>
+            <p>
+                Wir setzen
+                <md>
+                    <!-- The bar over z in the denominator is printed broken, as two dots; its subscript is read as i (PDF 378). -->
+                    <mrow>z_i^* = \frac{(\varrho+\varepsilon)^2}{\bar{z}_i} \qquad (i = 1, 2, \ldots, l)</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-6">\lambda(z) = \frac{z_1^* z_2^* \ldots z_l^*}{z_1 z_2 \ldots z_l}\, \frac{z-z_1}{z-z_1^*}\, \frac{z-z_2}{z-z_2^*} \cdots \frac{z-z_l}{z-z_l^*} \tag{3.6}</mrow>
+                </md>
+            </p>
+            <p>
+                <m>\lambda(z)</m> ist regulär für <m>|z| \lt \varrho + \varepsilon</m>, außerdem ist
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-7">\lambda(0) = 1 \tag{3.7}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-8">|\lambda(z)|_{|z|=\varrho+\varepsilon} = \text{konstant} \geqq 1. \tag{3.8}</mrow>
+                </md>
+            </p>
+            <!-- page 373 (PDF 379) -->
+            <p>
+                Die Funktionen <m>\frac{f_1(z_1)}{z^k \lambda(z)}, \frac{f_2(z)}{z^k \lambda(z)}</m> haben im Kreise <m>|z| \lt \varrho + \varepsilon</m> keine Nullstellen, so daß wir für <m>|z| \lt \varrho + \varepsilon</m> setzen können
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-9">\frac{f_1(z_1)}{z^k \lambda(z)} = e^{\varphi_1(z)}, \qquad \frac{f_2(z)}{z^k \lambda(z)} = e^{\varphi_2(z)}, \tag{3.9}</mrow>
+                </md>
+                wo <m>\varphi_1(z)</m> und <m>\varphi_2(z)</m> für <m>|z| \lt \varrho + \varepsilon</m> regulär sind. Aus <xref ref="csillag-1928-eq-3-8" text="custom">(3.8)</xref> und <xref ref="csillag-1928-eq-3-9" text="custom">(3.9)</xref> folgt, daß
+                <md>
+                    <mrow xml:id="csillag-1928-eq-3-10">e^{\varphi_1^+(\varrho+\varepsilon)} \leqq \frac{M_1(\varrho+\varepsilon)}{(\varrho+\varepsilon)^k}, \quad e^{\varphi_2^+(\varrho+\varepsilon)} \leqq \frac{M_2(\varrho+\varepsilon)}{(\varrho+\varepsilon)^k}. \tag{3.10}</mrow>
+                </md>
+            </p>
+            <p>
+                Aus <xref ref="csillag-1928-eq-3-9" text="custom">3.9</xref> und aus einer wohlbekannten Hadamard-Borel-Carathéodoryschen Ungleichung folgt weiter, daß
+                <md>
+                    <mrow>\operatorname{Max} \left| \frac{f_1(z)}{f_2(z)} \right|_{|z|=\varrho} = \operatorname{Max} \left| e^{\varphi_1(z)-\varphi_2(z)} \right|_{|z|=\varrho} = \operatorname{Max} \left[ e^{\Re[\varphi_1(z)-\varphi_2(z)]} \right]_{|z|=\varrho}</mrow>
+                    <mrow xml:id="csillag-1928-eq-3-11">\leqq e^{\operatorname{Max} |\Re \varphi_1(z)|_{|z|=\varrho} + \operatorname{Max} |\Re \varphi_2(z)|_{|z|=\varrho}} \leqq e^{2 \frac{\varrho}{\varepsilon} [\varphi_1^+(\varrho+\varepsilon) + \varphi_2^+(\varrho+\varepsilon)]}. \tag{3.11}</mrow>
+                </md>
+            </p>
+            <p>
+                Wir verbinden <xref ref="csillag-1928-eq-3-10" text="custom">(3.10)</xref> und <xref ref="csillag-1928-eq-3-11" text="custom">(3.11)</xref> zu
+                <md>
+                    <mrow>\operatorname{Max} \left| \frac{f_1(z)}{f_2(z)} \right|_{|z|=\varrho} \lt \left[ \frac{M_1(\varrho+\varepsilon)\, M_2(\varrho+\varepsilon)}{(\varrho+\varepsilon)^{2k}} \right]^{2 \frac{\varrho}{\varepsilon}},</mrow>
+                </md>
+                w. z. b. w.
+            </p>
+        </proof>
+    </lemma>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="csillag-1928-sec-4">
+    <title>Der Hauptsatz über ganze transzendente Funktionen</title>
+    <!-- Original: Satz I. -->
+    <theorem xml:id="csillag-1928-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Wir bilden aus den ganzen transzendenten Funktionen
+                <md>
+                    <mrow>g_1(z), g_2(z), \ldots, g_n(z)</mrow>
+                </md>
+                die reelle monotone Funktion
+                <md>
+                    <mrow>g(\varrho) = g_1^+(\varrho) + g_2^+(\varrho) + \dots + g_n^+(\varrho).</mrow>
+                </md>
+                Wenn die ganzen transzendenten Funktionen
+                <md>
+                    <mrow>a_0(z), a_1(z), \ldots, a_n(z)</mrow>
+                </md>
+                durch <m>g(\varrho)</m> abschätzbar sind, so folgt aus der Identität
+                <md>
+                    <mrow>a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z)} = a_0(z)</mrow>
+                </md>
+                die weitere Identität
+                <md>
+                    <mrow>c_1 a_1(z)\, e^{g_1(z)} + c_2 a_2(z)\, e^{g_2(z)} + \dots + c_n a_n(z)\, e^{g_n(z)} = 0,</mrow>
+                </md>
+                wo die Konstanten <m>c_1, c_2, \ldots, c_n</m> nicht alle verschwinden.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Um Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> zu beweisen, haben wir nach <xref ref="csillag-1928-sec-2" text="custom">2.</xref> zu zeigen, daß <m>A_0(z)</m> (in Formel <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref>) identisch verschwindet.
+    </p>
+    <!-- page 374 (PDF 380) -->
+    <p>
+        Die Funktion <m>g(\varrho)</m> entspricht den Bedingungen <xref ref="csillag-1928-eq-1-1" text="custom">(1.1)</xref>, <xref ref="csillag-1928-eq-1-2" text="custom">(1.2)</xref>, also können wir nach <xref ref="csillag-1928-sec-1" text="custom">1.</xref> und <xref ref="csillag-1928-sec-2" text="custom">2.</xref> behaupten, daß für ein gewisses <m>\delta \lt 1</m>
+        <md>
+            <mrow xml:id="csillag-1928-eq-4-1">|A_i(z)|_{|z|=\varrho} \lt e^{\left[ \frac{\varrho\, g(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}} \qquad (i = 0, 1, 2, \ldots, n) \tag{4.1}</mrow>
+        </md>
+    </p>
+    <p>
+        Aus <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref> folgt weiter, daß, wenn <m>A_0(z)</m> nicht identisch verschwindet, sämtliche Funktionen <m>A_i(z)</m>, auch in bezug auf Vielfachheit, dieselben Nullstellen besitzen.
+    </p>
+    <p>
+        Nach dem Hilfssatz in <xref ref="csillag-1928-sec-3" text="custom">3.</xref> folgt die Formeln <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref>, <xref ref="csillag-1928-eq-3-5" text="custom">(3.5)</xref>, <xref ref="csillag-1928-eq-4-1" text="custom">(4.1)</xref> in Betracht gezogen, daß für genügend große <m>\varrho</m>
+        <md>
+            <mrow>e^{g_i^+(\varrho)} = \operatorname{Max} |e^{g_i(z)}|_{|z|=\varrho} = \operatorname{Max} \left| \frac{A_i(z)}{A_0(z)} \right|_{|z|=\varrho}</mrow>
+            <mrow>\lt \left| \frac{A_i(0)}{A_0(0)} \right| \left[ \frac{\operatorname{Max} |A_0(z)|_{|z|=\varrho+\varepsilon} \operatorname{Max} |A_i(z)|_{|z|=\varrho+\varepsilon}}{|A_0(0)|\, |A_i(0)|\, (\varrho+\varepsilon)^{2k}} \right]^{2 \frac{\varrho}{\varepsilon}} \lt e^{12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g(\varrho+2\varepsilon)}{\varepsilon} \right]^{\delta}}</mrow>
+            <mrow xml:id="csillag-1928-eq-4-2">(i = 1, 2, \ldots, n). \tag{4.2}</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn <m>A_0(0)</m> und damit <m>A_i(0)</m> gleich Null sind, so verstehen wir unter <m>A_0(0)</m> bzw. <m>A_i(0)</m> die ersten nicht verschwindenden Koeffizienten der Potenzreihe für die Funktionen <m>A_0(z)</m>, <m>A_i(z)</m>.
+    </p>
+    <p>
+        Wir schreiben Anfang und Ende von <xref ref="csillag-1928-eq-4-2" text="custom">4.2</xref> zusammenfassend
+        <md>
+            <mrow xml:id="csillag-1928-eq-4-3">g_i^+(\varrho) \lt 12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g(\varrho+2\varepsilon)}{\varepsilon} \right]^{\delta} \qquad (i = 1, 2, \ldots, n). \tag{4.3}</mrow>
+        </md>
+    </p>
+    <p>
+        Jetzt unterscheiden wir zwei Fälle:
+    </p>
+    <p>
+        Fall A. Alle Funktionen <m>g_i(z)</m> sind Polynome. <m>h</m> bedeute den Höchstgrad dieser Polynome. Aus <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref> folgt für <m>\varepsilon = \varrho</m>, daß für eine gewisse Konstante <m>K</m>
+        <md>
+            <mrow>g_i^+(\varrho) \lt K \varrho^{h\delta} \qquad (i = 1, 2, \ldots, n).</mrow>
+        </md>
+    </p>
+    <p>
+        Das ist ein Widerspruch, da wenigstens eines der Polynome <m>g_i(z)</m> vom Grade <m>h</m> ist. <m>A_0(z)</m> verschwindet also identisch.
+    </p>
+    <p>
+        Fall B. Wenigstens eine der ganzen Funktionen <m>g_i(z)</m> ist eine ganze transzendente Funktion und kein Polynom. In diesem Falle wächst <m>g(\varrho)</m> schneller als irgendeine Potenz von <m>\varrho</m>.
+    </p>
+    <p>
+        Nach einem bekannten Borelschen Satz<fn xml:id="csillag-1928-fn-7">Siehe Borel und Blumenthal, loc. cit.<!-- The footnote number is not printed before ")" at the foot of PDF 380. --></fn> existieren beliebig große Zahlen <m>\varrho</m>, so daß für ein beliebig kleines <m>\omega</m>
+        <md>
+            <mrow xml:id="csillag-1928-eq-4-4">g\left[ \varrho + \frac{1}{\log g(\varrho)} \right] \lt g(\varrho)^{1+\omega}. \tag{4.4}</mrow>
+        </md>
+    </p>
+    <!-- page 375 (PDF 381) -->
+    <p>
+        Setzen wir in <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref> <m>2\varepsilon = \frac{1}{\log g(\varrho)}</m>, so folgt daß
+        <md>
+            <mrow xml:id="csillag-1928-eq-4-5">g_i^+(\varrho) \lt 24 \cdot 2^{1+\delta} \varrho^{1+\delta} g(\varrho)^{(1+\omega)\delta} [\log g(\varrho)]^{1+\delta} \quad (i = 1, 2, \ldots, n) \tag{4.5}</mrow>
+        </md>
+        und, weil für genügend große <m>\varrho</m>
+        <md>
+            <!-- No label (4.6) is printed (PDF 381); the next labelled display is (4.7). -->
+            <mrow>24 \cdot 2^{1+\delta} \varrho^{1+\delta} [\log g(\varrho)]^{1+\delta} \cdot n \lt g(\varrho)^{\frac{1-\delta}{2}},</mrow>
+        </md>
+        folgt weiter aus <xref ref="csillag-1928-eq-4-5" text="custom">(4.5)</xref> für <m>\omega = \frac{1-\delta}{2\delta}</m> und genügend große <m>\varrho</m>, daß
+        <md>
+            <mrow xml:id="csillag-1928-eq-4-7">g_i^+(\varrho) \lt \frac{g(\varrho)^{(1+\omega)\delta} g(\varrho)^{\frac{1-\delta}{2}}}{n} = \frac{g(\varrho)^{\frac{1+\delta}{2} + \frac{1-\delta}{2}}}{n} = \frac{g(\varrho)}{n} \quad (i = 1, 2, \ldots, n). \tag{4.7}</mrow>
+        </md>
+    </p>
+    <p>
+        Wir addieren alle <m>n</m> Ungleichungen <xref ref="csillag-1928-eq-4-7" text="custom">(4.7)</xref> und erinnern uns an die Definition von <m>g(\varrho)</m>. Es folgt in dieser Weise, daß
+        <md>
+            <mrow>g(\varrho) = \sum_{i=1}^{n} g_i^+(\varrho) \lt g(\varrho).</mrow>
+        </md>
+    </p>
+    <p>
+        Dies ist ein Widerspruch. <m>A_0(z)</m> verschwindet also auch in diesem Falle identisch.
+    </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="csillag-1928-sec-5">
+    <title>Der Borelsche Satz</title>
+    <p>
+        Aus Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> (<xref ref="csillag-1928-sec-4" text="custom">4.</xref>) folgern wir einige Sätze als Korollar. Zuerst wollen wir den Spezialfall<!-- The second "l" is printed broken (PDF 381). --> von Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> für <m>n = 1</m> als Satz <xref ref="csillag-1928-satz-II" text="custom">II</xref> in einer etwas veränderten Form noch einmal aussprechen.
+    </p>
+    <!-- Original: Satz II. -->
+    <theorem xml:id="csillag-1928-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Wenn die ganzen Funktionen <m>a(z), a_0(z)</m> durch <m>g^+(\varrho)</m> abschätzbar sind, wo <m>g^+(\varrho)</m> das Maximum des Realteiles von einer ganzen Funktion <m>g(z)</m> bedeutet, so folgt aus der Identität
+                <md>
+                    <mrow>a(z)\, e^{g(z)} = a_0(z),</mrow>
+                </md>
+                daß <m>a_0(z)</m> und <m>a(z)</m> identisch verschwinden.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Aus Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> folgt nämlich, daß für eine von Null verschiedene Konstante <m>c</m> in <m>z</m> identisch
+                <md>
+                    <mrow>c\, a(z)\, e^{g(z)} = 0,</mrow>
+                </md>
+                d. h. es ist identisch
+                <md>
+                    <mrow>a(z)\, e^{g(z)} = 0,</mrow>
+                </md>
+                w. z. b. w.
+            </p>
+        </proof>
+    </theorem>
+    <!-- Original: Satz III. -->
+    <theorem xml:id="csillag-1928-satz-III">
+        <title>III</title>
+        <statement>
+            <p>
+                Aus der Identität zwischen ganzen Funktionen
+                <md>
+                    <mrow xml:id="csillag-1928-eq-5-1">a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z)} = a_0(z) \tag{5.1}</mrow>
+                </md>
+                folgt, daß <m>a_0(z)</m> identisch verschwindet unter der Bedingung, daß die ganzen Funktionen
+                <md>
+                    <mrow xml:id="csillag-1928-eq-5-2">a_0(z), a_1(z), \ldots, a_n(z) \tag{5.2}</mrow>
+                </md>
+                <!-- page 376 (PDF 382) -->
+                durch jede der Funktionen
+                <md>
+                    <mrow xml:id="csillag-1928-eq-5-3">g_1^+(\varrho), g_2^+(\varrho), \ldots, g_n^+(\varrho) \tag{5.3}</mrow>
+                </md>
+                abschätzbar sind.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Für <m>n = 1</m> ist der Satz mit Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> gleichbedeutend. Allgemein beweisen wir den Satz durch vollständige Induktion.
+            </p>
+            <p>
+                Aus der Annahme folgt nach <xref ref="csillag-1928-sec-1" text="custom">1.</xref> Eigenschaft i), wie
+                <md>
+                    <mrow>g_i^+(\varrho) \leqq \sum_{i=1}^{n} g_i^+(\varrho) = g(\varrho) \qquad (i = 1, 2, \ldots, n),</mrow>
+                </md>
+                daß alle Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> durch <m>g(\varrho)</m> abschätzbar sind. Nach Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> existieren also Konstante <m>c_i</m>, von denen z. B. <m>c_1</m> von Null verschieden ist und für die
+                <md>
+                    <mrow xml:id="csillag-1928-eq-5-4">a_1(z)\, e^{g_1(z)} + \frac{c_2}{c_1} a_2(z)\, e^{g_2(z)} + \dots + \frac{c_n}{c_1} a_n(z)\, e^{g_n(z)} = 0. \tag{5.4}</mrow>
+                </md>
+            </p>
+            <p>
+                Subtrahieren wir <xref ref="csillag-1928-eq-5-4" text="custom">(5.4)</xref> von <xref ref="csillag-1928-eq-5-1" text="custom">(5.1)</xref>, so haben wir die weitere Identität
+                <md>
+                    <mrow>\left(1 - \frac{c_2}{c_1}\right) a_2(z)\, e^{g_2(z)} + \dots + \left(1 - \frac{c_n}{c_1}\right) a_n(z)\, e^{g_n(z)} = a_0(z)</mrow>
+                </md>
+                von der Form <xref ref="csillag-1928-eq-5-1" text="custom">(5.1)</xref>, in der nur <m>\overline{n-1}</m> Funktionen figurieren und die Abschätzbarkeitsannahmen auch erfüllt sind.
+            </p>
+        </proof>
+    </theorem>
+    <!-- Original: Satz IV. -->
+    <theorem xml:id="csillag-1928-satz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                Wenn außer den Voraussetzungen des Satzes <xref ref="csillag-1928-satz-III" text="custom">III</xref> wir die weiteren Annahmen machen, daß die Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> auch durch alle reellen Funktionen
+                <md>
+                    <!-- As printed: the subscript reads "(z) = ϱ", with parentheses where the text elsewhere has |z| (PDF 382). -->
+                    <mrow>[g_i(z) - g_l(z)]^+_{(z)=\varrho} \quad (i, l = 1, 2, \ldots, n;\ i \gt l)</mrow>
+                </md>
+                abschätzbar sind, so folgt aus der Identität <xref ref="csillag-1928-eq-5-1" text="custom">(5.1)</xref>, daß alle Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> identisch verschwinden.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Nach Satz <xref ref="csillag-1928-satz-III" text="custom">III</xref> verschwindet <m>a_0(z)</m> identisch.
+            </p>
+            <p>
+                Also es ist identisch (nach <xref ref="csillag-1928-eq-5-1" text="custom">(5.1)</xref>)
+                <md>
+                    <mrow>a_2(z)\, e^{g_2(z)-g_1(z)} + \dots + a_n(z)\, e^{g_n(z)-g_1(z)} = -a_1(z),</mrow>
+                </md>
+                woraus nach Satz <xref ref="csillag-1928-satz-III" text="custom">III</xref> und nach unseren Voraussetzungen folgt, daß <m>a_1(z)</m> identisch verschwindet. Daraus erhellt unser Satz durch vollständige Induktion.
+            </p>
+        </proof>
+    </theorem>
+    <p>
+        Satz <xref ref="csillag-1928-satz-IV" text="custom">IV</xref> ist in einer wenig veränderten Fassung der Satz von E. Borel.
+    </p>
+    <!-- Original: Satz V. -->
+    <theorem xml:id="csillag-1928-satz-V">
+        <title>V</title>
+        <statement>
+            <p>
+                Wenn <m>n = 2</m>, so sind<!-- The "s" of "sind" is printed damaged and looks like an "e" (PDF 382). --> die im Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> figurierenden Konstanten <m>c_1, c_2</m> beide von Null verschieden oder eine von den Funktionen <m>a_1(z), a_2(z)</m> verschwindet identisch.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Der Beweis ergibt aus der nach Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref><!-- The numeral I is printed damaged (PDF 382). --> folgenden Identität
+        <md>
+            <mrow>c_1 a_1(z)\, e^{g_1(z)} = -c_2 a_2(z)\, e^{g_2(z)}.</mrow>
+        </md>
+    </p>
+    </section>
+
+    <!-- page 377 (PDF 383) -->
+    <!-- Original: 6. -->
+    <section xml:id="csillag-1928-sec-6">
+    <title>Anwendungen der Sätze auf den Picardschen Satz und auf gewisse Pólya-Saxersche Sätze</title>
+    <p>
+        Wir beweisen jetzt aus unserem Satze den Satz von E. Picard in seiner einfachsten Form:
+    </p>
+    <!-- Original: no heading; Picard's theorem, set in italics -->
+    <theorem xml:id="csillag-1928-picard">
+        <statement>
+            <p>
+                Eine Identität zwischen nichtkonstanten ganzen Funktionen <m>g_1(z)</m>, <m>g_2(z)</m> wie
+                <md>
+                    <mrow>e^{g_1(z)} + e^{g_2(z)} = 1</mrow>
+                </md>
+                ist unmöglich.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweise setzen wir <m>a_1(z) = 1</m>, <m>a_2(z) = 1</m> und folgern aus Satz <xref ref="csillag-1928-satz-III" text="custom">III</xref> (da <m>1</m> durch eine beliebige <m>g(z)</m> abschätzbar ist) daß <m>1 = 0</m>.,<!-- As printed: a period and a comma after "1 = 0" (PDF 383). --> Das ist offenbar unmöglich.
+    </p>
+    <p>
+        Wir beweisen jetzt als eine Verallgemeinerung eines Satzes von Pólya-Saxer<fn xml:id="csillag-1928-fn-8">W. Saxer, loc. cit.</fn> den
+    </p>
+    <!-- Original: Satz VI. -->
+    <theorem xml:id="csillag-1928-satz-VI">
+        <title>VI</title>
+        <statement>
+            <p>
+                Wenn die ganze transzendente Funktion <m>f(z)</m> keine Nullstellen besitzt, so nehmen alle Derivierten von <m>f(z) \ldots f^n(z)</m><!-- The first f is printed damaged, its top broken; no prime is visible (PDF 383). --> außer eventuell <m>0</m> sämtliche Werte an.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Laut Voraussetzung schreiben wir
+        <md>
+            <mrow xml:id="csillag-1928-eq-6-1">f(z) = e^{g(z)}, \tag{6.1}</mrow>
+        </md>
+        wo <m>g(z)</m> eine ganze Funktion bedeutet.
+    </p>
+    <p>
+        Daraus folgt durch fortgesetztes Differentiieren
+        <md>
+            <mrow>f^n(z) = P(g'(z), g''(z), \ldots, g^n(z))\, e^{g(z)} = P(z)\, e^{g(z)},</mrow>
+        </md>
+        wo <m>P(g'(z), g''(z), \ldots, g^n(z))</m> ein Polynom von <m>g', g'', \ldots, g^n</m> bedeutet. <m>P(z)</m> ist also ganz und durch <m>g^+(\varrho)</m> abschätzbar (<xref ref="csillag-1928-sec-1" text="custom">1.</xref> Eigenschaft f).
+    </p>
+    <p>
+        Hat <m>f^n(z)</m> einen Ausnahmewert <m>d</m>, so ist (<m>g_1(z)</m> ganz)
+        <md>
+            <mrow xml:id="csillag-1928-eq-6-2">f^n(z) = P(z)\, e^{g(z)} = e^{g_1(z)} + d. \tag{6.2}</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn <m>P(z)</m> nicht identisch verschwindet, so existieren nach Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> und <xref ref="csillag-1928-satz-VI" text="custom">VI</xref> zwei von Null verschiedene Konstanten <m>c_1, c_2</m>, so daß
+        <md>
+            <mrow xml:id="csillag-1928-eq-6-3">c_1 P(z)\, e^{g(z)} + c_2\, e^{g_1(z)} = 0. \tag{6.3}</mrow>
+        </md>
+    </p>
+    <p>
+        Aus <xref ref="csillag-1928-eq-6-2" text="custom">(6.2)</xref> und <xref ref="csillag-1928-eq-6-3" text="custom">(6.3)</xref> folgt, daß
+        <md>
+            <mrow>\left(1 + \frac{c_1}{c_2}\right) P(z)\, e^{g(z)} = d</mrow>
+        </md>
+        und daraus nach Satz <xref ref="csillag-1928-satz-II" text="custom">II</xref>, daß <m>d = 0</m>.
+    </p>
+    <p>
+        <m>P(z)</m> aber kann nicht identisch verschwinden, wenn nur <m>f(z)</m> transzendent ist.
+    </p>
+    <!-- page 378 (PDF 384) -->
+    <!-- Original: Satz VII. (Von Pólya-Saxer.) with the footnote mark 8) repeated after the heading; footnote 8 (PDF 383) is attached to its first mark, above, and this second mark is not printed here. -->
+    <theorem xml:id="csillag-1928-satz-VII">
+        <title>VII</title>
+        <creator>Von Pólya-Saxer.</creator>
+        <statement>
+            <p>
+                Wenn die aus der ganzen Funktion<!-- The final "n" is printed broken, like an "r" (PDF 384). --> <m>f(z)</m><!-- The f is printed damaged (PDF 384). --> gebildete ganze Funktion <m>f(z) f'(z) f''(z)</m> keine Nullstellen besitzt, so ist <m>f(z)</m> von der Form
+                <md>
+                    <mrow>f(z) = e^{\mu z + \nu},</mrow>
+                </md>
+                wo <m>\mu</m> und <m>\nu</m> zwei Konstanten bedeuten.
+            </p>
+        </statement>
+        <proof>
+            <p>
+                Laut Voraussetzung haben <m>f(z), f'(z), f''(z)</m> keine Nullstellen. Es gibt also ganze Funktionen <m>g(z), h(z), k(z)</m>, für die
+                <md>
+                    <mrow>f(z) \amp = e^{g(z)},</mrow>
+                    <mrow>f'(z) \amp = g'(z)\, e^{g(z)} = e^{h(z)+g(z)}, \quad g'(z) = e^{h(z)},</mrow>
+                    <mrow>f''(z) \amp = [h'(z) + g'(z)]\, e^{g(z)+h(z)} = e^{g(z)+h(z)+k(z)},</mrow>
+                    <mrow xml:id="csillag-1928-eq-6-4">h'(z) + e^{h(z)} \amp = e^{k(z)}. \tag{6.4}</mrow>
+                </md>
+            </p>
+            <p>
+                Aus der letzten Identität folgt nach den Sätzen <xref ref="csillag-1928-satz-I" text="custom">I</xref> und <xref ref="csillag-1928-satz-V" text="custom">V</xref> für gewisse von Null verschiedene Konstanten <m>c_1, c_2</m>
+                <md>
+                    <mrow xml:id="csillag-1928-eq-6-5">c_1 e^{h(z)} + c_2 e^{k(z)} = 0 \tag{6.5}</mrow>
+                </md>
+                und aus <xref ref="csillag-1928-eq-6-4" text="custom">(6.4)</xref> und <xref ref="csillag-1928-eq-6-5" text="custom">(6.5)</xref> folgt weiter, daß
+                <md>
+                    <mrow>e^{h(z)} \left(1 + \frac{c_1}{c_2}\right) = -h'(z).</mrow>
+                </md>
+            </p>
+            <p>
+                Nach Satz <xref ref="csillag-1928-satz-II" text="custom">II</xref> verschwindet <m>h'(z)</m> identisch, <m>h(z)</m>, damit auch <m>g'(z)</m>, ist also eine Konstante <m>g(z)</m> eine lineare Funktion von <m>z</m> und <m>f(z) = e^{g(z)} = e^{\mu z + \nu}</m>, w. z. b. w.
+            </p>
+        </proof>
+    </theorem>
+    <p>
+        Wir haben an speziellen Fällen erkannt, aber leider nicht allgemein beweisen können, daß aus <m>f(z) f^{(i)}(z) f^{j}(z) \neq 0</m><!-- The page prints the not-equal sign like a plus sign (the old sign =|= worn), set here as \neq (PDF 384). --> folgt <m>f(z) = e^{\mu z + \nu}</m> für beliebige ganze <m>i, j</m>.
+    </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="csillag-1928-sec-7">
+    <title>Funktionen, die eine isolierte wesentlich singuläre Stelle haben</title>
+    <p>
+        Wir betrachten jetzt die Identitäten von der Form <xref ref="csillag-1928-eq-2-4" text="custom">(2.4)</xref> zwischen Funktionen, die im Unendlichen eine wesentlich singuläre Stelle haben.
+    </p>
+    <p>
+        Die Eigenschaften der Abschätzbarkeit in <xref ref="csillag-1928-sec-1" text="custom">1.</xref> sind auf diese Klasse von Funktionen<!-- The first "n" is printed broken (PDF 384). --> leicht zu übertragen.
+    </p>
+    <p>
+        Beim Beweise von d) müssen wir die Integration auf zwei Kreisen vornehmen, von denen der eine von <m>\varrho</m> unabhängig ist und der andere den Radius <m>\varrho + \frac{\varepsilon}{2}</m> besitzt.
+    </p>
+    <p>
+        Wir brauchen im folgenden noch zwei Eigenschaften der Abschätzbarkeit, und zwar:
+    </p>
+    <p>
+        j) Sei <m>K</m> eine Konstante und gehöre <m>f(z)</m> zu <m>M(\varrho)</m>, so gehört auch <m>f(z)</m> zu <m>M(\varrho) \pm K</m>.
+    </p>
+    <p>
+        k) Wenn <m>f_1(z)</m> im Unendlichen eine wesentlich singuläre Stelle hat und zu <m>M(\varrho)</m> gehört, so gehört auch <m>f_1(z), f_2(z)</m><!-- As printed: a comma between f_1(z) and f_2(z); the inequalities below concern the product (PDF 384). --> zu <m>M(\varrho)</m>, wenn nur <m>f_2(z)</m>
+        <!-- page 379 (PDF 385) -->
+        im Unendlichen sich bestimmt verhält, also entweder dort regulär ist oder aber einen Pol hat.
+    </p>
+    <p>
+        Dies ist klar aus den folgenden Ungleichungen
+        <md>
+            <mrow>|f_1(z) f_2(z)| \lt e^{\left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}} \varrho^k \lt e^{\left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}} (\varrho+\varepsilon)^k \lt e^{2 \left[ \frac{\varrho\, M(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Um Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> jetzt auf unsere neue Funktionsklasse auszudehnen, benutzen wir zwei bekannte Hilfssätze, Korollare des Laurentschen Satzes über Potenzreihenentwicklung einer analytischen Funktion im Äußeren eines Kreises.
+    </p>
+    <!-- Original: Hilfssatz A. (Section 7) -->
+    <lemma xml:id="csillag-1928-hilfssatz-7A">
+        <title>A</title>
+        <statement>
+            <p>
+                Wenn <m>f(z)</m> im Unendlichen einen wesentlich singulären Punkt besitzt, so ist
+                <md>
+                    <mrow>f(z) = f_1(z) + f_2(z),</mrow>
+                </md>
+                wo <m>f_1(z)</m> eine ganze transzendente Funktion bedeutet und <m>f_2(z)</m> im Unendlichen regulär ist.
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz B. (Section 7) -->
+    <lemma xml:id="csillag-1928-hilfssatz-7B">
+        <title>B</title>
+        <statement>
+            <p>
+                Wenn <m>f(z)</m> im Unendlichen einen isolierten wesentlich singulären Punkt besitzt, so ist
+                <md>
+                    <mrow>f(z) = f_1(z) f_2(z),</mrow>
+                </md>
+                wo <m>f_1(z)</m> eine ganze transzendente Funktion bedeutet und <m>f_2(z)</m> im Unendlichen regulär ist.
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Als Anwendung dieser Hilfssätze auf die in <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref> auftretenden Funktionen ergibt sich
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-1">\left\{ \begin{array}{ll} g_i(z) = g_{i,1}(z) + g_{i,2}(z) \amp (i = 1, 2, \ldots, n), \\ A_i(z) = A_{i,1}(z) A_{i,2}(z) \amp (i = 0, 1, 2, \ldots, n). \end{array} \right. \tag{7.1}</mrow>
+        </md>
+    </p>
+    <p>
+        Die jetzt im Äußeren eines gewissen Kreises gültigen Identitäten <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref>
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-2">A_0(z)\, e^{g_i(z)} = A_i(z) \qquad (i = 1, 2, \ldots, n) \tag{7.2}</mrow>
+        </md>
+        schreiben sich jetzt als
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-3">e^{g_{i,1}(z)} = \frac{A_{i,1}(z)}{A_{0,1}(z)}\, \frac{A_{i,2}(z)}{A_{0,2}(z)}\, e^{-g_{i,2}(z)} = \frac{A_{i,1}(z)}{A_{0,1}(z)} B_i(z) \quad (i = 1, 2, \ldots, n). \tag{7.3}</mrow>
+        </md>
+    </p>
+    <p>
+        Die Funktionen <m>B_i(z)</m> verhalten sich im Unendlichen bestimmt.
+    </p>
+    <p>
+        Die Funktionen <m>A_{i,1}(z)</m> haben, wenn sie nicht identisch verschwinden nach <xref ref="csillag-1928-eq-7-2" text="custom">(7.2)</xref> im Äußeren eines festen Kreises <m>R</m>, dieselben Nullstellen. Wenn also <m>p_i(z)</m> geeignete Polynome sind, so können wir setzen
+        <md>
+            <mrow>A_{i,1}(z) = A_{i,1}^*(z)\, p_i(z) \qquad (i = 1, 2, \ldots, n),</mrow>
+        </md>
+        wo die ganzen Funktionen <m>A_{i,1}^*(z)</m> gemeinsame Nullstellen haben; und statt <xref ref="csillag-1928-eq-7-3" text="custom">(7.3)</xref> schreiben
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-4">e^{g_{i,1}(z)} = \frac{A_{i,1}^*(z)}{A_{0,1}^*(z)}\, \frac{p_i(z)}{p_0(z)} B_i(z) = \frac{A_{i,1}^*(z)}{A_{0,1}^*(z)} B_i^*(z), \tag{7.4}</mrow>
+        </md>
+        wo die Funktionen <m>B_i^*(z)</m> sich im Unendlichen bestimmt verhalten.
+    </p>
+    <!-- page 380 (PDF 386) -->
+    <p>
+        Die ganzen Funktionen <m>A_{i,1}^*(z)</m> gehören nach den am Anfang dieses Paragraphen bewiesenen<!-- The second "n" is printed broken (PDF 386). --> Eigenschaften der Abschätzbarkeit i) und k) zu <m>g(\varrho)</m> und, weil für eine gewisse Konstante <m>K</m> gewiß
+        <md>
+            <mrow>g_{i,1}^+(\varrho) \lt g_i^+(\varrho) + \frac{K}{n},</mrow>
+        </md>
+        <md>
+            <!-- As printed: no "+" on g_{i,1}(ϱ) inside the first sum (PDF 386). -->
+            <mrow>g^*(\varrho) = \sum_{i=1}^{n} g_{i,1}(\varrho) \lt \sum_{i=1}^{n} g_i^+(\varrho) + K \lt g(\varrho) + K</mrow>
+        </md>
+        zu <m>g^*(\varrho)</m>.
+    </p>
+    <p>
+        Ebenso wie wir aus <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref> <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref> gefolgert haben, folgern wir aus <xref ref="csillag-1928-eq-7-4" text="custom">(7.4)</xref> für eine gewisse positive <m>k</m>, daß
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-5">e^{g_{i,1}^+(\varrho)} \lt \varrho^k e^{12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g^*(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}. \tag{7.5}</mrow>
+        </md>
+    </p>
+    <p>
+        Für hinreichend große <m>\varrho</m> ist
+        <md>
+            <mrow>\varrho^k \lt e^{[g^*(\varrho+\varepsilon)]^{\delta}} \lt e^{\frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g^*(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}.</mrow>
+        </md>
+        Daraus folgt
+        <md>
+            <mrow xml:id="csillag-1928-eq-7-6">e^{g_{i,1}^+(\varrho)} \lt e^{13 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g^*(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}. \tag{7.6}</mrow>
+        </md>
+        Das ist eine Ungleichung von der Form <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref>, nur der Koeffizient <m>12</m> ist mit <m>13</m> vertauscht. Wir folgern also aus <xref ref="csillag-1928-eq-7-6" text="custom">(7.6)</xref> ebenso wie aus <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref>, daß <m>A_{0,1}^*(z)</m> das heißt, das <m>A_0(z)</m> identisch verschwindet.
+    </p>
+    <p>
+        Damit haben wir den folgenden Satz bewiesen.
+    </p>
+    <!-- Original: Satz I*. -->
+    <theorem xml:id="csillag-1928-satz-I-star">
+        <title>I*</title>
+        <statement>
+            <p>
+                Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref> bleibt gültig, wenn die <m>2n + 1</m> Funktionen <m>a_i(z), g_i(z)</m> keine ganzen Funktionen bedeuten, sondern nur solche, die außerhalb eines Kreises regulär sind.
+            </p>
+            <p>
+                Natürlich bleiben alle Folgerungen aus Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref>, insbesondere die Sätze <xref ref="csillag-1928-satz-II" text="custom">II</xref> bis <xref ref="csillag-1928-satz-VII" text="custom">VII</xref>, für diese Funktionenklasse gültig.
+            </p>
+        </statement>
+    </theorem>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="csillag-1928-sec-8">
+    <title>Funktionen, die im Einheitskreise regulär sind</title>
+    <p>
+        Wir können jetzt unsere Ergebnisse verallgemeinern auf Funktionen, die in einem Kreisringe regulär sind. Wir beschränken uns aber auf Funktionen, die im Einheitskreise regulär sind und dort genügend schnell wachsen.
+    </p>
+    <p>
+        Wir haben jetzt die Theorie von <xref ref="csillag-1928-sec-1" text="custom">1.</xref> mit <m>r = 1</m> und betrachten die Identität <xref ref="csillag-1928-eq-2-4" text="custom">(2.4)</xref> mit der Bedingung, daß die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref>, <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref>, <xref ref="csillag-1928-eq-2-3" text="custom">(2.3)</xref> alle im Einheitskreise regulär sind.
+    </p>
+    <p>
+        Aus den Identitäten <xref ref="csillag-1928-eq-2-6" text="custom">(2.6)</xref> gewinnen wir wie in <xref ref="csillag-1928-sec-4" text="custom">4.</xref> <xref ref="csillag-1928-eq-4-3" text="custom">(4.3)</xref>
+        <md>
+            <mrow>e^{g_i^+(\varrho)} \leqq e^{12 \frac{\varrho+\varepsilon}{\varepsilon} \left[ \frac{(\varrho+\varepsilon)\, g(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta}}.</mrow>
+        </md>
+        <!-- page 381 (PDF 387) -->
+        Wenn wir für <m>\varrho</m> und <m>\varepsilon</m> nur Werte in Betracht ziehen, für welche <m>\varrho \gt \frac{1}{2}</m> <m>\varepsilon \leqq \varrho</m><!-- As printed: no comma between the two conditions, which stand at the end of one line and the start of the next (PDF 387). -->, so folgen für <m>\delta' = \delta(2 - \delta) = \delta + \delta(1 - \delta) \lt 1</m> die weiteren Ungleichheiten
+        <md>
+            <mrow xml:id="csillag-1928-eq-8-1">g_i^+(\varrho) \lt \left[ \frac{g(\varrho+\varepsilon)}{\varepsilon} \right]^{\delta'} \frac{1}{\varepsilon}. \tag{8.1}</mrow>
+        </md>
+    </p>
+    <p>
+        Dies gilt natürlich nur unter der Bedingung, daß <m>A_0(z)</m> nicht identisch verschwindet und <m>\lim\limits_{\varrho=1} g(\varrho) = +\infty</m>.
+    </p>
+    <p>
+        Dies vorausgesetzt präzisieren wir die Worte <q><m>g(\varrho)</m> nächst<!-- As printed: "nächst" (read on a 600 dpi zoom, PDF 387), presumably for "wächst". --> genügend schnell</q> auf zweierlei Weise und erhalten zwei Sätze als Verallgemeinerungen von Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref>.
+    </p>
+    <p>
+        Im ersten Falle verlangen wir von den <m>g_i(z)</m> weniger und von den <m>a_i(z)</m> mehr, im zweiten umgekehrt von <m>a_i(z)</m> weniger und von <m>g_i(z)</m> mehr.
+    </p>
+    <p>
+        Zuerst formulieren wir einen bekannten Hilfssatz nach Borel<fn xml:id="csillag-1928-fn-9">Dies ist nur eine andere Form des in <xref ref="csillag-1928-sec-4" text="custom">4.</xref> benutzten Borelschen Satzes. Siehe Blumenthal, loc. cit. S. 16, Fußnote.</fn>, den wir beim Beweise benutzen:
+    </p>
+    <!-- Original: Hilfssatz A. (Section 8) -->
+    <lemma xml:id="csillag-1928-hilfssatz-8A">
+        <title>A</title>
+        <statement>
+            <p>
+                Sei <m>U(\varrho)</m> monoton wachsend für <m>\varrho \lt 1</m> und <m>\lim\limits_{\varrho=1} U(\varrho) = +\infty</m>. Wenn <m>\varrho' \lt 1</m> und <m>\varrho' + \frac{3}{U(\varrho')} \lt 1</m>, so gibt es ein <m>\varrho</m>, für welche erstens
+                <md>
+                    <mrow>U\left( \varrho + \frac{1}{U(\varrho)} \right) \lt 2\, U(\varrho),</mrow>
+                </md>
+                zweitens
+                <md>
+                    <mrow>\varrho' \lt \varrho \lt \varrho' + \frac{3}{U(\varrho')} \lt 1.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Daraus folgern wir Hilfssatz <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref> und <xref ref="csillag-1928-hilfssatz-8C" text="custom">C</xref>.
+    </p>
+    <!-- Original: Hilfssatz B. (Section 8) -->
+    <lemma xml:id="csillag-1928-hilfssatz-8B">
+        <title>B</title>
+        <statement>
+            <p>
+                Sei <m>g(\varrho)</m> monoton wachsend für <m>\varrho \lt 1</m> und für ein beliebig großes <m>\Omega</m> <m>\mathop{\overline{\lim}}\limits_{\varrho=1} g(\varrho)(1 - \varrho)^{\Omega} = +\infty</m>. Unter diesen Voraussetzungen können wir zu einem beliebigen <m>\varrho_0 \lt 1</m> und <m>\omega \gt 0</m> ein <m>1 \gt \varrho \gt \varrho_0</m> wählen, so daß erstens
+                <md>
+                    <mrow>g\left[ \varrho + \frac{1}{g(\varrho)^{\omega}} \right] \lt 2^{\frac{1}{\omega}} g(\varrho),</mrow>
+                </md>
+                zweitens
+                <md>
+                    <mrow>\varrho + \frac{1}{g(\varrho)^{\omega}} \lt 1.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        In Hilfssatz <xref ref="csillag-1928-hilfssatz-8A" text="custom">A</xref> setzen wir <m>U(\varrho) = g(\varrho)^{\omega}</m> und schreiben
+        <md>
+            <mrow xml:id="csillag-1928-eq-8-2">g\left( \varrho + \frac{1}{g(\varrho)^{\omega}} \right) \lt 2^{\frac{1}{\omega}} g(\varrho), \qquad \varrho' \lt \varrho \lt \varrho' + \frac{3}{g(\varrho')^{\omega}}. \tag{8.2}</mrow>
+        </md>
+    </p>
+    <!-- page 382 (PDF 388) -->
+    <p>
+        Nach Voraussetzung ist <m>\lim\limits_{\varrho=1} g(\varrho)\, (1 - \varrho)^{\Omega} = +\infty</m><!-- The upper limit has no bar here, and the exponent is faint; read as Ω, as in Hilfssatz B (PDF 388). -->, also für ein gewisses <m>\varrho' \gt \varrho_0</m>
+        <md>
+            <mrow>\frac{1}{g(\varrho')} \lt \frac{(1 - \varrho')^{\frac{1}{\omega}}}{2^{\frac{1}{\omega}}}</mrow>
+        </md>
+        oder
+        <md>
+            <mrow xml:id="csillag-1928-eq-8-3">\frac{3}{g(\varrho')^{\omega}} \lt \frac{1 - \varrho'}{2}. \tag{8.3}</mrow>
+        </md>
+    </p>
+    <p>
+        Nachdem <m>\varrho'</m> so gewählt ist, wählen wir <m>\varrho</m> nach <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref>. Nach <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref> und <xref ref="csillag-1928-eq-8-3" text="custom">(8.3)</xref> folgt, daß
+        <md>
+            <mrow xml:id="csillag-1928-eq-8-4">\varrho + \frac{1}{g(\varrho)^{\omega}} \lt \varrho' + \frac{3}{g(\varrho')^{\omega}} + \frac{1}{g(\varrho)^{\omega}} \lt \varrho' + \frac{4}{g(\varrho')^{\omega}} \lt \varrho' + \frac{4}{6}(1 - \varrho') \lt 1 \tag{8.4}</mrow>
+        </md>
+        Die Ungleichungen <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref> und <xref ref="csillag-1928-eq-8-4" text="custom">(8.4)</xref> bilden den Inhalt des Hilfssatzes <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref>.
+    </p>
+    <!-- Original: Hilfssatz C. (Section 8) -->
+    <lemma xml:id="csillag-1928-hilfssatz-8C">
+        <title>C</title>
+        <statement>
+            <p>
+                Für <m>\varrho \lt 1</m> sei <m>g(\varrho)</m> monoton wachsend und für ein fixes aber beliebiges <m>\omega \lt 1</m> <m>\mathop{\overline{\lim}}\limits_{\varrho=1} g(\varrho)(1 - \varrho)^{\frac{1}{\omega}} \gt 2</m>. Dann gibt es zu einem jeden <m>\varrho_0 \lt 1</m> ein <m>\varrho \gt \varrho_0</m>, <m>\varrho \lt 1</m>, für das erstens
+                <md>
+                    <!-- The last ϱ is printed damaged (PDF 388). -->
+                    <mrow>g\left[ \varrho + \frac{1}{g(\varrho)^{\omega}} \right] \lt 2^{\frac{1}{\omega}} g(\varrho),</mrow>
+                </md>
+                zweitens
+                <md>
+                    <mrow>\varrho + \frac{1}{g(\varrho)^{\omega}} \lt 1.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Der Beweis ist ähnlich wie beim Hifssatz<!-- As printed: "Hifssatz" (PDF 388). --> <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref>.
+    </p>
+    <p>
+        Jetzt formulieren wir unsere Sätze samt Beweis.
+    </p>
+    <!-- Original: Satz VIII. (the S of "Satz" is printed damaged, PDF 388) -->
+    <theorem xml:id="csillag-1928-satz-VIII">
+        <title>VIII</title>
+        <statement>
+            <p>
+                Seien die analytischen Funktionen
+                <md>
+                    <mrow>g_i(z)\ \ (i = 1, 2, \ldots, n), \qquad a_i(z)\ \ (i = 0, 1, 2, \ldots, n)</mrow>
+                </md>
+                regulär für <m>|z| \lt 1</m>, außerdem für jedes positive <m>\Omega</m>
+                <md>
+                    <mrow>\mathop{\overline{\lim}}\limits_{\varrho=1} g(\varrho)(1 - \varrho)^{\Omega} = +\infty, \qquad g(\varrho) = g_1^+(\varrho) + g_2^+(\varrho) + \dots + g_n^+(\varrho).</mrow>
+                </md>
+            </p>
+            <p>
+                Wenn außerdem die <m>a_i(z)</m> durch <m>g(\varrho)</m> bei einem festen <m>\delta</m> abschätzbar sind, so folgt aus der<!-- The "d" of "der" is printed broken (PDF 388). --> Identität
+                <md>
+                    <!-- UNREADABLE: PDF page 388, the first coefficient is printed broken (only a fragment shows); a_1 is supplied, as the pattern of the identity requires. -->
+                    <mrow>a_1(z)\, e^{g_1(z)} + \dots + a_n(z)\, e^{g_n(z)} = a_0(z)</mrow>
+                </md>
+                die weitere Identität
+                <md>
+                    <!-- The not-equal sign is printed like a plus sign (PDF 388), set as \neq. -->
+                    <mrow>c_1 a_1(z)\, e^{g_1(z)} + \dots + c_n a_n(z)\, e^{g_n(z)} = 0 \qquad (|c_1| + |c_2| + \dots + |c_n| \neq 0).</mrow>
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zum Beweise leiten wir aus <xref ref="csillag-1928-eq-8-1" text="custom">(8.1)</xref> einen Widerspruch ab. Wir setzen in Hilfssatz <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref> <m>\omega = \frac{1 - \delta'}{2(1 + \delta')}</m> und in <xref ref="csillag-1928-eq-8-1" text="custom">(8.1)</xref> <m>\varepsilon = \frac{1}{g(\varrho)^{\omega}}</m>.
+    </p>
+    <!-- page 383 (PDF 389) -->
+    <p>
+        Es folgt aus <xref ref="csillag-1928-eq-8-1" text="custom">(8.1)</xref> und <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref>, daß für gewisse <m>\varrho</m>
+        <md>
+            <mrow>g_i^+(\varrho) \amp \lt \frac{g(\varrho+\varepsilon)^{\delta'}}{\varepsilon^{1+\delta'}} = g\left( \varrho + \frac{1}{g(\varrho)^{\omega}} \right)^{\delta'} g(\varrho)^{\omega(1+\delta')}</mrow>
+            <mrow>\amp \lt 2^{\frac{\delta'}{\omega}} g(\varrho)^{\delta'} g(\varrho)^{\frac{1-\delta'}{2}} = 2^{\frac{\delta'}{\omega}} g(\varrho)^{\frac{1+\delta'}{2}}</mrow>
+            <!-- As printed: "δ = 1, 2, …, n", with δ where the index is i (PDF 389). -->
+            <mrow>\amp (\delta = 1, 2, \ldots, n).</mrow>
+        </md>
+    </p>
+    <p>
+        Wenn wir diese Ungleichungen addieren, so bekommen wir
+        <md>
+            <mrow>\sum_{i=1}^{n} g_i^+(\varrho) = g(\varrho) \lt n\, 2^{\frac{\delta'}{\omega}} g(\varrho)^{\frac{1+\delta'}{2}},</mrow>
+        </md>
+        das heißt, wenn nur <m>\varrho_0</m> genug nahe der Einheit ist, so folgt <m>g(\varrho) \lt g(\varrho)</m>. Und das ist der verlangte Widerspruch.
+    </p>
+    <p>
+        Ähnlich beweisen wir aus Hilfssatz <xref ref="csillag-1928-hilfssatz-8C" text="custom">C</xref> den
+    </p>
+    <!-- Original: Satz IX. -->
+    <theorem xml:id="csillag-1928-satz-IX">
+        <title>IX</title>
+        <statement>
+            <p>
+                Seien
+                <md>
+                    <mrow>a_i(z)\ \ (i = 0, 1, 2, \ldots, n), \qquad g_i(z)\ \ (i = 1, 2, \ldots, n)</mrow>
+                </md>
+                regulär für <m>|z| \lt 1</m>, <m>g(\varrho) = \sum_{i=1}^{n} g_i^+(\varrho)</m><!-- The ϱ and the closing parenthesis of g(ϱ) are printed broken (PDF 389). -->, <m>\mathop{\overline{\lim}}\limits_{\varrho=1} g(\varrho)(1 - \varrho)^{\Omega} \gt 0</m> für ein fixes <m>\Omega \gt 1</m> und die <m>a_i(z)</m> durch <m>g(\varrho)</m> bei einer beliebig kleinen <m>\delta</m> abschätzbar. Dann folgt aus der Identität <m>\sum_{i=1}^{n} a_i(z)\, e^{g_i(z)} = a_0(z)</m> die weitere Identität <m>\sum_{i=1}^{n} c_i a_i(z)\, e^{g_i(z)} = 0</m>, <m>\sum_{i=1}^{n} |c_i| \neq 0</m><!-- The not-equal sign is printed like a plus sign (PDF 389), set as \neq. -->.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Budapest, Oktober 1927.
+    </p>
+    <p>
+        (Eingegangen am 18. 10. 1927.)
+    </p>
+    </section>
 </chapter>
