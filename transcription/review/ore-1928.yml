@@ -1,0 +1,16 @@
+entry: ore-1928
+decisions:
+  - pdf_page: 663
+    where: "Kap. 1, § 3, paragraph after Satz 3: 'daß p^{f-1} der kleinste Exponent ist'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The running text prints p^{f-1}, the whole f-1 raised as the exponent, while elsewhere in running text the printer sets p^f - 1 with the 1 on the line (PDF 664). So it is a real misprint for p^f - 1, and it had been corrected silently. Restored as printed, with an As-printed comment. The raised -1 in the second-level exponents of display (24) and of tau^{p^f-1-b} (PDF 664) is how the printer always sets nested exponents, so those stay p^f - 1."
+  - pdf_page: 674
+    where: "Kap. 2, § 3, display (22), the modulus"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed at 300 dpi, the largest size the zoom gives: the whole exponent is faintly inked, the letter shows no ascender and looks like an e, and the 1 is thin. Compared with the clear k's of (16)-(21), it is either a worn k or a misprinted e. Every modulus above it and the argument need k+1, and the sense does not change, so k+1 is kept and a comment now records what the page shows."
+summary: "Both findings were real and are fixed. The silently corrected p^{f-1} on PDF 663 is restored as printed, with a comment. The faint exponent in display (22) on PDF 674 is kept as k+1, with a comment saying what the page shows."
