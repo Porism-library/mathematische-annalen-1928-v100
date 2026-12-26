@@ -1,0 +1,11 @@
+entry: segre-1928
+decisions:
+  - pdf_page: 545
+    pdf_pages: [545, 546]
+    where: "§ 2, the word \"incidenze\" (p. 539, and twice on p. 540)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The zoomed page clearly prints \"incidenze\", the correct Italian word; \"ineidenze\" is the OCR text layer misreading c as e. The transcription is right."
+summary: "The claude reviewer found nothing. The one automatic check (\"incidenze\" vs \"ineidenze\") is rejected: the page prints \"incidenze\" and the other spelling comes only from the OCR layer. The transcription is unchanged."
