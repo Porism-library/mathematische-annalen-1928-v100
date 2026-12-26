@@ -1,8 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="brunn-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Fundamentalsatz von den Stützen eines Eigebietes</title>
+    <!-- Byline as printed: "Von Hermann Brunn in München." -->
     <author>Hermann Brunn</author>
+
+    <!-- page 634 (PDF 640) -->
     <p>
-        Not yet transcribed (printed pages 634-637).
+        Daß durch jeden Begrenzungspunkt eines Eigebietes mindestens ein Stützhauptlinear<fn xml:id="brunn-1928-fn-1">Hauptlinear eines Raumes heiße das durch eine lineare Gleichung zwischen den <m>n</m> Koordinaten aus ihm herausgehobene <m>(n-1)</m>fach ausgedehnte Gebilde. Es, wie oft geschieht, allgemein als <q>Ebene</q> seines Raumes zu bezeichnen, will mir ebensowenig behagen, als man die durch zwei lineare Gleichungen bestimmten <m>(n-2)</m>fach ausgedehnten Gebilde allgemein als <q>Gerade</q> ihres Raumes oder die Gerade als Ebene des zweifach ausgedehnten Raumes wird bezeichnen wollen.</fn> des Raumes geht, in dem das Eigebiet liegt, ist zuerst von Minkowski bewiesen worden<fn xml:id="brunn-1928-fn-2"><pubtitle>Geom. d. Zahlen</pubtitle>; der Beweis ist auf den Seiten 13 bis 35 verstreut.</fn>. Ich habe dann einen kürzeren und anschaulichen Beweis zu geben versucht<fn xml:id="brunn-1928-fn-3"><pubtitle>Arch. d. Math. u. Phys.</pubtitle> (3) 17 (1910), S. 289 bis 292.</fn>. Und schließlich hat Carathéodory, eine Bemerkung Minkowskis verwertend, einen durch Kürze und Allgemeinheit sich auszeichnenden analytisch formulierten Beweis erbracht<fn xml:id="brunn-1928-fn-4"><pubtitle>Rend. d. Circ. Mat. di Palermo</pubtitle> 32 (1911) im Aufsatz <articletitle><q>Über den Variabilitätsbereich der Fourierschen Konstanten usw.</q></articletitle><!-- The dots of the Ü are not visible on the scan ("Uber"); read as "Über". --></fn>.
+    </p>
+    <p>
+        Bei der grundlegenden Natur des Satzes ist es vielleicht nicht ohne Interesse, noch einen anderen Beweis kennen zu lernen, der sich bestrebt, so elementar und von Grenzbetrachtungen so unabhängig wie möglich zu sein.
+    </p>
+    <p>
+        Zunächst darf ich noch einmal auf den Beweis im Archiv der Mathematik zurückkommen, um zu zeigen, daß er von der dort verwendeten, für den Präzisionsmathematiker nicht ganz einwandfreien Hilfsvorstellung der Bewegung (eines unbelegten Strahls in eine gewisse Grenzlage) leicht frei gemacht werden kann.
+    </p>
+    <p>
+        Wenn <m>r</m> ein Rand-, <m>i</m> ein innerer Punkt des Ovals <m>\mathfrak{E}</m> ist, zerfällt die Gerade <m>ri \equiv V</m> durch <m>r</m> in einen <q>belegten</q> Halbstrahl <m>V'</m> (durch <m>i</m>) und einen <q>unbelegten</q> (der außer <m>r</m> keinen <m>\mathfrak{E}</m>-Punkt enthält) <m>V''</m>. Der zu <m>V</m> senkrechte Strahl durch <m>r</m> sei als eine erste Halbiergerade (hier von gestreckten Winkeln <m>V' V''</m>) mit <m>H_1</m> bezeichnet. Sind seine Halbstrahlen <m>H_1', H_1''</m>
+        <!-- page 635 (PDF 641) -->
+        beide belegt oder beide unbelegt, so erweist sich leicht schon <m>H_1</m> als die gewünschte Stütze. Ist nur einer belegt, so schließt er mit der belegten Hälfte von <m>V</m> einen von lauter belegten Halbstrahlen ausgefüllten oder <q>völlig belegten</q>, der andre mit der unbelegten Hälfte von <m>V</m> einen völlig unbelegten rechten Winkel ein. Die beiden von Halbstrahlen verschiedenen Belegungscharakters eingeschlossenen rechten (Scheitel-)Winkel dagegen bleiben vorderhand noch zweifelhaften Charakters. Wir halbieren sie durch den Strahl <m>H_2</m> und wiederholen unsere Schlüsse. <m>H_2</m> erweist sich bereits als die gewünschte Stütze, wenn <m>H_2'</m> und <m>H_2''</m> gleichen Belegungscharakter zeigen; ist das nicht der Fall, so ist wieder leicht zu sehen, daß der durch die belegten (unbelegten) Hälften von <m>H_1, H_2</m> eingeschlossene Winkel <m>\frac{\pi}{4}</m> völlig belegt (unbelegt) ist und sich mit dem belegten (unbelegten) rechten Winkel von vorhin zu einem belegten (unbelegten) Winkel von der Größe <m>\frac{\pi}{2} + \frac{\pi}{4} = \frac{3}{4}\pi</m> zusammenschließt, während zwei Scheitelwinkel von der Größe <m>\frac{\pi}{4}</m> zunächst noch unbestimmten Charakters bleiben. So fährt man fort; nach <m>n</m> Halbierungen sind der als völlig belegt nachgewiesene Winkel und sein unbelegter Scheitelwinkel auf
+        <md>
+            <mrow>\frac{\pi}{2} + \frac{\pi}{2^2} \ldots + \frac{\pi}{2^n} = \frac{2^n - 1}{2^n}\pi</mrow>
+        </md>
+        angewachsen, die sie trennenden unbestimmten Scheitelwinkel auf <m>\frac{\pi}{2^n}</m> herabgesunken, und wenn nicht schon nach einer endlichen Anzahl von Schritten in <m>H_n</m>, so findet sich nach einer unendlichen in dem Strahl <m>H_\infty</m>, dem die <m>H_n</m> als ihrer Grenze sich annähern, offenbar die gewünschte Stütze.
+    </p>
+    <p>
+        Bei der Verallgemeinerung des Satzes auf drei Dimensionen lassen sich mit dem Begriff der Belegung alle Belegungsschlüsse von den Halbstrahlen, die vom Randpunkt <m>r</m> ausgehen, übertragen auf die Halbebenen, die von einer streifenden Geraden <m>r_1</m> ausgehen (vgl. den gedruckten Beweis im Archiv) usw.
+    </p>
+    <p>
+        Im folgenden sei die Oberfläche <mdash/> d. h. die Gesamtheit der Begrenzungspunkte <mdash/> eines mit großem deutschen Buchstaben bezeichneten Körpers immer mit dem entsprechenden großen lateinischen Buchstaben bezeichnet. Nun sei zur Darstellung des versprochenen neuen Beweises geschritten. Er wird hier für dreidimensionale Eikörper durchgeführt; seine Verallgemeinerung erhellt von selbst.
+    </p>
+    <p>
+        Der Beweis stützt sich, wenn wir es in gewöhnlicher Terminologie ausdrücken, auf die äußeren Parallelflächen zur Oberfläche des gegebenen Eikörpers <m>\mathfrak{E}</m>. Wir wollen indessen, da man immer praktischer von den Eikörpern als von ihren Oberflächen ausgeht, zunächst nicht von den Parallelflächen, sondern von den von ihnen eingeschlossenen Körpern sprechen.
+        <!-- page 636 (PDF 642) -->
+        Wir wollen sie, da die Bezeichnung <q>Parallelkörper</q> etwas Unlogisches haben würde, als Erweiterungskörper, genauer Kugelerweiterungskörper, Erweiterung des gegebenen Körpers durch Kugeln bezeichnen und dadurch auf ihre von uns bevorzugte Definition hinweisen.
+    </p>
+    <p>
+        Ein Erweiterungskörper <m>\mathfrak{P}_\varrho</m> des Eikörpers <m>\mathfrak{E}</m> in unserem Sinne wird gebildet durch die Menge der Punkte, welche in allen Vollkugeln <m>\mathfrak{K}_\varrho</m> mit festem Radius <m>\varrho</m> enthalten sind, deren Mittelpunkte Punkte von <m>\mathfrak{E}</m> sind. <m>\mathfrak{P}_\varrho</m> erweist sich unschwer ebenfalls als Eikörper.
+    </p>
+    <p>
+        Es ist klar, daß ein Punkt von <m>\mathfrak{P}_\varrho</m> mindestens zu <em>einer</em> Erweiterungskugel <m>\mathfrak{K}_\varrho</m> von <m>\mathfrak{E}</m> gehört, ist es ein Begrenzungspunkt <m>r</m> von <m>\mathfrak{P}_\varrho</m>, so muß er natürlich auf <m>K_\varrho</m> liegen, weil er als innerer Punkt von <m>\mathfrak{K}_\varrho</m> auch ein innerer von <m>\mathfrak{P}_\varrho</m> sein würde. Und <m>r</m> kann, in starkem Gegensatz zu einem <m>i</m> von <m>\mathfrak{P}_\varrho</m>, nur zu einem einzigen <m>\mathfrak{K}_\varrho</m> <mdash/> nennen wir es <m>\mathfrak{K}_\varrho^r</m> <mdash/> gehören; denn wenn <m>r</m> zweien Kugeln <m>\mathfrak{K}_\varrho</m> und <m>\mathfrak{K}_\varrho'</m> angehörte, würde der Verbindungsstreckenkörper zwischen beiden Kugeln, ganz zu <m>\mathfrak{P}_\varrho</m> gehörig, <m>r</m> in seinem Innern enthalten. Diese Begründung erhärtet zugleich, daß <m>\mathfrak{K}_\varrho^r</m> überhaupt die einzige Kugel vom Radius <m>\varrho</m> ist, die <m>r</m> enthält und ganz zu <m>\mathfrak{P}_\varrho</m> gehört. Dies bedeutet insofern etwas mehr wie das, was eben vorher behauptet wurde, als für die <m>\mathfrak{K}_\varrho</m> ja <m>\mathfrak{E}</m>-Punkte als Mittelpunkte vorausgesetzt werden und es durch das bisher Gesagte noch nicht sichergestellt wurde, ob in <m>\mathfrak{P}_\varrho</m> nicht auch Kugeln vom Radius <m>\varrho</m> liegen, deren Mittelpunkte nicht zu <m>\mathfrak{E}</m> gehören. Für andere als Eikörper ist das ja in der Tat möglich, z. B. beim Erweiterungskörper einer Hohlkugel, deren Innenraum einen Radius <m>\sigma \lt \varrho</m> hat.
+    </p>
+    <p>
+        <!-- As printed: "werden." with a full stop before "daß" (PDF 642). -->
+        Fürs folgende mag gemerkt werden. daß die Punkte von <m>\mathfrak{P}_\varrho</m> eindeutig auf die Mittelpunkte <m>m</m> ihrer <m>\mathfrak{K}_\varrho</m> abgebildet sind; umgekehrt gilt das nicht, wie an dem Eckpunkt eines konvexen Polyeders sofort zu sehen ist.
+    </p>
+    <p>
+        Nun erkennt man leicht, daß unser Stützensatz für jedes <m>\mathfrak{P}_\varrho</m> gültig ist. Eine Stütze durch <m>r</m> an <m>\mathfrak{P}_\varrho</m> müßte natürlich auch Stütze, somit Tangentialebene <m>T</m> von <m>\mathfrak{K}_\varrho^r</m> in <m>r</m> sein. Auf der kugelfreien Seite von <m>T</m> kann nun in der Tat kein <m>\mathfrak{P}_\varrho</m>-Punkt <m>p</m> liegen, denn der dann ganz zu <m>\mathfrak{P}_\varrho</m> gehörige Verbindungsstreckenkörper zwischen <m>p</m> und <m>\mathfrak{K}_\varrho^r</m> würde <m>r</m> in seinem Innern enthalten. <m>T</m> ist also Stütze von <m>\mathfrak{P}_\varrho</m> durch <m>r</m>, und die Ebene <m>T' \parallel T</m> durch den Mittelpunkt <m>m</m> von <m>\mathfrak{K}_\varrho^r</m> erweist sich hiernach als Stütze von <m>\mathfrak{E}</m> durch <m>m</m>, <m>m</m> als Punkt von <m>E</m>. Läge nämlich ein <m>\mathfrak{E}</m>-Punkt <m>q</m> auf der <m>T</m>-Seite von <m>T'</m>, so würde das <m>\mathfrak{K}_\varrho</m> mit Zentrum <m>q</m> auf die Seite von <m>T</m> hinüberreichen, die wir eben als frei von <m>\mathfrak{E}</m>-Punkten erwiesen haben.
+    </p>
+    <p>
+        Hiermit scheint nun der Beweis schon fertig, da man geneigt ist, die Menge der <m>m</m> mit der Menge der Punkte <m>e</m> auf <m>E</m> zu identifizieren. Aber wir müssen vorderhand noch als möglich annehmen, daß ein <m>e</m> kein <m>m</m> ist und daß <m>\mathfrak{K}_\varrho^e</m>, worunter hier das <m>\mathfrak{K}_\varrho</m> mit Mittelpunkt <m>e</m> zu verstehen ist, die
+        <!-- page 637 (PDF 643) -->
+        <!-- As printed: Fraktur P (the body) after "Fläche", where the surface would be the Latin P (PDF 643). -->
+        Fläche <m>\mathfrak{P}_\varrho</m> nicht erreicht, vielmehr ganz im Innern von <m>\mathfrak{P}_\varrho</m> liegt, wie das bei den Ausweitungskörpern nicht konvex begrenzter Körper in der Tat vorkommt.
+    </p>
+    <p>
+        Dann würde es eine Kugel <m>\mathfrak{K}_{\varrho'}^e</m> geben mit einem Radius <m>\varrho' \gt \varrho</m>, die vollständig zu <m>\mathfrak{P}_\varrho</m> gehören würde. Wir könnten uns <m>e</m> als Schwerpunkt eines, sagen wir regulären Tetraeders mit den Ecken <m>a_\lambda (\lambda = 1, 2, 3, 4)</m> denken und <m>\mathfrak{K}_\varrho^e</m> in Richtung <m>e a_\lambda</m> verschieben, bis <m>K_\varrho^e</m> zum ersten Mal einen Punkt von <m>P_\varrho</m> enthält; er heiße <m>b_\lambda</m>, die neue Lage der Kugel <m>\mathfrak{K}_\lambda</m> und ihr Mittelpunkt <m>e_\lambda</m>. Ersichtlich ist dann <m>\overline{e e_\lambda} \geqq \varrho' - \varrho</m>, das Tetraeder <m>e_1 e_2 e_3 e_4</m> ein körperliches und <m>e</m> ein Innenpunkt desselben. Da nun aber die <m>\mathfrak{K}_\lambda</m>, weil sie die <m>b_\lambda</m> enthalten und noch ganz zu <m>\mathfrak{P}_\varrho</m> gehören nach Früherem mit den <m>\mathfrak{K}^{b_\lambda}</m> identisch sein müssen, und somit die <m>e_\lambda</m> sicher <m>\mathfrak{E}</m>-Punkte sind, würde <m>e_1 e_2 e_3 e_4</m> ein ganz zu <m>\mathfrak{E}</m> gehöriges Tetraeder und <m>e</m> ein innerer Punkt von <m>\mathfrak{E}</m> sein, während es doch ein Begrenzungspunkt ist. Somit kann <m>\mathfrak{K}_\varrho^e</m> nicht existieren; <m>\mathfrak{K}_\varrho^e</m> muß <m>P_\varrho</m> in mindestens einem Punkte erreichen, <m>e</m> ist ein <m>m</m> und damit ist für jeden Punkt auf <m>E</m> eine Stütze nachgewiesen.
+    </p>
+    <p>
+        Noch einen weiteren Beweis unseres Satzes will ich in seiner Anwendung auf dreifach ausgedehnte Eikörper <m>\mathfrak{E}</m> andeuten. Sein Grundgedanke ist ganz besonders einfach. Man kann den von <m>r</m> ausgehenden unbelegten Halbstrahl der Geraden <m>ri</m> <mdash/> <m>r</m> und <m>i</m> haben die alte Bedeutung <mdash/> zur Achse eines veränderlichen Kreiskegelmantels <m>C</m> aus Halbstrahlen vom Scheitel <m>r</m> aus wählen und den Kegelwinkel von <m>0</m><!-- The 0 is broken on the scan (its right side is missing, so that it looks like a small C); read as 0. --> aus so lang wachsen lassen, bis <m>C</m> in der Lage <m>C_1</m><!-- As printed: C_1 here, C_0 everywhere after (PDF 643). --> einen ersten belegten Halbstrahl <m>H_1</m> enthält. Dann ist die Tangentialebene <m>T</m> an <m>C_0</m> längs <m>H_1</m> eine Stütze durch <m>r</m> an <m>\mathfrak{E}</m>. Denn nähme man auf der Kegelseite von <m>T</m> einen belegten Halbstrahl <m>H_2 = re</m> an, so würde der Winkel <m>H_1 H_2 \lt \pi</m> lauter belegte Halbstrahlen enthalten und mit ihnen in das von <m>\mathfrak{E}</m>-Punkten doch freie Innere von <m>C_0</m> eindringen müssen.
+    </p>
+    <p>
+        Leider wird eine doppelte Grenzbetrachtung nötig, wenn nicht ein erstes belegtes, sondern letztes unbelegtes <m>C</m>, heiße es wieder <m>C_0</m>, vorhanden ist. Eine der Erzeugenden von <m>C_0</m> hat dann belegte Halbstrahlen in beliebiger Nähe (tangiert <m>E</m>), und ein genügend nah gewählter von ihnen kann die Rolle des früheren <m>H_1</m> übernehmen. Das zu zeigen ist nicht schwer, aber bei vollständiger, strenger Darstellung etwas umständlich und wir gehen nicht darauf ein, da wir nach möglichst elementaren Beweisen fahndeten.
+    </p>
+    <p>
+        Januar 1928.
+    </p>
+    <p>
+        (Eingegangen am 28. 1. 1928.)
     </p>
 </chapter>
