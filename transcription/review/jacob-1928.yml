@@ -1,0 +1,10 @@
+entry: jacob-1928
+decisions:
+  - pdf_page: 288
+    where: "footnote 10, paragraph C, display Φ'(β) − Φ'(α) = ∫ Φ''(x) dx"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the lower limit has the same shape as the Latin a under the integrals of the next display, and it is narrower than the α of Φ'(α). The page prints ∫_a^β, a misprint for α. Now kept as printed, with a comment."
+summary: "One finding (claude); codex reported none. The lower limit a in footnote 10 C, a misprint for α, had been silently corrected. It is now kept as printed, with a comment."
