@@ -1,0 +1,24 @@
+entry: csillag-1928
+decisions:
+  - pdf_page: 380
+    where: "§ 4, display (4.3), exponent of the bracket"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The exponent is printed as a small blob; delta, as in (4.1) and (4.2), is the sensible reading and is kept. Added a comment recording the damaged glyph."
+  - pdf_page: 384
+    where: "§ 6, proof of Satz VII, display group (6.4)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "The label (6.4) is printed level with the first row (f(z) = e^{g(z)}) and labels the four-line group; tag and xml:id moved from the last row to the first row."
+  - pdf_page: 388
+    where: "§ 8, proof of Hilfssatz B, 'Nach Voraussetzung ist ...'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\lim", "\\overline{\\lim}"]
+    note: "The page clearly prints a bar over lim (upper limit), with exponent Omega; set as \\mathop{\\overline{\\lim}} and removed the wrong comment saying there was no bar."
+summary: "All three findings were confirmed on the scan and fixed: the upper limit on PDF 388 (a change of meaning), a comment for the damaged delta in (4.3), and the (6.4) label moved to the first row of its group. No questions remain."
