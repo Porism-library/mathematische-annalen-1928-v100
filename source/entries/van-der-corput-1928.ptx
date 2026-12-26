@@ -1,9 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="van-der-corput-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Berichtigung zu den Arbeiten: J. G. van der Corput, <q>Zum Teilerproblem</q>, Math. Annalen 98, S. 697<ndash/>716, und L. W. Nieland, <q>Zum Kreisproblem</q>, in demselben Band, S. 717<ndash/>736</title>
+    <!-- The page prints no byline under the heading; it is signed at the foot "J. G. van der Corput. L. W. Nieland." That signature is given here as the two author elements and not repeated at the end. -->
     <author>J. G. van der Corput</author>
     <author>L. W. Nieland</author>
+
+    <!-- page [480] (PDF 486) -->
+    <!-- The page prints no page number; 480 is from the list of contents. The heading prints "Berichtigung" on a line of its own, then "zu den Arbeiten: ..." in two lines below it. -->
+    <!-- All equation numbers (20)-(23) and all page and line references ("S. 703, Z. 5 v. u.") below point into the two papers in Math. Annalen 98: XREF: Math. Annalen 98, not in this book. -->
     <p>
-        Not yet transcribed (printed pages 480).
+        Wie Herr S. C. van Veen uns brieflich mitteilt, ist in der genannten dem Teilerproblem gewidmeten Arbeit der Übergang von (20) zu (21)<!-- XREF: Math. Annalen 98, van der Corput, Zum Teilerproblem, (20) and (21), not in this book --> nicht erlaubt, und enthält die andere erwähnte Abhandlung zwischen den Beziehungen (22) und (23)<!-- XREF: Math. Annalen 98, Nieland, Zum Kreisproblem, (22) and (23), not in this book --> einen entsprechenden Fehler. Beim Teilerproblem ist in Formel (20), beim Kreisproblem ist in der Formel, unmittelbar nach (22), in der rechten Seite ein Summationszeichen übersehen worden. Um die Beweise in Ordnung zu bringen, genügen die folgenden Anderungen.<!-- As printed: "Anderungen", capital A without the umlaut (the type has no capital Ä here; "Übergang" above has its umlaut). -->
     </p>
+
+    <paragraphs xml:id="van-der-corput-1928-teilerproblem">
+        <title>Zum Teilerproblem</title>
+        <p>
+            S. 703, Z. 5 v. u. <em>lies</em> <m>\tau \gt \frac{\log q}{2\log 2} + \frac{1}{2}</m> <em>statt</em> <m>\tau \gt \frac{\log q}{\log 2}</m>.
+        </p>
+        <p>
+            S. 705, Z. 1 v. u. <em>und</em> S. 706, Z. 1, 2 <em>und</em> 3 v. o. <em>ersetze man durch</em>
+            <md>
+                <mrow>\sum_{2^{l}\Omega \lt a \leqq 2^{l+1}\Omega} a^{-\tau}\cdot a^{-\tau} F(ay, a) \lt 2^{l+1}\Omega\cdot(2^{l}\Omega)^{-2\tau}\cdot q^{l+1} F(\Omega y, \Omega),</mrow>
+            </md>
+            so daß nach (20) wegen <m>2^{2\tau-1} \gt q</m>
+            <md xml:id="van-der-corput-1928-eq-21">
+                \sum_{a \gt \Omega} a^{-\tau}\cdot a^{-\tau} F(ay, a) \leqq \Omega^{1-2\tau}\cdot 2q F(\Omega y, \Omega)\sum_{l=0}^{\infty}\left(\frac{q}{2^{2\tau-1}}\right)^{l} = c_{19}\,\Omega^{1-2\tau} F(\Omega y, \Omega).\tag{21}
+            </md>
+        </p>
+        <!-- The fractions in the next line are tiny and blurred in the scan: the numerators 1 and 3 are clear, the denominators read as 2 (see notes). -->
+        <p>
+            S. 706, Z. 11 v. o. <em>lies</em> <m>\Omega^{-\frac{1}{2}}</m> <em>statt</em> <m>\Omega^{-\frac{3}{2}}</m>,
+        </p>
+        <p>
+            Z. 13 v. o. <em>lies</em> <m>\Omega^{1-2\tau} F(\Omega y, \Omega)</m> <em>statt</em> <m>\Omega^{-2\tau} F(\Omega y, \Omega)</m>.
+        </p>
+        <p>
+            <em>Schließlich ändere man noch die folgenden Druckfehler:</em>
+        </p>
+        <p>
+            S. 708, Z. 6 v. o. <em>lies</em> <m>\sum\limits_{n \gt \Omega^{2}}</m> <em>statt</em> <m>\sum\limits_{n \gt \omega^{2}}</m>
+        </p>
+        <p>
+            S. 710, Z. 4 v. o. <em>lies</em> <m>|z|</m> <em>statt</em> <m>z|</m>.
+        </p>
+    </paragraphs>
+
+    <paragraphs xml:id="van-der-corput-1928-kreisproblem">
+        <title>Zum Kreisproblem</title>
+        <p>
+            S. 724, Z. 8 v. u. <em>lies</em> <m>\tau \gt \frac{\log q}{2\log 2} + \frac{1}{2}</m> <em>statt</em> <m>\tau \gt \frac{\log q}{2\log 2}</m>.
+        </p>
+        <p>
+            S. 729, Z. 1 v. o. <em>lies</em> <m>2^{2\tau-1} \gt q</m> <em>statt</em> <m>2^{2\tau} \gt q</m>.
+        </p>
+        <p>
+            Z. 2 v. o. <em>lies</em> <m>2\Omega_{1}\sum\limits_{l=0}^{\infty}\left(\frac{q}{2^{2\tau-1}}\right)^{l}</m> <em>statt</em> <m>\sum\limits_{l=0}^{\infty}\left(\frac{q}{2^{2\tau}}\right)^{l}</m>,
+        </p>
+        <!-- The subscript of the first c reads as 36 (the second digit could be 8; see notes); the second is 9. -->
+        <p>
+            Z. 3 v. o. <em>lies</em> <m>c_{36}\,\Omega_{1}^{1-2\tau}</m> <em>statt</em> <m>c_{9}\,q\,\Omega^{-2\tau}</m>,
+        </p>
+        <!-- As in S. 706, Z. 11 above: denominators read as 2 on a blurred scan. -->
+        <p>
+            Z. 11 v. o. <em>lies</em> <m>\Omega^{-\frac{1}{2}}</m> <em>statt</em> <m>\Omega^{-\frac{3}{2}}</m>,
+        </p>
+        <p>
+            Z. 13 v. o. <em>lies</em> <m>\Omega_{1}^{1-2\tau}</m> <em>statt</em> <m>\Omega_{1}^{-2\tau}</m>,
+        </p>
+        <p>
+            <em>lies</em> <m>\left(\frac{1}{2}\sqrt{2}\right)^{1-2\tau}</m> <em>statt</em> <m>\left(\frac{1}{2}\sqrt{2}\right)^{-2\tau}</m>.
+        </p>
+    </paragraphs>
 </chapter>
