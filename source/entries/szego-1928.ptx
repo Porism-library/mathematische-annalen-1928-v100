@@ -431,6 +431,7 @@
             <mrow>\amp = \frac{5}{32} + \frac{36{,}5}{256} + \frac{7{,}3}{27\cdot 256} \lt \frac{76{,}5}{256} + \frac{0{,}3}{256} = \frac{76{,}8}{256} = 0{,}3,</mrow>
         </md>
         so daß die zu beweisende Ungleichung folgendermaßen lautet:
+        <!-- As printed: denominator 1 - 1/16 in the last term; the display on PDF 200 and the estimate below have 1 - x/16 (PDF 201). -->
         <md>
             <mrow>\left|1 - \frac{x}{16}\right| + \frac{1}{2}|1 - x| + \frac{1}{16}\left|\frac{(1-x)^2}{1 - \frac{1}{16}}\right| \lt \frac{9}{25}\, \frac{1}{0{,}3} = 1{,}2.</mrow>
         </md>

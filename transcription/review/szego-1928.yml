@@ -1,0 +1,18 @@
+entry: szego-1928
+decisions:
+  - pdf_page: 201
+    where: "§ 2, art. 3, case b), display after 'so daß die zu beweisende Ungleichung folgendermaßen lautet:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page does print 1 - 1/16 in the denominator (zoom confirms), where PDF 200 and the estimate below have 1 - x/16. The formula is kept as printed; the 'As printed' comment that conventions.md requires was missing and has been added."
+  - pdf_page: 203
+    pdf_pages: [203, 210, 212]
+    where: "Headings of the third, fourth and fifth sections"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt numbers sections itself and cannot print a repeated number (§ 2 twice) on a section. The introduction's own references (§ 3, § 4, § 5) agree with the automatic numbers, and comments before each heading already record the printed § 2, § 3, § 4."
+summary: "Two findings. The missing 'As printed' comment for the 1 - 1/16 misprint on PDF 201 has been added. The section misnumbering can't be reproduced in PreTeXt's automatic numbering, but it is already recorded in comments, so that finding is rejected."
