@@ -1,8 +1,562 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jacob-1928" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über den Eindeutigkeitssatz in der Theorie der verallgemeinerten trigonometrischen Integrale</title>
+    <!-- Byline as printed: "Von M. Jacob in Wien." -->
     <author>M. Jacob</author>
+
+    <!-- page 278 (PDF 284) -->
+    <introduction xml:id="jacob-1928-intro">
     <p>
-        Not yet transcribed (printed pages 278-294).
+        <!-- The footnote mark 1) stands on the last word of the title, "Integrale¹)"; PreTeXt allows no footnote in a title, so the note hangs on the first words of the text. --><fn xml:id="jacob-1928-fn-1">Diese Arbeit ist eine Weiterführung der Resultate meiner Arbeit <xref ref="jacob-1928-bib-jacob-1" text="custom">1</xref>: <articletitle><q>Über den Eindeutigkeitssatz in der Theorie der trigonometrischen Integrale</q></articletitle>, <pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 663<ndash/>674.</fn>Der Ausgangspunkt der folgenden Ausführungen ist eine gemeinsame Definition der Fourierschen Reihe und des Fourierschen Integrales, welche durch die Anwendung des Stieltjesschen Integralbegriffes gewonnen wird. Daraus ergibt sich die Möglichkeit, wichtige Punkte aus der Theorie der trigonometrischen Reihen und Integrale vom einheitlichen Standpunkte zu behandeln.
     </p>
+    <p>
+        In der vorliegenden Arbeit wollen wir uns hauptsächlich mit der Eindeutigkeitsfrage beschäftigen. Im <xref ref="jacob-1928-sec-1" text="custom">§ 1</xref> befassen wir uns mit der Weiterführung einiger Sätze von H. Hahn<fn xml:id="jacob-1928-fn-2">H. Hahn <xref ref="jacob-1928-bib-hahn-1" text="custom">1</xref>, <xref ref="jacob-1928-bib-hahn-2" text="custom">2</xref>.</fn> und J. C. Burkill<fn xml:id="jacob-1928-fn-3">J. C. Burkill <xref ref="jacob-1928-bib-burkill-1" text="custom">1</xref>, <xref ref="jacob-1928-bib-burkill-2" text="custom">2</xref>.</fn> aus der Theorie der verallgemeinerten Fourierintegrale, während <xref ref="jacob-1928-sec-2" text="custom">§ 2</xref> dem eigentlichen Thema dieser Arbeit gewidmet ist. Zum Schlusse wollen wir im <xref ref="jacob-1928-sec-3" text="custom">§ 3</xref> eine Formulierung des Parsevalschen Theorems angeben, wodurch dieses auf eine erweiterte Funktionenklasse ausgedehnt wird.
+    </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="jacob-1928-sec-1">
+    <title>Vorbereitende Betrachtungen aus der Theorie der verallgemeinerten Fourierintegrale</title>
+    <p>
+        In der Theorie der verallgemeinerten Fourierintegrale handelt es sich hauptsächlich darum, die klassische Fouriersche Integralformel so zu erweitern, daß dieselbe für eine Funktionenklasse gilt, welche durch ein all<!-- page 279 (PDF 285) -->gemeineres Verhalten der Funktion im Unendlichen gekennzeichnet ist. Jedoch ist die Charakterisierung des Verhaltens der Funktion im Unendlichen keine einheitliche, und man ist gezwungen, dafür verschiedene Bedingungen aufzustellen. Wir wollen zwei dieser Bedingungen besonders hervorheben:
+        <ol marker="a)">
+            <li xml:id="jacob-1928-cond-a"><m>\left|\frac{f(\xi)}{\xi}\right|</m> ist im Unendlichen integrierbar<fn xml:id="jacob-1928-fn-4">Zu dieser Klasse gehören im allgemeinen diejenigen Funktionen, welche sich zur Darstellung durch die klassische Fouriersche Integralformel eignen.</fn>,</li>
+            <li xml:id="jacob-1928-cond-b"><m>f(\xi)</m> ist im Unendlichen periodisch<fn xml:id="jacob-1928-fn-5">Es gehören also alle periodischen integrierbaren Funktionen dieser Klasse an; somit umfassen die verallgemeinerten Fourierintegrale auch die Fourierschen Reihen.</fn>.</li>
+        </ol>
+        Ist <xref ref="jacob-1928-cond-a" text="custom">a)</xref> oder <xref ref="jacob-1928-cond-b" text="custom">b)</xref> im Unendlichen erfüllt, so wollen wir im folgenden sagen, daß die Eigenschaft <m>(U)</m> im Unendlichen erfüllt ist.
+    </p>
+    <p>
+        Es sei also <m>f(\xi)</m> eine in <m>[-\infty, \infty]</m> meßbare Funktion, welche in jedem endlichen Intervalle integrierbar ist und die im Unendlichen die Eigenschaft <m>(U)</m> besitzt. Dann bilden wir nach Hahn<fn xml:id="jacob-1928-fn-6">H. Hahn <xref ref="jacob-1928-bib-hahn-1" text="custom">1</xref>, S. 304.</fn>
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="jacob-1928-eq-1" number="yes">\begin{aligned} \Phi_1(\mu) \amp = \frac{1}{\pi} \int_{-\infty}^{\infty} f(\xi) \frac{\sin \mu \xi}{\xi}\, d\xi, \\ \Psi_1(\mu) \amp = \frac{1}{\pi} \int_{-\infty}^{\infty} f(\xi) \frac{1 - \cos \mu \xi}{\xi}\, d\xi \end{aligned}</mrow>
+        </md>
+        und ordnen der Funktion <m>f(\xi)</m> formal den folgenden Ausdruck zu:
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="jacob-1928-eq-2" number="yes">f(x) \sim \int_0^{\infty} [d\Phi_1(\mu) \cos \mu x + d\Psi_1(\mu) \sin \mu x].</mrow>
+        </md>
+    </p>
+    <p>
+        Die Zuordnung <xref ref="jacob-1928-eq-2"/> reduziert sich auf die Fouriersche Reihe von <m>f(\xi)</m>, falls <m>f(\xi)</m> rein periodisch ist bzw. auf das klassische Fouriersche Integral, wenn <m>f(\xi)</m> noch schärferen Bedingungen im Unendlichen genügt. Ferner ist bekannt:
+    </p>
+    <!-- The known results A. and B. are set in roman type as paragraphs of the text, not as theorems. -->
+    <p>
+        A.<fn xml:id="jacob-1928-fn-7">H. Hahn <xref ref="jacob-1928-bib-hahn-1" text="custom">1</xref>, S. 306.</fn> In jedem Punkte <m>\xi = x</m>, in welchem eine der bekannten Konvergenzbedingungen erfüllt ist, gilt:
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="jacob-1928-eq-3" number="yes">f(x) = \lim_{\mu = \infty} \int_0^{\mu} [d\Phi_1(\mu) \cos \mu x + d\Psi_1(\mu) \sin \mu x].</mrow>
+        </md>
+    </p>
+    <p>
+        B.<fn xml:id="jacob-1928-fn-8">H. Hahn <xref ref="jacob-1928-bib-hahn-2" text="custom">2</xref>, S. 464.</fn> In jedem Punkte <m>\xi = x</m>, in welchem der absolute Integralmittelwert
+        <!-- page 280 (PDF 286) -->
+        <md>
+            <!-- As printed: "2t(x)" in the integrand (the letter is the t of "x + t", not f). -->
+            <mrow>\lim_{h=0} \frac{1}{h} \int_0^h |f(x + t) + f(x - t) - 2t(x)|\, dt = 0</mrow>
+        </md>
+        existiert, gilt der Fejér-Lebesguesche Satz, d. h. es ist
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="jacob-1928-eq-4" number="yes">f(x) = \lim_{\mu = \infty} \frac{1}{\mu} \int_0^{\mu} d\lambda \int_0^{\lambda} [d\Phi_1(\tau) \cos \tau x + d\Psi_1(\tau) \sin \tau x].</mrow>
+        </md>
+    </p>
+    <p>
+        Burkill<fn xml:id="jacob-1928-fn-9">J. E. Burkill <xref ref="jacob-1928-bib-burkill-1" text="custom">1.</xref>, S. 515.<!-- As printed: "J. E. Burkill" (the bibliography has "J. C. Burkill"). --></fn> hat unabhängig von Hahn die Eigenschaft <m>(U)</m> in bezug auf <xref ref="jacob-1928-cond-a" text="custom">a)</xref> verallgemeinert, und zwar in folgender Weise: Er geht aus von einer Funktion <m>F(x)</m> (bzw. <m>G(x)</m>), welche den nachstehenden Bedingungen genügt:
+        <ol marker="1.">
+            <li>Sie ist in jedem endlichen Intervalle von beschränkter Variation,</li>
+            <li><m>F(0) = 0</m>,</li>
+            <li><m>F(x) = \dfrac{F(x + 0) + F(x - 0)}{2}</m>,</li>
+            <li>im Unendlichen existiert das Integral <m>\displaystyle\int^{\infty} \frac{|dF(x)|}{x}</m>.</li>
+        </ol>
+        Dann bildet er
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="jacob-1928-eq-5" number="yes">\Phi_3(\mu) = \frac{2}{\pi} \int_0^{\infty} dF(x) \frac{\sin \mu x}{x}</mrow>
+        </md>
+        bzw.
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="jacob-1928-eq-6" number="yes">\Psi_3(\mu) = \frac{2}{\pi} \int_0^{\infty} dG(x) \frac{1 - \cos \mu x}{x}</mrow>
+        </md>
+        und beweist die folgende Umkehrung:
+        <md>
+            <mrow xml:id="jacob-1928-eq-5-1">F(x) = \int_0^{\infty} d\Phi_3(\mu) \frac{\sin \mu x}{\mu} \tag{5.1}</mrow>
+        </md>
+        bzw.
+        <md>
+            <mrow xml:id="jacob-1928-eq-6-1">G(x) = \int_0^{\infty} d\Psi_3(\mu) \frac{1 - \cos \mu x}{\mu}. \tag{6.1}</mrow>
+        </md>
+        Wie man leicht einsehen kann, bekommt man im Falle, daß <m>F(x)</m> (bzw. <m>G(x)</m>) ein unbestimmtes Integral ist, aus den Formeln von Burkill eine direkte Integration der Formeln von Hahn.
+    </p>
+    <p>
+        Hahn hat nun in der Arbeit <xref ref="jacob-1928-bib-hahn-2" text="custom">2.</xref> den folgenden Satz bewiesen:
+    </p>
+    <!-- Hahn's theorem is set in roman type as a paragraph of the text, without a heading. -->
+    <p>
+        Ist <m>f(\xi)</m> eine in <m>[-\infty, \infty]</m> meßbare, in jedem endlichen Intervalle integrierbare Funktion, die im Unendlichen beschränkt ist, so gilt in jedem
+        <!-- page 281 (PDF 287) -->
+        Stetigkeitspunkte <m>\xi = x</m> die Formel:
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="jacob-1928-eq-7" number="yes">f(x) = \lim_{\mu = \infty} \frac{1}{\mu} \int_0^{\mu} \left\{ \int_0^{\lambda} \frac{d^2 \Phi_2(\tau)}{d\tau} \cos \tau x + \frac{d^2 \Psi_2(\tau)}{d\tau} \sin \tau x \right\} d\lambda.</mrow>
+        </md>
+        Dabei bedeutet in <xref ref="jacob-1928-eq-7"/>:
+        <md>
+            <!-- Original: (8) -->
+            <!-- As printed: "dζ" in the first integral of the bracket, where the others have dξ. -->
+            <mrow xml:id="jacob-1928-eq-8" number="yes">\begin{aligned} \Phi_2(\tau) \amp = \frac{2}{\pi} \int_{-\infty}^{\infty} f(\xi) \left( \frac{\sin \frac{\mu \xi}{2}}{\xi} \right)^2 d\xi, \\ \Psi_2(\tau) \amp = \frac{1}{\pi} \int_{-1}^{1} f(\xi) \frac{\mu \xi - \sin \mu \xi}{\xi^2}\, d\xi - \frac{1}{\pi} \left( \int_{-\infty}^{-1} f(\xi) \frac{\sin \mu \xi}{\xi^2}\, d\zeta + \int_1^{\infty} f(\xi) \frac{\sin \mu \xi}{\xi^2}\, d\xi \right) \end{aligned}</mrow>
+        </md>
+        und das Integral <m>\displaystyle\left\{ \int_0^{\lambda} \frac{d^2 \Phi_2(\tau)}{d\tau} \cos \tau x + \frac{d^2 \Psi_2(\tau)}{d\tau} \sin \tau x \right\}</m> ist in sinngemäßer Art definiert<fn xml:id="jacob-1928-fn-10"><!-- Footnote 10 runs from page 281 to page 282, with paragraphs A. to D. and nine displays; a footnote admits neither paragraphs nor displays, so the displays are inline here and each new paragraph is marked by a comment. -->Das in <xref ref="jacob-1928-eq-7"/> definierte Integral hängt mit der Verallgemeinerung des Stieltjesschen Integralbegriffes durch Hahn (<xref ref="jacob-1928-bib-hahn-2" text="custom">2</xref>, S. 450 und <xref ref="jacob-1928-bib-hahn-3" text="custom">3</xref>, S. 77) eng zusammen. Hahn beweist: <!-- New paragraph in the original: --> A. Es sei <m>\Phi(x)</m> im Intervalle <m>[a, b]</m> definiert und habe dort überall einseitige Grenzwerte; für <m>x \leqq a</m> sei <m>\Phi(x) = \Phi(a)</m>, für <m>x \geqq b</m> sei <m>\Phi(x) = \Phi(b)</m>; ferner sei <m>g(x)</m> in <m>[a, b]</m> von endlicher Variation. Dann hat das verallgemeinerte Stieltjessche Integral <!-- Displayed in the original: --><m>\int_a^b d\Phi(x) \cdot g(x)</m> einen eindeutig bestimmten, endlichen Wert. <!-- New paragraph in the original: --> B. Es sei <m>g(x)</m> samt der Ableitung <m>g'(x)</m> in <m>[a, b]</m> stetig und von endlicher Variation; ferner sei <m>\Phi(x)</m> in <m>[a, b]</m> stetig, und es existieren im Punkte <m>x = a</m> die rechtsseitige Ableitung <m>\Phi'_+(a)</m> und im Punkte <m>x = b</m> die linksseitige Ableitung <m>\Phi'_-(b)</m>. Ist nun <m>Z</m> eine Zerlegung <!-- Displayed in the original: --><m>a = x_0 \lt x_1 \lt x_2 \ldots \lt x_{n-1} \lt x_n = b</m> des Intervalles <m>[a, b]</m>, so bildet man die Summe <!-- Displayed in the original; as printed: upper limit "n=1" (not n-1). --><m>\displaystyle S(Z) = \sum_{i=0}^{n=1} g(x_i) \left[ \frac{\Phi(x_{i+1}) - \Phi(x_i)}{x_{i+1} - x_i} - \frac{\Phi(x_i) - \Phi(x_{i-1})}{x_i - x_{i-1}} \right]</m> und weist nach, daß unter den gemachten Voraussetzungen ein endlicher Grenzwert existiert, der von der Wahl der Zerlegungsfolge unabhängig ist. Dieser Grenzwert wird mit <!-- Displayed in the original: --><m>\displaystyle\int_a^b g(x) \frac{d^2 \Phi(x)}{dx}</m> bezeichnet, und es ist <!-- Displayed in the original: --><m>\displaystyle\int_a^b g(x) \frac{d^2 \Phi(x)}{dx} = g(b)\, \Phi'_-(b) - g(a)\, \Phi'_+(a) - \int_a^b g'(x)\, d\Phi(x).</m> <!-- At the foot of page 281: "(Fortsetzung der Fußnote 10) auf nächster Seite.)"; the footnote continues on page 282 (PDF 288). --> <!-- New paragraph in the original: --> C. Besitzt ferner <m>\Phi(x)</m> eine erste Ableitung <m>\Phi'(x)</m> und eine zweite <m>\Phi''(x)</m> und gilt in jedem Teilintervalle <m>[\alpha, \beta]</m> von <m>[a, b]</m> <!-- Displayed in the original; as printed: lower limit a (misprint for alpha). --><m>\displaystyle\Phi'(\beta) - \Phi'(\alpha) = \int_{a}^{\beta} \Phi''(x)\, dx,</m> so ist <!-- Displayed in the original: --><m>\displaystyle\int_a^b g(x) \frac{d^2 \Phi(x)}{dx} = \int_a^b g(x)\, \Phi''(x)\, dx.</m> <!-- New paragraph in the original: --> D. Genügt <m>g(x)</m> und <m>\Phi_n(x)</m> den unter B. gemachten Voraussetzungen, konvergiert <m>\Phi_n(x)</m> in <m>[a, b]</m> gleichmäßig gegen <m>\Phi(x)</m> und ist <!-- Displayed in the original: --><m>\displaystyle\Phi'_+(a) = \lim_{n = \infty} \Phi'_{n+}(a), \qquad \Phi'_-(b) = \lim_{n = \infty} \Phi'_{n-}(b),</m> so gilt <!-- Displayed in the original: --><m>\displaystyle\int_a^b g(x) \frac{d^2 \Phi(x)}{dx} = \lim_{n = \infty} \int_a^b g(x) \frac{d^2 \Phi_n(x)}{dx}.</m></fn>.
+    </p>
+    <!-- page 282 (PDF 288) -->
+    <p>
+        Es sei an dieser Stelle sogleich bemerkt, daß der zuletzt erwähnte Satz, unter verschärften Voraussetzungen, zum Beweise des Eindeutigkeitssatzes in der Theorie der trigonometrischen Integrale führt<fn xml:id="jacob-1928-fn-11">M. Jacob, loc. cit. <xref ref="jacob-1928-bib-jacob-1" text="custom">1</xref> (Nachtrag S. 671<ndash/>674).</fn>. Es erweist sich nun, daß beim Beweise des Eindeutigkeitssatzes in der Theorie der verallgemeinerten trigonometrischen Integrale eine Erweiterung des Satzes von Hahn im Sinne einer Integration von Burkill eine wesentliche Rolle spielen wird. Diese Erweiterung, welche auch ein selbständiges Interesse verdient, bildet den wesentlichen Inhalt dieses Abschnittes.
+    </p>
+    <p>
+        Es sei <m>F(x)</m> (bzw. <m>G(x)</m>) eine in <m>[0, \infty]</m> definierte Funktion, welche den folgenden Bedingungen genügt:
+        <md>
+            <!-- The label (9) stands at the left of the whole list of four conditions; the list is set as one display so that the label is kept.  As printed: no closing bar after "dF(x)" in condition 4. -->
+            <mrow xml:id="jacob-1928-eq-9">\begin{aligned} \amp 1.\ \text{Sie ist in jedem endlichen Intervalle von endlicher Variation,} \\ \amp 2.\ F(0) = 0, \\ \amp 3.\ F(x) = \frac{F(x + 0) + F(x - 0)}{2}, \\ \amp 4.\ \text{es existiert im Unendlichen das Integral } \int^{\infty} \frac{|dF(x)}{x^2}. \end{aligned} \tag{9}</mrow>
+        </md>
+        Bildet man nun:
+        <md>
+            <mrow xml:id="jacob-1928-eq-10">\begin{aligned} \Phi_4(\mu) \amp = \frac{1}{\pi} \int_0^{\infty} dF(x) \left( \frac{\sin \frac{\mu x}{2}}{\frac{x}{2}} \right)^2, \\ \Phi_{4,n}(\mu) \amp = \frac{1}{\pi} \int_0^{n} dF(x) \left( \frac{\sin \frac{\mu x}{2}}{\frac{x}{2}} \right)^2, \end{aligned} \tag{10}</mrow>
+        </md>
+        <!-- page 283 (PDF 289) -->
+        bzw.
+        <md>
+            <mrow xml:id="jacob-1928-eq-11">\begin{aligned} \Psi_4(\mu) \amp = \frac{2}{\pi} \int_0^{1} dG(x) \frac{\mu x - \sin \mu x}{x^2} - \frac{2}{\pi} \int_1^{\infty} dG(x) \frac{\sin \mu x}{x^2}, \\ \Psi_{4,n}(\mu) \amp = \frac{2}{\pi} \int_0^{1} dG(x) \frac{\mu x - \sin \mu x}{x^2} - \frac{2}{\pi} \int_1^{n} dG(x) \frac{\sin \mu x}{x^2}, \end{aligned} \tag{11}</mrow>
+        </md>
+        so folgt aus den Voraussetzungen, daß in jedem endlichen Intervalle <m>\Phi_{4,n}(\mu)</m> (bzw. <m>\Psi_{4,n}(\mu)</m>) gleichmäßig gegen die stetige Grenzfunktion <m>\Phi_4(\mu)</m> (bzw. <m>\Psi_4(\mu)</m>) konvergiert. Verlangt man ferner, daß in jedem endlichen Intervalle <m>\Phi'_4(\mu)</m> bzw. <m>\Psi'_4(\mu)</m> integrierbar sein soll, wobei eine Teilfolge <m>\Phi'_{4,n_i}(\mu)</m> bzw. <m>\Psi'_{4,n_i}(\mu)</m> existiere, die fast überall gegen <m>\Phi'_4(\mu)</m> bzw. <m>\Psi'_4(\mu)</m> konvergiert, so kann man die folgende Umkehrung von <xref ref="jacob-1928-eq-10" text="custom">(10)</xref> bzw. <xref ref="jacob-1928-eq-11" text="custom">(11)</xref> beweisen:
+        <md>
+            <mrow xml:id="jacob-1928-eq-10-1">F(x) = \lim_{\mu = \infty} \frac{1}{\mu} \int_0^{\mu} \left\{ \int_0^{\lambda} \frac{d^2 \Phi_4(\tau)}{d\tau} \frac{\sin \tau x}{\tau} \right\} d\lambda \tag{10.1}</mrow>
+        </md>
+        bzw.
+        <md>
+            <mrow xml:id="jacob-1928-eq-11-1">G(x) = \lim_{\mu = \infty} \frac{1}{\mu} \int_0^{\mu} \left\{ \int_0^{\lambda} \frac{d^2 \Psi_4(\tau)}{d\tau} \frac{1 - \cos \tau x}{\tau} \right\} d\lambda. \tag{11.1}</mrow>
+        </md>
+    </p>
+    <p>
+        Bei dem nachstehenden Beweise der Umkehrformeln stützen wir uns zunächst auf die Arbeit <xref ref="jacob-1928-bib-hahn-2" text="custom">2.</xref> von Hahn und dann folgen wir den Überlegungen von Burkill. Ohne Beschränkung der Allgemeinheit setzen wir im folgenden <m>F(x)</m> als monoton wachsend voraus. Nach Hahn ergibt sich<fn xml:id="jacob-1928-fn-12">H. Hahn <xref ref="jacob-1928-bib-hahn-2" text="custom">2</xref>, S. 458<ndash/>461.</fn>, wenn wir die Formel <xref ref="jacob-1928-eq-10-1" text="custom">(10.1)</xref> betrachten:
+        <md>
+            <mrow xml:id="jacob-1928-eq-12">J(\mu, x) \amp = \frac{1}{\mu} \int_0^{\mu} \left\{ \int_0^{\lambda} \frac{d^2 \Phi_4(\tau)}{d\tau} \frac{\sin \tau x}{\tau} \right\} d\lambda \tag{12}</mrow>
+            <!-- The lower limit of the inner integral in the next line is a broken 0. -->
+            <mrow>\amp = \lim_{i = \infty} \frac{1}{\mu} \int_0^{\mu} \left\{ \int_0^{\lambda} \frac{d^2 \Phi_{4,n_i}(\tau)}{d\tau} \frac{\sin \tau x}{\tau} \right\} d\lambda</mrow>
+            <mrow>\amp = \lim_{i = \infty} \frac{1}{\mu} \int_0^{\mu} \int_0^{\lambda} \Phi''_{4,n_i}(\tau) \frac{\sin \tau x}{\tau}\, d\tau\, d\lambda</mrow>
+            <mrow>\amp = \lim_{i = \infty} \frac{1}{2 \mu \pi} \int_0^{\mu} \int_0^{\lambda} \int_0^{n_i} dF(v) \cos v \tau \frac{\sin \tau x}{\tau}\, d\tau\, d\lambda</mrow>
+            <!-- page 284 (PDF 290) -->
+            <!-- The footnote marks 13) and 14) stand at the ends of the next two lines; PreTeXt allows no footnote in a display, so both notes follow the display. -->
+            <mrow>\amp = \lim_{i = \infty} \int_0^{n_i} dF(v) \left[ \frac{1}{2 \mu \pi} \int_0^{\mu} \int_0^{\lambda} \frac{\cos v \tau \sin \tau x}{\tau}\, d\tau\, d\lambda \right]</mrow>
+            <mrow>\amp = \int_0^{\infty} dF(v)\, \varphi_1(\mu, v),</mrow>
+        </md><fn xml:id="jacob-1928-fn-13">Bei der vorgenommenen Vertauschung der Integrationsfolge stützen wir uns auf den folgenden bekannten Satz: Wenn für <m>a \leqq x \leqq b</m> und <m>c \leqq y \leqq d</m> <m>f(xy)</m> eine stetige Funktion von <m>x, y</m> ist und wenn <m>\varphi(x)</m> und <m>\psi(y)</m> von endlicher Variation sind, dann ist: <!-- Displayed in the original: --><m>\displaystyle\int_a^b d\varphi(x) \int_c^d d\psi(y)\, f(xy) = \int_c^d d\psi(y) \int_a^b d\varphi(x)\, f(xy).</m></fn><fn xml:id="jacob-1928-fn-14">Hiermit sind wir zum singulären Integrale angelangt, dessen Kern: <!-- Displayed in the original; as printed: "(μ. v)" with a full stop. --><m>\displaystyle\varphi_1(\mu.\, v) = \frac{1}{\pi} \int_{\mu \frac{(v - x)}{2}}^{\mu \frac{(v + x)}{2}} \left( \frac{\sin u}{u} \right)^2 du</m> zu dem Burkillschen: <!-- Displayed in the original: --><m>\displaystyle\varphi_0(\mu, v) = \frac{1}{\pi} \int_{\mu (v - x)}^{\mu (v + x)} \left( \frac{\sin u}{u} \right) du</m> in demselben Verhältnisse steht, wie der Fejérsche Kern zum Dirichletschen in der Theorie der Fourierschen Reihen und Integrale. Während der Burkillsche Kern im Unendlichen von der Ordnung <m>O\left(\frac{1}{v}\right)</m> ist, so ist der von uns betrachtete Kern von der Ordnung <m>O\left(\frac{1}{v^2}\right)</m> und diese Eigenschaft werden wir hier ganz auswerten. Eine andere Eigenschaft, daß <m>\varphi_1(\mu, v)</m> für jedes <m>\mu</m> von endlicher Variation ist in <m>[-\infty, \infty]</m> nützen wir jetzt nicht aus, und das läßt die Möglichkeit offen, die Umkehrsätze zu verschärfen, indem nur das Vorhandensein einseitiger Grenzwerte von <m>F(x)</m> im Endlichen gefordert wird.</fn>
+        wobei zur Abkürzung:
+        <md>
+            <mrow xml:id="jacob-1928-eq-13">\varphi_1(\mu, v) = \frac{1}{2 \mu \pi} \int_0^{\mu} \int_0^{\lambda} \frac{\cos v \tau \sin \tau x}{\tau}\, d\tau\, d\lambda \tag{13}</mrow>
+        </md>
+        gesetzt wird. Eine leichte Umformung ergibt:
+        <md>
+            <mrow xml:id="jacob-1928-eq-13-1">\varphi_1(\mu, v) = \frac{1}{\pi} \int_{\mu \frac{(v - x)}{2}}^{\mu \frac{(v + x)}{2}} \left( \frac{\sin u}{u} \right)^2 du \tag{13.1}</mrow>
+        </md>
+        und daraus erhalten wir:
+        <md>
+            <!-- As printed: no closing bar after "φ₁(μ, v)". -->
+            <mrow xml:id="jacob-1928-eq-14-1">|\varphi_1(\mu, v) \leqq 1 \quad \text{für jedes} \quad x, \mu, v, \tag{14.1}</mrow>
+        </md>
+    </p>
+    <!-- page 285 (PDF 291) -->
+    <!-- The labels (14.2) and (14.3) stand at the start of lines of text, not beside displays; they are kept as text. -->
+    <p xml:id="jacob-1928-eq-14-2">
+        (14.2) für <m>v \gt x</m> ist:
+        <md>
+            <mrow>|\varphi_1(\mu, v)| \leqq \frac{8}{\pi} \cdot \frac{1}{\mu (v - x)^2},</mrow>
+        </md>
+    </p>
+    <p xml:id="jacob-1928-eq-14-3">
+        (14.3) bei festem <m>x</m> konvergiert mit wachsendem <m>\mu</m> der Kern <m>\varphi_1(\mu, v)</m> gleichmäßig in jedem Intervalle <m>a \leqq v \leqq b</m>, sobald <m>|v - x| \geqq \delta</m> (<m>\delta</m> fest).
+    </p>
+    <p>
+        Wir zerlegen nun das singuläre Integral <m>J(\mu, x)</m> in drei Teile:
+        <md>
+            <mrow xml:id="jacob-1928-eq-15">J(\mu, x) = \int_0^{\infty} dF(v)\, \varphi_1(\mu, v) = \int_0^{x - \delta} + \int_{x - \delta}^{x + \delta} + \int_{x + \delta}^{\infty} = J_1 + J_2 + J_3. \tag{15}</mrow>
+        </md>
+        Zunächst betrachten wir <m>J_3</m>; bei festem <m>\delta \gt 0</m> existiert nach <xref ref="jacob-1928-eq-9" text="custom">(9.4)</xref> das Integral:
+        <md>
+            <mrow>\int_{\delta}^{\infty} \frac{|dF(v)|}{v^2}</mrow>
+        </md>
+        und daher ist nach <xref ref="jacob-1928-eq-14-2" text="custom">(14.2)</xref>:
+        <md>
+            <mrow xml:id="jacob-1928-eq-16">J_3 = \int_{x + \delta}^{\infty} dF(v)\, \varphi_1(\mu, v) = O\left( \frac{1}{\mu} \int_{x + \delta}^{\infty} \frac{|dF(v)|}{v^2} \right) = O\left( \frac{1}{\mu} \right). \tag{16}</mrow>
+        </md>
+        Nun kann man, bei vorgegebenem <m>\varepsilon \gt 0</m>, 1. ein <m>\delta = \delta(\varepsilon)</m> so bestimmen, daß:
+        <md>
+            <mrow xml:id="jacob-1928-eq-17">\begin{aligned} \amp |F(\xi) - F(x + 0)| \lt \varepsilon \quad \text{für} \quad x \lt \xi \leqq x + \delta, \\ \amp |F(x - 0) - F(\xi)| \lt \varepsilon \quad \text{für} \quad x - \delta \leqq \xi \lt x \end{aligned} \tag{17}</mrow>
+        </md>
+        und 2. kann erreicht werden, daß für alle <m>\mu \geqq \mu_0(\varepsilon, \delta)</m> folgende Beziehungen erfüllt sind:
+        <md>
+            <mrow xml:id="jacob-1928-eq-18-1">|J_3| \lt \varepsilon, \tag{18.1}</mrow>
+            <mrow xml:id="jacob-1928-eq-18-2">|\varphi_1(\mu, v) - 1| \lt \varepsilon \quad \text{für} \quad 0 \leqq v \leqq x - \delta, \tag{18.2}</mrow>
+            <mrow xml:id="jacob-1928-eq-18-3">\left| \varphi_1(\mu, x) - \frac{1}{2} \right| \lt \varepsilon. \tag{18.3}</mrow>
+        </md>
+        Auf Grund von <xref ref="jacob-1928-eq-17" text="custom">(17)</xref> und <xref ref="jacob-1928-eq-18-3" text="custom">(18.3)</xref> erhalten wir für <m>J_2</m>:
+        <md>
+            <mrow>J_2 = \int_{x - \delta}^{x + \delta} dF(v)\, \varphi_1(\mu, v) = \frac{F(x + 0) - F(x - 0)}{2} + O(\varepsilon).</mrow>
+        </md>
+        Zufolge der Voraussetzung, daß <m>F(0) = 0</m>, und wegen <xref ref="jacob-1928-eq-17" text="custom">(17)</xref> und <xref ref="jacob-1928-eq-18-2" text="custom">(18.2)</xref> bekommt man:
+        <md>
+            <mrow>J_1 = \int_0^{x - \delta} dF(v)\, \varphi_1(\mu, v) = F(x - \delta) + O(\varepsilon) = F(x - 0) + O(\varepsilon).</mrow>
+        </md>
+        Es ist also:
+        <md>
+            <mrow>J(\mu, x) = \frac{F(x + 0) + F(x - 0)}{2} + O(\varepsilon),</mrow>
+        </md>
+        und somit ist die Umkehrformel <xref ref="jacob-1928-eq-10-1" text="custom">(10.1)</xref> bewiesen. Ganz analog geht man beim Beweise der Umkehrformel <xref ref="jacob-1928-eq-11-1" text="custom">(11.1)</xref> vor.
+    </p>
+    </section>
+
+    <!-- page 286 (PDF 292) -->
+    <!-- Original: § 2. -->
+    <section xml:id="jacob-1928-sec-2">
+    <title>Beweis des Eindeutigkeitssatzes</title>
+    <p>
+        Es sei das nachstehende verallgemeinerte trigonometrische Integral:
+        <md>
+            <mrow xml:id="jacob-1928-eq-19">\int_0^{\infty} [d\Phi(\mu) \cos \mu x + d\Psi(\mu) \sin \mu x] \tag{19}</mrow>
+        </md>
+        vorgelegt, wobei vorausgesetzt wird: Es seien <m>\Phi(\mu)</m> und <m>\Psi(\mu)</m> in <m>[0, \infty]</m> definierte Funktionen, welche in jedem endlichen Intervalle von endlicher Variation sind; ferner sei <m>\Phi(0) = \Psi(0) = 0</m> und:
+        <md>
+            <mrow xml:id="jacob-1928-eq-19-1">\lim_{\mu = \infty} \int_{\mu}^{\mu + 1} |d\Phi(\mu)| = \lim_{\mu = \infty} \int_{\mu}^{\mu + 1} |d\Psi(\mu)| = 0. \tag{19.1}</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- "Frage." is a letterspaced run-in word, kept as a word of the paragraph. -->
+        Frage. Wann ist das vorgelegte Integral <xref ref="jacob-1928-eq-19" text="custom">(19)</xref> ein verallgemeinertes Fourierintegral, d. h. wann gibt es eine bis auf Nullmengen eindeutig bestimmte Funktion <m>f^*(\xi)</m> in <m>[-\infty, \infty]</m>, so daß <m>\Phi(\mu)</m> und <m>\Psi(\mu)</m> zu ihr als Fouriersche Transformierte im Sinne der Bildung <xref ref="jacob-1928-eq-1"/> gehören?
+    </p>
+    <p>
+        Wir behaupten nun den Satz:
+    </p>
+    <!-- Original: Satz I. -->
+    <theorem xml:id="jacob-1928-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Sind die Unbestimmtheitsgrenzen des verallgemeinerten trigonometrischen Integrals <xref ref="jacob-1928-eq-19" text="custom">(19)</xref>:
+                <md>
+                    <mrow xml:id="jacob-1928-eq-20">\begin{aligned} G(x) \amp = \varlimsup_{\mu = \infty} J(\mu, x), \\ g(x) \amp = \varliminf_{\mu = \infty} J(\mu, x), \end{aligned} \qquad J(\mu, x) = \int_0^{\mu} [d\Phi(\mu) \cos \mu x + d\Psi(\mu) \sin \mu x] \tag{20}</mrow>
+                </md>
+                in <m>[-\infty, \infty]</m> beinahe überall<fn xml:id="jacob-1928-fn-15"><em>Beinahe</em> überall bedeutet überall mit Ausnahme einer Menge, die keinen perfekten Teil enthält; diese Mengen sind aber als Borelsche Mengen nach Hausdorff (<pubtitle>Math. Annalen</pubtitle> 77 (1916), S. 430<ndash/>436) und nach Alexandroff (<pubtitle>C. R.</pubtitle> 162 (1916), S. 323<ndash/>325) abzählbar. <mdash/> Es wäre interessant zu untersuchen, inwiefern die Gültigkeit der obigen Sätze erhalten bleibt, wenn man nicht abzählbare Mengen als Ausnahmemengen zuläßt. Es liegt zufolge einer in den <pubtitle>Math. Annalen</pubtitle> erscheinenden Arbeit von Zygmund: <articletitle><q>Über die Beziehung der Eindeutigkeitsfragen in den Theorien der trigonometrischen Reihen und Integrale</q></articletitle> die Vermutung nahe, daß die Eindeutigkeitsmengen in der Theorie der verallgemeinerten trigonometrischen Integrale und in der Theorie der trigonometrischen Reihen dieselben sind. [Die Arbeit Zygmund ist in den <pubtitle>Math. Annalen</pubtitle> 99 erschienen. Anm. d. Red.]</fn> endliche, in jedem unendlichen Intervalle integrierbare Funktionen, die im Unendlichen die Eigenschaft <m>(U)</m> besitzen, dann ist <xref ref="jacob-1928-eq-19" text="custom">(19)</xref> ein verallgemeinertes Fourierintegral.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        In dem obigen Satze ist insbesondere die sinngemäße Verallgemeinerung des Cantorschen Satzes enthalten, welche folgendermaßen lautet:
+    </p>
+    <!-- Original: Satz I'. -->
+    <theorem xml:id="jacob-1928-satz-I-prime">
+        <title>I′</title>
+        <statement>
+            <p>
+                Konvergiert das verallgemeinerte trigonometrische Integral <xref ref="jacob-1928-eq-19" text="custom">(19)</xref> beinahe überall gegen Null, so verschwinden die Funktionen <m>\Phi(\mu)</m> und <m>\Psi(\mu)</m> in <m>[0, \infty]</m>.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 287 (PDF 293) -->
+    <p>
+        Beim Beweise des Satzes <xref ref="jacob-1928-satz-I" text="custom">I</xref> spielen einige bekannte Hilfssätze eine wichtige Rolle, die wir sogleich anführen wollen.
+    </p>
+    <!-- Original: Hilfssatz I. (footnote mark 16) on the heading, moved to the start of the statement) -->
+    <lemma xml:id="jacob-1928-hilfssatz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                <fn xml:id="jacob-1928-fn-16">Ch. J. de la Vallée-Poussin <xref ref="jacob-1928-bib-vallee-poussin-1" text="custom">1</xref>, S. 711.</fn>Es sei <m>f(x)</m> eine im Intervalle <m>[a, b]</m> beinahe überall endliche, integrierbare Funktion und <m>F(x)</m> eine in <m>[a, b]</m> stetige Funktion, so daß beinahe überall die Ungleichung besteht:
+                <md>
+                    <mrow xml:id="jacob-1928-eq-21">\varliminf_{h = 0} \frac{F(x + h) + F(x - h) - 2F(x)}{h^2} \leqq f(x) \leqq \varlimsup_{h = 0} \frac{F(x + h) + F(x - h) - 2F(x)}{h^2}; \tag{21}</mrow>
+                </md>
+                ferner erfülle <m>F(x)</m> im Intervalle <m>[a, b]</m> für jedes <m>x</m> die Bedingung:
+                <md>
+                    <mrow xml:id="jacob-1928-eq-21-1">\lim_{h = 0} \frac{F(x + h) + F(x - h) - 2F(x)}{h} = 0, \tag{21.1}</mrow>
+                </md>
+                dann ist:
+                <md>
+                    <mrow>F(x) = \int_a^x \int_a^y f(t)\, dt\, dy + Ax + B.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz II. (footnote mark 17) on the heading, moved to the start of the statement) -->
+    <lemma xml:id="jacob-1928-hilfssatz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                <fn xml:id="jacob-1928-fn-17">B. Riemann <xref ref="jacob-1928-bib-riemann-1" text="custom">1</xref>, S. 246<ndash/>247.</fn>Es sei <m>V(\tau)</m> eine in <m>[0, \infty]</m> definierte Funktion, die in jedem endlichen Intervalle von beschränkter Variation ist; ferner sei <m>u(\tau)</m> eine in <m>[0, \infty]</m> beschränkte, stetige Funktion. Existiert nun der Grenzwert:
+                <md>
+                    <mrow>\lim_{\mu = \infty} J(\mu) = s, \qquad J(\mu) = \int_0^{\mu} u(\tau)\, dV(\tau),</mrow>
+                </md>
+                so ist:
+                <md>
+                    <mrow>\lim_{h = 0} \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 u(\tau)\, dV(\tau) = s.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz III. (Verallgemeinerung des Hilfssatzes II.) The parenthesis is in roman type after the heading. -->
+    <lemma xml:id="jacob-1928-hilfssatz-III">
+        <title>III (Verallgemeinerung des Hilfssatzes <xref ref="jacob-1928-hilfssatz-II" text="custom">II</xref>.)</title>
+        <statement>
+            <p>
+                Es sei <m>V(\tau)</m> und <m>u(\tau)</m> wie vorher definiert. Existieren die endlichen Limites:
+                <md>
+                    <mrow>\varlimsup_{\mu = \infty} J(\mu) = G, \qquad \varliminf_{\mu = \infty} J(\mu) = g,</mrow>
+                </md>
+                so ist:
+                <md>
+                    <mrow>\frac{G + g}{2} - M \frac{G - g}{2} \amp \leqq \varliminf_{h = 0} \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 u(\tau)\, dV(\tau) \leqq \varlimsup_{h = 0} \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 u(\tau)\, dV(\tau)</mrow>
+                    <mrow>\amp \leqq \frac{G + g}{2} + M \frac{G - g}{2}</mrow>
+                </md>
+            </p>
+            <!-- This sentence is in roman type in the original. -->
+            <p>
+                (<m>M</m> bedeutet eine von <m>u(\tau)</m> und <m>V(\tau)</m> unabhängige Konstante).
+            </p>
+        </statement>
+    </lemma>
+    <!-- Original: Hilfssatz IV. (footnote mark 18) on the heading, moved to the start of the statement) -->
+    <lemma xml:id="jacob-1928-hilfssatz-IV">
+        <title>IV</title>
+        <statement>
+            <p>
+                <fn xml:id="jacob-1928-fn-18">B. Riemann <xref ref="jacob-1928-bib-riemann-1" text="custom">1</xref>, S. 248.</fn>Es sei <m>V(\tau)</m> und <m>u(\tau)</m> wie vorher definiert. Ist ferner:
+                <md>
+                    <mrow>\lim_{\mu = \infty} \int_{\mu}^{\mu + 1} |dV(\tau)| = 0,</mrow>
+                </md>
+                <!-- page 288 (PDF 294) -->
+                so ist:
+                <md>
+                    <mrow>\lim_{h = 0} h \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 u(\tau)\, dV(\tau) = 0.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Wir wenden uns nun dem Beweise des Eindeutigkeitssatzes zu und bilden:
+        <md>
+            <mrow xml:id="jacob-1928-eq-22">F_1(x) = \frac{2}{\pi} \int_0^{\infty} d\Phi(\mu) \left( \frac{\sin \frac{\mu x}{2}}{\frac{\mu}{2}} \right)^2 \tag{22}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="jacob-1928-eq-23">F_2(x) = \frac{2}{\pi} \int_0^{1} d\Psi(\mu) \frac{\mu x - \sin \mu x}{\mu^2} - \frac{2}{\pi} \int_1^{\infty} d\Psi(\mu) \frac{\sin \mu x}{\mu^2} \tag{23}</mrow>
+        </md>
+        und setzen:
+        <md>
+            <!-- The formula is underlined in the original. -->
+            <mrow xml:id="jacob-1928-eq-24">F(x) = F_1(x) + F_2(x). \tag{24}</mrow>
+        </md>
+    </p>
+    <p>
+        Die so definierte Funktion <m>F(x)</m> ist eine direkte Übertragung der Riemannschen Funktion <m>F(x)</m><fn xml:id="jacob-1928-fn-19"><m>\displaystyle F(x) = \frac{a_0 x^2}{2} - \sum_{\nu = 1}^{\infty} \frac{a_{\nu} \cos \nu x + b_{\nu} \sin \nu x}{\nu^2}.</m></fn> aus der Theorie der trigonometrischen Reihen in die der verallgemeinerten trigonometrischen Integrale. Aus den Voraussetzungen über die Funktionen <m>\Phi(\mu)</m> und <m>\Psi(\mu)</m> folgt, nach <xref ref="jacob-1928-eq-22" text="custom">(22)</xref> und <xref ref="jacob-1928-eq-23" text="custom">(23)</xref>, daß die Funktionen <m>F_1(x)</m> und <m>F_2(x)</m> in jedem endlichen Intervalle stetig sind und somit auch <m>F(x)</m>.
+    </p>
+    <p>
+        Bildet man weiter:
+        <md>
+            <!-- As printed: the last term of the numerator is "2F₂(x)", the subscript clearly a 2 unlike the 1s before it. -->
+            <mrow xml:id="jacob-1928-eq-25">Q_h^2 F_1(x) = \frac{F_1(x + 2h) + F_1(x - 2h) - 2F_2(x)}{4h^2}, \tag{25}</mrow>
+        </md>
+        so ergibt sich auf Grund von <xref ref="jacob-1928-eq-22" text="custom">(22)</xref>:
+        <md>
+            <mrow xml:id="jacob-1928-eq-25-1">Q_h^2 F_1(x) = \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 d\Phi(\tau) \cos \tau x. \tag{25.1}</mrow>
+        </md>
+        Ebenso bekommt man:
+        <md>
+            <mrow xml:id="jacob-1928-eq-25-2">Q_h^2 F_2(x) = \int_0^{\infty} \left( \frac{\sin \tau h}{\tau h} \right)^2 d\Psi(\tau) \sin \tau x. \tag{25.2}</mrow>
+        </md>
+        Setzen wir nun:
+        <md>
+            <mrow xml:id="jacob-1928-eq-26">\varlimsup_{h = 0} Q_h^2 F_i(x) = \overline{D}^2 F_i(x), \qquad \varliminf_{h = 0} Q_h^2 F_i(x) = \underline{D}^2 F_i(x), \quad (i = 1, 2) \tag{26}</mrow>
+        </md>
+        <!-- page 289 (PDF 295) -->
+        so erhalten wir auf Grund des Hilfssatzes <xref ref="jacob-1928-hilfssatz-III" text="custom">III</xref> beinahe überall die folgende Ungleichung<fn xml:id="jacob-1928-fn-20"><!-- The four definitions are displayed in the original, in two rows of two. -->Es bedeutet in <xref ref="jacob-1928-eq-27" text="custom">(27)</xref>: <m>\displaystyle G_1(x) = \varlimsup_{\mu = \infty} \int_0^{\mu} d\Phi(\tau) \cos \tau x,</m> <m>\displaystyle G_2(x) = \varlimsup_{\mu = \infty} \int_0^{\mu} d\Psi(\tau) \sin \tau x,</m> <!-- As printed: capital G₁, G₂ again in the second row, where the lower limits g₁, g₂ are meant. --><m>\displaystyle G_1(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Phi(\tau) \cos \tau x,</m> <m>\displaystyle G_2(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Psi(\tau) \sin \tau x.</m> <!-- New paragraph in the original: --> Aus den Forderungen, die wir an die Funktionen <m>G(x)</m> und <m>g(x)</m> gestellt haben, folgt auch, daß <m>G_i(x)</m> und <m>g_i(x)</m> <m>(i = 1, 2)</m> denselben genügen müssen.</fn>:
+        <md>
+            <mrow xml:id="jacob-1928-eq-27">\begin{aligned} \frac{G_i(x) + g_i(x)}{2} - M \frac{G_i(x) - g_i(x)}{2} \amp \leqq \underline{D}^2 F_i(x) \leqq \overline{D}^2 F_i(x) \\ \amp \leqq \frac{G_i(x) + g_i(x)}{2} + M \frac{G_i(x) - g_i(x)}{2}. \end{aligned} \tag{27}</mrow>
+        </md>
+        Nach <xref ref="jacob-1928-eq-27" text="custom">(27)</xref> sind also die zweiten mittleren Ableitungen von <m>F_i(x)</m> eingeschlossen zwischen Funktionenpaaren, die in <m>[-\infty, \infty]</m> laut Voraussetzung beinahe überall endlich sind, in jedem endlichen Intervalle integrierbar und im Unendlichen die Eigenschaft <m>(U)</m> besitzen. Anderseits ergibt sich aus dem Hilfssatze <xref ref="jacob-1928-hilfssatz-IV" text="custom">IV</xref> für alle <m>x</m>:
+        <md>
+            <mrow xml:id="jacob-1928-eq-27-1">\lim_{h = 0} 2h\, Q_h^2 F_i(x) = \lim_{h = 0} \frac{F_i(x + 2h) + F_i(x - 2h) - 2F_i(x)}{2h} = 0, \tag{27.1}</mrow>
+        </md>
+        und daher sind die Voraussetzungen des Hilfssatzes <xref ref="jacob-1928-hilfssatz-I" text="custom">I</xref> erfüllt, welcher besagt, daß die mittleren Derivierten <m>\overline{D}^2 F_i(x)</m> und <m>\underline{D}^2 F_i(x)</m> fast überall übereinstimmen müssen.
+    </p>
+    <p>
+        Bildet man nun:
+        <md>
+            <mrow xml:id="jacob-1928-eq-28">\underline{D}^2 F_1(x) \leqq f_1(x) \leqq \overline{D}^2 F_1(x), \qquad \underline{D}^2 F_2(x) \leqq f_2(x) \leqq \overline{D}^2 F_2(x) \tag{28}</mrow>
+        </md>
+        und setzt:
+        <md>
+            <mrow xml:id="jacob-1928-eq-28-1">f^*(x) = \frac{f_1(x) + f_2(x)}{2}, \tag{28.1}</mrow>
+        </md>
+        so lautet unsere Behauptung:
+    </p>
+    <!-- Original: no heading; the claim is set in italics. -->
+    <claim xml:id="jacob-1928-behauptung">
+        <statement>
+            <p>
+                Die durch <xref ref="jacob-1928-eq-28-1" text="custom">(28.1)</xref> definierte Funktion <m>f^*(x)</m> ist die gesuchte Funktion, deren verallgemeinertes Fourierintegral das vorgelegte Integral <xref ref="jacob-1928-eq-19" text="custom">(19)</xref> ist.
+            </p>
+        </statement>
+    </claim>
+    <p>
+        Denn wie aus der Bildung von <m>f^*(x)</m> hervorgeht, gehört zu <m>f^*(x)</m> ein verallgemeinertes Fourierintegral im Sinne der Zuordnung <xref ref="jacob-1928-eq-2"/>. Dieses sei:
+        <md>
+            <mrow xml:id="jacob-1928-eq-29">f^*(x) \sim \int_0^{\infty} [d\Phi^*(\mu) \cos \mu x + d\Psi^*(\mu) \sin \mu x], \tag{29}</mrow>
+        </md>
+        <!-- page 290 (PDF 296) -->
+        wobei die Funktionen <m>\Phi^*(\mu)</m> und <m>\Psi^*(\mu)</m> im Sinne von <xref ref="jacob-1928-eq-1"/> gebildet werden. Wir haben jetzt nur nachzuweisen, daß:
+        <md>
+            <mrow xml:id="jacob-1928-eq-30">\Phi^*(\mu) = \Phi(\mu), \qquad \Psi^*(\mu) = \Psi(\mu). \tag{30}</mrow>
+        </md>
+    </p>
+    <p>
+        Und nun werden wir die im <xref ref="jacob-1928-sec-1" text="custom">§ 1</xref> bewiesenen Sätze anwenden; zunächst entspricht die Bildung <xref ref="jacob-1928-eq-22" text="custom">(22)</xref> und <xref ref="jacob-1928-eq-23" text="custom">(23)</xref> formal der Bildung <xref ref="jacob-1928-eq-10" text="custom">(10)</xref> und <xref ref="jacob-1928-eq-11" text="custom">(11)</xref>. Unsere Voraussetzungen gestatten uns überdies die Umkehrformel von <xref ref="jacob-1928-eq-22" text="custom">(22)</xref> bzw. <xref ref="jacob-1928-eq-23" text="custom">(23)</xref> zu verfeinern. Es ergibt sich nämlich aus dem Hilfssatze <xref ref="jacob-1928-hilfssatz-I" text="custom">I</xref>, daß:
+        <md>
+            <mrow>F_i(x) = \int_a^x \int_a^y f_i(t)\, dt\, dy + A_i x + B_i \qquad (i = 1, 2)</mrow>
+        </md>
+        und daraus folgt wegen <xref ref="jacob-1928-eq-19-1" text="custom">(19.1)</xref> auf Grund des Tauberschen Satzes für Integrale, daß
+        <md>
+            <mrow>F_1'(x) = \int_0^{\infty} d\Phi(\mu) \frac{\sin \mu x}{\mu}; \quad F_2'(x) = \int_0^{1} d\Psi(\mu) \frac{1 - \cos \mu x}{\mu} - \int_1^{\infty} d\Psi(\mu) \frac{\cos \mu x}{\mu}.</mrow>
+        </md>
+    </p>
+    <p>
+        Somit sind bei <xref ref="jacob-1928-eq-22" text="custom">(22)</xref> die Bedingungen, die wir im <xref ref="jacob-1928-sec-1" text="custom">§ 1</xref> an <xref ref="jacob-1928-eq-10" text="custom">(10)</xref> gestellt haben, in verschärftem Maße erfüllt und daher bekommen in Analogie zu <xref ref="jacob-1928-eq-10-1" text="custom">(10.1)</xref> für <xref ref="jacob-1928-eq-22" text="custom">(22)</xref> die folgende Umkehrformel:
+        <md>
+            <mrow xml:id="jacob-1928-eq-31">\Phi(\mu) = \lim_{T = \infty} \frac{2}{\pi T} \int_0^{T} \left\{ \int_0^{\lambda} \frac{d^2 F_1(t)}{dt} \cdot \frac{\sin xt}{t} \right\} d\lambda \tag{31}</mrow>
+        </md>
+        und daraus wegen <xref ref="jacob-1928-eq-28" text="custom">(28)</xref> und der Bemerkung loc. cit. <xref ref="jacob-1928-fn-10" text="custom">10. C</xref>):
+        <md>
+            <mrow xml:id="jacob-1928-eq-31-1">\Phi(\mu) = \lim_{T = \infty} \frac{2}{\pi T} \int_0^{T} \int_0^{\lambda} f_1(t) \frac{\sin xt}{t}\, dt\, d\lambda. \tag{31.1}</mrow>
+        </md>
+        Berücksichtigt man noch, daß <m>F_1(x) = F_1(-x)</m> und <m>F_2(x) = -F_2(-x)</m>, so bekommt man aus <xref ref="jacob-1928-eq-31-1" text="custom">(31.1)</xref>:
+        <md>
+            <mrow>\Phi(\mu) \amp = \lim_{T = \infty} \frac{1}{\pi T} \int_0^{T} \int_{-\lambda}^{\lambda} f_1(t) \frac{\sin xt}{t}\, dt\, d\lambda</mrow>
+            <mrow xml:id="jacob-1928-eq-32">\amp = \lim_{T = \infty} \frac{1}{\pi T} \int_0^{T} \int_{-\lambda}^{\lambda} (f_1(t) + f_2(t)) \frac{\sin xt}{t}\, dt\, d\lambda \tag{32}</mrow>
+            <mrow>\amp = \lim_{T = \infty} \frac{1}{\pi T} \int_0^{T} \int_{-\lambda}^{\lambda} f^*(t) \frac{\sin xt}{t}\, dt\, d\lambda.</mrow>
+        </md>
+        <!-- page 291 (PDF 297) -->
+        Ganz analog ergibt sich:
+        <md>
+            <mrow xml:id="jacob-1928-eq-33">\Psi(\mu) = \lim_{T = \infty} \frac{1}{\pi T} \int_0^{T} \int_{-\lambda}^{\lambda} f^*(t) \frac{1 - \cos \mu t}{t}\, dt\, d\lambda. \tag{33}</mrow>
+        </md>
+    </p>
+    <p>
+        In den Formeln <xref ref="jacob-1928-eq-32" text="custom">(32)</xref> und <xref ref="jacob-1928-eq-33" text="custom">(33)</xref> haben wir vorläufig Analoga zu den Pollardschen<fn xml:id="jacob-1928-fn-21">S. Pollard <xref ref="jacob-1928-bib-pollard-1" text="custom">1</xref>, S. 458.</fn> Formeln gewonnen und haben keineswegs die Tatsache benutzt, daß laut Voraussetzung <m>f^*(t)</m> im Unendlichen die Eigenschaft <m>(U)</m> besitzt. Es existieren aber zufolge der Eigenschaft <m>(U)</m>, wie schon vorher bemerkt wurde, die zu <m>f^*(t)</m> gehörenden Transformierten:
+        <md>
+            <mrow xml:id="jacob-1928-eq-32-1">\Phi^*(\mu) = \lim_{\lambda = \infty} \frac{1}{\pi} \int_{-\lambda}^{\lambda} f^*(t) \frac{\sin \mu t}{t}\, dt, \tag{32.1}</mrow>
+            <mrow xml:id="jacob-1928-eq-33-1">\Psi^*(\mu) = \lim_{\lambda = \infty} \frac{1}{\pi} \int_{-\lambda}^{\lambda} f^*(t) \frac{1 - \cos \mu t}{t}\, dt. \tag{33.1}</mrow>
+        </md>
+        Daher ergibt sich nach dem Permanenzsatze der Cesàroschen Summierbarkeit, daß die Grenzwerte <xref ref="jacob-1928-eq-32" text="custom">(32)</xref> bzw. <xref ref="jacob-1928-eq-33" text="custom">(33)</xref> mit den Grenzwerten <xref ref="jacob-1928-eq-32-1" text="custom">(32.1)</xref> bzw. <xref ref="jacob-1928-eq-33-1" text="custom">(33.1)</xref> übereinstimmen müssen, und daraus folgt, daß:
+        <md>
+            <mrow>\Phi^*(\mu) = \Phi(\mu), \qquad \Psi^*(\mu) = \Psi(\mu),</mrow>
+        </md>
+        w. z. b. w.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="jacob-1928-sec-3">
+    <title>Über die Parsevalsche Formel</title>
+    <p>
+        Im Anschluß an die vorherigen Ausführungen wollen wir für eine Klasse der von uns betrachteten Funktionen eine Formulierung der Parsevalschen Formel angeben, deren Idee auf N. Wiener<fn xml:id="jacob-1928-fn-22">N. Wiener <xref ref="jacob-1928-bib-wiener-1" text="custom">1</xref>, S. 590<ndash/>593 (Theorem III).</fn> zurückgeht. Formal wird unsere Fassung der Parseval-Formel eine solche sein, daß sie sowohl die Parseval-Formel für die Fourierschen Reihen ergibt, wenn die betrachtete Funktion periodisch und quadratisch integrierbar ist, sowie auch die Parseval-Formel für die Fourierschen Integrale, falls <m>f(x)</m> in <m>[-\infty, \infty]</m> quadratisch integrierbar ist und außerdem noch geeigneten Bedingungen im Unendlichen genügt; überdies wird aber unsere Parseval-Formel für eine weitere Funktionenklasse gelten, für die eine solche bisher nicht aufgestellt wurde.
+    </p>
+    <p>
+        Die in diesem Paragraphen betrachtete Funktionenklasse sei folgendermaßen gekennzeichnet: <m>f(x)</m> ist eine in <m>[-\infty, \infty]</m> meßbare, in jedem
+        <!-- page 292 (PDF 298) -->
+        endlichen Intervalle quadratisch integrierbare Funktion, die im Unendlichen die Eigenschaft <m>(U)</m> besitzt und für die außerdem der folgende Grenzwert existiert:
+        <md>
+            <mrow xml:id="jacob-1928-eq-34">\lim_{T = \infty} \frac{1}{T^{1 - \alpha}} \int_{-T}^{T} (f(x))^2\, dx = G_{\alpha} \qquad (0 \leqq \alpha \leqq 1). \tag{34}</mrow>
+        </md>
+        Aus der Voraussetzung <xref ref="jacob-1928-eq-34" text="custom">(34)</xref> folgt nach einer leichten Rechnung, daß die folgenden Integrale:
+        <md>
+            <mrow>\int_{-\infty}^{\infty} \frac{(f(x))^2}{1 + |x|^{2 - \alpha}}</mrow>
+        </md>
+        existieren und daher erst recht das Integral:
+        <md>
+            <!-- The exponent of (f(x)) is printed faintly, as a short stroke; read as 2, as in the integral above. -->
+            <mrow>\int_{-\infty}^{\infty} \frac{(f(x))^2}{1 + x^2}.</mrow>
+        </md>
+        Bilden wir nun in Hinsicht auf <xref ref="jacob-1928-eq-1"/> die Funktionen:
+        <md>
+            <mrow xml:id="jacob-1928-eq-35-1">\varphi_h(\mu) = \Phi(\mu + h) - \Phi(\mu - h) = \frac{2}{\pi} \int_{-\infty}^{\infty} f(x) \frac{\sin hx}{x} \cos \mu x\, dx, \tag{35.1}</mrow>
+            <mrow xml:id="jacob-1928-eq-35-2">\psi_h(\mu) = \Psi(\mu + h) - \Psi(\mu - h) = \frac{2}{\pi} \int_{-\infty}^{\infty} f(x) \frac{\sin hx}{x} \sin \mu x\, dx, \tag{35.2}</mrow>
+        </md>
+        so bekommt man durch die Anwendung der Parsevalschen Formel für die klassischen Fourierintegrale<fn xml:id="jacob-1928-fn-23">M. Plancherel <xref ref="jacob-1928-bib-plancherel-1" text="custom">1</xref>, W. Dorn <xref ref="jacob-1928-bib-dorn-1" text="custom">1</xref>, S. Pollard <xref ref="jacob-1928-bib-pollard-2" text="custom">2</xref>, F. Riesz <xref ref="jacob-1928-bib-riesz-1" text="custom">1</xref>.</fn>:
+        <md>
+            <mrow xml:id="jacob-1928-eq-36">\Delta(f, h) = \frac{4}{\pi} \int_{-\infty}^{\infty} (f(x))^2 \left( \frac{\sin hx}{x} \right)^2 dx = \int_{-\infty}^{\infty} [\varphi_h^2(\mu) + \psi_h^2(\mu)]\, d\mu. \tag{36}</mrow>
+        </md>
+    </p>
+    <p>
+        Nun kann man einen Satz von N. Wiener verallgemeinern, den wir in folgender Weise aussprechen wollen:
+    </p>
+    <!-- Original: Hilfssatz V. (footnote mark 24) on the heading, moved to the start of the statement) -->
+    <lemma xml:id="jacob-1928-hilfssatz-V">
+        <title>V</title>
+        <statement>
+            <p>
+                <fn xml:id="jacob-1928-fn-24">M. Jacob <xref ref="jacob-1928-bib-jacob-2" text="custom">2</xref>. Für <m>\alpha = 0</m> vgl. S. Bochner und G. H. Hardy <xref ref="jacob-1928-bib-bochner-hardy-1" text="custom">1</xref>, N. Wiener <xref ref="jacob-1928-bib-wiener-2" text="custom">2</xref>.</fn>Es sei <m>g(x)</m> eine integrierbare Funktion, und es sei:
+                <md>
+                    <!-- The labels a) and b) stand at the left in the original. -->
+                    <mrow xml:id="jacob-1928-hilfssatz-V-a">\frac{1}{T^{1 - \alpha}} \int_{-T}^{T} |g(x)|\, dx \lt B \qquad (0 \leqq \alpha \leqq 1), \tag*{a)}</mrow>
+                    <mrow xml:id="jacob-1928-hilfssatz-V-b">\frac{1}{T^{1 - \alpha}} \int_{-T}^{T} g(x)\, dx \to G_{\alpha} \qquad (T \to \infty), \tag*{b)}</mrow>
+                </md>
+                <!-- page 293 (PDF 299) -->
+                dann ist:
+                <md>
+                    <mrow>\lim_{h = 0} \frac{h^{1 - \alpha}}{\gamma_{\alpha}} \int_{-\infty}^{\infty} g(x) \left( \frac{\sin xh}{xh} \right)^2 dx = G_{\alpha}, \quad \gamma_{\alpha} = \frac{2^{\alpha - 1} \pi}{\Gamma(\alpha + 2)} \cdot \frac{1 - \alpha}{\sin (1 - \alpha) \frac{\pi}{2}}.</mrow>
+                </md>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Setzt man <m>g(x) = (f(x))^2</m>, so ist der letzte Hilfssatz auf die rechte Seite von <xref ref="jacob-1928-eq-36" text="custom">(36)</xref> anwendbar, und man bekommt die angekündigte Parsevalsche Formel:
+        <md>
+            <!-- The formula is underlined in the original. -->
+            <mrow xml:id="jacob-1928-eq-37">\lim_{h = 0} \frac{\Delta(f, h)}{\gamma_{\alpha}^* \cdot h^{1 + \alpha}} = G_{\alpha}, \quad \gamma_{\alpha}^* = \frac{2^{1 + \alpha}}{\Gamma(\alpha + 2)} \cdot \frac{1 - \alpha}{\sin (1 - \alpha) \frac{\pi}{2}}. \tag{37}</mrow>
+        </md>
+    </p>
+    <p>
+        Für <m>\alpha = 0</m> bekommen wir als Spezialfall die Parseval-Formel für die Fourierschen Reihen, für <m>\alpha = 1</m> die Parseval-Formel für die Fourierschen Integrale. Für <m>0 \lt \alpha \lt 1</m> scheint diese Formel neu zu sein. Diese Funktionenklasse ist sicher nicht leer, man setze z. B.
+        <md>
+            <mrow xml:id="jacob-1928-eq-38">f_{\alpha}(x) = \frac{1}{1 + |x|^{\alpha / 2}} \qquad (0 \lt \alpha \lt 1). \tag{38}</mrow>
+        </md>
+        Die Funktionen <xref ref="jacob-1928-eq-38" text="custom">(38)</xref> haben nach A. Pringsheim<fn xml:id="jacob-1928-fn-25">A. Pringsheim <xref ref="jacob-1928-bib-pringsheim-1" text="custom">1</xref>.</fn> im klassischen Sinne eine Fouriersche Integraldarstellung, sie sind aber nicht quadratisch integrierbar in <m>[-\infty, \infty]</m>. Sie besitzen aber im Sinne der Bildungsweise <xref ref="jacob-1928-eq-1"/> eindeutig bestimmte Transformierte <m>\Phi(\mu)</m> und <m>\Psi(\mu)</m>, und daher kann ihnen in dem oben definierten Sinne eine Parsevalsche Formel zugeordnet werden.
+    </p>
+    </section>
+
+    <!-- Original heading: "Literaturverzeichnis." (letterspaced).  One biblio for each numbered work; a second work of the same author is printed without the name, as here. -->
+    <references xml:id="jacob-1928-references">
+        <title>Literaturverzeichnis</title>
+        <biblio type="raw" xml:id="jacob-1928-bib-bochner-hardy-1">S. Bochner und G. H. Hardy: 1. <articletitle>Note on two theorems of Norbert Wiener</articletitle>, <pubtitle>Journal Lond. Math. Soc.</pubtitle> 1 (1926), S. 240<ndash/>242.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-burkill-1">J. C. Burkill: 1. <articletitle>The expression in Stieltjes integrals of the inversion formulae of Fourier and Hankel</articletitle>, <pubtitle>Proceed. Lond. Math. Soc.</pubtitle> 25 (1926), S. 513<ndash/>524.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-burkill-2">2. <articletitle>On Mellin's inversion formula</articletitle>, <pubtitle>Proceed. Cambr. Phil. Soc.</pubtitle> 23 (1926), S. 356<ndash/>360.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-dorn-1">W. Dorn: 1. <articletitle>Fouriersche Integrale als Grenzwerte Fourierscher Reihen</articletitle>, <pubtitle>Sitzungsberichte der Wiener Akad. der Wissensch.</pubtitle> 1926, S. 127<ndash/>147.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-hahn-1">H. Hahn: 1. <articletitle>Über die Verallgemeinerung der Fourierschen Integralformel</articletitle>, <pubtitle>Acta mathem.</pubtitle> 49 (1926), S. 301<ndash/>353.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-hahn-2">2. <articletitle>Über die Methode der arithmetischen Mittel in der Theorie der verallgemeinerten Fourierintegrale</articletitle>, <pubtitle>Sitzungsberichte der Wiener Akad. der Wissensch.</pubtitle> (1925), S. 449<ndash/>470.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-hahn-3">3. <articletitle>Über Folgen linearer Operationen</articletitle>, <pubtitle>Monatsh. für Math. u. Phys.</pubtitle> 32 (1922), S. 1<ndash/>88.</biblio>
+        <!-- page 294 (PDF 300) -->
+        <biblio type="raw" xml:id="jacob-1928-bib-jacob-1">M. Jacob: 1. <articletitle>Über den Eindeutigkeitssatz in der Theorie der trigonometrischen Integrale</articletitle>, <pubtitle>Math. Annalen</pubtitle> 97 (1927), S. 663<ndash/>674.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-jacob-2">2. <articletitle>Über ein Theorem von Bochner-Hardy-Wiener</articletitle>, erscheint im <pubtitle>Journ. Lond. Math. Soc.</pubtitle> 3 (1928).</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-riemann-1">B. Riemann: 1. <articletitle>Über die Darstellbarkeit einer Funktion durch eine trigonometrische Reihe</articletitle>, <pubtitle>Gesammelte Werke</pubtitle>, 2. Aufl., S. 227<ndash/>271.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-plancherel-1">M. Plancherel: 1. <articletitle>Contribution à l'étude de la représentation d'une fonction arbitraire par des integrales définies</articletitle>, <pubtitle>Rendiconti Palermo</pubtitle> 30 (1910).</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-pollard-1">S. Pollard: 1. <articletitle>Identification of the coefficients in a trigonometrical integral</articletitle>, <pubtitle>Proceed. Lond. Math. Soc.</pubtitle> 25 (1926), S. 451<ndash/>468.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-pollard-2">2. <articletitle>On Fourier's integral</articletitle>, <pubtitle>Proc. Lond. Math. Soc.</pubtitle> (2) 26 (1926), S. 12<ndash/>24.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-pringsheim-1">A. Pringsheim: 1. <articletitle>Über neue Gültigkeitsbedingungen der Fourierschen Integralformel</articletitle>, <pubtitle>Math. Annalen</pubtitle> 68 (1910).</biblio>
+        <!-- As printed: no "1." in this entry, though footnote 23 cites "F. Riesz 1". -->
+        <biblio type="raw" xml:id="jacob-1928-bib-riesz-1">F. Riesz: <articletitle>Sur la formule d'inversion de Fourier</articletitle>, <pubtitle>Acta litt. ac. scient. Univ. Hung.</pubtitle> 3 (1927), S. 235<ndash/>241.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-vallee-poussin-1">Ch. J. de la Vallée-Poussin: 1. <articletitle>Sur l'unicité du développement trigonométrique</articletitle>, <pubtitle>Bullet. de l'Acad. de Belgique</pubtitle> 1912, S. 702<ndash/>718.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-wiener-1">N. Wiener: 1. <articletitle>On the representation of functions by trigonometrical integrals</articletitle>, <pubtitle>Math. Zeitschr.</pubtitle> 24 (1925), S. 575<ndash/>616.</biblio>
+        <biblio type="raw" xml:id="jacob-1928-bib-wiener-2">2. <articletitle>On a theorem of Bochner and Hardy</articletitle>, <pubtitle>Journ. Lond. Math. Soc.</pubtitle> 2 (1927), S. 118<ndash/>123.</biblio>
+    </references>
+
+    <conclusion>
+    <p>
+        (Eingegangen am 30. 10. 1927.)
+    </p>
+    </conclusion>
 </chapter>
