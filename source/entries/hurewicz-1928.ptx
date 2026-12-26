@@ -354,7 +354,7 @@
         b) <m>r \lt n + 2</m>. Nach der Formel <xref ref="hurewicz-1928-eq-star-1" text="custom">(*)</xref> haben wir (unter Berücksichtigung von <m>N \subset M''</m>)
         <md>
             <!-- Original: (†) -->
-            <mrow xml:id="hurewicz-1928-eq-dagger">\Pi_r M = (\Pi_r' + N)\cdot (M' + M'') = \Pi_r' M' + P, \tag{\dagger}</mrow>
+            <mrow xml:id="hurewicz-1928-eq-dagger">\Pi_r M = (\Pi_r' + N)\cdot (M' + M'') = \Pi_r' M' + P, \tag{$\dagger$}</mrow>
         </md>
         wo <m>P</m> eine Teilmenge von <m>M''</m> und daher nulldimensional ist. Nach Annahme 3' ist die Menge <m>\Pi_r' M'</m> höchstens <m>(n - 1) - (r - 1) = (n - r)</m>-dimensional, also ist <m>\Pi_r\cdot M</m> als Summe einer höchstens <m>(n - r)</m>-dimensionalen und einer nulldimensionalen Menge höchstens <m>(n - r + 1)</m>-dimensional, <mdash/> wiederum im Einklang mit den Forderungen des Satzes.
     </p>
