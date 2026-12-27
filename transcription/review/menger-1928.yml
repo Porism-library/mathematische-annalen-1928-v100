@@ -1,0 +1,32 @@
+entry: menger-1928
+decisions:
+  - pdf_page: 103
+    where: "Erste Untersuchung, no. 4, page 97: 'zwei beliebige Punkte a und b des Raumes vorgeben'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'vorgeben' (to prescribe two points), which is right here. It is not OCR damage for 'vorgehen'."
+  - pdf_page: 139
+    where: "Zweite Untersuchung, § 8, end of the proof of Satz 7, page 133: 'nämlich p'_1, ..., p'_{n+1} p'_{n+2} bzw.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 278 dpi there is no comma between p'_{n+1} and p'_{n+2}, though the comma is there in the 'bzw.' list. The comma is taken out and the misprint kept as printed, with a comment."
+  - pdf_page: 150
+    where: "Dritte Untersuchung, I.1, small-type paragraph (Vietoris), page 144: 'so daß f[φ(ε)] = ε gilt Dieselbe'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the line ends 'gilt' with no full stop. The full stop is taken out and the misprint kept as printed, with a comment."
+  - pdf_page: 157
+    where: "Dritte Untersuchung, II.2, page 151: the first two inequalities after 'ferner ist auf Grund der Tetraederungleichung:' and the sum labelled with small ††"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["2", "3"]
+    note: "At 278 dpi the subscripts are clear and match the reviewer: a_1a_3b_2 ≦ a_1a_2a_3 + a_1a_2b_2 + a_2a_3b_2; a_1b_2b_3 ≦ a_1a_3b_2 + a_1a_3b_3 + a_3b_2b_3; sum a_1a_2b_2 + a_2a_3b_2 + a_1a_3b_3 + a_3b_2b_3 + a_1b_1b_3 + a_1b_1b_2. The transcription had changed the 2s and 3s to fit its reading of the structure, which also did not add up to (†). As printed, (small †) plus (small ††) does not give exactly twice (†): that is the author's slip, kept as printed, with a comment."
+summary: "Three of the four findings are confirmed on the page and fixed: the subscripts 2 and 3 on PDF 157 now follow the glyphs, and an unprinted comma (PDF 139) and full stop (PDF 150) are taken out, with comments on the misprints. The 'vorgeben' flagged by the checks is correct as printed."
