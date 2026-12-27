@@ -1,0 +1,30 @@
+entry: rado-1928
+decisions:
+  - pdf_page: 451
+    where: "Einleitung: the centred heading 'Einleitung.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zoom einleitung-heading-photo) shows the heading clearly: 'Einleitung.' in bold, centred, with a full stop, set between the author line and the first paragraph. Nothing on the page is in doubt. The question is about markup, not about what is printed, so the photograph cannot settle it. The file has <introduction> with no title and a comment saying the schema allows none, which is how alexits-1928 and csillag-1928 do it too. No PreTeXt schema (pretext.rnc or .rng) is in the book folder or the skill folder, so I could not check it here either. Someone must check whether <introduction> takes a <title> in the PreTeXt in use. If it does, add <title>Einleitung</title> here and in the other entries that do the same, as one book-wide change. If it does not, leave it as it is. The text and the mathematics are not affected either way."
+  - pdf_page: 459
+    where: "Teil I, § 1, Nr. 4: 'eine besondere Darstellung von F_n vorgeben'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The zoom clearly shows 'vorgeben' (to prescribe a representation), which is the right word here. It is not 'vorgehen'."
+  - pdf_page: 480
+    where: "Teil II, § 2, Nr. 3: run-in heading 'Korrollar.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt supplies the heading word of a <corollary> from its own localisation, and an author's text cannot replace it. Adding a <title> would only print 'Korrollar' as a second label after PreTeXt's word. The printed spelling is recorded in the comment, and the cross-reference on PDF 483 keeps 'Korrollar zu II, 2, 3' as printed."
+  - pdf_page: 481
+    where: "Teil II, § 2, Nr. 4, proof: footnote 36a)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt numbers footnotes itself and has no custom footnote mark, so '36a)' cannot be reproduced. The skill's fidelity principle allows a difference in numbering, and the printed mark is kept in the comment. Every custom-text footnote reference in the entry points to footnote 29 or earlier (no reference cites 37–39), so no reference is thrown out of step."
+summary: "Four findings checked on the scan. 'vorgeben' (PDF 459) is printed as transcribed. The footnote mark 36a) and the heading 'Korrollar' are things PreTeXt cannot express, and both are recorded in comments. One question is left: whether the schema lets <introduction> carry the heading 'Einleitung' (a book-wide markup point). The transcription is unchanged."
