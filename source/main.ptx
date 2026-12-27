@@ -9,6 +9,7 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\ObGr}{\mathop{\mathrm{Ob.\,Gr.}}\limits}
+            \newcommand{\arc}[1]{\overset{\frown}{#1}}
         </macros>
     </docinfo>
 
