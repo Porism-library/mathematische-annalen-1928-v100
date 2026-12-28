@@ -153,4 +153,41 @@ decisions:
     verdict: rejected
     cause: settled
     note: "Repeated footnote mark; the standing rules keep it as a comment."
+  - pdf_page: 227
+    where: 'p. 221'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'so daß <m>|f_{\nu_n}(z)| > \frac{1}{2}</m> ist und'
+    corrected: 'so daß <m>|f_{\nu_n}(z_n)| > \frac{1}{2}</m> ist und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 244
+    where: 'p. 238'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'daselbe'
+    corrected: 'dasselbe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 248'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'povisorischen'
+    corrected: 'provisorischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 256'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Inernn'
+    corrected: 'Innern'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Ten fixes: six page-break hyphens joined, the printed φ_n restored on PDF 236 with an 'As printed' comment, footnote 83's cross-reference corrected to fn 53, and a missing overbar on Γ added on PDF 262. The other findings were rejected: repeated footnote marks are settled by the standing rules, PreTeXt footnotes cannot hold separate paragraphs, and 'Bull. sc. math.' is printed as transcribed."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

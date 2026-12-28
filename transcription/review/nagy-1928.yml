@@ -1,3 +1,31 @@
 entry: nagy-1928
-decisions: []
+decisions:
+  - pdf_page: 171
+    where: 'p. 165'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Maximal-Klasssenindex'
+    corrected: 'Maximal-Klassenindex'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 174
+    where: 'p. 168'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Elemantarbögen'
+    corrected: 'Elementarbögen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 182
+    where: 'p. 176'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Assymptote'
+    corrected: 'Asymptote'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings on PDF pages 170-184, and there was nothing to add, so the transcription is unchanged. The misprints kept as printed are already marked with comments."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

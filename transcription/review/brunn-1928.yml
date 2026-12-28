@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "at 300 dpi the mark is a comma with a faint speck of ink above it; a semicolon between two coordinate adjectives would make no sense, and the OCR also reads a comma. Comma kept."
+  - pdf_page: 643
+    where: 'p. 637'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fläche <m>\mathfrak{P}_\varrho</m> nicht erreicht'
+    corrected: 'Fläche <m>P_\varrho</m> nicht erreicht'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were minor punctuation readings on page 643 caused by specks of ink in the scan, and both are rejected. The second reviewer found nothing, and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -22,4 +22,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the English word 'coincides' (OCR reads 'ooincides'); 'coineides' elsewhere in the book is OCR damage, not a reading for this English paper."
+  - pdf_page: 529
+    where: 'p. 523, the lower limit of the sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Bigl[v_{n+1} - \sum_{h=1}^{n} f_h'
+    corrected: '\Bigl[v_{n+1} - \sum_{h=0}^{n} f_h'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 524, the lower limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>S_n = \sum_{i=1}^{n} A_i'
+    corrected: '<m>S_n = \sum_{i=0}^{n} A_i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bonded'
+    corrected: 'bounded'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 531
+    where: 'p. 525'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'that <m>L(x)</m> und <m>T_n(x)</m>'
+    corrected: 'that <m>L(x)</m> and <m>T_n(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 533
+    where: 'p. 527'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'runction'
+    corrected: 'function'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 533
+    where: 'p. 527'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad x_2 - x = x - x_1.'
+    corrected: '\quad x_2 - x_c = x_c - x_1.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 534
+    where: 'p. 528'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'based the set of function used'
+    corrected: 'based the set of functions used'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings, all rejected: 'his' and 'coincides' are correct English words on the page, and the letter in '(n + 1) f_i' on p. 529 is an f with a faint descender, not a t. No changes to the transcription."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

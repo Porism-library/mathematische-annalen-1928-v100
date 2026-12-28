@@ -45,8 +45,7 @@
             <mrow>f(x_1 x_2 \ldots x_p) \amp = f(x)</mrow>
             <mrow>g(x_1 x_2 \ldots x_p) \amp = g(x)</mrow>
         </md>
-        <!-- "im homogene Bestandteile" as printed. -->
-        zwei Polynome mit beliebigen komplexen Koeffizienten vom Grade <m>m</m> und <m>n</m>. Sie zerfallen folgendermaßen im homogene Bestandteile:
+        zwei Polynome mit beliebigen komplexen Koeffizienten vom Grade <m>m</m> und <m>n</m>. Sie zerfallen folgendermaßen in homogene<fn xml:id="mahler-1928-corrected-1">The original prints <q>im</q>, an apparent typo.</fn> Bestandteile:
         <md>
             <mrow>f(x) \amp = f_m(x) + f_{m-1}(x) + \cdots + f_0(x)</mrow>
             <mrow>g(x) \amp = g_n(x) + g_{n-1}(x) + \cdots + g_0(x).</mrow>
@@ -94,10 +93,9 @@
         <md>
             <mrow>f(x) = f_m(x)(1 + r(x)); \qquad r(x) = \frac{f_{m-1}(x) + f_{m-2}(x) + \cdots + f_0(x)}{f_m(x)}</mrow>
         </md>
-        befriedigt <m>r(x)</m> die Ungleichung
+        befriedigt <m>r(x)</m> die Ungleichung<fn xml:id="mahler-1928-corrected-2">The original prints <m>\geqq</m>, an apparent misprint.</fn>
         <md>
-            <!-- As printed: "\geqq" (the sense needs \leqq); read at 600 dpi. -->
-            <mrow>|v\, r(x)| \geqq c_4 \quad \text{für} \quad v \geqq v_0,</mrow>
+            <mrow>|v\, r(x)| \leqq c_4 \quad \text{für} \quad v \geqq v_0,</mrow>
         </md>
         wenn <m>c_4</m> eine hinreichend große positive Konstante bedeutet. Ist also <m>\delta</m> ein beliebiger positiver echter Bruch, so gibt es hierzu eine Zahl <m>v_1 = v_1(\delta) \geqq v_0</m>, so daß zugleich
         <md>
@@ -274,10 +272,9 @@
             <mrow>\{1 + r(uv)\}^{-s} = \sum_0^{k-1} \binom{-s}{l} r(uv)^l + \amp</mrow>
             <mrow>\amp + k \binom{-s}{k} r(uv)^k \int_0^1 \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau;</mrow>
         </md>
-        dabei bedeutet <m>k</m> eine beliebige natürliche Zahl. <m>J_2(s, w)</m> kann daher zerlegt werden:
+        dabei bedeutet <m>k</m> eine beliebige natürliche Zahl. <m>J_2(s, w)</m> kann daher zerlegt werden:<fn xml:id="mahler-1928-corrected-3">The original prints <m>k</m> in the lower entry of the binomial coefficient, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the binomial's lower entry is k (the sum runs over l); read at 600 dpi. -->
-            <mrow>J_2(s, w) = \sum_0^{k-1} \binom{-s}{k} M_l(s, w) + N_k(s, w),</mrow>
+            <mrow>J_2(s, w) = \sum_0^{k-1} \binom{-s}{l} M_l(s, w) + N_k(s, w),</mrow>
         </md>
         und hier ist
         <md>
@@ -373,10 +370,9 @@
             <mrow>N_k(s, w) =</mrow>
             <mrow>= \int_O \int_w^\infty \int_0^1 k \binom{-s}{k} v^{p-1-ms} g(uv) f_m(u)^{-s} r(uv)^k \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau\, dv\, d\omega</mrow>
         </md>
-        besitzt nach den früheren Abschätzungen die Majorante:
+        besitzt nach den früheren Abschätzungen die Majorante:<fn xml:id="mahler-1928-corrected-4">The original prints <m>ms</m> in the exponent of <m>v</m>, an apparent misprint.</fn>
         <md>
-            <!-- As printed: "v^{p-1-ms}" with s, not \sigma, in this majorant; read at 900 dpi. -->
-            <mrow>k \left|\binom{-s}{k}\right| \cdot v^{p-1-ms} \cdot c_3 c_5^{|\sigma|} e^{M|t|} v^n \cdot c_4^k v^{-k} \cdot (1 - \delta)^{-|\sigma|-k} \cdot e^{\delta|t|}</mrow>
+            <mrow>k \left|\binom{-s}{k}\right| \cdot v^{p-1-m\sigma} \cdot c_3 c_5^{|\sigma|} e^{M|t|} v^n \cdot c_4^k v^{-k} \cdot (1 - \delta)^{-|\sigma|-k} \cdot e^{\delta|t|}</mrow>
         </md>
         oder anders geschrieben:
         <md>
@@ -411,10 +407,9 @@
             <mrow>M + \vartheta \lt \frac{\pi}{2}</mrow>
         </md>
         <!-- page 391 (PDF 397) -->
-        ist. Wenn dagegen <m>f(x)</m> zur Klasse C gehört, so kann eine viel bessere Abschätzung im Streifen
+        ist. Wenn dagegen <m>f(x)</m> zur Klasse C gehört, so kann eine viel bessere Abschätzung im Streifen<fn xml:id="mahler-1928-corrected-5">The original prints <m>k</m> in the denominator, an apparent misprint.</fn>
         <md>
-            <!-- As printed: denominator k (elsewhere m); read on the zoom. -->
-            <mrow>\frac{n+p-k}{k} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
+            <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
         </md>
         erhalten werden. Im Integranden von <m>N_k(s, w)</m> bleibt jetzt <m>f_m(u)</m> und <m>1 + \tau\, r(uv)</m> immer positiv; der Integrand besitzt folglich die Majorante
         <md>
@@ -451,10 +446,9 @@
         </md>
     </p>
     <p>
-        <m>N_k(s, w)</m> eine reguläre Funktion für
+        <m>N_k(s, w)</m> eine reguläre Funktion für<fn xml:id="mahler-1928-corrected-6">The original prints <m>k</m> in the denominator, an apparent misprint.</fn>
         <md>
-            <!-- As printed: denominator k (elsewhere m); read on the zoom. -->
-            <mrow>\sigma \gt \frac{n+p-k}{k}.</mrow>
+            <mrow>\sigma \gt \frac{n+p-k}{m}.</mrow>
         </md>
     </p>
     <p>
@@ -686,10 +680,9 @@
         <md>
             <mrow>J_{l_1 \ldots l_p}^{(h)}(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}\, dx_1 \ldots dx_p</mrow>
         </md>
-        ist gerade von der Gestalt der Funktion <m>J(s)</m>, auf die sich Satz <xref ref="mahler-1928-satz-1" text="custom">I</xref> bezieht. Aus diesem Satz ergibt sich, daß <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in der Halbebene
+        ist gerade von der Gestalt der Funktion <m>J(s)</m>, auf die sich Satz <xref ref="mahler-1928-satz-1" text="custom">I</xref> bezieht. Aus diesem Satz ergibt sich, daß <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in der Halbebene<fn xml:id="mahler-1928-corrected-7">The original prints a sign of equality, an apparent typo.</fn>
         <md>
-            <!-- As printed: "=" (the sense needs >); read at 700 dpi. -->
-            <mrow>\sigma = \frac{n+p-l}{m}</mrow>
+            <mrow>\sigma \gt \frac{n+p-l}{m}</mrow>
         </md>
         absolut konvergiert; <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> besitzt einfache Pole höchstens bei
         <md>
@@ -863,10 +856,9 @@
                 <md>
                     <mrow>Z(s) = \sum_{w_1=1}^\infty \cdots \sum_{w_p=1}^\infty g(w) f(w)^{-s}</mrow>
                 </md>
-                konvergiert in der Halbebene
+                konvergiert in der Halbebene<fn xml:id="mahler-1928-corrected-8">The original prints a sign of equality, an apparent typo.</fn>
                 <md>
-                    <!-- As printed: "=" (the sense needs >); read at 600 dpi. -->
-                    <mrow>\sigma = \frac{n+p}{m}</mrow>
+                    <mrow>\sigma \gt \frac{n+p}{m}</mrow>
                 </md>
                 <!-- page 398 (PDF 404) -->
                 und stellt hier eine reguläre Funktion dar. <m>Z(s)</m> läßt sich in die ganze Ebene als meromorphe Funktion fortsetzen, mit einfachen Polen höchstens bei

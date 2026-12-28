@@ -15,4 +15,50 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "PreTeXt numbers sections itself and cannot print a repeated number (§ 2 twice) on a section. The introduction's own references (§ 3, § 4, § 5) agree with the automatic numbers, and comments before each heading already record the printed § 2, § 3, § 4."
+  - pdf_page: 197
+    where: 'p. 191, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right)^2 \frac{1 - \bar{z}_2 z_1}'
+    corrected: '\right)^2 \frac{|1 - \bar{z}_2 z_1|}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 197
+    where: 'p. 191, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{(\ z_1 - z_2\ + |1 - \bar{z}_2 z_1|)^2} \qquad'
+    corrected: '{(|z_1 - z_2| + |1 - \bar{z}_2 z_1|)^2} \qquad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 201
+    where: 'p. 195, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left|\frac{(1-x)^2}{1 - \frac{1}{16}}\right|'
+    corrected: '\left|\frac{(1-x)^2}{1 - \frac{x}{16}}\right|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 199'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '§ 1, 1'
+    corrected: '§ 2, 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 208'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(-\frac{A}{4\nu r}\right).'
+    corrected: '\left(-\frac{A}{4\gamma r}\right).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The missing 'As printed' comment for the 1 - 1/16 misprint on PDF 201 has been added. The section misnumbering can't be reproduced in PreTeXt's automatic numbering, but it is already recorded in comments, so that finding is rejected."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

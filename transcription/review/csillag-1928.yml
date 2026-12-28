@@ -21,4 +21,113 @@ decisions:
     cause: glyph
     glyphs: ["\\lim", "\\overline{\\lim}"]
     note: "The page clearly prints a bar over lim (upper limit), with exponent Omega; set as \\mathop{\\overline{\\lim}} and removed the wrong comment saying there was no bar."
+  - pdf_page: 377
+    where: 'p. 371, the last exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{g_n(z_1)} = a_0(z) \tag{2.4}'
+    corrected: 'e^{g_n(z)} = a_0(z) \tag{2.4}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 377
+    where: 'p. 371'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>a_i^{(i)}(z_1)</m>'
+    corrected: '<m>a_l^{(i)}(z)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 378
+    where: 'p. 372'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f_1(z_1) = z^k + \dots \tag{3.1}'
+    corrected: 'f_1(z) = z^k + \dots \tag{3.1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 378
+    where: 'p. 372'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left| \frac{f_1(z_1)}{f_2(z)} \right|'
+    corrected: '\left| \frac{f_1(z)}{f_2(z)} \right|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Funktionen <m>\frac{f_1(z_1)}{z^k'
+    corrected: 'Funktionen <m>\frac{f_1(z)}{z^k'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{f_1(z_1)}{z^k \lambda(z)} = e'
+    corrected: '\frac{f_1(z)}{z^k \lambda(z)} = e'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 382
+    where: 'p. 376, the subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: ']^+_{(z)=\varrho} \quad (i, l'
+    corrected: ']^+_{|z|=\varrho} \quad (i, l'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 378'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'gehört auch <m>f_1(z), f_2(z)</m> zu'
+    corrected: 'gehört auch <m>f_1(z)\, f_2(z)</m> zu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 386
+    where: 'p. 380, the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=1}^{n} g_{i,1}(\varrho) \lt \sum'
+    corrected: '\sum_{i=1}^{n} g_{i,1}^+(\varrho) \lt \sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>g(\varrho)</m> nächst genügend'
+    corrected: '<m>g(\varrho)</m> wächst genügend'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 388
+    where: 'p. 382'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Hifssatz'
+    corrected: 'Hilfssatz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp (\delta = 1, 2, \ldots, n).'
+    corrected: '\amp (i = 1, 2, \ldots, n).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings were confirmed on the scan and fixed: the upper limit on PDF 388 (a change of meaning), a comment for the damaged delta in (4.3), and the (6.4) label moved to the first row of its group. No questions remain."
+corrections: "2026-12-28: 12 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

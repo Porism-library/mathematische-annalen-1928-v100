@@ -7,4 +7,77 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page prints 'Von Kurt Mahler in Göttingen.' A chapter's <author> in PreTeXt holds the author's name and has no place for an affiliation. Putting 'in Göttingen' inside it would make the place part of the name. The full printed byline is kept word for word in the comment directly above <author>. If a book-wide way to show affiliations is wanted, that is a decision for conventions.md, not for this entry."
+  - pdf_page: 391
+    where: 'p. 385'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'folgendermaßen im homogene'
+    corrected: 'folgendermaßen in homogene'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 391
+    where: 'p. 385'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>|v\, r(x)| \geqq c_4'
+    corrected: '<mrow>|v\, r(x)| \leqq c_4'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 394
+    where: 'p. 388, the lower entry of the binomial coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_0^{k-1} \binom{-s}{k} M_l'
+    corrected: '\sum_0^{k-1} \binom{-s}{l} M_l'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 396
+    where: 'p. 390, the exponent of $v$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right| \cdot v^{p-1-ms} \cdot c_3'
+    corrected: '\right| \cdot v^{p-1-m\sigma} \cdot c_3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 397
+    where: 'p. 391, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{n+p-k}{k} \lt \sigma_1'
+    corrected: '\frac{n+p-k}{m} \lt \sigma_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 397
+    where: 'p. 391, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\sigma \gt \frac{n+p-k}{k}.'
+    corrected: '<mrow>\sigma \gt \frac{n+p-k}{m}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 395'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<mrow>\sigma = \frac{n+p-l}{m}</mrow>'
+    corrected: '<mrow>\sigma \gt \frac{n+p-l}{m}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 403
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<mrow>\sigma = \frac{n+p}{m}</mrow>'
+    corrected: '<mrow>\sigma \gt \frac{n+p}{m}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (codex) is rejected: the affiliation 'in Göttingen' has no place in a PreTeXt chapter <author>, and the printed byline is already kept in a comment. Claude reported nothing, and the transcription is unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

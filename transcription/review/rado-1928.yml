@@ -27,4 +27,68 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "PreTeXt numbers footnotes itself and has no custom footnote mark, so '36a)' cannot be reproduced. The skill's fidelity principle allows a difference in numbering, and the printed mark is kept in the comment. Every custom-text footnote reference in the entry points to footnote 29 or earlier (no reference cites 37–39), so no reference is thrown out of step."
+  - pdf_page: 465
+    where: 'p. 459'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Projektion <m>\Gamma</m> von <m>\Gamma</m>'
+    corrected: 'Projektion <m>\Gamma_\varepsilon</m> von <m>\Gamma</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 4(ac - bd)^2]^{\frac{1}{2}}'
+    corrected: '- 4(ad - bc)^2]^{\frac{1}{2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\Delta = ac - bd \neq 0</m> tatsächlich'
+    corrected: '<m>\Delta = ad - bc \neq 0</m> tatsächlich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 471
+    where: 'p. 465'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'V_B(f(\zeta) - \tau^*) \neq 0.</mrow>'
+    corrected: 'V_Q(f(\zeta) - \tau^*) \neq 0.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 475
+    where: 'p. 469'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\bar{u}, \bar{v}) = \bar{B}_k,</mrow>'
+    corrected: '(\bar{u}, \bar{v}) \subset \bar{B}_k,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 482
+    where: 'p. 476, the last superscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots, F_n^{(k)}</m> angewendet'
+    corrected: '\ldots, F_n^{(\nu)}</m> angewendet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 484
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Ableitungsformel in II, 2, 1, daß'
+    corrected: 'Ableitungsformel in I, 3, 1, daß'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings checked on the scan. 'vorgeben' (PDF 459) is printed as transcribed. The footnote mark 36a) and the heading 'Korrollar' are things PreTeXt cannot express, and both are recorded in comments. One question is left: whether the schema lets <introduction> carry the heading 'Einleitung' (a book-wide markup point). The transcription is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

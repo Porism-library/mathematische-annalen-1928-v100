@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints \"Analogons\" (twice), the German genitive of \"Analogon\"; the text is German, so the English \"analogous\" does not apply."
+  - pdf_page: 351
+    where: 'p. 345, the upper limit of the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_x^{x-L} f(\xi)'
+    corrected: '\int_x^{x+L} f(\xi)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer found nothing; the one automated check (\"Analogons\" on PDF 341) is the correct German word as printed, so no change was made to the transcription."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

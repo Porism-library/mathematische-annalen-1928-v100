@@ -138,10 +138,9 @@
             <!-- Original: (2̄), the 2 with a bar -->
             <mrow xml:id="haar-1928-eq-2bar">\bar{p}_1 = \begin{vmatrix} \bar{\eta}_u \amp \bar{\zeta}_u \\ \bar{\eta}_v \amp \bar{\zeta}_v \end{vmatrix}, \quad \bar{p}_2 = \begin{vmatrix} \bar{\zeta}_u \amp \bar{\xi}_u \\ \bar{\zeta}_v \amp \bar{\xi}_v \end{vmatrix}, \quad \bar{p}_3 = \begin{vmatrix} \bar{\xi}_u \amp \bar{\eta}_u \\ \bar{\xi}_v \amp \bar{\eta}_v \end{vmatrix}. \tag{$\bar{2}$}</mrow>
         </md>
-        Man erhält <mdash/> mit Rücksicht auf die Gleichungen <xref ref="haar-1928-eq-II" text="custom">(II)</xref> <mdash/>
+        Man erhält <mdash/> mit Rücksicht auf die Gleichungen <xref ref="haar-1928-eq-II" text="custom">(II)</xref> <mdash/><fn xml:id="haar-1928-corrected-1">The original prints <m>\xi_v</m> in the first determinant on the right, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the second row of the first determinant after the sign of equality reads "η_v ξ_v", with ξ (three stacked curves) where ζ_v is meant (PDF 491, zoomed at 600 dpi). -->
-            <mrow>\bar{p}_1 = \begin{vmatrix} F_{p_1}\zeta_u - F_{p_3}\xi_u \amp F_{p_2}\xi_u - F_{p_1}\eta_u \\ F_{p_1}\zeta_v - F_{p_3}\xi_v \amp F_{p_2}\xi_v - F_{p_1}\eta_v \end{vmatrix} = F_{p_1}^2 \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \xi_v \end{vmatrix} + F_{p_1} F_{p_2} \begin{vmatrix} \zeta_u \amp \xi_u \\ \zeta_v \amp \xi_v \end{vmatrix} +</mrow>
+            <mrow>\bar{p}_1 = \begin{vmatrix} F_{p_1}\zeta_u - F_{p_3}\xi_u \amp F_{p_2}\xi_u - F_{p_1}\eta_u \\ F_{p_1}\zeta_v - F_{p_3}\xi_v \amp F_{p_2}\xi_v - F_{p_1}\eta_v \end{vmatrix} = F_{p_1}^2 \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \zeta_v \end{vmatrix} + F_{p_1} F_{p_2} \begin{vmatrix} \zeta_u \amp \xi_u \\ \zeta_v \amp \xi_v \end{vmatrix} +</mrow>
             <mrow>+ F_{p_1} F_{p_3} \begin{vmatrix} \xi_u \amp \eta_u \\ \xi_v \amp \eta_v \end{vmatrix} = F_{p_1}(p_1 F_{p_1} + p_2 F_{p_2} + p_3 F_{p_3}) = F F_{p_1},</mrow>
         </md>
         <!-- page 486 (PDF 492) -->
@@ -379,10 +378,10 @@
     <subsection xml:id="haar-1928-art-5">
     <title>Die adjungierte Fläche als Extremalfläche des adjungierten Variationsproblems</title>
     <p>
-        Um den Zusammenhang zwischen adjungierten Flächen und adjungiertem Variationsproblem darzulegen, greifen wir auf die Definitionsgleichung dieser Flächen zurück, die wir in der Form
+        Um den Zusammenhang zwischen adjungierten Flächen und adjungiertem Variationsproblem darzulegen, greifen wir auf die Definitionsgleichung dieser Flächen zurück, die wir in der Form<fn xml:id="haar-1928-corrected-2">The original prints <m>d\zeta</m> in the third equation, an apparent misprint.</fn>
         <md>
-            <!-- Original: (III), repeated. As printed: the third left-hand side is d ζ without a bar (PDF 496, zoomed; the bar is clear in (III) on PDF 491); read d ζ̄. -->
-            <mrow xml:id="haar-1928-eq-III-b">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\zeta = F_{p_2}\, d\xi - F_{p_1}\, d\eta \tag{III}</mrow>
+            <!-- Original: (III), repeated. -->
+            <mrow xml:id="haar-1928-eq-III-b">d\bar{\xi} = F_{p_3}\, d\eta - F_{p_2}\, d\zeta, \quad d\bar{\eta} = F_{p_1}\, d\zeta - F_{p_3}\, d\xi, \quad d\bar{\zeta} = F_{p_2}\, d\xi - F_{p_1}\, d\eta \tag{III}</mrow>
         </md>
         <!-- page 491 (PDF 497) -->
         zugrunde legen, und berechnen die analog aufgebauten Ausdrücke
@@ -515,11 +514,10 @@
         <md>
             <mrow>\begin{pmatrix} a\, d\xi \amp b\, d\eta \amp c\, d\zeta \\ a F_{p_1} \amp b F_{p_2} \amp c F_{p_3} \end{pmatrix};</mrow>
         </md>
-        durch Anwendung der bekannten Laplaceschen Identität erhalten wir <mdash/> mit Rücksicht auf <xref ref="haar-1928-eq-III" text="custom">III</xref> <mdash/>
+        durch Anwendung der bekannten Laplaceschen Identität erhalten wir <mdash/> mit Rücksicht auf <xref ref="haar-1928-eq-III" text="custom">III</xref> <mdash/><fn xml:id="haar-1928-corrected-3">The original prints <m>d\eta</m> in the last term of the square, an apparent misprint.</fn>
         <md>
             <mrow>(a^2\, d\xi^2 + b^2\, d\eta^2 + c^2\, d\zeta^2)(a^2 F_{p_1}^2 + b^2 F_{p_2}^2 + c^2 F_{p_3}^2)</mrow>
-            <!-- As printed: the last term in the square is "c² F_{p_3} dη", with dη where dζ is meant (PDF 499, zoomed at 600 dpi). -->
-            <mrow>\qquad - (a^2 F_{p_1}\, d\xi + b^2 F_{p_2}\, d\eta + c^2 F_{p_3}\, d\eta)^2</mrow>
+            <mrow>\qquad - (a^2 F_{p_1}\, d\xi + b^2 F_{p_2}\, d\eta + c^2 F_{p_3}\, d\zeta)^2</mrow>
             <mrow>= \begin{vmatrix} b\, d\eta \amp c\, d\zeta \\ b F_{p_2} \amp c F_{p_3} \end{vmatrix}^2 + \begin{vmatrix} c\, d\zeta \amp a\, d\xi \\ c F_{p_3} \amp a F_{p_1} \end{vmatrix}^2 + \begin{vmatrix} a\, d\xi \amp b\, d\eta \\ a F_{p_1} \amp b F_{p_2} \end{vmatrix}^2</mrow>
             <mrow>= b^2 c^2\, d\bar{\xi}^2 + c^2 a^2\, d\bar{\eta}^2 + a^2 b^2\, d\bar{\zeta}^2.</mrow>
         </md>
@@ -593,8 +591,7 @@
         <md>
             <mrow>\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = F^2 \sqrt{\frac{1}{F^4}},</mrow>
         </md>
-        <!-- As printed: "λ_1, λ̄_2, λ̄_3", the first without a bar and the other two with one (PDF 501, zoomed at 600 dpi). -->
-        so wollen wir die Vorzeichen von <m>\lambda_1, \bar{\lambda}_2, \bar{\lambda}_3</m> derart bestimmen, daß
+        so wollen wir die Vorzeichen von <m>\bar{\lambda}_1, \bar{\lambda}_2, \bar{\lambda}_3</m> derart bestimmen, daß
         <md>
             <!-- Original: (16) -->
             <mrow xml:id="haar-1928-eq-16" number="yes">\lambda_1 \bar{\lambda}_1 = \lambda_2 \bar{\lambda}_2 = \lambda_3 \bar{\lambda}_3 = 1</mrow>
@@ -859,10 +856,9 @@
             <mrow>E^* = \lambda_1 \xi_\alpha^2 + \lambda_2 \eta_\alpha^2 + \lambda_3 \zeta_\alpha^2 = \lambda_1 \xi_\beta^2 + \lambda_2 \eta_\beta^2 + \lambda_3 \zeta_\beta^2 = G^*,</mrow>
             <mrow>F^* = \lambda_1 \xi_\alpha \xi_\beta + \lambda_2 \eta_\alpha \eta_\beta + \lambda_3 \zeta_\alpha \zeta_\beta = 0,</mrow>
         </md>
-        so wird infolge unserer Annahmen gleichzeitig auch
+        so wird infolge unserer Annahmen gleichzeitig auch<fn xml:id="haar-1928-corrected-4">The original prints <m>\zeta_\beta^2</m> in the first line, an apparent misprint.</fn><fn xml:id="haar-1928-corrected-5">The original prints <m>\zeta_\alpha^2</m> in the first line, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the two ζ's of the first line have no bar (PDF 507, zoomed; ξ̄, η̄ beside them and the ζ̄'s of the second line are barred); read ζ̄. -->
-            <mrow>\bar{E}^* = \bar{\lambda}_1 \bar{\xi}_\alpha^2 + \bar{\lambda}_2 \bar{\eta}_\alpha^2 + \bar{\lambda}_3 \zeta_\alpha^2 = \bar{\lambda}_1 \bar{\xi}_\beta^2 + \bar{\lambda}_2 \bar{\eta}_\beta^2 + \bar{\lambda}_3 \zeta_\beta^2 = \bar{G}^* = E^* = G^*,</mrow>
+            <mrow>\bar{E}^* = \bar{\lambda}_1 \bar{\xi}_\alpha^2 + \bar{\lambda}_2 \bar{\eta}_\alpha^2 + \bar{\lambda}_3 \bar{\zeta}_\alpha^2 = \bar{\lambda}_1 \bar{\xi}_\beta^2 + \bar{\lambda}_2 \bar{\eta}_\beta^2 + \bar{\lambda}_3 \bar{\zeta}_\beta^2 = \bar{G}^* = E^* = G^*,</mrow>
             <mrow>\bar{F}^* = \bar{\lambda}_1 \bar{\xi}_\alpha \bar{\xi}_\beta + \bar{\lambda}_2 \bar{\eta}_\alpha \bar{\eta}_\beta + \bar{\lambda}_3 \bar{\zeta}_\alpha \bar{\zeta}_\beta = 0.</mrow>
         </md>
         Setzt man wiederum zur Abkürzung

@@ -21,4 +21,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the raised number after 'Anmerkung' matches the '15' that opens footnote 15 on the same page, not the '13' of PDF 689 (whose second digit is the rounded 3). The page misprints 15 for 13, and the transcription had silently set it right. It is now kept as printed, '15)', with an As-printed comment. The xref still goes to footnote 13, the note the author means (it defines 𝔬 and 𝔯_x)."
+  - pdf_page: 683
+    where: 'p. 677'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'jedes Element des Automorphismenring durch'
+    corrected: 'jedes Element des Automorphismenrings durch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 684
+    where: 'p. 678'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Ordnung von <m>\mathfrak{G}(m, p^e)</m>, <m>\psi'
+    corrected: 'Ordnung von <m>\mathfrak{G}(m, p)</m>, <m>\psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 690
+    where: 'p. 684, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{\mathfrak{R}}_{d+1} = \mathfrak{R}_d^*</m>, <m>d'
+    corrected: '\bar{\mathfrak{R}}_{d+1} = \bar{\mathfrak{R}}_d^*</m>, <m>d'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 686'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Ordnung <m>\chi(\bar{\mathfrak{s}})</m> und'
+    corrected: 'Ordnung <m>\chi(\bar{\mathfrak{s}}_\kappa)</m> und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 686'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aunn'
+    corrected: 'dann'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two of the three findings were real and are fixed. The page misprints footnote 14's reference to note 13 as '15', which is now kept as printed with a comment and still links to note 13. A stray overline on PDF 688 is now recorded in a comment. The ≃ flagged by the worker's checks is the sign the page prints, so that finding is rejected."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -21,4 +21,32 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Settled on the full-size photograph (zooms beta-exp-281-close, beta-exp-281-max). The exponent has an upright stem with two lobes stacked on its right, and the stem runs down to the lower left below the bowl. That is the same shape as the clear β's on this page ('ein β < α', 'besteht und β von', 'β = 1 − ε': zooms beta-text-281-a4, -c3, -b). The book's δ (binomials on PDF 274, zoom delta-strip-274) is a single round bowl on the baseline with a curled stroke on top and no descender. It is also unlike the superscript α in the display above (alpha-exp-281). The page prints β, so the transcription was right. This rests on the printed shape, not on the mathematics."
+  - pdf_page: 271
+    where: 'p. 265'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Verallgemeineruug'
+    corrected: 'Verallgemeinerung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 275
+    where: 'p. 269'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{H h^{1+\delta}}{n^{\delta}\pi}'
+    corrected: '\frac{H h^{-(1+\delta)}}{n^{\delta}\pi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 281
+    where: 'p. 275'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_x^t [f(u) - f(x)]\, dx</mrow>'
+    corrected: '\int_x^t [f(u) - f(x)]\, du</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings: one fixed (the text misprint 'Verallgemeineruug' on PDF 271, which had been quietly corrected, is now kept as printed with a comment), two rejected (the \\sim on PDF 270 is the printed tilde; on PDF 281 the full-size photograph shows the exponent is β, as transcribed, not a misprinted δ)."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

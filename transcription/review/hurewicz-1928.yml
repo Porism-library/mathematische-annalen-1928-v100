@@ -60,4 +60,122 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does start a new paragraph. A PreTeXt fn cannot hold paragraphs, so the two are joined, and the existing comment records where the second begins."
+  - pdf_page: 627
+    where: 'p. 621'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in zwei abgeschlosse Mengen'
+    corrected: 'in zwei abgeschlossene Mengen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 630
+    where: 'p. 624'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zusammenhänden'
+    corrected: 'zusammenhängenden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 632
+    where: 'p. 626'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>B_i = A_i = \left(R'
+    corrected: '<m>B_i = A_i \cdot \left(R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 632
+    where: 'p. 626'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A_n \subset \sum_{i=1}^{m} U_i</m> und'
+    corrected: '<m>A_k \subset \sum_{i=1}^{m} U_i</m> und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 634
+    where: 'p. 628'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'die in <m>V_i</m>, aber in'
+    corrected: 'die in <m>U_i</m>, aber in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 634
+    where: 'p. 628, the last row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>V_1^{n+1}, V_2, \dots'
+    corrected: '<mrow>V_1^{n+1}, V_2^{n+1}, \dots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 636
+    where: 'p. 630'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'r \geqq \dim s + 2'
+    corrected: 'r \geqq \dim S + 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 637
+    where: 'p. 631, the lower limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R'' = \sum_{i=0}^{m} A_i'''
+    corrected: '<m>R'' = \sum_{i=1}^{m} A_i'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 637
+    where: 'p. 631'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'abgesshlossenen'
+    corrected: 'abgeschlossenen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 638
+    where: 'p. 632'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Durchschnitt <m>\Pi_r'' M</m> leer'
+    corrected: 'Durchschnitt <m>\Pi_r M</m> leer'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 639
+    where: 'p. 633'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'U_1'', U_2'', \dots, U_m''</m>'
+    corrected: 'U_1'', U_2'', \dots, U_{m''}''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 639
+    where: 'p. 633'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'F_1'', F_2'', \dots, F_m''</m>'
+    corrected: 'F_1'', F_2'', \dots, F_{m''}''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 639
+    where: 'p. 633'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Mengen <m>A_i''</m> und <m>M</m> eine'
+    corrected: 'Mengen <m>F_i''</m> und <m>M</m> eine'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Six decisions are fixes: the quotation marks in the footnote 1 titles, footnote 17's 'Loc cit 6)', which the full-size photograph shows is 5), Menger's ⋐ sign (written as ⊆ in 8 places), a misprinted '>' on PDF 631 now kept as printed, and xrefs for 'nächsten Abschnitt' and the numbered Satz references. Rejected: Mazurkiewicz (correct on the page) and the footnote 31 paragraph break (PreTeXt limit). No questions remain open."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

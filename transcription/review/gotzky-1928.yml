@@ -22,4 +22,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints |v'+v'|^{2k}; the next display prints |τ'+v'|^{2k}. The misprint is now kept as printed, with an As-printed comment, as conventions.md requires. Checked on the 150 dpi page image only: Bash, and so ./scan zoom, was not available in this session."
+  - pdf_page: 424
+    where: 'p. 418'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Hilfssstz'
+    corrected: 'Hilfssatz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 433
+    where: 'p. 427'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gleichzeitg'
+    corrected: 'gleichzeitig'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 433
+    where: 'p. 427, the lower limit of the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{m = +\infty}^{+\infty} |h_1|^{m^2}'
+    corrected: '\sum_{m = -\infty}^{+\infty} |h_1|^{m^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 438
+    where: 'p. 432, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{e^{\pi i c v}}{(t + v)_2}\, dv'
+    corrected: '\frac{e^{\pi i c v}}{(t + v)^2}\, dv'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings. Two fixed: a page-break hyphen in 'bereits' (PDF 417/418), and a silently corrected misprint |v'+v'| on PDF 438, now kept as printed. One rejected: \\succ is the sign the page prints."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

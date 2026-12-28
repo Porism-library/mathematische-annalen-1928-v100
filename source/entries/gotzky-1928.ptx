@@ -253,8 +253,7 @@
         </statement>
         <proof>
             <p>
-                <!-- As printed: "Hilfssstz" -->
-                Nach Hilfssstz <xref ref="gotzky-1928-hilfssatz-2" text="custom">2</xref> ist jeder Punkt von <m>s \gt 0</m>, <m>s' \gt 0</m> einem <m>\tau_1, \tau_1'</m> von <m>(\mathfrak{U}, \mathfrak{S})</m> äquivalent. Ist <m>|\tau_1\tau_1'| \geqq 1</m>, so liegt <m>\tau_1, \tau_1'</m> bereits in <m>\mathfrak{M}</m>. Es werde <m>|\tau_1\tau_1'| \lt 1</m> angenommen; dann geht <m>\tau_1, \tau_1'</m> vermöge <m>T</m> in einen Punkt <m>\tau_{11}, \tau_{11}'</m> von <m>\mathfrak{T}</m> über mit
+                Nach Hilfssatz<fn xml:id="gotzky-1928-corrected-1">The original prints <q>Hilfssstz</q>, an apparent typo.</fn> <xref ref="gotzky-1928-hilfssatz-2" text="custom">2</xref> ist jeder Punkt von <m>s \gt 0</m>, <m>s' \gt 0</m> einem <m>\tau_1, \tau_1'</m> von <m>(\mathfrak{U}, \mathfrak{S})</m> äquivalent. Ist <m>|\tau_1\tau_1'| \geqq 1</m>, so liegt <m>\tau_1, \tau_1'</m> bereits in <m>\mathfrak{M}</m>. Es werde <m>|\tau_1\tau_1'| \lt 1</m> angenommen; dann geht <m>\tau_1, \tau_1'</m> vermöge <m>T</m> in einen Punkt <m>\tau_{11}, \tau_{11}'</m> von <m>\mathfrak{T}</m> über mit
                 <md>
                     <mrow>s_{11} s_{11}' \gt s_1 s_1',</mrow>
                 </md>
@@ -616,8 +615,7 @@
         <md>
             <mrow>h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) = \sum_{n_1, n_2 = -\infty}^{+\infty} (-1)^{S\frac{\beta(n_1\varepsilon + n_2\varepsilon')}{\sqrt{5}}} h_1^{(n_1 - n_2)^2} h_{\varepsilon}^{n_1(n_1 + \alpha)} h_{\varepsilon'}^{n_2(n_2 + \alpha)}.</mrow>
         </md>
-        <!-- As printed: "gleichzeitg" -->
-        Addiert man hierzu die Formel mit vertauschten Summationsbuchstaben und greift gleichzeitg die Glieder mit <m>n_1 = n_2 = 0</m>, <m>n_1 = n_2 = -\alpha</m> heraus, so folgt
+        Addiert man hierzu die Formel mit vertauschten Summationsbuchstaben und greift gleichzeitig<fn xml:id="gotzky-1928-corrected-2">The original prints <q>gleichzeitg</q>, an apparent typo.</fn> die Glieder mit <m>n_1 = n_2 = 0</m>, <m>n_1 = n_2 = -\alpha</m> heraus, so folgt
         <md>
             <mrow>\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) - (1 + \alpha)\bigr|</mrow>
             <mrow>\leqq -(1 + \alpha) + \frac{1}{2} \sum_{n_1, n_2 = -\infty}^{+\infty} |h_1|^{(n_1 - n_2)^2} \bigl(|h_{\varepsilon}|^{n_1(n_1 + \alpha)} |h_{\varepsilon'}|^{n_2(n_2 + \alpha)} + |h_{\varepsilon}|^{n_2(n_2 + \alpha)} |h_{\varepsilon'}|^{n_1(n_1 + \alpha)}\bigr).</mrow>
@@ -635,10 +633,9 @@
             <mrow>\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau) - (1 + \alpha)\bigr| \amp \leqq -(1 + \alpha) + \frac{1}{2} \sum_{n_1, n_2 = -\infty}^{+\infty} |h_1|^{(n_1 - n_2)^2} \bigl(|h_1|^{n_1(n_1 + \alpha)} + |h_1|^{n_2(n_2 + \alpha)}\bigr)</mrow>
             <mrow>\amp \leqq -(1 + \alpha) + \sum_{m = -\infty}^{+\infty} |h_1|^{m^2} \sum_{n = -\infty}^{+\infty} |h_1|^{n(n + \alpha)}</mrow>
         </md>
-        und demnach
+        und demnach<fn xml:id="gotzky-1928-corrected-3">The original prints <m>+\infty</m> in the lower limit of the first sum, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the lower limit of the first sum is "m = +\infty" -->
-            <mrow xml:id="gotzky-1928-eq-23" number="yes">\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau)\bigr| \geqq 2(1 + \alpha) - \sum_{m = +\infty}^{+\infty} |h_1|^{m^2} \sum_{n = -\infty}^{+\infty} |h_1|^{n(n + \alpha)} \gt \frac{1}{3},</mrow>
+            <mrow xml:id="gotzky-1928-eq-23" number="yes">\bigl|h_{\alpha^2}^{-\frac{1}{4}} \vartheta_{\kappa\lambda}(\tau)\bigr| \geqq 2(1 + \alpha) - \sum_{m = -\infty}^{+\infty} |h_1|^{m^2} \sum_{n = -\infty}^{+\infty} |h_1|^{n(n + \alpha)} \gt \frac{1}{3},</mrow>
         </md>
         da <m>|h_1| = e^{-\frac{\pi}{\sqrt{5}}(s + s')} \lt \frac{1}{7}</m> in <m>\mathfrak{M}</m> (nach <xref ref="gotzky-1928-eq-10"/>).
     </p>
@@ -793,17 +790,15 @@
             <mrow>\amp = \sum_{n_1, n_2 = -\infty}^{+\infty} \iint\limits_{-\infty}^{+\infty} \frac{e^{2\pi i(n_1 u_1 + n_2 u_2)}\, du_1\, du_2}{N\{(\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa) |\nu\tau + 2(u_1 + u_2\varepsilon) + \nu\kappa|^{k}\}^2}</mrow>
             <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{n_1, n_2} \iint\limits_{-\infty}^{+\infty} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}} e^{\frac{\pi i}{\sqrt{5}}(\mu v - \mu' v')}\, dv\, dv'}{(\nu\tau + v)^2 |\nu\tau + v|^{2k} (\nu'\tau' + v')^2 |\nu'\tau' + v'|^{2k}}</mrow>
             <mrow>\amp \qquad (\mu = n_2 - n_1\varepsilon')</mrow>
-            <!-- As printed: |v' + v'|^{2k} in the last denominator (the next display has |\tau' + v'|^{2k}) -->
-            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{\mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |v' + v'|^{2k}}.</mrow>
+            <mrow>\amp = \frac{1}{4\sqrt{5}} \sum_{\mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |\tau' + v'|^{2k}}.</mrow>
         </md>
         Summiert man noch über alle Ideale <m>(\nu)</m>, so folgt
         <md>
             <mrow>A_{\kappa}(\tau; k) = \frac{1}{4\sqrt{5}} \sum_{(\nu), \mu} \frac{(-1)^{S\frac{\nu\mu\kappa}{\sqrt{5}}}}{|N(\nu)|^{1 + 2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{\frac{\pi i}{\sqrt{5}}\nu\mu v}\, dv}{(\tau + v)^2 |\tau + v|^{2k}} \int\limits_{-\infty}^{+\infty} \frac{e^{-\frac{\pi i}{\sqrt{5}}\nu'\mu' v'}\, dv'}{(\tau' + v')^2 |\tau' + v'|^{2k}}.</mrow>
         </md>
-        Die so gewonnene Reihe für <m>A_{\kappa}(\tau; k)</m> konvergiert auch noch für <m>k = 0</m>. Sie hat nämlich, wegen
+        Die so gewonnene Reihe für <m>A_{\kappa}(\tau; k)</m> konvergiert auch noch für <m>k = 0</m>. Sie hat nämlich, wegen<fn xml:id="gotzky-1928-corrected-4">The original prints <m>(t + v)_2</m> in the denominator, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the exponent 2 of (t + v) stands low, as a subscript -->
-            <mrow>\int\limits_{-\infty}^{+\infty} \frac{e^{\pi i c v}}{(t + v)_2}\, dv = \begin{cases} 0, \text{ wenn } c \geqq 0,\ \Im t \gt 0 \text{ oder } c \leqq 0,\ \Im t \lt 0, \\ 2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \lt 0,\ \Im t \gt 0, \\ -2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \gt 0,\ \Im t \lt 0, \end{cases}</mrow>
+            <mrow>\int\limits_{-\infty}^{+\infty} \frac{e^{\pi i c v}}{(t + v)^2}\, dv = \begin{cases} 0, \text{ wenn } c \geqq 0,\ \Im t \gt 0 \text{ oder } c \leqq 0,\ \Im t \lt 0, \\ 2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \lt 0,\ \Im t \gt 0, \\ -2\pi^2 c e^{-\pi i c t}, \text{ wenn } c \gt 0,\ \Im t \lt 0, \end{cases}</mrow>
         </md>
         an der Stelle <m>k = 0</m> den Wert
         <md>

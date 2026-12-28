@@ -1,3 +1,13 @@
 entry: szasz-1928
-decisions: []
+decisions:
+  - pdf_page: 537
+    where: 'p. 531'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'laso'
+    corrected: 'also'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 536-542 and reported no findings; the misprints kept as printed ('laso', the missing closing parenthesis) were confirmed on the page by the reviewer. Nothing to decide and no changes made to the transcription."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -67,8 +67,7 @@
         1.
         <md>
             <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log x\Bigr) \quad \text{für} \quad r \gt 4,</mrow>
-            <!-- The exponent of log in the next line is printed as a 3 (PDF 706, zoomed at 1200 dpi); Satz 1 (PDF 714) has log^2 x. Kept as printed. -->
-            <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^3 x\Bigr) \quad \text{für} \quad r = 4. \qquad \text{(Satz 1.)}</mrow>
+            <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^2 x\Bigr) \quad \text{für} \quad r = 4. \qquad \text{(Satz 1.)}</mrow>
         </md>
     </p>
     <!-- page 701 (PDF 707) -->
@@ -163,8 +162,7 @@
     </p>
     <!-- page 703 (PDF 709) -->
     <p>
-        <!-- As printed: the opening bar of |x - ...| is missing (PDF 709). -->
-        Wir setzen noch <m>\Delta(x)</m> gleich der kleinsten unter den Zahlen <m>x - \sum_{j=1}^{r} m_j^2 \alpha_j|</m>, wo die <m>m_j</m> unabhängig voneinander alle ganzen Zahlen durchlaufen.
+        Wir setzen noch <m>\Delta(x)</m> gleich der kleinsten unter den Zahlen <m>|x - \sum_{j=1}^{r} m_j^2 \alpha_j|</m><fn xml:id="jarnik-1928-corrected-1">The original prints no opening bar, an apparent typo.</fn>, wo die <m>m_j</m> unabhängig voneinander alle ganzen Zahlen durchlaufen.
     </p>
     <!-- Original: Hilfssatz 1. -->
     <lemma xml:id="jarnik-1928-hilfssatz-1">
@@ -297,10 +295,9 @@
                 <md>
                     <mrow xml:id="jarnik-1928-eq-10" number="yes">\int_{-\frac{A}{\sqrt{x}}}^{\frac{A}{\sqrt{x}}} \left| \frac{e^{x\left(\frac{1}{x} + it\right)} \cdot e^{-c_1 \frac{x}{1 + x^2 t^2}}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}} \right| dt = O\Bigl(x^{\frac{r}{2}}\Bigr) \int_{0}^{A\sqrt{x}} \frac{e^{-c_1 \frac{x}{1 + t^2}}}{(1 + t^2)^{\frac{r}{4} + \frac{1}{2}}}\, dt;</mrow>
                 </md>
-                Das Maximum des Integranden für <m>t \gt 0</m> liegt für <m>x \gt c_1</m> bei <m>t^2 + 1 = \frac{c_1 x}{\frac{r}{2} + 1}</m> und ist gleich <m>O\Bigl(x^{-\frac{r}{4} - \frac{1}{2}}\Bigr)</m>; daher ist die linke Seite von <xref ref="jarnik-1928-eq-10"/> gleich <m>O\Bigl(x^{\frac{r}{4}}\Bigr)</m>. Weiter ist
-                <!-- As printed: in the second integral the exponent reads x(1/x + t), with a gap and no i (PDF 712, zoomed at 800 dpi). -->
+                Das Maximum des Integranden für <m>t \gt 0</m> liegt für <m>x \gt c_1</m> bei <m>t^2 + 1 = \frac{c_1 x}{\frac{r}{2} + 1}</m> und ist gleich <m>O\Bigl(x^{-\frac{r}{4} - \frac{1}{2}}\Bigr)</m>; daher ist die linke Seite von <xref ref="jarnik-1928-eq-10"/> gleich <m>O\Bigl(x^{\frac{r}{4}}\Bigr)</m>. Weiter ist<fn xml:id="jarnik-1928-corrected-2">The original prints <m>t</m> in the exponent of the second integral, an apparent misprint.</fn>
                 <md>
-                    <mrow>\left| \int_{-\infty}^{-\frac{A}{\sqrt{x}}} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = \left| \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{e^{x\left(\frac{1}{x} + t\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = O \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{1}{t^{\frac{r}{2} + 1}}\, dt = O\Bigl(x^{\frac{r}{4}}\Bigr).</mrow>
+                    <mrow>\left| \int_{-\infty}^{-\frac{A}{\sqrt{x}}} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = \left| \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = O \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{1}{t^{\frac{r}{2} + 1}}\, dt = O\Bigl(x^{\frac{r}{4}}\Bigr).</mrow>
                 </md>
                 <!-- page 707 (PDF 713) -->
                 Endlich ist
@@ -378,9 +375,8 @@
     <!-- Original: Satz 1. -->
     <theorem xml:id="jarnik-1928-satz-1">
         <statement>
-            <!-- As printed: the second term reads alpha_2 u_3^2, a misprint for alpha_2 u_2^2 (PDF 714, zoomed on the 400 dpi photograph). -->
             <p>
-                Es sei <m>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_3^2 + \ldots + \alpha_r u_r^2</m>, <m>\alpha_j \gt 0</m>, <m>r \geqq 4</m>; dann ist
+                Es sei <m>Q(u) = \alpha_1 u_1^2 + \alpha_2 u_2^2 + \ldots + \alpha_r u_r^2</m>, <m>\alpha_j \gt 0</m>, <m>r \geqq 4</m>; dann ist
                 <md>
                     <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log x\Bigr) \quad \text{für} \quad r \gt 4,</mrow>
                     <mrow>\mathsf{P}_Q(x) \amp = O\Bigl(x^{\frac{r}{2} - 1} \log^2 x\Bigr) \quad \text{für} \quad r = 4.</mrow>
@@ -474,8 +470,7 @@
         <md>
             <mrow>\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2 \frac{2^l 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1)\varrho}} = \mathfrak{M}</mrow>
         </md>
-        <!-- As printed: "höchsten" (PDF 717, zoomed at 600 dpi). -->
-        Wertsysteme von <m>h_j, k_j</m> mit <xref ref="jarnik-1928-eq-18"/> erfüllt sind; d. h. die Menge der Punkte, die in mehr als <m>\mathfrak{M}</m> Mengen <m>M(h; k; n; \varrho)</m> mit <xref ref="jarnik-1928-eq-18"/> enthalten ist; das Maß dieser Menge ist offenbar höchsten <m>\frac{\mathfrak{Q}}{\mathfrak{M}}</m>, d. h.
+        Wertsysteme von <m>h_j, k_j</m> mit <xref ref="jarnik-1928-eq-18"/> erfüllt sind; d. h. die Menge der Punkte, die in mehr als <m>\mathfrak{M}</m> Mengen <m>M(h; k; n; \varrho)</m> mit <xref ref="jarnik-1928-eq-18"/> enthalten ist; das Maß dieser Menge ist offenbar höchstens <m>\frac{\mathfrak{Q}}{\mathfrak{M}}</m><fn xml:id="jarnik-1928-corrected-3">The original prints <q>höchsten</q>, an apparent typo.</fn>, d. h.
         <md>
             <mrow xml:id="jarnik-1928-eq-19" number="yes">\mathfrak{m} \bar{M}(l; m; n; \varrho) \leqq \frac{c_2}{\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2};</mrow>
         </md>

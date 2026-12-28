@@ -28,4 +28,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed in, the argument in the first denominator is a z, clearly unlike the x in the second denominator '(x)'. The transcription keeps ψ(z) as printed, with an 'As printed' comment, as the misprint convention asks."
+  - pdf_page: 446
+    where: 'p. 440'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Minkcwski'
+    corrected: 'Minkowski'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed three things: two punctuation marks on PDF 445 that print like full stops are kept as commas, now with comments saying what the page shows, and the arrow count in the Fig. 1 description is corrected. Rejected the ψ(z) finding in footnote 7: the page prints z, and the transcription already keeps it with a comment."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

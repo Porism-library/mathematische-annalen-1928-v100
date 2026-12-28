@@ -95,7 +95,7 @@
         erklärt.
     </p>
     <p>
-        In der Theorie der <em>fastperiodischen</em> Funktionen handelt es sich prinzipiell um ein <em>unendliches</em> Intervall <m>-\infty \lt x \lt \infty</m>. Wenn man den obigen Limesbegriff, oder besser den obigen Entfernungsbegriff, von einem endlichen auf ein unendliches Intervall zu übertragen wünscht, wird man vor die Wahl mehrererer verschiedener Möglichkeiten gestellt, von denen jede ihre besonderen Eigentümlichkeiten und ihr besonderes Interesse darbietet. Wir führen drei solcher Entfernungsbegriffe ein, die wir mit <m>D_S[f(x), g(x)]</m>, <m>D_B[f(x), g(x)]</m> und <m>D_W[f(x), g(x)]</m> bezeichnen, weil sie auf das engste mit den Verallgemeinerungen der f. p. Funktionen von Stepanoff, Besicovitch und Weyl verknüpft sind.
+        In der Theorie der <em>fastperiodischen</em> Funktionen handelt es sich prinzipiell um ein <em>unendliches</em> Intervall <m>-\infty \lt x \lt \infty</m>. Wenn man den obigen Limesbegriff, oder besser den obigen Entfernungsbegriff, von einem endlichen auf ein unendliches Intervall zu übertragen wünscht, wird man vor die Wahl mehrerer<fn xml:id="bohr-1928-corrected-1">The original prints <q>mehrererer</q>, an apparent typo.</fn> verschiedener Möglichkeiten gestellt, von denen jede ihre besonderen Eigentümlichkeiten und ihr besonderes Interesse darbietet. Wir führen drei solcher Entfernungsbegriffe ein, die wir mit <m>D_S[f(x), g(x)]</m>, <m>D_B[f(x), g(x)]</m> und <m>D_W[f(x), g(x)]</m> bezeichnen, weil sie auf das engste mit den Verallgemeinerungen der f. p. Funktionen von Stepanoff, Besicovitch und Weyl verknüpft sind.
     </p>
     <p>
         Der <em>Stepanoffsche Entfernungsbegriff</em> ist durch
