@@ -79,15 +79,17 @@
     <proof>
         <p>
             Als erster Punkt des Beweises soll die Existenz eines vollständigen doppelorthogonalen Systems <m>\varphi_{\nu\mu}(X, Z)</m> gezeigt werden. Unter doppelorthogonal wird verstanden, daß die Orthogonalrelationen sowohl bezüglich des Bereiches <m>\mathfrak{B}</m>
+            <!-- (6b) and (7b) are printed without their left side, which is that of (6a) and (7a); it is
+                 repeated here because the two lines hold under different conditions. -->
             <!-- Printed sign in (6b), (7b): "=" with a vertical stroke, the old not-equal sign; written \neq. -->
             <md>
-                <mrow xml:id="bergmann-1928-eq-6a">\Bigl[\text{d. h. } \iiiint_{\mathfrak{B}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = k_{\nu\mu} \quad (\nu'\mu') = (\nu\mu) \tag{6a}</mrow>
-                <mrow xml:id="bergmann-1928-eq-6b">\amp = 0 \qquad\;\, (\nu'\mu') \neq (\nu\mu)\Bigr], \tag{6b}</mrow>
+                <mrow xml:id="bergmann-1928-eq-6a">\Bigl[\text{d. h. } \iiiint_{\mathfrak{B}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = k_{\nu\mu} \amp\amp (\nu'\mu') = (\nu\mu) \tag{6a}</mrow>
+                <mrow xml:id="bergmann-1928-eq-6b">\iiiint_{\mathfrak{B}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = 0 \amp\amp (\nu'\mu') \neq (\nu\mu)\Bigr], \tag{6b}</mrow>
             </md>
             als auch bezüglich des Kreisbereiches <m>\mathfrak{K}</m>
             <md>
-                <mrow xml:id="bergmann-1928-eq-7a">\Bigl[\text{d. h. } \iiiint_{\mathfrak{K}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = 1 \qquad (\nu'\mu') = (\nu\mu) \tag{7a}</mrow>
-                <mrow xml:id="bergmann-1928-eq-7b">\amp = 0 \qquad (\nu'\mu') \neq (\nu\mu)\Bigr] \tag{7b}</mrow>
+                <mrow xml:id="bergmann-1928-eq-7a">\Bigl[\text{d. h. } \iiiint_{\mathfrak{K}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = 1 \amp\amp (\nu'\mu') = (\nu\mu) \tag{7a}</mrow>
+                <mrow xml:id="bergmann-1928-eq-7b">\iiiint_{\mathfrak{K}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega \amp = 0 \amp\amp (\nu'\mu') \neq (\nu\mu)\Bigr] \tag{7b}</mrow>
             </md>
             bestehen. Die Existenz des Systems <m>\varphi_{\nu\mu}</m> wird induktiv gezeigt, indem man sich (nachdem die Existenz aller vorhergehenden Lösungen <m>\varphi_{00}, \varphi_{10}, \varphi_{01}, \ldots, \varphi_{\nu^0\mu^0}</m> der entsprechenden Aufgaben bewiesen wurde) folgende Variationsaufgabe stellt:
         </p>
