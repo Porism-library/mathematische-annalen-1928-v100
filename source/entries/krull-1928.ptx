@@ -45,7 +45,7 @@
         Punkte eines topologischen Raumes auf und ordnen dem Punkt <m>\gamma</m> als Umgebungen die sämtlichen Punktmengen <m>\Phi(\gamma_{\mathfrak{E}})</m> für beliebigen in <m>\mathfrak{U}</m> enthaltenen <m>\mathfrak{E}</m> zu.</em>
     </p>
     <p>
-        Auf diese Weise wird <m>\Gamma</m> zu einem brauchbaren topologischen Raum, denn es gelten die folgenden Tatsachen<fn xml:id="krull-1928-fn-6">In der Bezeichnung der Axiome schließe<!-- The word is worn on the page (PDF 696). --> ich mich an F. Hausdorff, <pubtitle>Grundzüge der Mengenlehre</pubtitle>, 2. Aufl., an.</fn>:
+        Auf diese Weise wird <m>\Gamma</m> zu einem brauchbaren topologischen Raum, denn es gelten die folgenden Tatsachen<fn xml:id="krull-1928-fn-6">In der Bezeichnung der Axiome schließe<!-- The word is worn on the page (PDF 696). --> ich mich an F. Hausdorff, <url href="https://porism-library.org/hausdorff-grundzuge-mengenlehre-1914/" visual=""><pubtitle>Grundzüge der Mengenlehre</pubtitle></url>, 2. Aufl., an.</fn>:
     </p>
     <p>
         a) Der Punkt <m>\gamma</m> ist nach Definition von <m>\Phi(\gamma_{\mathfrak{E}})</m> in jeder seiner Umgebungen enthalten <mdash/> <em>Umgebungsaxiom A</em>.
