@@ -79,4 +79,140 @@ decisions:
     verdict: fixed
     cause: markup
     note: "'aller' is printed in italic; now <em>aller</em>."
+  - pdf_page: 42
+    where: 'p. 36'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= (u_{xx} + u_{y\bar{y}})^2'
+    corrected: '= (u_{x\bar{x}} + u_{y\bar{y}})^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Henky'
+    corrected: 'Hencky'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 48
+    where: 'p. 42'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = \sum_{\nu = 1}^{N} c^{(\nu)}'
+    corrected: '<m>g = \sum_{\nu = 1}^{N} c^{(\nu)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 60
+    where: 'p. 54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2cr \sum_{\Gamma_h} v(\bar{P}_h) + 2c^2'
+    corrected: '2cr \sum_{\Gamma_h} v(\bar{P}_h)^2 + 2c^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 62
+    where: 'p. 56'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\iint_{G} \Bigl(\frac{\partial^2 f}{\partial x^2} + 2\frac{\partial^2 f}{\partial x\, \partial y} + \frac{\partial^2 f}{\partial y^2}\Bigr)\, dx'
+    corrected: '\iint_{G} \Bigl(\Bigl(\frac{\partial^2 f}{\partial x^2}\Bigr)^2 + 2\Bigl(\frac{\partial^2 f}{\partial x\, \partial y}\Bigr)^2 + \Bigl(\frac{\partial^2 f}{\partial y^2}\Bigr)^2\Bigr)\, dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 67
+    where: 'p. 61'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Differenzengleichung <m>u_{tt} - u_{x\bar{x}} = 0</m> für dieses'
+    corrected: 'Differenzengleichung <m>u_{t\bar{t}} - u_{x\bar{x}} = 0</m> für dieses'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 69
+    where: 'p. 63'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Indentitäten'
+    corrected: 'Identitäten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 69
+    where: 'p. 63'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'auch des allgemeinen Problem ermöglichen'
+    corrected: 'auch des allgemeinen Problems ermöglichen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 64, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>|u_{S_1} - u_S| \leqq'
+    corrected: '<m>|u_{S_1} - u_{S_2}| \leqq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 64, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Bigl(\frac{u^{\backprime}}{\delta}\Bigr)^2'
+    corrected: '\Bigl(\frac{u^{\backprime}}{h}\Bigr)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 65, the second denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial t^2} = 0</m>, die'
+    corrected: '\frac{\partial^2 u}{\partial t^2} - \frac{\partial^2 u}{\partial x^2} = 0</m>, die'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 65'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(u_1 - 2u_0 - u_3) - \frac{1}{h^2}(u_2'
+    corrected: '(u_1 - 2u_0 + u_3) - \frac{1}{h^2}(u_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 65'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(u_2 - 2u_0 - u_4), \tag{13}'
+    corrected: '(u_2 - 2u_0 + u_4), \tag{13}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 72
+    where: 'p. 66'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nach <m>x_1, y_2, t</m>'
+    corrected: 'nach <m>x, y, t</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 75
+    where: 'p. 69'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Aus der Formel (23)'
+    corrected: 'Aus der Formel (22)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Eight findings fixed: u_h for w_h (PDF 55), the printed plain G restored (PDF 53), three italic words, one paragraph split and two references linked. Three rejected: the byline place is book practice, the footnote displays on PDF 48 are a PreTeXt limit, and the page-reference targets are right. No open questions."
+corrections: "2026-12-28: 15 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

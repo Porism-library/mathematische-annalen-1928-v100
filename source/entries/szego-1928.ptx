@@ -188,12 +188,11 @@
         <md>
             <mrow>|f'(z_2)| \geqq \frac{1 - |z_2|}{(1 + |z_2|)^3}\, |f'(0)|,</mrow>
         </md>
-        so daß wir aus <xref ref="szego-1928-eq-1"/>
+        so daß wir aus <xref ref="szego-1928-eq-1"/><fn xml:id="szego-1928-corrected-1">The original prints no bars of absolute value in the denominator, an apparent typo.</fn><fn xml:id="szego-1928-corrected-2">The original prints no bars of absolute value in the numerator, an apparent typo.</fn>
         <md>
             <!-- Original: (1') -->
-            <mrow xml:id="szego-1928-eq-1p">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \geqq |f'(0)|\, \left(\frac{1 - |z_2|}{1 + |z_2|}\right)^2 \frac{1 - \bar{z}_2 z_1}{(\ z_1 - z_2\ + |1 - \bar{z}_2 z_1|)^2} \qquad (|z_1| \lt 1,\ |z_2| \lt 1) \tag{1'}</mrow>
+            <mrow xml:id="szego-1928-eq-1p">\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| \geqq |f'(0)|\, \left(\frac{1 - |z_2|}{1 + |z_2|}\right)^2 \frac{|1 - \bar{z}_2 z_1|}{(|z_1 - z_2| + |1 - \bar{z}_2 z_1|)^2} \qquad (|z_1| \lt 1,\ |z_2| \lt 1) \tag{1'}</mrow>
         </md>
-        <!-- As printed: no absolute-value bars round 1 - z̄₂z₁ in the numerator nor round z₁ - z₂ in the denominator of (1'); the page shows gaps where the bars of the denominator would stand (PDF 197). -->
         erhalten. Es ergibt sich schließlich für <m>|z_1| \lt \frac{1}{4}</m>, <m>|z_2| \lt \frac{1}{4}</m>
         <md>
             <!-- Original: (4) -->
@@ -430,10 +429,9 @@
             <mrow>\sum_{\nu=5}^{\infty} \frac{|c_\nu|}{4^{\nu-1}} \left|\frac{1 - x^\nu}{1 - x}\right| \amp \lt \frac{8\cdot 5}{4^4} + e\sum_{\nu=6}^{\infty} \frac{\nu^2}{4^{\nu-1}} \lt \frac{5}{32} + \frac{365}{27\cdot 256}\, e \lt \frac{5}{32} + \frac{365\cdot 2{,}72}{27\cdot 256}</mrow>
             <mrow>\amp = \frac{5}{32} + \frac{36{,}5}{256} + \frac{7{,}3}{27\cdot 256} \lt \frac{76{,}5}{256} + \frac{0{,}3}{256} = \frac{76{,}8}{256} = 0{,}3,</mrow>
         </md>
-        so daß die zu beweisende Ungleichung folgendermaßen lautet:
-        <!-- As printed: denominator 1 - 1/16 in the last term; the display on PDF 200 and the estimate below have 1 - x/16 (PDF 201). -->
+        so daß die zu beweisende Ungleichung folgendermaßen lautet:<fn xml:id="szego-1928-corrected-3">The original prints <m>1</m> in the last denominator, an apparent misprint.</fn>
         <md>
-            <mrow>\left|1 - \frac{x}{16}\right| + \frac{1}{2}|1 - x| + \frac{1}{16}\left|\frac{(1-x)^2}{1 - \frac{1}{16}}\right| \lt \frac{9}{25}\, \frac{1}{0{,}3} = 1{,}2.</mrow>
+            <mrow>\left|1 - \frac{x}{16}\right| + \frac{1}{2}|1 - x| + \frac{1}{16}\left|\frac{(1-x)^2}{1 - \frac{x}{16}}\right| \lt \frac{9}{25}\, \frac{1}{0{,}3} = 1{,}2.</mrow>
         </md>
         Nun ist
         <md>
@@ -616,7 +614,7 @@
             <!-- Original: (23) -->
             <mrow xml:id="szego-1928-eq-23" number="yes">|\varrho_n(z)| \leqq \sum_{\nu=n+1}^{\infty} \frac{\nu}{4^\nu} = \frac{1}{4^{n+1}}\, \frac{\frac{3}{4}(n+1) + \frac{1}{4}}{\left(1 - \frac{1}{4}\right)^2} = \frac{3n + 4}{9\cdot 4^n}</mrow>
         </md>
-        und nach der in § 1, 1<!-- As printed: "§ 1, 1"; the calculation meant is in § 2, article 1 (szego-1928-sec-2-art-1), PDF 205. --> durchgeführten Rechnung
+        und nach der in § 2, 1<fn xml:id="szego-1928-corrected-4">The original prints <q>§ 1, 1</q>, an apparent typo.</fn> durchgeführten Rechnung
         <md>
             <!-- Original: (23') -->
             <mrow xml:id="szego-1928-eq-23p">|\varrho_n'(z)| \leqq \sum_{\nu=n+1}^{\infty} \frac{\nu^2}{4^{\nu-1}} = \frac{9n^2 + 24n + 20}{27\cdot 4^{n-1}}. \tag{23'}</mrow>
@@ -1073,11 +1071,10 @@
         <md>
             <mrow>A \lt 4\gamma r.</mrow>
         </md>
-        In diesem Falle ist <m>u'(\lambda) = 0</m> für <m>\lambda = -\frac{A}{4\gamma r}</m>, und zwar besitzt hier <m>u(\lambda)</m> ein Maximum, d. h.
+        In diesem Falle ist <m>u'(\lambda) = 0</m> für <m>\lambda = -\frac{A}{4\gamma r}</m>, und zwar besitzt hier <m>u(\lambda)</m> ein Maximum, d. h.<fn xml:id="szego-1928-corrected-5">The original prints <m>\nu</m>, an apparent misprint.</fn>
         <md>
-            <mrow>\operatorname*{Max}_{-1 \leqq \lambda \leqq 1} u(\lambda) = u\left(-\frac{A}{4\nu r}\right).</mrow>
+            <mrow>\operatorname*{Max}_{-1 \leqq \lambda \leqq 1} u(\lambda) = u\left(-\frac{A}{4\gamma r}\right).</mrow>
         </md>
-        <!-- As printed: ν (no descender, unlike the γ of the line above) in the denominator 4νr, where the line above has 4γr (PDF 214). -->
     </p>
     <p>
         Die Bedingung 1 besagt, daß

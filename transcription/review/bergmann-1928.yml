@@ -7,4 +7,86 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the second subscript is a clean italic u with no descender, so the page prints φ_{νu}. The transcription had silently mended it to μ; now kept as printed with an As-printed comment, per the misprint rule."
+  - pdf_page: 408
+    where: 'p. 402'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'auswählt'
+    corrected: 'ausgewählt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 409
+    where: 'p. 403, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_1 \bar{a}_2 \bar{A} = \tag{18}'
+    corrected: '\bar{a}_1 a_2 \bar{A} = \tag{18}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 411
+    where: 'p. 405, the second subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Funktionselement von <m>\varphi_{\nu u}</m>'
+    corrected: 'Funktionselement von <m>\varphi_{\nu \mu}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 407, the upper limit of the inner sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{(\rho, \sigma)=1}^{\rho, \sigma)=\infty}'
+    corrected: '\sum_{(\rho, \sigma)=1}^{(\rho, \sigma)=\infty}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 407'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{O}_{\nu\mu,\rho\sigma} \right| \tag{42}'
+    corrected: '\bar{O}_{\nu\mu,\rho\sigma} \right|^2 \tag{42}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 413
+    where: 'p. 407'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '^{(\nu\mu)=(NM)} {}_{\nu\mu}\, O_{'
+    corrected: '^{(\nu\mu)=(NM)} k_{\nu\mu}\, O_{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 412
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>G(X, Z)</m> mit endlichen <m>\iiiint'
+    corrected: '<m>G(X, Z)</m> mit endlichem <m>\iiiint'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 410'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'auf einem Kreisbereich abbildet'
+    corrected: 'auf einen Kreisbereich abbildet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 410'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'nunmehr für <m>\lambda_{\nu\rho}</m> eine'
+    corrected: 'nunmehr für <m>\lambda_{\nu\mu}</m> eine'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (claude): φ_{νμ} in item IV prints as φ_{νu}; set back to the printed reading with an As-printed comment. Codex reported nothing; no other changes."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

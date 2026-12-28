@@ -28,4 +28,77 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 'r. B.' (italic r) for 'z. B.'. This is a real misprint, so it is now kept as printed with an 'As printed' comment."
+  - pdf_page: 648
+    where: 'p. 642, the second pair'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>(a + i, a + i),\ (u + i, a + i + 1)'
+    corrected: '<mrow>(a + i, a + i),\ (a + i, a + i + 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 650
+    where: 'p. 644, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sim \Phi_i''(k + 1, k),</mrow>'
+    corrected: '\sim \Phi_i(k + 1, k),</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 650
+    where: 'p. 644, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Phi_i(3\,m - 1, m),</mrow>'
+    corrected: '\Phi_i(3\,m - 1, 3\,m),</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 654
+    where: 'p. 648'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z_1, z_2, \ldots, z_k</m> sind durch'
+    corrected: 'z_1, z_2, \ldots, z_l</m> sind durch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 654
+    where: 'p. 648, the last row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '0^k, y, z_1, \ldots, z_k)</mrow>'
+    corrected: '0^k, y, z_1, \ldots, z_l)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 655
+    where: 'p. 649, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '^{3\cdot 2^{n(1 + 2k(k + 1)^2 l^2} + 1}'
+    corrected: '^{3\cdot 2^{n(1 + 2k)(k + 1)^2 l^2} + 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 655
+    where: 'p. 649'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_k)</mrow> </md> in diesem Bereich'
+    corrected: '\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</mrow> </md> in diesem Bereich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 655
+    where: 'p. 649'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_k)</mrow> </md> überhaupt erfüllbar'
+    corrected: '\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</mrow> </md> überhaupt erfüllbar'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three printed misprints that had been quietly corrected ('u + i' on PDF 648, 'y. z_1' in the § 4 heading, 'r. B.' on PDF 654) are now kept as printed, each with a comment. The check's \\sim finding is rejected because the page prints a plain swung dash."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

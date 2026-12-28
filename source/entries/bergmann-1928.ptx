@@ -115,9 +115,8 @@
             in jedem inneren Punkt von <m>\mathfrak{B}</m> beschränkt.
         </p>
         <p>
-            <!-- As printed: no "<" between "\ldots" and B_l. -->
             <!-- "In B_1": the subscript is a 1 on the page (zoomed at 600 dpi), not the l of B_l. -->
-            Man wähle dann eine Folge von Bereichen <m>\mathfrak{B}_1 \lt \mathfrak{B}_2 \lt \ldots \mathfrak{B}_l \lt \ldots \lt \mathfrak{B}</m> mit <m>\operatorname*{limes}_{l\to\infty} \mathfrak{B}_l = \mathfrak{B}</m>. In <m>\mathfrak{B}_1</m> nehme man eine Folge von inneren Punkten. <m>P_1, P_2, \ldots</m> die sich gegen einen inneren Punkt <m>P</m> häufen. Nach dem bekannten Diagonalverfahren kann jetzt aus der Minimalfolge eine solche Teilfolge auswählt werden, die auf der Menge <m>P_1, P_2, \ldots</m> konvergiert. Der Vitalische Doppelreihensatz lehrt nun die gleichmäßige Konvergenz derselben in jedem <m>\mathfrak{B}_l</m>, da sie dort nach <xref ref="bergmann-1928-eq-10" text="custom">(10)</xref> beschränkt ist. Dadurch ist also eine Grenzfunktion <m>\varphi_{00}</m> erklärt, von der wir behaupten, daß sie die gewünschte Minimaleigenschaft hat, d. h., es ist:
+            Man wähle dann eine Folge von Bereichen <m>\mathfrak{B}_1 \lt \mathfrak{B}_2 \lt \ldots \mathfrak{B}_l \lt \ldots \lt \mathfrak{B}</m> mit <m>\operatorname*{limes}_{l\to\infty} \mathfrak{B}_l = \mathfrak{B}</m>. In <m>\mathfrak{B}_1</m> nehme man eine Folge von inneren Punkten. <m>P_1, P_2, \ldots</m> die sich gegen einen inneren Punkt <m>P</m> häufen. Nach dem bekannten Diagonalverfahren kann jetzt aus der Minimalfolge eine solche Teilfolge ausgewählt<fn xml:id="bergmann-1928-corrected-1">The original prints <q>auswählt</q>, an apparent typo.</fn> werden, die auf der Menge <m>P_1, P_2, \ldots</m> konvergiert. Der Vitalische Doppelreihensatz lehrt nun die gleichmäßige Konvergenz derselben in jedem <m>\mathfrak{B}_l</m>, da sie dort nach <xref ref="bergmann-1928-eq-10" text="custom">(10)</xref> beschränkt ist. Dadurch ist also eine Grenzfunktion <m>\varphi_{00}</m> erklärt, von der wir behaupten, daß sie die gewünschte Minimaleigenschaft hat, d. h., es ist:
             <!-- (11): the subscript of the integral is a small, damaged B. -->
             <md>
                 <mrow xml:id="bergmann-1928-eq-11">\iiiint_{\mathfrak{B}} \varphi_{00}(X, Z)\, \overline{\varphi_{00}(X, Z)}\, d\omega = k_{00} \tag{11}</mrow>
@@ -158,10 +157,9 @@
             <md>
                 <mrow xml:id="bergmann-1928-eq-17">\iiiint_{\mathfrak{B}} \psi\, \bar{\psi}\, d\omega \geqq k_{\nu\mu}. \tag{17}</mrow>
             </md>
-            Andererseits ist
-            <!-- (18): as printed, the last term is a_1 \bar{a}_2 \bar{A} (in (19) it is \bar{a}_1 a_2 \bar{A}); zoomed at 600 dpi. -->
+            Andererseits ist<fn xml:id="bergmann-1928-corrected-2">The original prints <m>a_1 \bar{a}_2</m> in the last term, an apparent misprint.</fn>
             <md>
-                <mrow xml:id="bergmann-1928-eq-18">\iiiint_{\mathfrak{B}} \psi\, \bar{\psi}\, d\omega \amp = |a_1|^2 k_{\nu\mu} + |a_2|^2 k_{\nu'\mu'} + a_1 \bar{a}_2 A + a_1 \bar{a}_2 \bar{A} = \tag{18}</mrow>
+                <mrow xml:id="bergmann-1928-eq-18">\iiiint_{\mathfrak{B}} \psi\, \bar{\psi}\, d\omega \amp = |a_1|^2 k_{\nu\mu} + |a_2|^2 k_{\nu'\mu'} + a_1 \bar{a}_2 A + \bar{a}_1 a_2 \bar{A} = \tag{18}</mrow>
                 <mrow xml:id="bergmann-1928-eq-19">\amp = k_{\nu\mu} + (k_{\nu'\mu'} - k_{\nu\mu})\, |a_2|^2 + a_1 \bar{a}_2 A + \bar{a}_1 a_2 \bar{A} \tag{19}</mrow>
             </md>
             (wo <m>A \equiv A_1 + i A_2 \equiv \iiiint_{\mathfrak{B}} \varphi_{\nu\mu}\, \bar{\varphi}_{\nu'\mu'}\, d\omega</m> ist) gleich. Setzt man nun für <m>a_2</m> genügend kleine reelle Werte ein, entwickelt man gemäß <xref ref="bergmann-1928-eq-14" text="custom">(14)</xref> <m>a_1</m> in der Umgebung der Stelle <m>a_2 = 0</m> und setzt man die erhaltene Potenzreihe an Stelle von <m>a_1</m> in <xref ref="bergmann-1928-eq-19" text="custom">(19)</xref> ein, so wird
@@ -251,8 +249,7 @@
             Da <m>\operatorname*{limes}_{(\nu\mu)\to\infty} \dfrac{1}{k_{\nu\mu}} = 0</m> ist, so folgt nach dem oben benutzten Satz, daß <m>\operatorname*{limes}_{(\nu\mu)\to\infty} \theta_{\nu\mu}(X, Z) = 0</m> ist, so daß auch in diesem Falle ein Widerspruch gegen die ursprüngliche Annahme entsteht.
         </p>
         <p>
-            <!-- As printed: the second subscript of phi is a clean italic u (no descender), for mu. -->
-            IV. Es soll gezeigt werden, daß das Funktionselement von <m>\varphi_{\nu u}</m> die Gestalt
+            IV. Es soll gezeigt werden, daß das Funktionselement von <m>\varphi_{\nu \mu}</m><fn xml:id="bergmann-1928-corrected-3">The original prints <m>u</m>, an apparent misprint.</fn> die Gestalt
             <md>
                 <mrow xml:id="bergmann-1928-eq-32">\sum_{(nm)=1}^{(nm)=\infty} O_{\nu\mu,nm}\, a_{nm} X^n Z^m \tag{32}</mrow>
             </md>
@@ -275,7 +272,7 @@
             wiederum eine orthogonale Matrix bedeutet.
         </p>
         <p>
-            Wir gehen zum Beweis der ersten Behauptung über. Nach III läßt sich jede in einem offenen Bereiche reguläre Funktion <m>G(X, Z)</m> mit endlichen <m>\iiiint_{\mathfrak{B}} G(X, Z)\, \overline{G(X, Z)}\, d\omega</m> nach dem vollständigen Orthogonalfunktionensystem <m>\varphi_{\nu\mu}</m> entwickeln. Es ist somit in <m>\mathfrak{B}</m>
+            Wir gehen zum Beweis der ersten Behauptung über. Nach III läßt sich jede in einem offenen Bereiche reguläre Funktion <m>G(X, Z)</m> mit endlichem <m>\iiiint_{\mathfrak{B}} G(X, Z)\, \overline{G(X, Z)}\, d\omega</m><fn xml:id="bergmann-1928-corrected-4">The original prints <q>endlichen</q>, an apparent typo.</fn> nach dem vollständigen Orthogonalfunktionensystem <m>\varphi_{\nu\mu}</m> entwickeln. Es ist somit in <m>\mathfrak{B}</m>
             <md>
                 <mrow xml:id="bergmann-1928-eq-36">G(X, Z) = \sum_{(\nu\mu)=1}^{(\nu\mu)=\infty} \varphi_{\nu\mu}(X, Z)\, \frac{1}{k_{\nu\mu}} \iiiint_{\mathfrak{B}} G\, \bar{\varphi}_{\nu\mu}\, d\omega \tag{36}</mrow>
             </md>
@@ -302,16 +299,14 @@
             <md>
                 <mrow xml:id="bergmann-1928-eq-41">\operatorname*{limes}_{(NM)\to\infty} \sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} \frac{\left| \iiiint_{\mathfrak{B}} G\, \bar{\varphi}_{\nu\mu}\, d\omega \right|^2}{k_{\nu\mu}}. \tag{41}</mrow>
             </md>
-            Setzt man in <xref ref="bergmann-1928-eq-41" text="custom">(41)</xref> für jedes <m>\iiiint_{\mathfrak{B}} G\, \bar{\varphi}_{\nu\mu}\, d\omega</m> den in <xref ref="bergmann-1928-eq-39" text="custom">(39)</xref> erhaltenen Wert ein, so geht <xref ref="bergmann-1928-eq-41" text="custom">(41)</xref> in
-            <!-- (42), first line: as printed, the upper limit of the inner sum has no opening parenthesis, "\rho, \sigma) = \infty", and the absolute value has no exponent. -->
+            Setzt man in <xref ref="bergmann-1928-eq-41" text="custom">(41)</xref> für jedes <m>\iiiint_{\mathfrak{B}} G\, \bar{\varphi}_{\nu\mu}\, d\omega</m> den in <xref ref="bergmann-1928-eq-39" text="custom">(39)</xref> erhaltenen Wert ein, so geht <xref ref="bergmann-1928-eq-41" text="custom">(41)</xref> in<fn xml:id="bergmann-1928-corrected-5">The original prints the modulus without an exponent, an apparent typo.</fn><fn xml:id="bergmann-1928-corrected-6">The original prints no opening parenthesis in the upper limit of the inner sum, an apparent typo.</fn>
             <md>
-                <mrow xml:id="bergmann-1928-eq-42">\amp \operatorname*{limes}_{(NM)\to\infty} \sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} k_{\nu\mu} \left| \sum_{(\rho, \sigma)=1}^{\rho, \sigma)=\infty} \frac{b_{\rho\sigma}}{a_{\rho\sigma}}\, \bar{O}_{\nu\mu,\rho\sigma} \right| \tag{42}</mrow>
+                <mrow xml:id="bergmann-1928-eq-42">\amp \operatorname*{limes}_{(NM)\to\infty} \sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} k_{\nu\mu} \left| \sum_{(\rho, \sigma)=1}^{(\rho, \sigma)=\infty} \frac{b_{\rho\sigma}}{a_{\rho\sigma}}\, \bar{O}_{\nu\mu,\rho\sigma} \right|^2 \tag{42}</mrow>
                 <mrow>\amp \qquad = \operatorname*{limes}_{(NM)\to\infty} \sum_{\substack{(\rho\sigma)=1\\ (\rho'\sigma')=1}}^{\substack{(\rho\sigma)=\infty\\ (\rho'\sigma')=\infty}} \frac{b_{\rho\sigma}}{a_{\rho\sigma}}\, \frac{\overline{b_{\rho'\sigma'}}}{a_{\rho'\sigma'}} \Bigl( \sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} k_{\nu\mu}\, O_{\nu\mu,\rho\sigma}\, \bar{O}_{\nu\mu,\rho'\sigma'} \Bigr)</mrow>
             </md>
-            über. Bezeichnet man
-            <!-- As printed: the factor k is missing before its subscript, "{}_{\nu\mu} O_{\nu\mu,\rho\sigma}". -->
+            über. Bezeichnet man<fn xml:id="bergmann-1928-corrected-7">The original prints the subscript <m>{}_{\nu\mu}</m> alone, an apparent misprint.</fn>
             <md>
-                <mrow>\sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} {}_{\nu\mu}\, O_{\nu\mu,\rho\sigma}\, \bar{O}_{\nu\mu,\rho'\sigma'} \quad \text{mit} \quad A^{(NM)}_{\rho\sigma,\rho'\sigma'}</mrow>
+                <mrow>\sum_{(\nu\mu)=1}^{(\nu\mu)=(NM)} k_{\nu\mu}\, O_{\nu\mu,\rho\sigma}\, \bar{O}_{\nu\mu,\rho'\sigma'} \quad \text{mit} \quad A^{(NM)}_{\rho\sigma,\rho'\sigma'}</mrow>
             </md>
             und
             <md>
@@ -414,14 +409,13 @@
             gleich. Betreffs der Ableitung Formeln <xref ref="bergmann-1928-eq-54" text="custom">(54)</xref> und <xref ref="bergmann-1928-eq-55" text="custom">(55)</xref> sei auf die Arbeit <articletitle><q>Über die harmonischen Funktionen der Ebene und des Raumes nach Orthogonalfunktionen</q></articletitle><fn xml:id="bergmann-1928-fn-7"><pubtitle>Math. Annalen</pubtitle> 86 (1922), S. 238<ndash/>271.</fn> § 2 verwiesen.
         </p>
         <p>
-            <!-- As printed: lambda_{\nu\rho} (zoomed at 600 dpi), where lambda_{\nu\mu} is meant. -->
-            Es soll nunmehr für <m>\lambda_{\nu\rho}</m> eine untere Schranke angegeben werden. Nach dem Hilfssatz 2 der unter <xref ref="bergmann-1928-fn-3" text="custom">3</xref>) zitierten Arbeit folgt:
+            Es soll nunmehr für <m>\lambda_{\nu\mu}</m> eine<fn xml:id="bergmann-1928-corrected-8">The original prints <m>\lambda_{\nu\rho}</m>, an apparent misprint.</fn> untere Schranke angegeben werden. Nach dem Hilfssatz 2 der unter <xref ref="bergmann-1928-fn-3" text="custom">3</xref>) zitierten Arbeit folgt:
             <md>
                 <mrow xml:id="bergmann-1928-eq-56">\lambda_{\nu\mu} \geqq \iiiint_{\mathfrak{K}} |X^\nu Z^\mu|^2\, d\omega = \frac{1}{a^2_{\nu\mu}}. \tag{56}</mrow>
             </md>
         </p>
         <p>
-            Wie ferner in der zweiten unter <xref ref="bergmann-1928-fn-3" text="custom">3</xref>) zitierten Arbeit Sätze 3 und 4 gezeigt wurde, besitzt die Funktionaldeterminante <m>\dfrac{\partial(V, W)}{\partial(X, Z)}</m> eines Funktionenpaares, die den Bereich <m>\mathfrak{B}</m> auf einem Kreisbereich abbildet, folgende Eigenschaft: Setzt man in das Integral
+            Wie ferner in der zweiten unter <xref ref="bergmann-1928-fn-3" text="custom">3</xref>) zitierten Arbeit Sätze 3 und 4 gezeigt wurde, besitzt die Funktionaldeterminante <m>\dfrac{\partial(V, W)}{\partial(X, Z)}</m> eines Funktionenpaares, die den Bereich <m>\mathfrak{B}</m> auf einen Kreisbereich abbildet<fn xml:id="bergmann-1928-corrected-9">The original prints <q>einem</q>, an apparent typo.</fn>, folgende Eigenschaft: Setzt man in das Integral
             <md>
                 <mrow xml:id="bergmann-1928-eq-57">\iiiint_{\mathfrak{B}} |v(X, Z)|^2\, d\omega \tag{57}</mrow>
             </md>

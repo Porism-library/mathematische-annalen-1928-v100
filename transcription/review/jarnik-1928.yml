@@ -36,4 +36,32 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed on the 400 dpi photograph (q714-u2-tight, q714-u2-max). The subscript of u has a round lower bowl that curls to the left. The α₂ subscript right beside it, and the a₂ subscripts at the foot of the same page (q714-a2-bottom), are 2s with a flat foot. The u subscript instead matches the printed subscript 3 in a₃ on PDF 713 (q713-a3f, q713-a3g). So the page prints u₃², a misprint for u₂², which the mathematics and the same form elsewhere require. Now kept as printed, u_3, with an <!-- As printed --> comment. The transcription had silently corrected it."
+  - pdf_page: 709
+    where: 'p. 703'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Zahlen <m>x - \sum_{j=1}^{r}'
+    corrected: 'Zahlen <m>|x - \sum_{j=1}^{r}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 712
+    where: 'p. 706, the exponent of the second integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{1}{x} + t\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}'
+    corrected: '\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 717
+    where: 'p. 711'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Menge ist offenbar höchsten <m>'
+    corrected: 'Menge ist offenbar höchstens <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two errors fixed. On PDF 713, h ⋛ 0 had been transcribed as ≷. On PDF 714, the photograph shows the misprint α₂u₃² in Satz 1, which the transcription had silently corrected; it is now kept as printed with a comment. Three xref requests were rejected because the references sit inside displays."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

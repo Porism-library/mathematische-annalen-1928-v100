@@ -24,3 +24,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 
 - **cited titles in footnotes**: the volume sets every part of a reference in plain roman, so the markup records what the parts are. Write a journal or book title as `<pubtitle>` and the title of an article or paper as `<articletitle>`; the author, volume, year and pages stay plain text, and a title's own punctuation and quotation marks stay inside the element. (see PDF 7, gruss-1928 fn. 2–3)
 - **misprints in formulas**: a wrong or missing sign or bracket in a formula is kept as printed, with a comment `<!-- As printed: ... -->` saying what the page shows. Do not supply it silently, and do not supply it with a comment either (e.g. `\int_{(1)}^{(2}`, `G(u_0. v_0)`). (see PDF 23, 26)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

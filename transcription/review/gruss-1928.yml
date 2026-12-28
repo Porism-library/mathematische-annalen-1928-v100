@@ -37,4 +37,77 @@ decisions:
     verdict: fixed
     cause: mended
     note: "new rule (misprints in formulas are kept as printed, never supplied, added to conventions.md). Zoomed at 300 dpi: the limit is \"(2\" with no trace of a closing parenthesis. The supplied \")\" is removed (\\int_{(1)}^{(2}) and the comment now says 'As printed'."
+  - pdf_page: 11
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin\vartheta) = 1, \varrho</m>; <m>u</m>'
+    corrected: '\sin\vartheta) = 1 : \varrho</m>; <m>u</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 11
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= 1, \varrho(\xi_0, \eta_0)\cos'
+    corrected: '= 1 : \varrho(\xi_0, \eta_0)\cos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 11
+    where: 'p. 5'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Maßbebestimmung'
+    corrected: 'Maßbestimmung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 19
+    where: 'p. 13'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Integrabilitätsbedingnng'
+    corrected: 'Integrabilitätsbedingung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 20
+    where: 'p. 14, the first numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \bar{n}}{\partial \beta} : \frac{\partial \bar{v}}'
+    corrected: '\frac{\partial \bar{u}}{\partial \beta} : \frac{\partial \bar{v}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 22
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Gewerbekurven'
+    corrected: 'Gewebekurven'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Ädiquistanten'
+    corrected: 'Äquidistanten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 20, the upper limit of the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{(1)}^{(2} \cos'
+    corrected: '\int_{(1)}^{(2)} \cos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two quiet corrections are now kept as printed: the point in G(u₀. v₀) on PDF 23 and the unclosed limit \"(2\" on PDF 26. Cited article titles are marked <articletitle>. Two pilot rules are added to conventions.md: cited-title markup, and sloped Greek capitals written as plain \\Phi etc., which settles the open flag. Integrabilitätsbedingnng is really on the page. The file could not be validated here because the sandbox blocked validate.sh and xmllint."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -49,4 +49,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "A fn holds no paragraphs, so the two breaks are kept as comments, which they already are."
+  - pdf_page: 327
+    where: 'p. 321'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'P. Finsler und B. Baer sind zur'
+    corrected: 'P. Finsler und R. Baer sind zur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: in footnote 18 the misprinted point after A_n had been changed to a comma. It is now kept as printed, with a comment. The paragraph breaks inside footnotes are already marked by comments, which is all PreTeXt allows, and the byline's place is recorded in a comment. The question about the Crelle volume in footnote 17 is settled by the full-size photograph: the page prints 137, as transcribed. No questions remain."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

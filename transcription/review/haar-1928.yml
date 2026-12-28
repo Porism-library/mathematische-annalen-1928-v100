@@ -28,4 +28,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Both ζ's in the Ē* line are printed with no bar, while ξ̄ and η̄ beside them and the ζ̄'s in the F̄* line are barred. This is a misprint, not a faint bar. Now kept as printed, \\zeta_\\alpha^2 and \\zeta_\\beta^2, with an As-printed comment."
+  - pdf_page: 491
+    where: 'p. 485, the first determinant on the right'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'F_{p_1}^2 \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \xi_v'
+    corrected: 'F_{p_1}^2 \begin{vmatrix} \eta_u \amp \zeta_u \\ \eta_v \amp \zeta_v'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 496
+    where: 'p. 490, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd\xi, \quad d\zeta = F_{p_2}\, d\xi'
+    corrected: 'd\xi, \quad d\bar{\zeta} = F_{p_2}\, d\xi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 499
+    where: 'p. 493, the last term of the square'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c^2 F_{p_3}\, d\eta)^2'
+    corrected: 'c^2 F_{p_3}\, d\zeta)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 507
+    where: 'p. 501, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{\lambda}_3 \zeta_\alpha^2 = \bar{\lambda}_1'
+    corrected: '\bar{\lambda}_3 \bar{\zeta}_\alpha^2 = \bar{\lambda}_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 507
+    where: 'p. 501, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{\lambda}_3 \zeta_\beta^2 = \bar{G}^*'
+    corrected: '\bar{\lambda}_3 \bar{\zeta}_\beta^2 = \bar{G}^*'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All four findings concern bars, and all were real. The missing bars over the six F's in the repeated (III) on PDF 498 are added. On PDF 496 and 507 the transcription had silently supplied bars the page leaves out over ζ; those misprints are now kept as printed with comments. On PDF 500 a bar too faint to see is kept, with a comment saying so."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

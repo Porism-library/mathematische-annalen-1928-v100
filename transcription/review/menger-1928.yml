@@ -29,4 +29,257 @@ decisions:
     cause: glyph
     glyphs: ["2", "3"]
     note: "At 278 dpi the subscripts are clear and match the reviewer: a_1a_3b_2 ≦ a_1a_2a_3 + a_1a_2b_2 + a_2a_3b_2; a_1b_2b_3 ≦ a_1a_3b_2 + a_1a_3b_3 + a_3b_2b_3; sum a_1a_2b_2 + a_2a_3b_2 + a_1a_3b_3 + a_3b_2b_3 + a_1b_1b_3 + a_1b_1b_2. The transcription had changed the 2s and 3s to fit its reading of the structure, which also did not add up to (†). As printed, (small †) plus (small ††) does not give exactly twice (†): that is the author's slip, kept as printed, with a comment."
+  - pdf_page: 82
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Dreiecksungleichnng'
+    corrected: 'Dreiecksungleichung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 83
+    where: 'p. 77'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'als auch von <m>b</m> verschieden'
+    corrected: 'als auch von <m>c</m> verschieden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 84
+    where: 'p. 78'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<em>und <m>b</m></em> nennen'
+    corrected: '<em>und <m>c</m></em> nennen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 80'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'elementargeometsischen'
+    corrected: 'elementargeometrischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Untersuchuug'
+    corrected: 'Untersuchung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 94
+    where: 'p. 88, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{|p-q|}{2^n} a_0 a_1</m>. Analog'
+    corrected: '\frac{|p-q|}{2^{n+1}} a_0 a_1</m>. Analog'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 97
+    where: 'p. 91'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>b_0 c + c_1 b > b_0 b_1'
+    corrected: '<m>b_0 c + c b_1 > b_0 b_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 98
+    where: 'p. 92'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>ap + pq + pb</m>. Nach'
+    corrected: '<m>ap + pq + qb</m>. Nach'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>a_n</m> nnd <m>b_n</m>'
+    corrected: '<m>a_n</m> und <m>b_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 103
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'einen <m>a</m> und <m>b</m> verbindenden'
+    corrected: 'einen <m>a</m> und <m>c</m> verbindenden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 103
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'alle <m>\overline{a_n a} \lt \delta</m>, und'
+    corrected: 'alle <m>\overline{a_n a} \lt \varepsilon</m>, und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 106, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \frac{ap}{aq}</m> gilt'
+    corrected: '= \frac{ap}{bp}</m> gilt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 112'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'gilt <m>\overline{a, b, d}</m> und <m>\overline{b, c, d}'
+    corrected: 'gilt <m>\overline{a, c, d}</m> und <m>\overline{b, c, d}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'p. 114'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>bc = ab + bc = 2r</m>'
+    corrected: '<m>bc = ab + ac = 2r</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 115'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>xy + yz \geqq z</m> gilt'
+    corrected: '<m>xy + yz \geqq xz</m> gilt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 122
+    where: 'p. 116'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Teilruam'
+    corrected: 'Teilraum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 121'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Gleichnng'
+    corrected: 'Gleichung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 127'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'antieuklidischen'
+    corrected: 'pseudoeuklidischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 129'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>p_2, \ldots, p_{n+4}''</m> sind'
+    corrected: '<m>p_2, \ldots, p_{n+4}</m> sind'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 131'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(n+3)</m>-Tripel bilden,'
+    corrected: '<m>(n+3)</m>-Tupel bilden,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 133'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'D(p_1, \ldots, p_{n-2}) = 0</m> den Term'
+    corrected: 'D(p_1, \ldots, p_{n+2}) = 0</m> den Term'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 142
+    where: 'p. 136, the third factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp (p_1 p_2 - p_1 p_3 + p_2 p_3)(-p_1 p_2 + p_1 p_3 + p_2 p_3)'
+    corrected: '\amp (p_1 p_2 + p_1 p_3 - p_2 p_3)(-p_1 p_2 + p_1 p_3 + p_2 p_3)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 140'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'von <xref ref="menger-1928-u2-theorem-II" text="custom">Theorem I</xref> erfüllt und daß'
+    corrected: 'von <xref ref="menger-1928-u2-theorem-II" text="custom">Theorem II</xref> erfüllt und daß'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 150
+    where: 'p. 144'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(ac + bc) = 2\varrho'
+    corrected: '<m>(ac + bc) \lt 2\varrho'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 161
+    where: 'p. 155'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'p_n p_{n+1}</m> auf <m>p_1, p_2, \ldots, p_n</m>, so daß'
+    corrected: 'p_n p_{n+1}</m> auf <m>p_1 p_2 \cdots p_n</m>, so daß'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 165
+    where: 'p. 159'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Posivitätsbedingung'
+    corrected: 'Positivitätsbedingung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 165
+    where: 'p. 159'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Positivitätsbedinguug'
+    corrected: 'Positivitätsbedingung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 167
+    where: 'p. 161'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\quad ed = ce = de'
+    corrected: '\quad be = ce = de'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three of the four findings are confirmed on the page and fixed: the subscripts 2 and 3 on PDF 157 now follow the glyphs, and an unprinted comma (PDF 139) and full stop (PDF 150) are taken out, with comments on the misprints. The 'vorgeben' flagged by the checks is correct as printed."
+corrections: "2026-12-28: 28 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

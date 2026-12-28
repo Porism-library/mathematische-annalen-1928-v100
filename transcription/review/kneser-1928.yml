@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "Zoomed: the middle panel really is labelled \"Fig. 3a.\" (a misprint; the text calls it Fig. 3b). PreTeXt letters subfigures itself, so it cannot print the same letter twice. The skill says lettered panels are subfigures, and the text's references to Fig. 3b need the target. The misprint is recorded in the comment just before the panel, as the book does with misprints it keeps."
+  - pdf_page: 621
+    where: 'p. 615'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Punkte seien auf <m>p_0</m> abgebildet'
+    corrected: 'Punkte seien auf <m>p^*</m> abgebildet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings rejected; the entry is unchanged. The town in the byline is kept in a comment, as in every other entry of the volume. The misprinted middle label of Fig. 3 (\"Fig. 3a.\", confirmed in the scan) cannot be shown, because PreTeXt letters subfigures itself; it is recorded in a comment."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

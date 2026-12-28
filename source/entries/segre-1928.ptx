@@ -219,7 +219,7 @@
     <theorem xml:id="segre-1928-thm-3">
         <statement>
             <p>
-                Se sulla curva canonica di genere <m>p</m> si hanno due serie lineari complete <m>g^{\rho}_{\nu}</m> e <m>g^{\rho'}_{\nu'}</m>, l'un l'altra residua rispetto alla serie cononica<!-- As printed: "cononica" (PDF 550). -->, i loro gruppi possono venir segati sulla curva da due serie di spazi <m>S</m> ed <m>S'</m>, di dimensione <m>\nu - \rho - 1</m> e <m>\nu' - \rho' - 1</m> rispettivamente. Se gli spazi <m>S'</m> passano per uno <m>S_{\sigma}</m> fisso, anche gli spazi <m>S</m> passano per esso, e la <em>somma minima</em><!-- letter-spaced in the original --> delle due serie lineari, ha la dimensione <m>p - \sigma - 2</m>. Inversamente, da quest'ultimo fatto si deduce l'esistenza di uno <m>S_{\sigma}</m> fisso, per cui passano <em>tutti</em><!-- letter-spaced in the original --> gli spazi <m>S</m> ed <m>S'</m>.
+                Se sulla curva canonica di genere <m>p</m> si hanno due serie lineari complete <m>g^{\rho}_{\nu}</m> e <m>g^{\rho'}_{\nu'}</m>, l'un l'altra residua rispetto alla serie canonica<fn xml:id="segre-1928-corrected-1">The original prints <q>cononica</q>, an apparent typo.</fn>, i loro gruppi possono venir segati sulla curva da due serie di spazi <m>S</m> ed <m>S'</m>, di dimensione <m>\nu - \rho - 1</m> e <m>\nu' - \rho' - 1</m> rispettivamente. Se gli spazi <m>S'</m> passano per uno <m>S_{\sigma}</m> fisso, anche gli spazi <m>S</m> passano per esso, e la <em>somma minima</em><!-- letter-spaced in the original --> delle due serie lineari, ha la dimensione <m>p - \sigma - 2</m>. Inversamente, da quest'ultimo fatto si deduce l'esistenza di uno <m>S_{\sigma}</m> fisso, per cui passano <em>tutti</em><!-- letter-spaced in the original --> gli spazi <m>S</m> ed <m>S'</m>.
             </p>
         </statement>
     </theorem>
@@ -464,7 +464,7 @@
     <theorem xml:id="segre-1928-thm-6">
         <statement>
             <p>
-                Di una funzione <m>y(x)</m> algebrica irriducibile a <m>\nu\,(\geqq 3)</m> rami, di genere <m>p\,(\geqq 0)</m>, si possono scegliere ad arbitrio gli <m>\omega = 2\nu + 2p - 2</m> punti di diramazione (semplici) e le trasposizioni ad essi relative, purchè il gruppo di questi trasposizioni<!-- As printed: "questi" (PDF 556). --> sia transitivo ed il loro prodotto sia l'identità. Una tale funzione è <em>definita</em><!-- letter-spaced in the original --> a meno di <em>trasformazioni birazionali</em><!-- letter-spaced in the original -->.
+                Di una funzione <m>y(x)</m> algebrica irriducibile a <m>\nu\,(\geqq 3)</m> rami, di genere <m>p\,(\geqq 0)</m>, si possono scegliere ad arbitrio gli <m>\omega = 2\nu + 2p - 2</m> punti di diramazione (semplici) e le trasposizioni ad essi relative, purchè il gruppo di queste trasposizioni<fn xml:id="segre-1928-corrected-2">The original prints <q>questi</q>, an apparent typo.</fn> sia transitivo ed il loro prodotto sia l'identità. Una tale funzione è <em>definita</em><!-- letter-spaced in the original --> a meno di <em>trasformazioni birazionali</em><!-- letter-spaced in the original -->.
             </p>
             <p>
                 Se gli <m>\omega</m> punti di diramazione sono generici, e se è <m>\nu \leqq p + 2</m>, il legame algebrico fra <m>y</m> ed <m>x</m>, ha, nelle due variabili, un grado che non può discendere al di sotto di

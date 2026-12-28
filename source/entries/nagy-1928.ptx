@@ -40,7 +40,7 @@
         <title>II</title>
         <statement>
             <p>
-                Stimmen für eine algebraische Kurve vom Maximal-Klasssenindex die algebraische und Realitätsklasse überein, so stimmt auch das algebraische und das Realitätsgeschlecht überein und die Kurve hat nur reelle Tangentensingularitäten.
+                Stimmen für eine algebraische Kurve vom Maximal-Klassenindex<fn xml:id="nagy-1928-corrected-1">The original prints <q>Maximal-Klasssenindex</q>, an apparent typo.</fn> die algebraische und Realitätsklasse überein, so stimmt auch das algebraische und das Realitätsgeschlecht überein und die Kurve hat nur reelle Tangentensingularitäten.
             </p>
         </statement>
     </theorem>
@@ -140,7 +140,7 @@
         </image>
     </figure>
     <p>
-        Ist nun <m>\arc{AB}</m> ein Elementarbogen der Kurve <m>C</m>, dessen Endtangenten einander im Gebiete <m>T_1</m> schneiden, so kann man auf ihn die Deformation <m>\gamma</m> anwenden, weil es in dem von dem Elementarbogen <m>\arc{AB}</m> und von seinen Endtangenten begrenzten endlichen Gebiete auch solche Elemantarbögen
+        Ist nun <m>\arc{AB}</m> ein Elementarbogen der Kurve <m>C</m>, dessen Endtangenten einander im Gebiete <m>T_1</m> schneiden, so kann man auf ihn die Deformation <m>\gamma</m> anwenden, weil es in dem von dem Elementarbogen <m>\arc{AB}</m> und von seinen Endtangenten begrenzten endlichen Gebiete auch solche Elementarbögen<fn xml:id="nagy-1928-corrected-2">The original prints <q>Elemantarbögen</q>, an apparent typo.</fn>
         <!-- page 169 (PDF 175) -->
         mit den Endpunkten <m>A</m> und <m>B</m> gibt, von denen der übrigbleibende Bogen der Kurve <m>C</m> geschnitten wird. Daraus folgt, daß die Deformationen <m>\gamma, \delta, \varepsilon</m> auf eine im Endlichen liegende Kurve <m>n\,(\gt 3)</m>-ter Klasse vom Geschlechte eins <mdash/> nach entsprechenden Deformationen <m>\alpha</m> und <m>\beta</m> <mdash/> immer anwendbar sind.
     </p>
@@ -341,7 +341,7 @@
         Eine Kurve <m>\overline{C}</m> vom Maximal-Klassenindex kann höchstens eine Wendetangente <m>q</m> haben, von der die Kurve außerhalb des Wendepunktes <m>Q</m> nicht geschnitten wird<!-- Original: footnote 10 --><fn xml:id="nagy-1928-fn-10">Vgl. A., S. 48.</fn>. Würde nämlich die Kurve von ihrer Wendetangente <m>q</m> außerhalb von <m>Q</m> berührt, so könnte man sie durch passende Deformationen <m>\alpha</m>, von denen die charakteristischen Zahlen der Kurven nicht verändert würden, in eine Kurve <m>\overline{C}'</m> überführen, die von der Wendetangente <m>q</m> nicht getroffen wird.
     </p>
     <p>
-        Man kann einen genug kleinen, den Wendepunkt <m>Q</m> in sich enthaltenden Bogen der Kurve <m>\overline{C}</m> durch einen in der Nähe der Geraden <m>q</m> liegenden hyperbolischen (ins Unendliche sich erstreckenden) Elementarbogen mit den Endpunkten <m>A</m> und <m>B</m> so ersetzen, daß die Punkte <m>A</m> und <m>B</m> gewöhnliche Punkte, die Gerade <m>q</m> eine Assymptote für die aus <m>\overline{C}</m> so erhaltene Kurve <m>C'</m> sind, ferner daß die Klasse, der Klassenindex und die Anzahl der Spitzen für die Kurven <m>\overline{C}</m> und <m>C'</m> übereinstimmen (<xref ref="nagy-1928-fig-2" text="custom">Fig. 2</xref>). Statt der Wendetangente der Kurve <m>\overline{C}</m> hat die Kurve <m>C'</m> um eine Doppeltangente mehr als die Kurve <m>\overline{C}</m>. Es gibt in der Nähe der Geraden <m>q</m> eine Gerade <m>q_1</m>, von der die Kurve <m>C'</m> nicht getroffen wird. Die Kurve <m>C'</m> läßt sich also ins Endliche projizieren.
+        Man kann einen genug kleinen, den Wendepunkt <m>Q</m> in sich enthaltenden Bogen der Kurve <m>\overline{C}</m> durch einen in der Nähe der Geraden <m>q</m> liegenden hyperbolischen (ins Unendliche sich erstreckenden) Elementarbogen mit den Endpunkten <m>A</m> und <m>B</m> so ersetzen, daß die Punkte <m>A</m> und <m>B</m> gewöhnliche Punkte, die Gerade <m>q</m> eine Asymptote<fn xml:id="nagy-1928-corrected-3">The original prints <q>Assymptote</q>, an apparent typo.</fn> für die aus <m>\overline{C}</m> so erhaltene Kurve <m>C'</m> sind, ferner daß die Klasse, der Klassenindex und die Anzahl der Spitzen für die Kurven <m>\overline{C}</m> und <m>C'</m> übereinstimmen (<xref ref="nagy-1928-fig-2" text="custom">Fig. 2</xref>). Statt der Wendetangente der Kurve <m>\overline{C}</m> hat die Kurve <m>C'</m> um eine Doppeltangente mehr als die Kurve <m>\overline{C}</m>. Es gibt in der Nähe der Geraden <m>q</m> eine Gerade <m>q_1</m>, von der die Kurve <m>C'</m> nicht getroffen wird. Die Kurve <m>C'</m> läßt sich also ins Endliche projizieren.
     </p>
     <!-- Original: Fig. 2 (set beside the paragraph above; no caption beyond the label) -->
     <figure xml:id="nagy-1928-fig-2">

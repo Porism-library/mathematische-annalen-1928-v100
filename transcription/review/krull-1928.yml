@@ -35,4 +35,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page clearly prints a full stop before lower-case 'dessen'; it is now kept as printed, with a comment."
+  - pdf_page: 695
+    where: 'p. 689'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Unterkörper von <m>\mathfrak{K}</m>, dessen'
+    corrected: 'Unterkörper von <m>\mathfrak{U}</m>, dessen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 701
+    where: 'p. 695'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Untergrugpe'
+    corrected: 'Untergruppe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 701
+    where: 'p. 695'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'heißen, wenn <m>\mathfrak{Z}</m> (im Sinne'
+    corrected: 'heißen, wenn <m>Z</m> (im Sinne'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 703
+    where: 'p. 697'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'enthaltenen <m>\mathfrak{Z}p</m> vermittelt'
+    corrected: 'enthaltenen <m>\mathfrak{Z}p_i</m> vermittelt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 704
+    where: 'p. 698'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Punktzerlegung'
+    corrected: 'Produktzerlegung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four of the five findings were real. Three printed full stops before lower-case words (PDF 695, 697, 703) had been changed to commas and are now kept as printed, with comments. The second mark of footnote 7 on PDF 696 is now included as an xref. The claim that the Steinitz page range ends in 303 is a misread: the page shows 308."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

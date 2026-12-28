@@ -7,4 +7,104 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the lower limit has the same shape as the Latin a under the integrals of the next display, and it is narrower than the α of Φ'(α). The page prints ∫_a^β, a misprint for α. Now kept as printed, with a comment."
+  - pdf_page: 286
+    where: 'p. 280'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f(x - t) - 2t(x)|\, dt = 0'
+    corrected: 'f(x - t) - 2f(x)|\, dt = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 280'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'J. E. Burkill'
+    corrected: 'J. C. Burkill'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 281, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin \mu \xi}{\xi^2}\, d\zeta + \int_1'
+    corrected: '\sin \mu \xi}{\xi^2}\, d\xi + \int_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 281, the upper limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=0}^{n=1} g(x_i)'
+    corrected: '\sum_{i=0}^{n-1} g(x_i)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 281, the lower limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_{a}^{\beta} \Phi''''(x)'
+    corrected: '\int_{\alpha}^{\beta} \Phi''''(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{|dF(x)}{x^2}'
+    corrected: '\frac{|dF(x)|}{x^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 290
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|\varphi_1(\mu, v) \leqq 1'
+    corrected: '|\varphi_1(\mu, v)| \leqq 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 292
+    where: 'p. 286'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in jedem unendlichen Intervalle integrierbare'
+    corrected: 'in jedem endlichen Intervalle integrierbare'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 294
+    where: 'p. 288, the last term of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 2F_2(x)}{4h^2}, \tag{25}'
+    corrected: '- 2F_1(x)}{4h^2}, \tag{25}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 289, the second row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\displaystyle G_1(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Phi'
+    corrected: '<m>\displaystyle g_1(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Phi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 289, the second row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\displaystyle G_2(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Psi'
+    corrected: '<m>\displaystyle g_2(x) = \varliminf_{\mu = \infty} \int_0^{\mu} d\Psi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (claude); codex reported none. The lower limit a in footnote 10 C, a misprint for α, had been silently corrected. It is now kept as printed, with a comment."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -61,4 +61,77 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page shows 'sicn': the last letter looks like n. The existing comment already records this. Whether the type is a damaged h or a wrong sort cannot be told and does not change the sense, so 'sich' stays with its comment."
+  - pdf_page: 591
+    where: 'p. 585'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'der Punkte <m>x_i^n</m> ab'
+    corrected: 'der Punkte <m>x_i</m> ab'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 592
+    where: 'p. 586, the subscript on the right'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= u_{g(x)}(G(s^{n-1}))'
+    corrected: '= u_{G(x)}(G(s^{n-1}))'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 595
+    where: 'p. 589'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\gamma_{F(x)}(\mathfrak{F}(E^n))'
+    corrected: '\gamma_{F(x)}(F(E^n))'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 600
+    where: 'p. 594'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'und <m>k^{n-1} - M_0</m>. In <m>Q_0</m>'
+    corrected: 'und <m>k_0^{n-1} - Q_0</m>. In <m>Q_0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 601
+    where: 'p. 595'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Gebietsvarianz'
+    corrected: 'Gebietsinvarianz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 602
+    where: 'p. 596'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dargestelltt'
+    corrected: 'dargestellt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 609
+    where: 'p. 603'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{j=1}^{i+1} k_j</m> so definieren'
+    corrected: '\sum_{j=1}^{i+1} k_j^{n-1}</m> so definieren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 612
+    where: 'p. 606'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Betrag der Grades'
+    corrected: 'Betrag des Grades'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed four page-break hyphenations that left the words split in the output, and changed the running subscripts a to α in the proof of Hilfssatz IIIb (PDF 600). The text and PDF 610 decide that change, because the scan cannot. Rejected the readings 'S. 298', '1/3' and 'sien' on the scan and the mathematics."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

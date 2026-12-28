@@ -36,4 +36,122 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi both places show the same open-topped u_2, like the u's around it, while o_1 and o_n are closed ovals; the transcription had set o_2. Now u_2 in both places with an As-printed comment (o_2 is meant)."
+  - pdf_page: 737
+    where: 'p. 731'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varepsilon_4 \dots \varepsilon_{\nu-1} \varepsilon_n</m> die'
+    corrected: '\varepsilon_4 \dots \varepsilon_{n-1} \varepsilon_n</m> die'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 742
+    where: 'p. 736, the last subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\sigma_n \cdot {\ast}_n^{(c-1)})_{a} \tag{50}'
+    corrected: '(\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n} \tag{50}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 746
+    where: 'p. 740, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '&amp;f^{(m)} \begin{Bmatrix} o_1, \upsilon_2, \dots, o_n \\ a_1'
+    corrected: '&amp;f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 746
+    where: 'p. 740, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f^{(1)} \begin{Bmatrix} o_1, \upsilon_2, \dots, o_n \\ u_{1m}'
+    corrected: 'f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ u_{1m}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 749
+    where: 'p. 743, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f^m \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} ='
+    corrected: 'f^{(m)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 750
+    where: 'p. 744'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_1 \text{ nur gleich.} \end'
+    corrected: 'a_1 \text{ nur gleich 1.} \end'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 751
+    where: 'p. 745, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega_i({\ast}) \cdot w_i({\ast})</m>;'
+    corrected: '\omega_i({\ast}) \cdot \omega_i({\ast})</m>;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 752
+    where: 'p. 746'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\sigma_1 \overline{\sigma_2 \sigma_3}'
+    corrected: '<mrow>\sigma_1'' \overline{\sigma_2 \sigma_3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 752
+    where: 'p. 746'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_6) \cdot w^{(1)}(a_1, \overline'
+    corrected: 'a_6) \cdot \omega^{(1)}(a_1, \overline'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 755
+    where: 'p. 749'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in dem die <m>w_i(a_i)</m>'
+    corrected: 'in dem die <m>\omega_i(a_i)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 755
+    where: 'p. 749'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '0 \leqq w_i(a_i) \leqq 1'
+    corrected: '0 \leqq \omega_i(a_i) \leqq 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 756
+    where: 'p. 750'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega_1(a_1) = w_1({\ast}) = 1'
+    corrected: '\omega_1(a_1) = \omega_1({\ast}) = 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 756
+    where: 'p. 750'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \sum_{o_i} w^{(1)}(o_1 \dots'
+    corrected: '= \sum_{o_i} \omega^{(1)}(o_1 \dots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two printed misprints that the transcription had silently set right are restored as printed with comments: the bare subscript a at the end of (50) and u_2 for o_2 in two places in (66). 'Ehen' is correct, the byline affiliation stays in its comment, and the nine references inside displays can't be xrefs in PreTeXt."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

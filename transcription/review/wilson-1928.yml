@@ -37,4 +37,248 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The footnote cites Brouwer, Über Jordansche Mannigfaltigkeiten (Math. Annalen 71), p. 324, and 'the remarks on p. 598' are in that same volume 71 (Brouwer's own remarks), not p. 598 of this volume (hopf-1928, printed later than this paper, received 30. 5. 1927). No XREF into this book belongs here."
+  - pdf_page: 562
+    where: 'p. 556'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'manifolds 1 am'
+    corrected: 'manifolds I am'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 563
+    where: 'p. 557'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'correspondig'
+    corrected: 'corresponding'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 558'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'both manifolds way be'
+    corrected: 'both manifolds may be'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 558'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'negatively by <m>V_i^{2}</m>'
+    corrected: 'negatively by <m>V_i^{(2)}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 564
+    where: 'p. 558'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'determined for <m>V_i^{2}</m>'
+    corrected: 'determined for <m>V_i^{(2)}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 565
+    where: 'p. 559'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'buth'
+    corrected: 'but'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 565
+    where: 'p. 559'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\text{ and other simpexes,}'
+    corrected: '\text{ and other simplexes,}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 566
+    where: 'p. 560'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Supose'
+    corrected: 'Suppose'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 567
+    where: 'p. 561'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'diplacement'
+    corrected: 'displacement'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 568
+    where: 'p. 562'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'belonging to <m>V_{ij}^{2}</m> only'
+    corrected: 'belonging to <m>V_{ij}^{(2)}</m> only'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 569
+    where: 'p. 563'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'boundary face <m>F</m> of <m>\{V'
+    corrected: 'boundary face <m>\Gamma</m> of <m>\{V'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 569
+    where: 'p. 563'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'consides'
+    corrected: 'consider'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 570
+    where: 'p. 564'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'that given by the the usual'
+    corrected: 'that given by the usual'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 572
+    where: 'p. 566'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{\overline{X}_{ij}\} + \overline{Y}_{i1}\}</m> joined'
+    corrected: '\{\overline{X}_{ij}\} + \{\overline{Y}_{i1}\}</m> joined'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 572
+    where: 'p. 566'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Delta_n, \Delta^{12}</m> where'
+    corrected: '\Delta_n, \Delta^{(12)}</m> where'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 573
+    where: 'p. 567'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'begins with a simplexes of'
+    corrected: 'begins with a simplex of'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 573
+    where: 'p. 567'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'element of <m>M^{(12}</m>, is the positive'
+    corrected: 'element of <m>M^{(12)}</m>, is the positive'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 574
+    where: 'p. 568'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'boundary of <m>\{V_i^{l+1)}\}</m> consists'
+    corrected: 'boundary of <m>\{V_i^{(l+1)}\}</m> consists'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 574
+    where: 'p. 568'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>U_i</m> und <m>V_i</m>'
+    corrected: '<m>U_i</m> and <m>V_i</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 574
+    where: 'p. 568'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'From (a) und (b)'
+    corrected: 'From (a) and (b)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 571'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mentimed'
+    corrected: 'mentioned'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 571'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'represention'
+    corrected: 'representation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 578
+    where: 'p. 572'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'common base in covered'
+    corrected: 'common base is covered'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 579
+    where: 'p. 573'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'by <m>\overline{U}_{ij}^{k}</m> or'
+    corrected: 'by <m>\overline{U}_{ij}^{(k)}</m> or'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 579
+    where: 'p. 573'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>{}_{1}V^{(2)}</m> into simplexes'
+    corrected: '<m>{}_{1}V_i^{(2)}</m> into simplexes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 581
+    where: 'p. 575'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{}_{2}\mu_1</m> und <m>{}_{2}\mu_2'
+    corrected: '{}_{2}\mu_1</m> and <m>{}_{2}\mu_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 582
+    where: 'p. 576'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'havind'
+    corrected: 'having'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Claude found nothing. Of the Codex findings, the quotation marks printed around cited titles (16 notes, 10 pages) were restored as q inside the title elements, and the silently corrected 'fire' (PDF 575) is now kept as printed with a comment. The byline, the repeated footnote marks and the p. 598 reference were rejected."
+corrections: "2026-12-28: 27 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

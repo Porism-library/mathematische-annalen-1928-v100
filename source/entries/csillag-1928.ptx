@@ -181,10 +181,9 @@
         <m>g_i^+(\varrho)</m> bedeutet wie in (<xref ref="csillag-1928-sec-1" text="custom">1.</xref>) das Maximum des Realteiles von <m>g_i(z)</m>.
     </p>
     <p>
-        Wir setzen voraus, daß die Funktionen <m>a_i(z)</m> zu <m>g(\varrho)</m> gehören, und daß die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref>, <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref> der Identität
+        Wir setzen voraus, daß die Funktionen <m>a_i(z)</m> zu <m>g(\varrho)</m> gehören, und daß die Funktionen <xref ref="csillag-1928-eq-2-1" text="custom">(2.1)</xref>, <xref ref="csillag-1928-eq-2-2" text="custom">(2.2)</xref> der Identität<fn xml:id="csillag-1928-corrected-1">The original prints <m>g_n(z_1)</m> in the last exponent, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the last exponent reads g_n(z_1), with a subscript 1 on its argument (PDF 377). -->
-            <mrow xml:id="csillag-1928-eq-2-4">a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z_1)} = a_0(z) \tag{2.4}</mrow>
+            <mrow xml:id="csillag-1928-eq-2-4">a_1(z)\, e^{g_1(z)} + a_2(z)\, e^{g_2(z)} + \dots + a_n(z)\, e^{g_n(z)} = a_0(z) \tag{2.4}</mrow>
         </md>
         genügen.
     </p>
@@ -204,7 +203,7 @@
             <!-- The subscript of the exponent is read as i; in this type a second-order subscript i looks like l (compare (4.2), PDF 380). -->
             <mrow xml:id="csillag-1928-eq-2-6">A_0(z)\, e^{g_i(z)} = A_i(z), \tag{2.6}</mrow>
         </md>
-        wo die Funktionen <m>A_0(z), A_i(z)</m> aus den Elementen <m>a_l^{(i)}(z_1)</m><!-- As printed: "z_1" (PDF 377). --> gebildete Determinanten bedeuten. Sie gehören also ebenfalls zu <m>g(\varrho)</m>.
+        wo die Funktionen <m>A_0(z), A_i(z)</m> aus den Elementen <m>a_l^{(i)}(z)</m><fn xml:id="csillag-1928-corrected-2">The original prints <m>a_i^{(i)}(z_1)</m>, an apparent misprint.</fn> gebildete Determinanten bedeuten. Sie gehören also ebenfalls zu <m>g(\varrho)</m>.
     </p>
     <p>
         Im speziellen ist
@@ -241,10 +240,9 @@
     <lemma xml:id="csillag-1928-hilfssatz">
         <statement>
             <p>
-                Wir betrachten zwei im Kreise <m>|z| \lt r</m> reguläranalytische Funktionen mit den Potenzreihenentwicklungen um den Nullpunkt
+                Wir betrachten zwei im Kreise <m>|z| \lt r</m> reguläranalytische Funktionen mit den Potenzreihenentwicklungen um den Nullpunkt<fn xml:id="csillag-1928-corrected-3">The original prints <m>z_1</m>, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: "f_1(z_1)" on the left of (3.1), and again in (3.5) and (3.9) (PDF 378-379). -->
-                    <mrow xml:id="csillag-1928-eq-3-1">f_1(z_1) = z^k + \dots \tag{3.1}</mrow>
+                    <mrow xml:id="csillag-1928-eq-3-1">f_1(z) = z^k + \dots \tag{3.1}</mrow>
                 </md>
                 <md>
                     <mrow xml:id="csillag-1928-eq-3-2">f_2(z) = z^k + \dots. \tag{3.2}</mrow>
@@ -258,9 +256,9 @@
                 <md>
                     <mrow xml:id="csillag-1928-eq-3-4">\operatorname{Max} |f_2(z)|_{|z|=\varrho} = M_2(\varrho) \tag{3.4}</mrow>
                 </md>
-                und <m>\varrho + \varepsilon \lt r</m><!-- The plus sign is printed broken (PDF 378). -->, so gilt die Abschätzung:
+                und <m>\varrho + \varepsilon \lt r</m>, so gilt die Abschätzung:<fn xml:id="csillag-1928-corrected-4">The original prints <m>z_1</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="csillag-1928-eq-3-5">\operatorname{Max} \left| \frac{f_1(z_1)}{f_2(z)} \right|_{|z|=\varrho} \lt \left[ \frac{M_1(\varrho+\varepsilon)\, M_2(\varrho+\varepsilon)}{(\varrho+\varepsilon)^{2k}} \right]^{\frac{2\varrho}{\varepsilon}} \tag{3.5}</mrow>
+                    <mrow xml:id="csillag-1928-eq-3-5">\operatorname{Max} \left| \frac{f_1(z)}{f_2(z)} \right|_{|z|=\varrho} \lt \left[ \frac{M_1(\varrho+\varepsilon)\, M_2(\varrho+\varepsilon)}{(\varrho+\varepsilon)^{2k}} \right]^{\frac{2\varrho}{\varepsilon}} \tag{3.5}</mrow>
                 </md>
             </p>
         </statement>
@@ -292,9 +290,9 @@
             </p>
             <!-- page 373 (PDF 379) -->
             <p>
-                Die Funktionen <m>\frac{f_1(z_1)}{z^k \lambda(z)}, \frac{f_2(z)}{z^k \lambda(z)}</m> haben im Kreise <m>|z| \lt \varrho + \varepsilon</m> keine Nullstellen, so daß wir für <m>|z| \lt \varrho + \varepsilon</m> setzen können
+                Die Funktionen <m>\frac{f_1(z)}{z^k \lambda(z)}, \frac{f_2(z)}{z^k \lambda(z)}</m><fn xml:id="csillag-1928-corrected-5">The original prints <m>z_1</m>, an apparent misprint.</fn> haben im Kreise <m>|z| \lt \varrho + \varepsilon</m> keine Nullstellen, so daß wir für <m>|z| \lt \varrho + \varepsilon</m> setzen können<fn xml:id="csillag-1928-corrected-6">The original prints <m>z_1</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="csillag-1928-eq-3-9">\frac{f_1(z_1)}{z^k \lambda(z)} = e^{\varphi_1(z)}, \qquad \frac{f_2(z)}{z^k \lambda(z)} = e^{\varphi_2(z)}, \tag{3.9}</mrow>
+                    <mrow xml:id="csillag-1928-eq-3-9">\frac{f_1(z)}{z^k \lambda(z)} = e^{\varphi_1(z)}, \qquad \frac{f_2(z)}{z^k \lambda(z)} = e^{\varphi_2(z)}, \tag{3.9}</mrow>
                 </md>
                 wo <m>\varphi_1(z)</m> und <m>\varphi_2(z)</m> für <m>|z| \lt \varrho + \varepsilon</m> regulär sind. Aus <xref ref="csillag-1928-eq-3-8" text="custom">(3.8)</xref> und <xref ref="csillag-1928-eq-3-9" text="custom">(3.9)</xref> folgt, daß
                 <md>
@@ -510,10 +508,9 @@
         <title>IV</title>
         <statement>
             <p>
-                Wenn außer den Voraussetzungen des Satzes <xref ref="csillag-1928-satz-III" text="custom">III</xref> wir die weiteren Annahmen machen, daß die Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> auch durch alle reellen Funktionen
+                Wenn außer den Voraussetzungen des Satzes <xref ref="csillag-1928-satz-III" text="custom">III</xref> wir die weiteren Annahmen machen, daß die Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> auch durch alle reellen Funktionen<fn xml:id="csillag-1928-corrected-7">The original prints <m>(z)</m> in the subscript, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: the subscript reads "(z) = ϱ", with parentheses where the text elsewhere has |z| (PDF 382). -->
-                    <mrow>[g_i(z) - g_l(z)]^+_{(z)=\varrho} \quad (i, l = 1, 2, \ldots, n;\ i \gt l)</mrow>
+                    <mrow>[g_i(z) - g_l(z)]^+_{|z|=\varrho} \quad (i, l = 1, 2, \ldots, n;\ i \gt l)</mrow>
                 </md>
                 abschätzbar sind, so folgt aus der Identität <xref ref="csillag-1928-eq-5-1" text="custom">(5.1)</xref>, daß alle Funktionen <xref ref="csillag-1928-eq-5-2" text="custom">(5.2)</xref> identisch verschwinden.
             </p>
@@ -684,7 +681,7 @@
         j) Sei <m>K</m> eine Konstante und gehöre <m>f(z)</m> zu <m>M(\varrho)</m>, so gehört auch <m>f(z)</m> zu <m>M(\varrho) \pm K</m>.
     </p>
     <p>
-        k) Wenn <m>f_1(z)</m> im Unendlichen eine wesentlich singuläre Stelle hat und zu <m>M(\varrho)</m> gehört, so gehört auch <m>f_1(z), f_2(z)</m><!-- As printed: a comma between f_1(z) and f_2(z); the inequalities below concern the product (PDF 384). --> zu <m>M(\varrho)</m>, wenn nur <m>f_2(z)</m>
+        k) Wenn <m>f_1(z)</m> im Unendlichen eine wesentlich singuläre Stelle hat und zu <m>M(\varrho)</m> gehört, so gehört auch <m>f_1(z)\, f_2(z)</m> zu<fn xml:id="csillag-1928-corrected-8">The original prints <m>f_1(z), f_2(z)</m>, an apparent misprint.</fn> <m>M(\varrho)</m>, wenn nur <m>f_2(z)</m>
         <!-- page 379 (PDF 385) -->
         im Unendlichen sich bestimmt verhält, also entweder dort regulär ist oder aber einen Pol hat.
     </p>
@@ -758,10 +755,9 @@
         Die ganzen Funktionen <m>A_{i,1}^*(z)</m> gehören nach den am Anfang dieses Paragraphen bewiesenen<!-- The second "n" is printed broken (PDF 386). --> Eigenschaften der Abschätzbarkeit i) und k) zu <m>g(\varrho)</m> und, weil für eine gewisse Konstante <m>K</m> gewiß
         <md>
             <mrow>g_{i,1}^+(\varrho) \lt g_i^+(\varrho) + \frac{K}{n},</mrow>
-        </md>
+        </md><fn xml:id="csillag-1928-corrected-9">The original prints <m>g_{i,1}</m> in the first sum, an apparent misprint.</fn>
         <md>
-            <!-- As printed: no "+" on g_{i,1}(ϱ) inside the first sum (PDF 386). -->
-            <mrow>g^*(\varrho) = \sum_{i=1}^{n} g_{i,1}(\varrho) \lt \sum_{i=1}^{n} g_i^+(\varrho) + K \lt g(\varrho) + K</mrow>
+            <mrow>g^*(\varrho) = \sum_{i=1}^{n} g_{i,1}^+(\varrho) \lt \sum_{i=1}^{n} g_i^+(\varrho) + K \lt g(\varrho) + K</mrow>
         </md>
         zu <m>g^*(\varrho)</m>.
     </p>
@@ -823,7 +819,7 @@
         Dies gilt natürlich nur unter der Bedingung, daß <m>A_0(z)</m> nicht identisch verschwindet und <m>\lim\limits_{\varrho=1} g(\varrho) = +\infty</m>.
     </p>
     <p>
-        Dies vorausgesetzt präzisieren wir die Worte <q><m>g(\varrho)</m> nächst<!-- As printed: "nächst" (read on a 600 dpi zoom, PDF 387), presumably for "wächst". --> genügend schnell</q> auf zweierlei Weise und erhalten zwei Sätze als Verallgemeinerungen von Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref>.
+        Dies vorausgesetzt präzisieren wir die Worte <q><m>g(\varrho)</m> wächst genügend schnell</q><fn xml:id="csillag-1928-corrected-10">The original prints <q>nächst</q>, an apparent typo.</fn> auf zweierlei Weise und erhalten zwei Sätze als Verallgemeinerungen von Satz <xref ref="csillag-1928-satz-I" text="custom">I</xref>.
     </p>
     <p>
         Im ersten Falle verlangen wir von den <m>g_i(z)</m> weniger und von den <m>a_i(z)</m> mehr, im zweiten umgekehrt von <m>a_i(z)</m> weniger und von <m>g_i(z)</m> mehr.
@@ -908,7 +904,7 @@
         </statement>
     </lemma>
     <p>
-        Der Beweis ist ähnlich wie beim Hifssatz<!-- As printed: "Hifssatz" (PDF 388). --> <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref>.
+        Der Beweis ist ähnlich wie beim Hilfssatz<fn xml:id="csillag-1928-corrected-11">The original prints <q>Hifssatz</q>, an apparent typo.</fn> <xref ref="csillag-1928-hilfssatz-8B" text="custom">B</xref>.
     </p>
     <p>
         Jetzt formulieren wir unsere Sätze samt Beweis.
@@ -946,12 +942,11 @@
     </p>
     <!-- page 383 (PDF 389) -->
     <p>
-        Es folgt aus <xref ref="csillag-1928-eq-8-1" text="custom">(8.1)</xref> und <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref>, daß für gewisse <m>\varrho</m>
+        Es folgt aus <xref ref="csillag-1928-eq-8-1" text="custom">(8.1)</xref> und <xref ref="csillag-1928-eq-8-2" text="custom">(8.2)</xref>, daß für gewisse <m>\varrho</m><fn xml:id="csillag-1928-corrected-12">The original prints <m>\delta</m>, an apparent misprint.</fn>
         <md>
             <mrow>g_i^+(\varrho) \amp \lt \frac{g(\varrho+\varepsilon)^{\delta'}}{\varepsilon^{1+\delta'}} = g\left( \varrho + \frac{1}{g(\varrho)^{\omega}} \right)^{\delta'} g(\varrho)^{\omega(1+\delta')}</mrow>
             <mrow>\amp \lt 2^{\frac{\delta'}{\omega}} g(\varrho)^{\delta'} g(\varrho)^{\frac{1-\delta'}{2}} = 2^{\frac{\delta'}{\omega}} g(\varrho)^{\frac{1+\delta'}{2}}</mrow>
-            <!-- As printed: "δ = 1, 2, …, n", with δ where the index is i (PDF 389). -->
-            <mrow>\amp (\delta = 1, 2, \ldots, n).</mrow>
+            <mrow>\amp (i = 1, 2, \ldots, n).</mrow>
         </md>
     </p>
     <p>

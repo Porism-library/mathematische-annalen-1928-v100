@@ -13,4 +13,95 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Zoomed at 300 dpi, the largest size the zoom gives: the whole exponent is faintly inked, the letter shows no ascender and looks like an e, and the 1 is thin. Compared with the clear k's of (16)-(21), it is either a worn k or a misprinted e. Every modulus above it and the argument need k+1, and the sense does not change, so k+1 is kept and a comment now records what the page shows."
+  - pdf_page: 658
+    where: 'p. 652'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'von <m>P</m> bezeichnet wird'
+    corrected: 'von <m>\mathfrak{P}</m> bezeichnet wird'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 662
+    where: 'p. 656'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pmod{P_Z^{\alpha-\delta}}, \tag{18}'
+    corrected: '\pmod{\mathfrak{P}_Z^{\alpha-\delta}}, \tag{18}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 662
+    where: 'p. 656'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in <m>\omega^p \pmod{P}</m>'
+    corrected: 'in <m>\omega^p \pmod{\mathfrak{P}}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 662
+    where: 'p. 656'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Primideal <m>P_Z</m> in'
+    corrected: 'Primideal <m>\mathfrak{P}_Z</m> in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 663
+    where: 'p. 657'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'bedeutet, daß <m>p^{f-1}</m> der kleinste'
+    corrected: 'bedeutet, daß <m>p^f - 1</m> der kleinste'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 665
+    where: 'p. 659'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Substitution <m>Z</m> in <m>G_T</m> an, wobei'
+    corrected: 'Substitution <m>Z</m> in <m>G_Z</m> an, wobei'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 676
+    where: 'p. 670, the exponent of the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda_1^p \pi^{p(\gamma+1)} + \dots'
+    corrected: '\lambda_1^p \pi^{p(\gamma+2)} + \dots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 677
+    where: 'p. 671, the third root'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varepsilon\pi, \varepsilon\pi^2, \dots'
+    corrected: '\varepsilon\pi, \varepsilon^2\pi, \dots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 678
+    where: 'p. 672, the exponent of $\pi_0$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-\tau^b \pi_0^{c-1} \pi^{r-1}'
+    corrected: '-\tau^b \pi_0^{c+1} \pi^{r-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 679
+    where: 'p. 673'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pi_0 \beta_0 \equiv \pmod'
+    corrected: '\pi_0 \beta_0 \equiv 0 \pmod'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were real and are fixed. The silently corrected p^{f-1} on PDF 663 is restored as printed, with a comment. The faint exponent in display (22) on PDF 674 is kept as k+1, with a comment saying what the page shows."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

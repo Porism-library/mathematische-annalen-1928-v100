@@ -49,7 +49,7 @@
         </statement>
     </theorem>
     <p>
-        Diese Sätze ergeben sich recht einfach, doch lassen sie manche wichtige Frage offen. Wir werden hier eine Verschärfung und Verallgemeineruug<!-- As printed: "Verallgemeine-|ruug", misprint for "Verallgemeinerung" --> der Bernsteinschen Sätze geben, welche zugleich ein neues Licht auf die gleichmäßige Konvergenz der Fourierreihe selbst wirft.
+        Diese Sätze ergeben sich recht einfach, doch lassen sie manche wichtige Frage offen. Wir werden hier eine Verschärfung und Verallgemeinerung<fn xml:id="alexits-1928-corrected-1">The original prints <q>Verallgemeineruug</q>, an apparent typo.</fn> der Bernsteinschen Sätze geben, welche zugleich ein neues Licht auf die gleichmäßige Konvergenz der Fourierreihe selbst wirft.
     </p>
     <p>
         In neuester Zeit hat Verfasser den zweiten Bernsteinschen Satz für die Cesàroschen Mittel irgendeiner positiven Ordnung <m>\delta</m> verallgemeinert und zugleich die Lipschitzbedingung durch eine wesentlich weitergehende ersetzt<fn xml:id="alexits-1928-fn-2">G. Alexits, <pubtitle>Acta Univ. Szeged</pubtitle> 3 (1927), S. 32<ndash/>37.</fn>:
@@ -200,12 +200,11 @@
         <md>
             <mrow xml:id="alexits-1928-eq-4" number="yes">\frac{|K_n(t)|}{\binom{n+\delta}{n}} \lt \frac{H}{n^{\delta} t^{1+\delta}} \qquad (H = \text{Konst.})</mrow>
         </md>
-        und erhalten dann
+        und erhalten dann<fn xml:id="alexits-1928-corrected-2">The original prints <m>h^{1+\delta}</m>, an apparent misprint.</fn>
         <md>
             <!-- The lower entry of the binomial coefficient in the first line is a damaged n on the page (PDF 275). -->
             <mrow>\frac{1}{\binom{n+\delta}{n}\pi} \int_h^{\pi} |\varphi(t)|\, |K_n(t)|\, dt \amp \lt \frac{H}{n^{\delta}\pi} \int_h^{\pi} |\varphi(t)| \frac{dt}{t^{1+\delta}}</mrow>
-            <!-- As printed: h^{1+δ} in the numerator (PDF 275). -->
-            <mrow>\amp \leqq \frac{H h^{1+\delta}}{n^{\delta}\pi} \int_h^{\pi} |\varphi(t)|\, dt \lt \frac{\text{Konst.}}{n^{\delta}}.</mrow>
+            <mrow>\amp \leqq \frac{H h^{-(1+\delta)}}{n^{\delta}\pi} \int_h^{\pi} |\varphi(t)|\, dt \lt \frac{\text{Konst.}}{n^{\delta}}.</mrow>
         </md>
     </p>
     <p>
@@ -484,10 +483,9 @@
     </p>
     <!-- Original: Nr. 9 -->
     <p xml:id="alexits-1928-art-9">
-        9. Das Überraschende in diesem Satze ist, daß wir nicht mehr angenommen haben als die beschränkte Variation der Funktion <m>\Psi(t)</m> und die Stetigkeit von <m>f(x)</m>. Denn diese Bedingungen stehen in engster Beziehung zu der de la Vallée-Poussinschen Konvergenzbedingung<fn xml:id="alexits-1928-fn-8">Ch. J. de la Vallée-Poussin, <pubtitle>Palermo Rend.</pubtitle> 31 (1911), S. 296<ndash/>299.</fn>, welche in nichts anderem besteht, als daß die Funktion
+        9. Das Überraschende in diesem Satze ist, daß wir nicht mehr angenommen haben als die beschränkte Variation der Funktion <m>\Psi(t)</m> und die Stetigkeit von <m>f(x)</m>. Denn diese Bedingungen stehen in engster Beziehung zu der de la Vallée-Poussinschen Konvergenzbedingung<fn xml:id="alexits-1928-fn-8">Ch. J. de la Vallée-Poussin, <pubtitle>Palermo Rend.</pubtitle> 31 (1911), S. 296<ndash/>299.</fn>, welche in nichts anderem besteht, als daß die Funktion<fn xml:id="alexits-1928-corrected-3">The original prints <m>dx</m>, an apparent misprint.</fn>
         <md>
-            <!-- As printed: "dx" at the end of the integral, whose variable is u (PDF 281). -->
-            <mrow>X(t) = \frac{1}{t - x} \int_x^t [f(u) - f(x)]\, dx</mrow>
+            <mrow>X(t) = \frac{1}{t - x} \int_x^t [f(u) - f(x)]\, du</mrow>
         </md>
         in <m>[0, 2\pi]</m> von beschränkter Variation sei. Es läßt sich leicht einsehen, daß unsere Bedingung das gleiche leistet wie die de la Vallée-Poussinsche. Wir haben also im Satze <xref ref="alexits-1928-satz-V" text="custom">V</xref> in einem besonders weitgehenden Falle nachgewiesen, daß die Fourierreihe auch bei diesen allgemeinen Bedingungen mit einem sehr guten Annäherungsgrad gegen <m>f(x)</m> konvergiert.
     </p>
