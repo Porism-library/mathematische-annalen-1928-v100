@@ -1073,7 +1073,7 @@
         Beide Aussprüche behalten, wie noch gezeigt werden soll, ihre Gültigkeit auch dann noch unverändert bei, wenn darin <m>\overline{\Gamma}</m> überall durch <m>\Gamma</m> selbst ersetzt wird. Des weiteren kann in der neuen Form der Bedingung B die Forderung, daß die einzelnen Teilmengen <q>keinen Punkt von <m>\mathfrak{G}</m> einschließen</q> sollen, auch ersetzt werden durch die, daß dieselben <m>\mathfrak{G}</m> bzw. die Ebene nicht zerlegen sollen. Um dies nachzuweisen, seien einige Hilfsbetrachtungen vorausgeschickt (und zwar im Hinblick auf ihre Anwendung in <xref ref="hartogs-1928-sec-11" text="custom">§ 11</xref> sogleich in einer etwas allgemeineren Form).
     </p>
     <p>
-        Bezeichnet man (mit F. Hausdorff<fn xml:id="hartogs-1928-fn-86"><pubtitle>Grundzüge der Mengenlehre</pubtitle>, Leipzig 1914, S. 305.</fn>) die Vereinigungsmenge von (höchstens) abzählbar vielen abgeschlossenen Mengen kurz als <q><em><m>F_\sigma</m>-Menge</em></q>, so gilt:
+        Bezeichnet man (mit F. Hausdorff<fn xml:id="hartogs-1928-fn-86"><url href="https://porism-library.org/hausdorff-grundzuge-mengenlehre-1914/" visual=""><pubtitle>Grundzüge der Mengenlehre</pubtitle></url>, Leipzig 1914, S. 305.</fn>) die Vereinigungsmenge von (höchstens) abzählbar vielen abgeschlossenen Mengen kurz als <q><em><m>F_\sigma</m>-Menge</em></q>, so gilt:
     </p>
     <!-- Original: unnumbered italic statement, page 256 (PDF 262) -->
     <theorem xml:id="hartogs-1928-satz-10-5">
