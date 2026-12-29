@@ -423,7 +423,7 @@
             <md>
                 <mrow xml:id="bergmann-1928-eq-58">v(0, 0) = 1 \tag{58}</mrow>
             </md>
-            herangezogen werden. Da nach der Voraussetzung <m>\dfrac{\partial(V, W)}{\partial(X, Z)}</m> sich in jedem ganz im Innern von <m>\mathfrak{B}</m> gelegenen Teilbereiche gleichmäßig durch Polynome approximieren läßt, so sind die Koeffizienten des Funktionselementes von <m>\dfrac{\partial(V, W)}{\partial(X, Z)} = D(X, Z)</m> nichts anderes wie <m>\beta^{(00)}_{nm}</m> <!-- As printed: the large opening parenthesis is never closed. -->(d. h. es wird:
+            herangezogen werden. Da nach der Voraussetzung <m>\dfrac{\partial(V, W)}{\partial(X, Z)}</m> sich in jedem ganz im Innern von <m>\mathfrak{B}</m> gelegenen Teilbereiche gleichmäßig durch Polynome approximieren läßt, so sind die Koeffizienten des Funktionselementes von <m>\dfrac{\partial(V, W)}{\partial(X, Z)} \equiv D(X, Z)</m> nichts anderes wie <m>\beta^{(00)}_{nm}</m> <!-- As printed: the large opening parenthesis is never closed. -->(d. h. es wird:
             <md>
                 <mrow xml:id="bergmann-1928-eq-59">D(X, Z) \equiv 1 + \sum_{(nm)=(10)}^{(nm)=\infty} d_{nm} X^n Z^m = 1 + \sum_{(nm)=(10)}^{(nm)=\infty} \beta^{(00)}_{nm} X^n Z^m. \tag{59}</mrow>
             </md>
