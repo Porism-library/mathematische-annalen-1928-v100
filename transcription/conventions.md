@@ -1,4 +1,4 @@
-# Transcription conventions: Mathematische Annalen, Band 100
+# Transcription conventions: Mathematische Annalen, Volume 100
 
 One reading of every glyph for the whole book, so that entries transcribed separately agree.
 Started from the survey's glyph census; reviewers add rules and settle open ones here.
