@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 100
+# Mathematische Annalen, Volume 100
 
 1928
 
