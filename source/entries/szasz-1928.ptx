@@ -67,7 +67,7 @@
         <md>
             <mrow>\sigma_n(x) - f(x) = \frac{1}{n\pi} \int_0^{\frac{\pi}{2}} \left(\frac{\sin nt}{\sin t}\right)^2 \varphi(t, x)\, dt;</mrow>
         </md>
-        ferner ist<fn xml:id="szasz-1928-fn-3">Infolge einer Bemerkung des Herrn Fejér ist nämlich <!-- The two formulas of this footnote are displayed in the original; PreTeXt allows no display in a footnote, so they are inline here. --><m>|\sin nt| \leqq n \sin t \quad \text{und} \quad nt\, |\sin nt| \leqq nt \leqq \frac{\pi}{2} n \sin t</m>, also <m>(1 + nt)\, |\sin nt| \leqq \left(1 + \frac{\pi}{2}\right) n \sin t \lt \pi n \sin t</m>.</fn><fn xml:id="szasz-1928-corrected-1">The original prints <q>laso</q>, an apparent typo.</fn>
+        ferner ist<fn xml:id="szasz-1928-fn-3">Infolge einer Bemerkung des Herrn Fejér ist nämlich <!-- The two formulas of this footnote are displayed in the original; PreTeXt allows no display in a footnote, so they are inline here. --><m>|\sin nt| \leqq n \sin t \quad \text{und} \quad nt\, |\sin nt| \leqq nt \leqq \frac{\pi}{2} n \sin t</m>, also <m>(1 + nt)\, |\sin nt| \leqq \left(1 + \frac{\pi}{2}\right) n \sin t \lt \pi n \sin t</m>.</fn><fn xml:id="szasz-1928-corrected-1">The original prints <q>laso</q>, an apparent typo for <q>also</q>.</fn>
         <md>
             <mrow>\left(\frac{\sin nt}{\sin t}\right)^2 \lt \left(\frac{\pi n}{1 + nt}\right)^2, \quad 0 \lt t \lt \frac{\pi}{2},</mrow>
         </md>

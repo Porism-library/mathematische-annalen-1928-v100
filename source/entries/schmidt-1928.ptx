@@ -417,7 +417,7 @@
         <md>
             <mrow>n \tau \leqq L \lt (n + 1) \tau,</mrow>
         </md>
-        also <m>n \geqq n_0</m>. Man erhält mit Rücksicht auf <m>\tau \geqq l \geqq L_0</m>:<fn xml:id="schmidt-1928-corrected-1">The original prints <m>x-L</m> in the upper limit of the first integral, an apparent misprint.</fn>
+        also <m>n \geqq n_0</m>. Man erhält mit Rücksicht auf <m>\tau \geqq l \geqq L_0</m>:<fn xml:id="schmidt-1928-corrected-1">The original prints <m>x-L</m> in the upper limit of the first integral, an apparent misprint for <m>x+L</m>.</fn>
         <md>
             <mrow>\amp \left| \frac{1}{L} \int_x^{x+L} f(\xi) \, d\xi - \frac{1}{n\tau} \int_x^{x+n\tau} f(\xi) \, d\xi \right|</mrow>
             <mrow>\amp \leqq \left| \frac{1}{L} - \frac{1}{n\tau} \right| \cdot \int_x^{x+L} |f(\xi)| \, d\xi + \left| \frac{1}{n\tau} \int_x^{x+L} f(\xi) \, d\xi - \frac{1}{n\tau} \int_x^{x+n\tau} f(\xi) \, d\xi \right|</mrow>

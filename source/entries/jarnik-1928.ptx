@@ -295,7 +295,7 @@
                 <md>
                     <mrow xml:id="jarnik-1928-eq-10" number="yes">\int_{-\frac{A}{\sqrt{x}}}^{\frac{A}{\sqrt{x}}} \left| \frac{e^{x\left(\frac{1}{x} + it\right)} \cdot e^{-c_1 \frac{x}{1 + x^2 t^2}}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}} \right| dt = O\Bigl(x^{\frac{r}{2}}\Bigr) \int_{0}^{A\sqrt{x}} \frac{e^{-c_1 \frac{x}{1 + t^2}}}{(1 + t^2)^{\frac{r}{4} + \frac{1}{2}}}\, dt;</mrow>
                 </md>
-                Das Maximum des Integranden für <m>t \gt 0</m> liegt für <m>x \gt c_1</m> bei <m>t^2 + 1 = \frac{c_1 x}{\frac{r}{2} + 1}</m> und ist gleich <m>O\Bigl(x^{-\frac{r}{4} - \frac{1}{2}}\Bigr)</m>; daher ist die linke Seite von <xref ref="jarnik-1928-eq-10"/> gleich <m>O\Bigl(x^{\frac{r}{4}}\Bigr)</m>. Weiter ist<fn xml:id="jarnik-1928-corrected-2">The original prints <m>t</m> in the exponent of the second integral, an apparent misprint.</fn>
+                Das Maximum des Integranden für <m>t \gt 0</m> liegt für <m>x \gt c_1</m> bei <m>t^2 + 1 = \frac{c_1 x}{\frac{r}{2} + 1}</m> und ist gleich <m>O\Bigl(x^{-\frac{r}{4} - \frac{1}{2}}\Bigr)</m>; daher ist die linke Seite von <xref ref="jarnik-1928-eq-10"/> gleich <m>O\Bigl(x^{\frac{r}{4}}\Bigr)</m>. Weiter ist<fn xml:id="jarnik-1928-corrected-2">The original prints <m>t</m> in the exponent of the second integral, an apparent misprint for <m>it</m>.</fn>
                 <md>
                     <mrow>\left| \int_{-\infty}^{-\frac{A}{\sqrt{x}}} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = \left| \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{e^{x\left(\frac{1}{x} + it\right)}}{\left(\frac{1}{x} + it\right)^{\frac{r}{2} + 1}}\, dt \right| = O \int_{\frac{A}{\sqrt{x}}}^{\infty} \frac{1}{t^{\frac{r}{2} + 1}}\, dt = O\Bigl(x^{\frac{r}{4}}\Bigr).</mrow>
                 </md>
@@ -470,7 +470,7 @@
         <md>
             <mrow>\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2 \frac{2^l 2^{m_1 + m_2 + \ldots + m_{\sigma}}}{2^{n_2 + n_3 + \ldots + n_{\sigma}} 2^{(\sigma - 1)\varrho}} = \mathfrak{M}</mrow>
         </md>
-        Wertsysteme von <m>h_j, k_j</m> mit <xref ref="jarnik-1928-eq-18"/> erfüllt sind; d. h. die Menge der Punkte, die in mehr als <m>\mathfrak{M}</m> Mengen <m>M(h; k; n; \varrho)</m> mit <xref ref="jarnik-1928-eq-18"/> enthalten ist; das Maß dieser Menge ist offenbar höchstens <m>\frac{\mathfrak{Q}}{\mathfrak{M}}</m><fn xml:id="jarnik-1928-corrected-3">The original prints <q>höchsten</q>, an apparent typo.</fn>, d. h.
+        Wertsysteme von <m>h_j, k_j</m> mit <xref ref="jarnik-1928-eq-18"/> erfüllt sind; d. h. die Menge der Punkte, die in mehr als <m>\mathfrak{M}</m> Mengen <m>M(h; k; n; \varrho)</m> mit <xref ref="jarnik-1928-eq-18"/> enthalten ist; das Maß dieser Menge ist offenbar höchstens <m>\frac{\mathfrak{Q}}{\mathfrak{M}}</m><fn xml:id="jarnik-1928-corrected-3">The original prints <q>höchsten</q>, an apparent typo for <q>höchstens</q>.</fn>, d. h.
         <md>
             <mrow xml:id="jarnik-1928-eq-19" number="yes">\mathfrak{m} \bar{M}(l; m; n; \varrho) \leqq \frac{c_2}{\Bigl( (\varrho + 1)(l + 1) \prod_{j=1}^{\sigma} (m_j + 1) \prod_{j=2}^{\sigma} (n_j + 1) \Bigr)^2};</mrow>
         </md>

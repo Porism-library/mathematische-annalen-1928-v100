@@ -56,7 +56,7 @@
         Dem Primideal <m>\mathfrak{P}</m> entspricht nach Hilbert eine Reihe von ineinander geschachtelten Untergruppen von <m>G</m>, welche in der folgenden Weise definiert sind:
     </p>
     <p>
-        I. Die <em>Zerlegungsgruppe</em> <m>G_Z</m> besteht aus der Gesamtheit der Substitutionen <m>Z</m> in <m>G</m>, wofür, wenn <m>\omega</m> eine beliebige Zahl in <m>\mathfrak{P}</m> ist, auch immer die Zahl <m>Z:\omega</m> in <m>\mathfrak{P}</m> enthalten ist. Der Zerlegungsgruppe <m>G_Z</m> entspricht ein Unterkörper <m>K_Z</m> von <m>K</m>, der als <em>Zerlegungskörper</em> von <m>\mathfrak{P}</m> bezeichnet wird<fn xml:id="ore-1928-corrected-1">The original prints <m>P</m>, an apparent misprint.</fn>.
+        I. Die <em>Zerlegungsgruppe</em> <m>G_Z</m> besteht aus der Gesamtheit der Substitutionen <m>Z</m> in <m>G</m>, wofür, wenn <m>\omega</m> eine beliebige Zahl in <m>\mathfrak{P}</m> ist, auch immer die Zahl <m>Z:\omega</m> in <m>\mathfrak{P}</m> enthalten ist. Der Zerlegungsgruppe <m>G_Z</m> entspricht ein Unterkörper <m>K_Z</m> von <m>K</m>, der als <em>Zerlegungskörper</em> von <m>\mathfrak{P}</m> bezeichnet wird<fn xml:id="ore-1928-corrected-1">The original prints <m>P</m>, an apparent misprint for <m>\mathfrak{P}</m>.</fn>.
     </p>
     <p>
         II. Die <em>Trägheitsgruppe</em> <m>G_T</m> besteht aus allen Substitutionen <m>T</m> in <m>G</m>, wofür, für jede Zahl <m>\omega</m> in <m>K</m>
@@ -234,7 +234,7 @@
         <md>
             <mrow>\Phi_0(x) = (x - \omega_1) \dots (x - \omega_{ef}),</mrow>
         </md>
-        und daher nach <xref ref="ore-1928-k1-satz-1" text="custom">Satz 1</xref> und <xref ref="ore-1928-k1-satz-2" text="custom">Satz 2</xref><fn xml:id="ore-1928-corrected-2">The original prints <m>P</m>, an apparent misprint.</fn>
+        und daher nach <xref ref="ore-1928-k1-satz-1" text="custom">Satz 1</xref> und <xref ref="ore-1928-k1-satz-2" text="custom">Satz 2</xref><fn xml:id="ore-1928-corrected-2">The original prints <m>P</m>, an apparent misprint for <m>\mathfrak{P}</m>.</fn>
         <md>
             <mrow xml:id="ore-1928-k1-eq-18">\Phi_0(x) \equiv \Phi(x) \pmod{\mathfrak{P}_Z^{\alpha-\delta}}, \tag{18}</mrow>
         </md>
@@ -267,7 +267,7 @@
         erhält man sofort aus <xref ref="ore-1928-k1-eq-20" text="custom">(20)</xref>:
     </p>
     <p>
-        Wenn <m>Z</m> eine Substitution in <m>G_Z</m> bezeichnet, welche <m>\omega</m> in <m>\omega^p \pmod{\mathfrak{P}}</m><fn xml:id="ore-1928-corrected-3">The original prints <m>P</m>, an apparent misprint.</fn> überführt, so hat <m>G_Z</m> die Form
+        Wenn <m>Z</m> eine Substitution in <m>G_Z</m> bezeichnet, welche <m>\omega</m> in <m>\omega^p \pmod{\mathfrak{P}}</m><fn xml:id="ore-1928-corrected-3">The original prints <m>P</m>, an apparent misprint for <m>\mathfrak{P}</m>.</fn> überführt, so hat <m>G_Z</m> die Form
         <md>
             <mrow xml:id="ore-1928-k1-eq-21">G_Z = Z^i G_T \qquad (i = 0, 1, \dots, f-1), \tag{21}</mrow>
         </md>
@@ -278,7 +278,7 @@
         <m>T_1, T_2, T_3</m> bezeichnen Substitutionen in der Trägheitsgruppe.
     </p>
     <p>
-        Der Trägheitskörper <m>K_T</m> ist ein Relativkörper <m>f</m>-ten Grades zu <m>K_Z</m>, und das Primideal <m>\mathfrak{P}_Z</m> in<fn xml:id="ore-1928-corrected-4">The original prints <m>P</m>, an apparent misprint.</fn> <xref ref="ore-1928-k1-eq-16" text="custom">(16)</xref> hat in <m>K_T</m> die Zerlegung
+        Der Trägheitskörper <m>K_T</m> ist ein Relativkörper <m>f</m>-ten Grades zu <m>K_Z</m>, und das Primideal <m>\mathfrak{P}_Z</m> in<fn xml:id="ore-1928-corrected-4">The original prints <m>P</m>, an apparent misprint for <m>\mathfrak{P}</m>.</fn> <xref ref="ore-1928-k1-eq-16" text="custom">(16)</xref> hat in <m>K_T</m> die Zerlegung
         <md>
             <mrow xml:id="ore-1928-k1-eq-23">\mathfrak{P}_Z = \mathfrak{P}_T, \quad N_{Z/T}(\mathfrak{P}_T) = \mathfrak{P}_Z^f, \tag{23}</mrow>
         </md>
@@ -308,7 +308,7 @@
         </statement>
     </theorem>
     <p>
-        Die Bezeichnung primitiv in diesem Satze bedeutet, daß <m>p^f - 1</m> der kleinste<fn xml:id="ore-1928-corrected-5">The original prints <m>p^{f-1}</m>, an apparent misprint.</fn> Exponent ist, wofür <m>\tau</m> einer Kongruenz <xref ref="ore-1928-k1-eq-24" text="custom">(24)</xref> genügt.
+        Die Bezeichnung primitiv in diesem Satze bedeutet, daß <m>p^f - 1</m> der kleinste<fn xml:id="ore-1928-corrected-5">The original prints <m>p^{f-1}</m>, an apparent misprint for <m>p^f - 1</m>.</fn> Exponent ist, wofür <m>\tau</m> einer Kongruenz <xref ref="ore-1928-k1-eq-24" text="custom">(24)</xref> genügt.
     </p>
     <p>
         Für jede nicht durch <m>\mathfrak{P}</m> teilbare Zahl <m>\omega</m> in <m>K</m> besteht dann eine Kongruenz
@@ -414,7 +414,7 @@
         </md>
     </p>
     <p>
-        Wendet man aber auf <m>\pi</m> eine Substitution <m>Z</m> in <m>G_Z</m> an, wobei<fn xml:id="ore-1928-corrected-6">The original prints <m>G_T</m>, an apparent misprint.</fn> <m>Z</m> nach <xref ref="ore-1928-k1-satz-3" text="custom">Satz 3</xref> die Zahl <m>\tau</m> in <m>\tau^p</m> überführt, so sei
+        Wendet man aber auf <m>\pi</m> eine Substitution <m>Z</m> in <m>G_Z</m> an, wobei<fn xml:id="ore-1928-corrected-6">The original prints <m>G_T</m>, an apparent misprint for <m>G_Z</m>.</fn> <m>Z</m> nach <xref ref="ore-1928-k1-satz-3" text="custom">Satz 3</xref> die Zahl <m>\tau</m> in <m>\tau^p</m> überführt, so sei
         <md>
             <mrow xml:id="ore-1928-k1-eq-31">\pi' = Z:\pi \equiv \tau^{\lambda}\pi \pmod{\mathfrak{P}^2} \tag{31}</mrow>
         </md>
@@ -1063,7 +1063,7 @@
             <mrow>A\pi^{\gamma+1} \equiv \lambda_0 \pi^{\gamma+1} + \lambda_1 \pi^{\gamma+2} + \dots \pmod{\mathfrak{P}^{\alpha}}</mrow>
         </md>
         <!-- page 670 (PDF 676) -->
-        gesetzt, so leitet man weiter die Kongruenz<fn xml:id="ore-1928-corrected-7">The original prints <m>\gamma+1</m> in the exponent of the second term, an apparent misprint.</fn>
+        gesetzt, so leitet man weiter die Kongruenz<fn xml:id="ore-1928-corrected-7">The original prints <m>\gamma+1</m> in the exponent of the second term, an apparent misprint for <m>\gamma+2</m>.</fn>
         <md>
             <mrow>A^p \pi^{(\gamma+1)p} \equiv \lambda_0^p \pi^{p(\gamma+1)} + \lambda_1^p \pi^{p(\gamma+2)} + \dots \pmod{\mathfrak{P}^{ep+p\gamma+1}}</mrow>
         </md>
@@ -1160,7 +1160,7 @@
         <md>
             <mrow>x^p - 1 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}</mrow>
         </md>
-        ist, so sind die Wurzeln von <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> durch<fn xml:id="ore-1928-corrected-8">The original prints <m>\varepsilon\pi^2</m> in the third root, an apparent misprint.</fn>
+        ist, so sind die Wurzeln von <xref ref="ore-1928-k2-eq-31" text="custom">(31)</xref> durch<fn xml:id="ore-1928-corrected-8">The original prints <m>\varepsilon\pi^2</m> in the third root, an apparent misprint for <m>\varepsilon^2\pi</m>.</fn>
         <md>
             <mrow>\pi, \varepsilon\pi, \varepsilon^2\pi, \dots, \varepsilon^{p-1}\pi</mrow>
         </md>
@@ -1209,7 +1209,7 @@
         und wie man durch Induktion zeigen kann, wird die Kongruenz <xref ref="ore-1928-k2-eq-34" text="custom">(34)</xref> für alle <m>\alpha</m> in <m>K</m> lösbar, und hat <m>p - 1</m> Wurzeln, sobald die Kongruenz <xref ref="ore-1928-k2-eq-35" text="custom">(35)</xref> diese Eigenschaft hat.
     </p>
     <p>
-        Es ist aber nach <xref ref="ore-1928-k2-eq-33" text="custom">(33)</xref><fn xml:id="ore-1928-corrected-9">The original prints <m>c-1</m> in the exponent of <m>\pi_0</m>, an apparent misprint.</fn>
+        Es ist aber nach <xref ref="ore-1928-k2-eq-33" text="custom">(33)</xref><fn xml:id="ore-1928-corrected-9">The original prints <m>c-1</m> in the exponent of <m>\pi_0</m>, an apparent misprint for <m>c+1</m>.</fn>
         <md>
             <mrow>f'(\pi) \equiv -\tau^b \pi_0^{c+1} \pi^{r-1} \equiv -\tau^b \pi^{p+\rho-1} \pmod{\mathfrak{P}^{p+\rho}},</mrow>
         </md>
@@ -1234,7 +1234,7 @@
         <title>6</title>
         <statement>
             <p>
-                Die notwendige und hinreichende Bedingung, daß die Kongruenz<fn xml:id="ore-1928-corrected-10">The original prints nothing after the sign of congruence, an apparent typo.</fn>
+                Die notwendige und hinreichende Bedingung, daß die Kongruenz<fn xml:id="ore-1928-corrected-10">The original prints nothing after the sign of congruence, an apparent typo: <m>0</m> is missing.</fn>
                 <md>
                     <mrow>x^p - \frac{1}{r} \tau^b \pi_0^{c+1} x^r - \pi_0 \beta_0 \equiv 0 \pmod{\mathfrak{P}^{\alpha}}</mrow>
                 </md>
