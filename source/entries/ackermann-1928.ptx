@@ -141,7 +141,7 @@
     <!-- page 642 (PDF 648) -->
     <proof>
         <p>
-            Wir nehmen als Elemente des <m>n</m>-zahligen Bereichs <m>a, a + 1, a + 2, \ldots, a + (n - 1)</m>. Die erfüllende Relation <m>\Phi_2(x, y)</m> definieren wir wie folgt. Für die Paare<fn xml:id="ackermann-1928-corrected-1">The original prints <m>u</m> in the second pair, an apparent misprint.</fn>
+            Wir nehmen als Elemente des <m>n</m>-zahligen Bereichs <m>a, a + 1, a + 2, \ldots, a + (n - 1)</m>. Die erfüllende Relation <m>\Phi_2(x, y)</m> definieren wir wie folgt. Für die Paare<fn xml:id="ackermann-1928-corrected-1">The original prints <m>u</m> in the second pair, an apparent misprint for <m>a</m>.</fn>
             <md>
                 <mrow>(a + i, a + i),\ (a + i, a + i + 1) \quad\text{und}\quad (a + i + 1, a + i),</mrow>
             </md>
@@ -240,13 +240,13 @@
         Wir zeigen dann, daß der Zählausdruck in dem Bereich, der aus den Individuen <m>0, 1, \ldots, 3\,m - 1</m> besteht, erfüllbar ist. Zu diesem Zweck definieren wir in diesem Bereich <m>n</m> Relationen <m>\Phi_1'(x, y), \ldots, \Phi_n'(x, y)</m> wie folgt:
     </p>
     <p>
-        Für alle <m>i</m> <m>(1 \leqq i \leqq n)</m> und alle <m>k</m> <m>(0 \leqq k \leqq 3\,m - 2)</m> soll sein<fn xml:id="ackermann-1928-corrected-2">The original prints <m>\Phi_i'</m> in the right side, an apparent misprint.</fn>
+        Für alle <m>i</m> <m>(1 \leqq i \leqq n)</m> und alle <m>k</m> <m>(0 \leqq k \leqq 3\,m - 2)</m> soll sein<fn xml:id="ackermann-1928-corrected-2">The original prints <m>\Phi_i'</m> in the right side, an apparent misprint for <m>\Phi_i</m>.</fn>
         <md>
             <mrow>\Phi_i'(k, k + 1) \sim \Phi_i(k, k + 1),</mrow>
             <mrow>\Phi_i'(k + 1, k) \sim \Phi_i(k + 1, k),</mrow>
             <mrow>\Phi_i'(k, k) \sim \Phi_i(k, k).</mrow>
         </md>
-        Ferner sei für alle <m>i</m><fn xml:id="ackermann-1928-corrected-3">The original prints <m>m</m> in the right side, an apparent misprint.</fn>
+        Ferner sei für alle <m>i</m><fn xml:id="ackermann-1928-corrected-3">The original prints <m>m</m> in the right side, an apparent misprint for <m>3\,m</m>.</fn>
         <md>
             <mrow>\Phi_i'(3\,m - 1, c) \sim \Phi_i(3\,m - 1, 3\,m),</mrow>
             <mrow>\Phi_i'(c, 3\,m - 1) \sim \Phi_i(3\,m, 3\,m - 1).</mrow>
@@ -409,7 +409,7 @@
         </image>
     </figure>
     <p>
-        Die zu einem Element <m>y</m> gehörigen <m>z_1, z_2, \ldots, z_l</m> sind durch<fn xml:id="ackermann-1928-corrected-4">The original prints <m>z_k</m>, an apparent misprint.</fn> das nächste Glied des zu <m>y</m> gehörigen Stammbaumes gegeben. Z. B. gehören zu einem Element <m>(11)^i</m> die <m>l</m> Elemente
+        Die zu einem Element <m>y</m> gehörigen <m>z_1, z_2, \ldots, z_l</m> sind durch<fn xml:id="ackermann-1928-corrected-4">The original prints <m>z_k</m>, an apparent misprint for <m>z_l</m>.</fn> das nächste Glied des zu <m>y</m> gehörigen Stammbaumes gegeben. Z. B. gehören zu einem Element <m>(11)^i</m> die <m>l</m> Elemente
         <md>
             <mrow>(111)^i, (112)^i, \ldots, (11l)^i.</mrow>
         </md>
@@ -426,7 +426,7 @@
         Betrachten wir ein geordnetes Paar <m>(0^i, 0^j)</m>. Für irgendein <m>\Phi_p</m> stellt <m>\Phi_p(0^i, 0^j)</m> eine bestimmte Aussage dar, die wahr oder falsch sein kann. Wir wollen diese Aussage mit <m>\Gamma_{ij}^p</m> bezeichnen. Die Zuordnungen der Elemente denken wir uns durch <m>\beta_1(x), \ldots, \beta_l(x)</m> gegeben.
     </p>
     <p>
-        <m>(y)\,\mathfrak{A}'(0', \ldots, 0^k, y, \beta_1(y), \ldots, \beta_l(y))</m> ist eine richtige Aussage. Aus der Richtigkeit der Aussage und der besonderen Natur der <m>\beta</m> folgt, daß auch<fn xml:id="ackermann-1928-corrected-5">The original prints <m>z_k</m> in the last row, an apparent misprint.</fn>
+        <m>(y)\,\mathfrak{A}'(0', \ldots, 0^k, y, \beta_1(y), \ldots, \beta_l(y))</m> ist eine richtige Aussage. Aus der Richtigkeit der Aussage und der besonderen Natur der <m>\beta</m> folgt, daß auch<fn xml:id="ackermann-1928-corrected-5">The original prints <m>z_k</m> in the last row, an apparent misprint for <m>z_l</m>.</fn>
         <md>
             <mrow>\amp (Ez_1)\ldots(Ez_l)\mathfrak{A}'(0', \ldots, 0^k, 0', z_1, \ldots, z_l)</mrow>
             <mrow>\amp \qquad \&amp; (Ez_1)\ldots(Ez_l)\mathfrak{A}'(0' \ldots 0^k, 0'', z_1, \ldots, z_l)</mrow>
@@ -469,7 +469,7 @@
             <mrow>\Phi_p'(x, 0^i) \sim X_{pi}(x),</mrow>
             <mrow>\Phi_p'(0^i, 0^j) \sim \Gamma_{ij}^p.</mrow>
         </md>
-        Man überzeugt sich dann leicht, daß<fn xml:id="ackermann-1928-corrected-7">The original prints <m>z_k</m>, an apparent misprint.</fn>
+        Man überzeugt sich dann leicht, daß<fn xml:id="ackermann-1928-corrected-7">The original prints <m>z_k</m>, an apparent misprint for <m>z_l</m>.</fn>
         <md>
             <mrow>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</mrow>
         </md>
@@ -482,7 +482,7 @@
     <theorem xml:id="ackermann-1928-res-4">
         <statement>
             <p>
-                Ist ein Zählausdruck von der Form<fn xml:id="ackermann-1928-corrected-8">The original prints <m>z_k</m>, an apparent misprint.</fn>
+                Ist ein Zählausdruck von der Form<fn xml:id="ackermann-1928-corrected-8">The original prints <m>z_k</m>, an apparent misprint for <m>z_l</m>.</fn>
                 <md>
                     <mrow>(Ex_1)\ldots(Ex_k)(y)(Ez_1)\ldots(Ez_l)\mathfrak{A}(x_1, \ldots, x_k, y, z_1, \ldots, z_l)</mrow>
                 </md>

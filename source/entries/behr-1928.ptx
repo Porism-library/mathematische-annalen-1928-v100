@@ -486,7 +486,7 @@
             Buchstaben <m>\delta</m> oder <m>\varepsilon</m> ein. (Den Index dürfen wir hier weglassen, da er
             bereits auf der Rückseite des Kästchens steht.) Bei Ausnutzung aller Möglichkeiten
             entstehen auf diese Weise <m>2^n</m> Typen. Entsteht z.<nbsp/>B. der Typ
-            <m>\varepsilon \delta \delta \varepsilon \dots \varepsilon \varepsilon</m>, so bezeichne <m>\varepsilon_1 \delta_2 \delta_3 \varepsilon_4 \dots \varepsilon_{n-1} \varepsilon_n</m> die<fn xml:id="behr-1928-corrected-1">The original prints <m>\varepsilon_{\nu-1}</m>, an apparent misprint.</fn> relative Häufigkeit, mit
+            <m>\varepsilon \delta \delta \varepsilon \dots \varepsilon \varepsilon</m>, so bezeichne <m>\varepsilon_1 \delta_2 \delta_3 \varepsilon_4 \dots \varepsilon_{n-1} \varepsilon_n</m> die<fn xml:id="behr-1928-corrected-1">The original prints <m>\varepsilon_{\nu-1}</m>, an apparent misprint for <m>\varepsilon_{n-1}</m>.</fn> relative Häufigkeit, mit
             der dieser Typ vorkommt. Allgemein werde die relative Häufigkeit der
             Typen mit <m>\sigma_1 \sigma_2 \dots \sigma_n</m> bezeichnet <m>(\sigma_i = \varepsilon_i</m> oder <m>\delta_i)</m>.
         </p>
@@ -726,7 +726,7 @@
             nur Sterne und haben daher nach <xref ref="behr-1928-eq-37" text="custom">(37)</xref> den Wert 1. Es werden
             also bei den Summanden von <m>\sum\nolimits^{(c)}</m> die letzten <m>(2^m - c)</m> Sterne nur zur
             Bildung solcher belangloser Faktoren beitragen und können daher weggelassen
-            werden. <xref ref="behr-1928-eq-49" text="custom">(49)</xref> geht dann über in<fn xml:id="behr-1928-corrected-2">The original prints <m>a</m> in the last subscript, an apparent misprint.</fn>
+            werden. <xref ref="behr-1928-eq-49" text="custom">(49)</xref> geht dann über in<fn xml:id="behr-1928-corrected-2">The original prints <m>a</m> in the last subscript, an apparent misprint for <m>a_n</m>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-50">\sigma_1^m \sigma_2^m \dots \sigma_n^m = \frac{1}{2^{n \cdot m}} \cdot \sum_{c}^{1,n} \frac{2^m!}{(2^m - c)!} \cdot \sum_{a_i}^{1,c}{}^{(c)} (\sigma_1 \cdot {\ast}_1^{(c-1)})_{a_1} \cdot (\sigma_2 \cdot {\ast}_2^{(c-1)})_{a_2} \dots (\sigma_n \cdot {\ast}_n^{(c-1)})_{a_n} \tag{50}</mrow>
             </md>
@@ -940,7 +940,7 @@
             schreiben. Hierbei handelt es sich natürlich nur um eine symbolische
             Größenbeziehung, denn <em>ohne</em> Index haben <m>a_{|}</m> und <m>u_{|}</m> sowie <m>a</m> und <m>u</m> gar
             keinen Zahlwert. Wenn wir nun die <m>f^{(m)}</m> nach <xref ref="behr-1928-eq-65" text="custom">(65)</xref> durch fortgesetzte
-            Rekursion bestimmen, ergibt sich:<fn xml:id="behr-1928-corrected-3">The original prints <m>\upsilon_2</m> in the last factor, an apparent misprint.</fn><fn xml:id="behr-1928-corrected-4">The original prints <m>\upsilon_2</m> in the first line, an apparent misprint.</fn>
+            Rekursion bestimmen, ergibt sich:<fn xml:id="behr-1928-corrected-3">The original prints <m>\upsilon_2</m> in the last factor, an apparent misprint for <m>o_2</m>.</fn><fn xml:id="behr-1928-corrected-4">The original prints <m>\upsilon_2</m> in the first line, an apparent misprint for <m>o_2</m>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-66">\left\{ \begin{aligned} &amp;f^{(m)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ a_1, a_2, \dots, a_n \end{Bmatrix} \\ &amp;= \sum_{u_{i2}} \sum_{u_{i3}} \dots \sum_{u_{im}} f^{(1)} \begin{Bmatrix} u_{12}, u_{22}, \dots, u_{n2} \\ a_1, a_2, \dots, a_n \end{Bmatrix} \cdot f^{(1)} \begin{Bmatrix} u_{13}, u_{23}, \dots, u_{n3} \\ u_{12}, u_{22}, \dots, u_{n2} \end{Bmatrix} \dots \\ &amp;\times f^{(1)} \begin{Bmatrix} u_{1(r+1)}, u_{2(r+1)}, \dots, u_{n(r+1)} \\ u_{1r}, u_{2r}, \dots, u_{nr} \end{Bmatrix} \dots f^{(1)} \begin{Bmatrix} o_1, o_2, \dots, o_n \\ u_{1m}, u_{2m}, \dots, u_{nm} \end{Bmatrix}. \end{aligned} \right. \tag{66}</mrow>
             </md>
@@ -1076,7 +1076,7 @@
             <!-- On this page some commas inside the braces print like full stops ("1, 1. 2" in the second equation, "1, 1. 1" in the lower row of the f^(m){1,2,3 / 1,1,1}); read as commas. -->
             <!-- page 743 (PDF 749) -->
             Entsprechende Gleichungen ergeben sich, wenn man in den beiden
-            letzten<!-- the l of "letzten" is broken and looks like i --> 1, 1, 2 durch 1, 2, 1 oder 1, 2, 2 ersetzt.<fn xml:id="behr-1928-corrected-5">The original prints <m>f^m</m> in the left side, an apparent misprint.</fn>
+            letzten<!-- the l of "letzten" is broken and looks like i --> 1, 1, 2 durch 1, 2, 1 oder 1, 2, 2 ersetzt.<fn xml:id="behr-1928-corrected-5">The original prints <m>f^m</m> in the left side, an apparent misprint for <m>f^{(m)}</m>.</fn>
             <md>
                 <mrow>f^{(m)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} = \left( f^{(1)} \begin{Bmatrix} 1, 2, 3 \\ 1, 2, 3 \end{Bmatrix} \right)^m.</mrow>
             </md>
@@ -1168,7 +1168,7 @@
                 <mrow xml:id="behr-1928-eq-77">\omega^{(1)}(a_1, a_2, \dots, a_n) = \omega_1(a_1) \cdot \omega_2(a_2) \cdot \omega_3(a_3) \dots \omega_n(a_n) \tag{!77}</mrow>
             </md>
             zerlegen. (Auf der rechten Seite ist der obere Index (1), da eine Verwechslung
-            nicht möglich ist, fortgelassen.) Wir setzen weiter als Abkürzung<fn xml:id="behr-1928-corrected-6">The original prints <q>nur gleich.</q>, an apparent typo.</fn>
+            nicht möglich ist, fortgelassen.) Wir setzen weiter als Abkürzung<fn xml:id="behr-1928-corrected-6">The original prints <q>nur gleich.</q>, an apparent typo for <q>nur gleich 1.</q>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-77a">\left\{ \begin{aligned} &amp;\omega_i({\ast}) = \omega_i(1) + \omega_i(2); \quad (i = 2, 3, \dots, n). \quad \text{Dagegen ist} \\ &amp;\omega_1({\ast}) = \omega_1(1), \quad \text{da } a_1 \text{ nur gleich 1.} \end{aligned} \right. \tag{!77a}</mrow>
             </md>
@@ -1185,7 +1185,7 @@
             <m>a_i = 1, 2</m>; <m>i = 2, \dots, n</m>; <m>a_1 = 1</m>; wenn <m>e_i \neq e_k</m>, so ist <m>o_i \neq o_k</m>; wenn <m>e_i = e_k</m>,
             so ist <m>a_i =</m> oder <m>\neq a_k</m>, je nachdem <m>o_i =</m> oder <m>\neq o_k</m> ist. Alle <m>f^{(1)} \begin{Bmatrix} o_1 \dots o_n \\ e_1 \dots e_n \end{Bmatrix}</m>,
             deren Indizes diesen Ungleichungen nicht genügen, sind null. Es ist z.<nbsp/>B.
-            <m>\omega_i({\ast})^{(4)} = \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot \omega_i({\ast})</m>;<fn xml:id="behr-1928-corrected-7">The original prints <m>w_i</m>, an apparent misprint.</fn> <m>\omega_i({\ast})^{(0)} = 1</m>.
+            <m>\omega_i({\ast})^{(4)} = \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot \omega_i({\ast}) \cdot \omega_i({\ast})</m>;<fn xml:id="behr-1928-corrected-7">The original prints <m>w_i</m>, an apparent misprint for <m>\omega_i</m>.</fn> <m>\omega_i({\ast})^{(0)} = 1</m>.
         </p>
         <p>
             Im übrigen gilt für die Zusammensetzung der Symbole <m>\omega_i(a_i)</m> und
@@ -1232,7 +1232,7 @@
                 <mrow>(a_i = 1, 2;\ \ i = 2, \dots, n;\ \ a_1 = 1;\ \ a_2 = a_3).</mrow>
             </md>
             Denken wir nun an die Bedeutung von <m>\pi</m> [s. <xref ref="behr-1928-eq-57" text="custom">(57)</xref>], so können wir für
-            diese Gleichung in zweckmäßiger Abänderung der Bezeichnung schreiben:<fn xml:id="behr-1928-corrected-8">The original prints <m>w^{(1)}</m>, an apparent misprint.</fn><fn xml:id="behr-1928-corrected-9">The original prints <m>\sigma_1</m>, an apparent misprint.</fn>
+            diese Gleichung in zweckmäßiger Abänderung der Bezeichnung schreiben:<fn xml:id="behr-1928-corrected-8">The original prints <m>w^{(1)}</m>, an apparent misprint for <m>\omega^{(1)}</m>.</fn><fn xml:id="behr-1928-corrected-9">The original prints <m>\sigma_1</m>, an apparent misprint for <m>\sigma_1'</m>.</fn>
             <md>
                 <mrow>\sigma_1' \overline{\sigma_2 \sigma_3}' \sigma_4' \sigma_5' \sigma_6' = \sum_{a_i} \pi(a_1, \overline{a_2, a_3}, a_4, a_5, a_6) \cdot \omega^{(1)}(a_1, \overline{a_2, a_3}, a_4, a_5, a_6)</mrow>
                 <mrow>(a_i = 1, 2;\ \ i = 2, \dots, n;\ \ a_1 = 1;\ \ a_2 = a_3).</mrow>
@@ -1421,8 +1421,8 @@
         </p>
         <p>
             Diese Formel wollen wir auf den speziellen Fall anwenden, in dem
-            die <m>\omega_i(a_i)</m><fn xml:id="behr-1928-corrected-10">The original prints <m>w_i</m>, an apparent misprint.</fn> in <xref ref="behr-1928-eq-77" text="custom">(77)</xref> nicht symbolische Faktoren, sondern wirkliche Zahlen
-            sind und der Bedingung unterliegen<fn xml:id="behr-1928-corrected-11">The original prints <m>w_i</m>, an apparent misprint.</fn>
+            die <m>\omega_i(a_i)</m><fn xml:id="behr-1928-corrected-10">The original prints <m>w_i</m>, an apparent misprint for <m>\omega_i</m>.</fn> in <xref ref="behr-1928-eq-77" text="custom">(77)</xref> nicht symbolische Faktoren, sondern wirkliche Zahlen
+            sind und der Bedingung unterliegen<fn xml:id="behr-1928-corrected-11">The original prints <m>w_i</m>, an apparent misprint for <m>\omega_i</m>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-92">0 \leqq \omega_i(a_i) \leqq 1; \quad \omega_i({\ast}) = 1. \tag{92}</mrow>
             </md>
@@ -1477,7 +1477,7 @@
             einfache Transformation erfahren, und darum bieten sie sich von selbst als
             die natürlichen Maße an. Es sei hervorgehoben, daß die Voraussetzung
             <xref ref="behr-1928-eq-92" text="custom">(92)</xref> nicht die Unabhängigkeit der Erbfaktoren bedeutet, von der in den
-            <xref ref="behr-1928-sec-1" text="custom">§§ 1</xref> bis <xref ref="behr-1928-sec-4" text="custom">4</xref> die Rede war. Auf diesen Fall kommt man erst, wenn man setzt<fn xml:id="behr-1928-corrected-12">The original prints <m>w_1</m>, an apparent misprint.</fn>
+            <xref ref="behr-1928-sec-1" text="custom">§§ 1</xref> bis <xref ref="behr-1928-sec-4" text="custom">4</xref> die Rede war. Auf diesen Fall kommt man erst, wenn man setzt<fn xml:id="behr-1928-corrected-12">The original prints <m>w_1</m>, an apparent misprint for <m>\omega_1</m>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-99">\omega_i(a_i) = \frac{1}{2}; \quad i = 2. \dots, n; \quad \omega_1(a_1) = \omega_1({\ast}) = 1 \quad [\text{siehe } (77\text{a})]. \tag{99}</mrow>
             </md>
@@ -1504,7 +1504,7 @@
             Weise berechenbar, woraus sich dann wieder gewisse Identitäten
             ergeben. Doch wollen wir auf alle diese Formeln nicht eingehen und zum
             Schluß nur noch die Frage beantworten: Was wird aus <xref ref="behr-1928-eq-100" text="custom">(100)</xref>, wenn man
-            die Voraussetzung <xref ref="behr-1928-eq-99" text="custom">(99)</xref> einführt? Nach <xref ref="behr-1928-eq-81" text="custom">(81)</xref> ist<fn xml:id="behr-1928-corrected-13">The original prints <m>w^{(1)}</m>, an apparent misprint.</fn>
+            die Voraussetzung <xref ref="behr-1928-eq-99" text="custom">(99)</xref> einführt? Nach <xref ref="behr-1928-eq-81" text="custom">(81)</xref> ist<fn xml:id="behr-1928-corrected-13">The original prints <m>w^{(1)}</m>, an apparent misprint for <m>\omega^{(1)}</m>.</fn>
             <md>
                 <mrow xml:id="behr-1928-eq-101">g^{(1)}(a_1, a_2, \dots, a_n) = \sum_{o_i} \omega^{(1)}(o_1 \dots o_n) \qquad (i = 1, \dots, n) \tag{101}</mrow>
                 <mrow>(o_1 = 1;\ o_i = 1, 2;\ i = 2, \dots, n;\ a = \gt o).</mrow>

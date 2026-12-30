@@ -189,7 +189,7 @@
     <section xml:id="nagy-1928-2-sec-4">
     <title>Die Anzahl der gemeinsamen Tangenten der Züge von einer irreduziblen Kurve vom Maximal-Klassenindex</title>
     <p>
-        Ist <m>C</m> eine aus den <m>r</m> Zügen <m>C_1, C_2, \ldots, C_r</m> bestehende irreduzible Kurve vom Maximal-Klassenindex, so ist das zugehörige Gebiet <m>T</m> zusammenhängend. Aus einem beliebigen Punkte der Ebene geht die maximale Anzahl der Tangenten höchstens an <em>einen</em> Zug der irreduziblen Kurve <m>C</m>. Dasselbe gilt auch für die Kurve <m>C_{hj}</m>, die aus den Zügen <m>C_h</m> und <m>C_j</m> der Kurve <m>C</m> besteht, woraus folgt, daß die Kurve <m>C_{hj}</m> irreduzibel und vom Maximal-Klassenindex ist. Bedeuten <m>i, i_h, i_{hj}</m> bzw. <m>p, p_h, p_{hj}</m> die Klassenindizes bzw. die Geschlechter der Kurven <m>C, C_h, C_{hj}</m> <m>(h, j = 1, 2, \ldots, r;\ h \neq j)</m>, so ist die Kurve <m>C_{hj}</m> von <m>n_{hj} = i_h + i_j + 2</m><fn xml:id="nagy-1928-2-corrected-1">The original prints <m>n_{nj}</m>, an apparent misprint.</fn>-ter Klasse und vom Geschlechte <m>p_{hj} = p_h + p_j</m> (Satz <xref ref="nagy-1928-2-satz-II" text="custom">II</xref>).
+        Ist <m>C</m> eine aus den <m>r</m> Zügen <m>C_1, C_2, \ldots, C_r</m> bestehende irreduzible Kurve vom Maximal-Klassenindex, so ist das zugehörige Gebiet <m>T</m> zusammenhängend. Aus einem beliebigen Punkte der Ebene geht die maximale Anzahl der Tangenten höchstens an <em>einen</em> Zug der irreduziblen Kurve <m>C</m>. Dasselbe gilt auch für die Kurve <m>C_{hj}</m>, die aus den Zügen <m>C_h</m> und <m>C_j</m> der Kurve <m>C</m> besteht, woraus folgt, daß die Kurve <m>C_{hj}</m> irreduzibel und vom Maximal-Klassenindex ist. Bedeuten <m>i, i_h, i_{hj}</m> bzw. <m>p, p_h, p_{hj}</m> die Klassenindizes bzw. die Geschlechter der Kurven <m>C, C_h, C_{hj}</m> <m>(h, j = 1, 2, \ldots, r;\ h \neq j)</m>, so ist die Kurve <m>C_{hj}</m> von <m>n_{hj} = i_h + i_j + 2</m><fn xml:id="nagy-1928-2-corrected-1">The original prints <m>n_{nj}</m>, an apparent misprint for <m>n_{hj}</m>.</fn>-ter Klasse und vom Geschlechte <m>p_{hj} = p_h + p_j</m> (Satz <xref ref="nagy-1928-2-satz-II" text="custom">II</xref>).
     </p>
     <p>
         Sind <m>t_{hj}, t_h</m> bzw. <m>t_j</m> die Anzahlen der singulären Tangenten für die Kurven <m>C_{hj}, C_h</m> bzw. <m>C_j</m> und ist <m>\bar{t}_{hj}</m> die Anzahl der gemeinsamen Tangenten der Züge <m>C_h</m> und <m>C_j</m>, so bestehen (auf Grund der Definition des Geschlechtes einer Kurve vom Maximal-Klassenindex mit gegebener Klasse und gegebener Anzahl der singulären Tangenten) die folgenden Gleichungen:
@@ -271,12 +271,12 @@
         </md>
     </p>
     <p>
-        Die Kurven <m>C_h</m> und <m>C_j</m> bilden zusammen eine Kurve <m>C_{hj}</m> <m>n_{hj} = n_h + n_j</m>-ter Klasse und vom Maximal-Klassenindex mit dem Geschlechte <m>p_{hj} = p_h + p_j - 1</m>, also bestehen auch die Gleichungen<fn xml:id="nagy-1928-2-corrected-2">The original prints <m>t_i</m>, an apparent misprint.</fn>
+        Die Kurven <m>C_h</m> und <m>C_j</m> bilden zusammen eine Kurve <m>C_{hj}</m> <m>n_{hj} = n_h + n_j</m>-ter Klasse und vom Maximal-Klassenindex mit dem Geschlechte <m>p_{hj} = p_h + p_j - 1</m>, also bestehen auch die Gleichungen<fn xml:id="nagy-1928-2-corrected-2">The original prints <m>t_i</m>, an apparent misprint for <m>t_j</m>.</fn>
         <md>
             <mrow>t_{hj} = \frac{(n_{hj} - 1)(n_{hj} - 2)}{2} - p_{hj} = \frac{(n_h + n_j - 1)(n_h + n_j - 2)}{2} - (p_h + p_j - 1),</mrow>
             <mrow>t_h = \frac{(n_h - 1)(n_h - 2)}{2} - p_h, \quad t_j = \frac{(n_j - 1)(n_j - 2)}{2} - p_j, \quad t_{hj} = t_h + t_j + \bar{t}_{hj},</mrow>
         </md>
-        wo <m>t_{hj}, t_h</m> bzw. <m>t_j</m> die Anzahl der singulären Tangenten der Kurve <m>C_{hj}, C_h</m> bzw. <m>C_j</m> bedeuten, <m>\bar{t}_{hj}</m> die Anzahl der gemeinsamen Tangenten der Kurven <m>C_h</m> und <m>C_j</m> ist<fn xml:id="nagy-1928-2-corrected-3">The original prints <m>C_i</m>, an apparent misprint.</fn>.
+        wo <m>t_{hj}, t_h</m> bzw. <m>t_j</m> die Anzahl der singulären Tangenten der Kurve <m>C_{hj}, C_h</m> bzw. <m>C_j</m> bedeuten, <m>\bar{t}_{hj}</m> die Anzahl der gemeinsamen Tangenten der Kurven <m>C_h</m> und <m>C_j</m> ist<fn xml:id="nagy-1928-2-corrected-3">The original prints <m>C_i</m>, an apparent misprint for <m>C_j</m>.</fn>.
     </p>
     <p>
         <!-- page 185 (PDF 191) -->
@@ -337,7 +337,7 @@
         die konkaven Seiten der Züge <m>C_2</m> und <m>C_3</m> erreichen kann, ohne einen der Züge <m>C_1, C_2</m> und <m>C_3</m> überschreiten zu müssen.
     </p>
     <p>
-        Ist <m>n_3</m> bzw. <m>i_3</m> die Klasse bzw. der Klassenindex der Kurve <m>C_3</m>, so bilden die Züge <m>C_2</m> und <m>C_3</m> eine irreduzible Kurve <m>C_{23}</m> <m>n_{23} = i_2 + i_3 + 2 = i_2 + n_3</m>-ter Klasse vom Maximal-Klassenindex. Die Kurve <m>C_{23}</m> und der Zug <m>C_1</m> bilden eine reduzible Kurve <m>n_1 + n_{23}</m><fn xml:id="nagy-1928-2-corrected-4">The original prints <m>u_1</m>, an apparent misprint.</fn>-ter Klasse vom Maximal-Klassenindex.
+        Ist <m>n_3</m> bzw. <m>i_3</m> die Klasse bzw. der Klassenindex der Kurve <m>C_3</m>, so bilden die Züge <m>C_2</m> und <m>C_3</m> eine irreduzible Kurve <m>C_{23}</m> <m>n_{23} = i_2 + i_3 + 2 = i_2 + n_3</m>-ter Klasse vom Maximal-Klassenindex. Die Kurve <m>C_{23}</m> und der Zug <m>C_1</m> bilden eine reduzible Kurve <m>n_1 + n_{23}</m><fn xml:id="nagy-1928-2-corrected-4">The original prints <m>u_1</m>, an apparent misprint for <m>n_1</m>.</fn>-ter Klasse vom Maximal-Klassenindex.
     </p>
     <p>
         Die aus den Zügen <m>C_1 C_3</m>, <m>C_1 C_2</m> bzw. <m>C_1 C_2 C_3</m> bestehenden Kurven sind vom Maximal-Klassenindex, weil die projektive Ebene von jeder dieser Kurven (und von der eventuellen einzigen Wendetangente) in Gebiete so zerteilt wird, daß man aus einem Punkte der Ebene entweder die konkaven oder die konvexen Seiten jeder der drei Kurven erreichen kann, ohne sie zu überschreiten.

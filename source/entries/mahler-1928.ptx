@@ -45,7 +45,7 @@
             <mrow>f(x_1 x_2 \ldots x_p) \amp = f(x)</mrow>
             <mrow>g(x_1 x_2 \ldots x_p) \amp = g(x)</mrow>
         </md>
-        zwei Polynome mit beliebigen komplexen Koeffizienten vom Grade <m>m</m> und <m>n</m>. Sie zerfallen folgendermaßen in homogene<fn xml:id="mahler-1928-corrected-1">The original prints <q>im</q>, an apparent typo.</fn> Bestandteile:
+        zwei Polynome mit beliebigen komplexen Koeffizienten vom Grade <m>m</m> und <m>n</m>. Sie zerfallen folgendermaßen in homogene<fn xml:id="mahler-1928-corrected-1">The original prints <q>im</q>, an apparent typo for <q>in</q>.</fn> Bestandteile:
         <md>
             <mrow>f(x) \amp = f_m(x) + f_{m-1}(x) + \cdots + f_0(x)</mrow>
             <mrow>g(x) \amp = g_n(x) + g_{n-1}(x) + \cdots + g_0(x).</mrow>
@@ -93,7 +93,7 @@
         <md>
             <mrow>f(x) = f_m(x)(1 + r(x)); \qquad r(x) = \frac{f_{m-1}(x) + f_{m-2}(x) + \cdots + f_0(x)}{f_m(x)}</mrow>
         </md>
-        befriedigt <m>r(x)</m> die Ungleichung<fn xml:id="mahler-1928-corrected-2">The original prints <m>\geqq</m>, an apparent misprint.</fn>
+        befriedigt <m>r(x)</m> die Ungleichung<fn xml:id="mahler-1928-corrected-2">The original prints <m>\geqq</m>, an apparent misprint for <m>\leqq</m>.</fn>
         <md>
             <mrow>|v\, r(x)| \leqq c_4 \quad \text{für} \quad v \geqq v_0,</mrow>
         </md>
@@ -272,7 +272,7 @@
             <mrow>\{1 + r(uv)\}^{-s} = \sum_0^{k-1} \binom{-s}{l} r(uv)^l + \amp</mrow>
             <mrow>\amp + k \binom{-s}{k} r(uv)^k \int_0^1 \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau;</mrow>
         </md>
-        dabei bedeutet <m>k</m> eine beliebige natürliche Zahl. <m>J_2(s, w)</m> kann daher zerlegt werden:<fn xml:id="mahler-1928-corrected-3">The original prints <m>k</m> in the lower entry of the binomial coefficient, an apparent misprint.</fn>
+        dabei bedeutet <m>k</m> eine beliebige natürliche Zahl. <m>J_2(s, w)</m> kann daher zerlegt werden:<fn xml:id="mahler-1928-corrected-3">The original prints <m>k</m> in the lower entry of the binomial coefficient, an apparent misprint for <m>l</m>.</fn>
         <md>
             <mrow>J_2(s, w) = \sum_0^{k-1} \binom{-s}{l} M_l(s, w) + N_k(s, w),</mrow>
         </md>
@@ -370,7 +370,7 @@
             <mrow>N_k(s, w) =</mrow>
             <mrow>= \int_O \int_w^\infty \int_0^1 k \binom{-s}{k} v^{p-1-ms} g(uv) f_m(u)^{-s} r(uv)^k \{1 + \tau\, r(uv)\}^{-s-k} (1 - \tau)^{k-1}\, d\tau\, dv\, d\omega</mrow>
         </md>
-        besitzt nach den früheren Abschätzungen die Majorante:<fn xml:id="mahler-1928-corrected-4">The original prints <m>ms</m> in the exponent of <m>v</m>, an apparent misprint.</fn>
+        besitzt nach den früheren Abschätzungen die Majorante:<fn xml:id="mahler-1928-corrected-4">The original prints <m>ms</m> in the exponent of <m>v</m>, an apparent misprint for <m>m\sigma</m>.</fn>
         <md>
             <mrow>k \left|\binom{-s}{k}\right| \cdot v^{p-1-m\sigma} \cdot c_3 c_5^{|\sigma|} e^{M|t|} v^n \cdot c_4^k v^{-k} \cdot (1 - \delta)^{-|\sigma|-k} \cdot e^{\delta|t|}</mrow>
         </md>
@@ -407,7 +407,7 @@
             <mrow>M + \vartheta \lt \frac{\pi}{2}</mrow>
         </md>
         <!-- page 391 (PDF 397) -->
-        ist. Wenn dagegen <m>f(x)</m> zur Klasse C gehört, so kann eine viel bessere Abschätzung im Streifen<fn xml:id="mahler-1928-corrected-5">The original prints <m>k</m> in the denominator, an apparent misprint.</fn>
+        ist. Wenn dagegen <m>f(x)</m> zur Klasse C gehört, so kann eine viel bessere Abschätzung im Streifen<fn xml:id="mahler-1928-corrected-5">The original prints <m>k</m> in the denominator, an apparent misprint for <m>m</m>.</fn>
         <md>
             <mrow>\frac{n+p-k}{m} \lt \sigma_1 \leqq \sigma \leqq \sigma_2</mrow>
         </md>
@@ -446,7 +446,7 @@
         </md>
     </p>
     <p>
-        <m>N_k(s, w)</m> eine reguläre Funktion für<fn xml:id="mahler-1928-corrected-6">The original prints <m>k</m> in the denominator, an apparent misprint.</fn>
+        <m>N_k(s, w)</m> eine reguläre Funktion für<fn xml:id="mahler-1928-corrected-6">The original prints <m>k</m> in the denominator, an apparent misprint for <m>m</m>.</fn>
         <md>
             <mrow>\sigma \gt \frac{n+p-k}{m}.</mrow>
         </md>
@@ -680,7 +680,7 @@
         <md>
             <mrow>J_{l_1 \ldots l_p}^{(h)}(s) = \underset{0}{\overset{\infty}{\overline{\underline{\int \cdots \int}}}}\, \varphi_{l_1 \ldots l_p}^{(h)}(x) f(x)^{-s-h}\, dx_1 \ldots dx_p</mrow>
         </md>
-        ist gerade von der Gestalt der Funktion <m>J(s)</m>, auf die sich Satz <xref ref="mahler-1928-satz-1" text="custom">I</xref> bezieht. Aus diesem Satz ergibt sich, daß <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in der Halbebene<fn xml:id="mahler-1928-corrected-7">The original prints a sign of equality, an apparent typo.</fn>
+        ist gerade von der Gestalt der Funktion <m>J(s)</m>, auf die sich Satz <xref ref="mahler-1928-satz-1" text="custom">I</xref> bezieht. Aus diesem Satz ergibt sich, daß <m>J_{l_1 \ldots l_p}^{(h)}(s)</m> in der Halbebene<fn xml:id="mahler-1928-corrected-7">The original prints a sign of equality, an apparent typo for <m>&gt;</m>.</fn>
         <md>
             <mrow>\sigma \gt \frac{n+p-l}{m}</mrow>
         </md>
@@ -856,7 +856,7 @@
                 <md>
                     <mrow>Z(s) = \sum_{w_1=1}^\infty \cdots \sum_{w_p=1}^\infty g(w) f(w)^{-s}</mrow>
                 </md>
-                konvergiert in der Halbebene<fn xml:id="mahler-1928-corrected-8">The original prints a sign of equality, an apparent typo.</fn>
+                konvergiert in der Halbebene<fn xml:id="mahler-1928-corrected-8">The original prints a sign of equality, an apparent typo for <m>&gt;</m>.</fn>
                 <md>
                     <mrow>\sigma \gt \frac{n+p}{m}</mrow>
                 </md>

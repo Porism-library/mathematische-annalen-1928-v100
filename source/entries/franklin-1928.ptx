@@ -34,7 +34,7 @@
         and all the <m>a_n</m> are distinct.
     </p>
     <p>
-        Each of these functions <m>v_i</m> is continuous for <m>0 \leqq x \leqq 1</m>, which we take as our fundamental interval. Furthermore, these functions are linearly independent, since the first two obviously are so, and if any <m>v_n</m> <m>(n \geqq 2)</m> were linearly dependent on a finite number of functions of the set not including <m>v_n</m>, it could not have a discontinuity in its derivative at <m>a_n</m>. Thus we may apply the process of orthogonalization<fn xml:id="franklin-1928-fn-2">cf. e. g. Courant-Hilbert, <pubtitle>Methoden der math. Physik</pubtitle>, Berlin 1924, p. 34.</fn> to this set and so obtain the normal and orthogonal set <m>f_n</m>, where<fn xml:id="franklin-1928-corrected-1">The original prints <m>h=1</m> in the lower limit of the sum, an apparent misprint.</fn>
+        Each of these functions <m>v_i</m> is continuous for <m>0 \leqq x \leqq 1</m>, which we take as our fundamental interval. Furthermore, these functions are linearly independent, since the first two obviously are so, and if any <m>v_n</m> <m>(n \geqq 2)</m> were linearly dependent on a finite number of functions of the set not including <m>v_n</m>, it could not have a discontinuity in its derivative at <m>a_n</m>. Thus we may apply the process of orthogonalization<fn xml:id="franklin-1928-fn-2">cf. e. g. Courant-Hilbert, <pubtitle>Methoden der math. Physik</pubtitle>, Berlin 1924, p. 34.</fn> to this set and so obtain the normal and orthogonal set <m>f_n</m>, where<fn xml:id="franklin-1928-corrected-1">The original prints <m>h=1</m> in the lower limit of the sum, an apparent misprint for <m>h=0</m>.</fn>
         <md>
             <mrow>f_0 \amp = 1,</mrow>
             <mrow xml:id="franklin-1928-eq-2" number="yes">f_{n+1} \amp = \Bigl[v_{n+1} - \sum_{h=0}^{n} f_h \int_0^1 f_h(t) v_{n+1}(t)\, dt\Bigr] \Big/ \pm \sqrt{\int_0^1 v_{n+1}(t)^2\, dt}.</mrow>
@@ -65,10 +65,10 @@
             <mrow xml:id="franklin-1928-eq-5" number="yes">E(T_n) \amp = \int_0^1 (F(x) - T_n(x))^2\, dx</mrow>
             <mrow>\amp = \int_0^1 F(x)^2\, dx - \sum_{i=0}^{n} A_i^2 + \sum_{i=0}^{n} (C_i - A_i)^2.</mrow>
         </md>
-        This shows that, for <m>n</m> fixed, the mean square error <m>E(T_n)</m> is least when <m>C_i = A_i</m>, and <m>T_n</m> is a partial sum of the series <xref ref="franklin-1928-eq-4"/>, <m>S_n = \sum_{i=0}^{n} A_i f_i</m><fn xml:id="franklin-1928-corrected-2">The original prints <m>i=1</m>, an apparent misprint.</fn>, and also that, as <m>n</m> increases, <m>E(S_n)</m> decreases.
+        This shows that, for <m>n</m> fixed, the mean square error <m>E(T_n)</m> is least when <m>C_i = A_i</m>, and <m>T_n</m> is a partial sum of the series <xref ref="franklin-1928-eq-4"/>, <m>S_n = \sum_{i=0}^{n} A_i f_i</m><fn xml:id="franklin-1928-corrected-2">The original prints <m>i=1</m>, an apparent misprint for <m>i=0</m>.</fn>, and also that, as <m>n</m> increases, <m>E(S_n)</m> decreases.
     </p>
     <p>
-        We shall now show that, if <m>F(x)</m> is continuous, for any positive <m>\varepsilon</m> there exists an <m>N(\varepsilon)</m> such that, if <m>n \gt N</m>, <m>E(S_n) \lt \varepsilon</m>. We first define a broken line function of type <m>n</m>, <m>B_n</m>, to be a continuous function, linear in each of the intervals bounded<fn xml:id="franklin-1928-corrected-3">The original prints <q>bonded</q>, an apparent typo.</fn> by consecutive points of the set <m>(b_j)</m>,
+        We shall now show that, if <m>F(x)</m> is continuous, for any positive <m>\varepsilon</m> there exists an <m>N(\varepsilon)</m> such that, if <m>n \gt N</m>, <m>E(S_n) \lt \varepsilon</m>. We first define a broken line function of type <m>n</m>, <m>B_n</m>, to be a continuous function, linear in each of the intervals bounded<fn xml:id="franklin-1928-corrected-3">The original prints <q>bonded</q>, an apparent typo for <q>bounded</q>.</fn> by consecutive points of the set <m>(b_j)</m>,
         <md>
             <!-- The numerator of 3/2^k is blurred so that 3 and 8 look alike (PDF 530); read 3. -->
             <mrow xml:id="franklin-1928-eq-6" number="yes">0, \frac{1}{2^k}, \frac{2}{2^k}, \ldots a_n, a_n + \frac{1}{2^k}, a_n + \frac{3}{2^k}, \ldots 1.</mrow>
@@ -105,7 +105,7 @@
         <md>
             <mrow xml:id="franklin-1928-eq-12" number="yes">|F(x) - T_n(x)| \gt |L(x) - T_n(x)| - \varepsilon.</mrow>
         </md>
-        Recalling that <m>L(x)</m> and <m>T_n(x)</m><fn xml:id="franklin-1928-corrected-4">The original prints <q>und</q>, an apparent typo.</fn> are both linear in the interval <m>x_1 x_2</m> and putting
+        Recalling that <m>L(x)</m> and <m>T_n(x)</m><fn xml:id="franklin-1928-corrected-4">The original prints <q>und</q>, an apparent typo for <q>and</q>.</fn> are both linear in the interval <m>x_1 x_2</m> and putting
         <md>
             <mrow xml:id="franklin-1928-eq-13" number="yes">H_1 = |F(x_1) - T_n(x_1)|, \qquad H_2 = |F(x_2) - T_n(x_2)|,</mrow>
         </md>
@@ -189,7 +189,7 @@
         </statement>
     </theorem>
     <p>
-        Let us next treat the case in which <m>F(x)</m> is a measurable function with summable square in the unit interval. Such a function<fn xml:id="franklin-1928-corrected-5">The original prints <q>runction</q>, an apparent typo.</fn> can be approximated to an arbitrary degree of exactness, in the sense of least squares, by a continuous function<fn xml:id="franklin-1928-fn-4">cf. e. g. E. W. Hobson, <pubtitle>Theory of functions of a Real Variable</pubtitle>, 2nd ed., Cambridge 1921, vol. 1, p. 584.<!-- "2nd": the "nd" is a superscript on the page (PDF 533). --></fn>, <m>C(x)</m>, so that
+        Let us next treat the case in which <m>F(x)</m> is a measurable function with summable square in the unit interval. Such a function<fn xml:id="franklin-1928-corrected-5">The original prints <q>runction</q>, an apparent typo for <q>function</q>.</fn> can be approximated to an arbitrary degree of exactness, in the sense of least squares, by a continuous function<fn xml:id="franklin-1928-fn-4">cf. e. g. E. W. Hobson, <pubtitle>Theory of functions of a Real Variable</pubtitle>, 2nd ed., Cambridge 1921, vol. 1, p. 584.<!-- "2nd": the "nd" is a superscript on the page (PDF 533). --></fn>, <m>C(x)</m>, so that
         <md>
             <mrow xml:id="franklin-1928-eq-28" number="yes">\int_0^1 [F(x) - C(x)]^2\, dx \lt \eta^2.</mrow>
         </md>
@@ -200,7 +200,7 @@
         for this function <m>E(T_n) \lt 4\eta^2</m>. This implies the same relation for <m>E(S_n)</m>, and shows that for the functions now treated the expansion<!-- The final n of "expansion" is broken on the page (PDF 533). --> will converge in the mean.
     </p>
     <p>
-        If, at any point of the unit interval, <m>F(x)</m> is continuous, we may show that the expansion converges there in the ordinary sense. Let, then, <m>x_c</m> be a point of continuity of <m>F(x)</m>, and <m>x_1 x_2</m> an interval such that<fn xml:id="franklin-1928-corrected-6">The original prints <m>x_2 - x = x - x_1</m>, an apparent misprint.</fn>
+        If, at any point of the unit interval, <m>F(x)</m> is continuous, we may show that the expansion converges there in the ordinary sense. Let, then, <m>x_c</m> be a point of continuity of <m>F(x)</m>, and <m>x_1 x_2</m> an interval such that<fn xml:id="franklin-1928-corrected-6">The original prints <m>x_2 - x = x - x_1</m>, an apparent misprint for <m>x_2 - x_c = x_c - x_1</m>.</fn>
         <md>
             <mrow xml:id="franklin-1928-eq-30" number="yes">|F(x) - F(x_c)| \lt \varepsilon, \quad x_1 \leqq x \leqq x_2; \quad x_2 - x_c = x_c - x_1.</mrow>
         </md>
@@ -242,7 +242,7 @@
     <section xml:id="franklin-1928-sec-4">
     <title>Other Functions</title>
     <p>
-        We have based the set of functions used<fn xml:id="franklin-1928-corrected-7">The original prints <q>function</q>, an apparent typo.</fn>, <m>f_i</m> <xref ref="franklin-1928-eq-3"/>, on the functions <m>v_i</m> <xref ref="franklin-1928-eq-1"/> with breaks at <m>a_n</m>, the proper fractions with denominators integral powers of <m>2</m>. Similarly, we could obtain an orthogonal set of broken line functions from any other set of points <m>p_n</m>. For such a set to have the convergence properties of theorems <xref ref="franklin-1928-thm-I" text="custom">I</xref> and <xref ref="franklin-1928-thm-II" text="custom">II</xref>, it is sufficient that the points <m>p_n</m> be everywhere dense on the unit interval and enumerated in such a way that, of the intervals marked off at any stage by these points, the ratio of the greatest interval to the least remains uniformly bounded for the entire set. With this restriction on the <m>p_n</m>, the theorems can be proved essentially as above.
+        We have based the set of functions used<fn xml:id="franklin-1928-corrected-7">The original prints <q>function</q>, an apparent typo for <q>functions</q>.</fn>, <m>f_i</m> <xref ref="franklin-1928-eq-3"/>, on the functions <m>v_i</m> <xref ref="franklin-1928-eq-1"/> with breaks at <m>a_n</m>, the proper fractions with denominators integral powers of <m>2</m>. Similarly, we could obtain an orthogonal set of broken line functions from any other set of points <m>p_n</m>. For such a set to have the convergence properties of theorems <xref ref="franklin-1928-thm-I" text="custom">I</xref> and <xref ref="franklin-1928-thm-II" text="custom">II</xref>, it is sufficient that the points <m>p_n</m> be everywhere dense on the unit interval and enumerated in such a way that, of the intervals marked off at any stage by these points, the ratio of the greatest interval to the least remains uniformly bounded for the entire set. With this restriction on the <m>p_n</m>, the theorems can be proved essentially as above.
     </p>
     </section>
 

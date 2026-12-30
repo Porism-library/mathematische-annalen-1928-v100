@@ -507,7 +507,7 @@
                 <md>
                     <mrow>\frac{1}{2} - \frac{1}{n} \leqq u_n \leqq \frac{1}{2} + \frac{1}{n}</mrow>
                 </md>
-                sein, da sonst, mit Rücksicht auf die Erklärung der Funktionen <m>x_n(u, v)</m>, <m>y_n(u, v)</m>, <m>z_n(u, v)</m>, der Punkt <m>A_n^*</m> entweder auf <m>F_n^{(1)}</m> oder auf <m>F_n^{(2)}</m> und folglich <m>P</m> selbst entweder in <m>\mathfrak{P}(F_n^{(1)}; \varepsilon)</m> oder in <m>\mathfrak{P}(F_n^{(2)}; \varepsilon)</m> liegen würde, was den Annahmen widerspricht. Die Punktfolge <m>A_n</m> hat daher eine Häufungsstelle auf der Strecke <m>\gamma</m>; daraus folgt, da <m>x_n(u, v) \to x(u, v)</m>, <m>y_n(u, v) \to y(u, v)</m>, <m>z_n(u, v) \to z(u, v)</m> gleichmäßig in <m>B</m> gilt, daß die Punkte <m>A_n^*</m> eine Häufungsstelle am Bogen <m>\Gamma</m> haben. Ist <m>A^*</m> ein am Bogen <m>\Gamma</m> liegender Häufungspunkt der Punkte <m>A_n^*</m>, so projiziert sich <m>A^*</m>, ebenso wie die Punkte <m>A_n^*</m>, auf der Ebene <m>\varepsilon</m> in den Punkt <m>P</m>, womit erkannt ist, daß <m>P</m> in der Projektion <m>\Gamma_\varepsilon</m> von <m>\Gamma</m><fn xml:id="rado-1928-corrected-1">The original prints <m>\Gamma</m>, an apparent misprint.</fn> auf <m>\varepsilon</m> enthalten ist; dies sollte eben bewiesen werden.
+                sein, da sonst, mit Rücksicht auf die Erklärung der Funktionen <m>x_n(u, v)</m>, <m>y_n(u, v)</m>, <m>z_n(u, v)</m>, der Punkt <m>A_n^*</m> entweder auf <m>F_n^{(1)}</m> oder auf <m>F_n^{(2)}</m> und folglich <m>P</m> selbst entweder in <m>\mathfrak{P}(F_n^{(1)}; \varepsilon)</m> oder in <m>\mathfrak{P}(F_n^{(2)}; \varepsilon)</m> liegen würde, was den Annahmen widerspricht. Die Punktfolge <m>A_n</m> hat daher eine Häufungsstelle auf der Strecke <m>\gamma</m>; daraus folgt, da <m>x_n(u, v) \to x(u, v)</m>, <m>y_n(u, v) \to y(u, v)</m>, <m>z_n(u, v) \to z(u, v)</m> gleichmäßig in <m>B</m> gilt, daß die Punkte <m>A_n^*</m> eine Häufungsstelle am Bogen <m>\Gamma</m> haben. Ist <m>A^*</m> ein am Bogen <m>\Gamma</m> liegender Häufungspunkt der Punkte <m>A_n^*</m>, so projiziert sich <m>A^*</m>, ebenso wie die Punkte <m>A_n^*</m>, auf der Ebene <m>\varepsilon</m> in den Punkt <m>P</m>, womit erkannt ist, daß <m>P</m> in der Projektion <m>\Gamma_\varepsilon</m> von <m>\Gamma</m><fn xml:id="rado-1928-corrected-1">The original prints <m>\Gamma</m>, an apparent misprint for <m>\Gamma_\varepsilon</m>.</fn> auf <m>\varepsilon</m> enthalten ist; dies sollte eben bewiesen werden.
             </p>
         </proof>
     </theorem>
@@ -650,7 +650,7 @@
         <md>
             <mrow xml:id="rado-1928-eq-23" number="yes">|f^*(\zeta') - f^*(\zeta'')| \geqq k|\zeta'' - \zeta'|,</mrow>
         </md>
-        wobei <m>k</m> eine nur von <m>a, b, c, d</m> abhängige positive Konstante bedeutet<fn xml:id="rado-1928-fn-25">Man findet <m>k = a^2 + b^2 + c^2 + d^2 - [(a^2 + b^2 + c^2 + d^2)^2 - 4(ad - bc)^2]^{\frac{1}{2}}</m>, was wegen <m>\Delta = ad - bc \neq 0</m> tatsächlich positiv ist<!-- The letters of "ist" are damaged in the print. -->.</fn><fn xml:id="rado-1928-corrected-2">The original prints <m>ac - bd</m>, an apparent misprint.</fn><fn xml:id="rado-1928-corrected-3">The original prints <m>ac - bd</m>, an apparent misprint.</fn>. Wir schränken vorläufig die Größe des Quadrates <m>Q</m> durch die Ungleichung
+        wobei <m>k</m> eine nur von <m>a, b, c, d</m> abhängige positive Konstante bedeutet<fn xml:id="rado-1928-fn-25">Man findet <m>k = a^2 + b^2 + c^2 + d^2 - [(a^2 + b^2 + c^2 + d^2)^2 - 4(ad - bc)^2]^{\frac{1}{2}}</m>, was wegen <m>\Delta = ad - bc \neq 0</m> tatsächlich positiv ist<!-- The letters of "ist" are damaged in the print. -->.</fn><fn xml:id="rado-1928-corrected-2">The original prints <m>ac - bd</m>, an apparent misprint for <m>ad - bc</m>.</fn><fn xml:id="rado-1928-corrected-3">The original prints <m>ac - bd</m>, an apparent misprint for <m>ad - bc</m>.</fn>. Wir schränken vorläufig die Größe des Quadrates <m>Q</m> durch die Ungleichung
         <md>
             <mrow xml:id="rado-1928-eq-24" number="yes">1 - \frac{3\sqrt{2}\, \mu}{k} > 0</mrow>
         </md>
@@ -714,7 +714,7 @@
         so gilt auch
         <md>
             <mrow xml:id="rado-1928-eq-35" number="yes">f(\zeta) - \tau^* \neq 0 \text{ am Rande von } Q, \text{ und}</mrow>
-        </md><fn xml:id="rado-1928-corrected-4">The original prints <m>V_B</m>, an apparent misprint.</fn>
+        </md><fn xml:id="rado-1928-corrected-4">The original prints <m>V_B</m>, an apparent misprint for <m>V_Q</m>.</fn>
         <md>
             <mrow xml:id="rado-1928-eq-36" number="yes">V_Q(f(\zeta) - \tau^*) \neq 0.</mrow>
         </md>
@@ -930,7 +930,7 @@
                 <md>
                     <mrow>x(A) = \bar{x}(\bar{A}), \quad y(A) = \bar{y}(\bar{A}), \quad z(A) = \bar{z}(\bar{A})</mrow>
                 </md>
-                bestehen. Es sei <m>B_1, B_2, \ldots, B_\nu</m> irgendein System von in <m>B</m> liegenden, nicht übereinander greifenden einfachen Jordanbereichen; durch die Abbildung <m>T</m> erhält man daraus in <m>\bar{B}</m> ein System <m>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\nu</m> von derselben Beschaffenheit. Die Gleichungen<fn xml:id="rado-1928-corrected-5">The original prints a sign of equality, an apparent typo.</fn>
+                bestehen. Es sei <m>B_1, B_2, \ldots, B_\nu</m> irgendein System von in <m>B</m> liegenden, nicht übereinander greifenden einfachen Jordanbereichen; durch die Abbildung <m>T</m> erhält man daraus in <m>\bar{B}</m> ein System <m>\bar{B}_1, \bar{B}_2, \ldots, \bar{B}_\nu</m> von derselben Beschaffenheit. Die Gleichungen<fn xml:id="rado-1928-corrected-5">The original prints a sign of equality, an apparent typo for <m>\subset</m>.</fn>
                 <md>
                     <mrow>x = x(u, v), \quad y = y(u, v), \quad z = z(u, v), \quad (u, v) \subset B_k,</mrow>
                     <mrow>x = \bar{x}(\bar{u}, \bar{v}), \quad y = \bar{y}(\bar{u}, \bar{v}), \quad z = \bar{z}(\bar{u}, \bar{v}), \quad (\bar{u}, \bar{v}) \subset \bar{B}_k,</mrow>
@@ -1255,7 +1255,7 @@
             <mrow>F_n^{(k)}\colon x = x_n(u, v), \quad y = y_n(u, v), \quad z = z_n(u, v), \quad (u, v) \subset B_k,</mrow>
             <mrow>(k = 1, 2, \ldots, \nu).</mrow>
         </md>
-        Da jede in typischer Darstellung vorliegende Polyederfläche gleichzeitig eine in typischer Darstellung vorliegende rektifizierbare Fläche ist, so kann b) auf die Flächen <m>\Pi_n, F_n^{(1)}, F_n^{(2)}, \ldots, F_n^{(\nu)}</m> angewendet<fn xml:id="rado-1928-corrected-6">The original prints <m>(k)</m>, an apparent misprint.</fn> werden; mit Rücksicht auf <m>L(\Pi_n) = E(\Pi_n)</m> erhält man auf diese Weise
+        Da jede in typischer Darstellung vorliegende Polyederfläche gleichzeitig eine in typischer Darstellung vorliegende rektifizierbare Fläche ist, so kann b) auf die Flächen <m>\Pi_n, F_n^{(1)}, F_n^{(2)}, \ldots, F_n^{(\nu)}</m> angewendet<fn xml:id="rado-1928-corrected-6">The original prints <m>(k)</m>, an apparent misprint for <m>(\nu)</m>.</fn> werden; mit Rücksicht auf <m>L(\Pi_n) = E(\Pi_n)</m> erhält man auf diese Weise
         <md>
             <mrow>L(F_n^{(1)}) + \ldots + L(F_n^{(\nu)}) \leqq E(\Pi_n).</mrow>
         </md>
@@ -1385,7 +1385,7 @@
                 <md>
                     <mrow>\psi_n(u_0, v_0) = \frac{\lambda_n}{mQ_n} \geqq \frac{m\mathfrak{K}(F_n; \varepsilon)}{mQ_n},</mrow>
                 </md>
-                da ja <m>\lambda_n</m> die obere Grenze von <m>m\mathfrak{K}(F_n; \varepsilon)</m> für alle Lagen der Ebene <m>\varepsilon</m> bedeutete. Aus dieser Beziehung folgt, mit Rücksicht auf die Ableitungsformel in I, 3, 1, daß<fn xml:id="rado-1928-corrected-7">The original prints <q>II, 2, 1</q>, an apparent typo.</fn> <m>\varliminf\limits_{n \to \infty} \psi_n(u_0, v_0)</m> wenigstens gleich dem absoluten Betrage der Determinante
+                da ja <m>\lambda_n</m> die obere Grenze von <m>m\mathfrak{K}(F_n; \varepsilon)</m> für alle Lagen der Ebene <m>\varepsilon</m> bedeutete. Aus dieser Beziehung folgt, mit Rücksicht auf die Ableitungsformel in I, 3, 1, daß<fn xml:id="rado-1928-corrected-7">The original prints <q>II, 2, 1</q>, an apparent typo for <q>I, 3, 1</q>.</fn> <m>\varliminf\limits_{n \to \infty} \psi_n(u_0, v_0)</m> wenigstens gleich dem absoluten Betrage der Determinante
                 <md>
                     <mrow>\begin{vmatrix} x_u \amp y_u \amp z_u \\ x_v \amp y_v \amp z_v \\ \lambda \amp \mu \amp \nu \end{vmatrix}</mrow>
                 </md>
